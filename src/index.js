@@ -4,8 +4,8 @@ var __name = (target, value) => __defProp(target, "name", { value, configurable:
 // src/index.js
 var CSP = [
   "default-src 'none'",
-  "style-src 'self'",
-  "script-src 'self' https://static.cloudflareinsights.com",
+  "style-src 'self' 'unsafe-inline'",
+  "script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'",
   "worker-src 'self'",
   "img-src 'self' data:",
   "manifest-src 'self'",

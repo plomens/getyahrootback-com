@@ -32,6 +32,12 @@ for p in pathlib.Path('public').rglob('*.html'):
 print("re-versioned %d pages at v=%s" % (n, h))
 PY
 
+# Build-sync gates: the manifest must match the staged builds, and every page that
+# claims a CURRENT version (homepage, About table, tool pages) must match the manifest
+# and every local download link must exist. Run before anything is deployed.
+python3 tools/check_site_stage.py
+python3 tools/check-version-drift.py
+
 python3 tools/check-content.py
 
 STAMP=$(python3 scripts/stamp-build.py)

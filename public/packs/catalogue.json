@@ -1,6 +1,9 @@
 {
   "schema": "ubpack-catalogue/1",
   "updated": "2026-11-30T00:31:51Z",
+  "signers": {
+    "unbolt-2026": "Unbolt Inc."
+  },
   "packs": [
     {
       "id": "com.unbolt.pack.aurora-glass",
@@ -11,7 +14,16 @@
       "sha256": "2ff4cb4d62b6a0b0869e94e5c19f243b53dbb45a196a44cae32f90f00cbc4373",
       "bytes": 6566,
       "signature": "valid",
-      "signatureKey": "unbolt-2026"
+      "signatureKey": "unbolt-2026",
+      "featured": true,
+      "description": "Layered translucent glass: 32 dp corners, blurred docks, three-hue aurora washes, centred labels and rounded type with spring motion.",
+      "tags": [
+        "glass",
+        "aurora",
+        "soft",
+        "round"
+      ],
+      "preview": "previews/aurora-glass.png"
     },
     {
       "id": "com.unbolt.pack.neon-wire",
@@ -22,7 +34,16 @@
       "sha256": "cf1ee2bf2b5f02ce959dc3f08c2923a09ef06a9218eefddefc2b295534e935f4",
       "bytes": 6075,
       "signature": "valid",
-      "signatureKey": "unbolt-2026"
+      "signatureKey": "unbolt-2026",
+      "featured": false,
+      "description": "Electric hairlines and hard geometry: 8 dp corners, 2 px luminous borders, wide-tracked monospace clock and reordered card slots.",
+      "tags": [
+        "neon",
+        "sharp",
+        "cyan",
+        "magenta"
+      ],
+      "preview": "previews/neon-wire.png"
     },
     {
       "id": "com.unbolt.pack.obsidian-slate",
@@ -33,7 +54,16 @@
       "sha256": "f21561f0d30dd740e60db9f8b6bef59ae1c31e046591e5a2d92c6d06b68efdca",
       "bytes": 5727,
       "signature": "valid",
-      "signatureKey": "unbolt-2026"
+      "signatureKey": "unbolt-2026",
+      "featured": false,
+      "description": "Editorial monochrome: almost no gradient, 12 dp corners, serif clock, wide breathing room, content-first slot order and no motion.",
+      "tags": [
+        "minimal",
+        "mono",
+        "editorial",
+        "calm"
+      ],
+      "preview": "previews/obsidian-slate.png"
     },
     {
       "id": "com.unbolt.pack.orbit-glass",
@@ -44,7 +74,14 @@
       "sha256": "e152662e01804bc6e9e6839a2f88dcb9e4699946711fc58ec6c7d0d4d7d9e944",
       "bytes": 2095,
       "signature": "valid",
-      "signatureKey": "unbolt-2026"
+      "signatureKey": "unbolt-2026",
+      "featured": false,
+      "description": "Reference pack for schema 1: orbit-coloured glass cards and a gradient status-bar clock. Ships as the hand-written sample the validator must always accept.",
+      "tags": [
+        "reference",
+        "orbit"
+      ],
+      "preview": ""
     },
     {
       "id": "com.unbolt.pack.retro-sunset",
@@ -55,7 +92,16 @@
       "sha256": "39e2d2a1b97c1dcdefed22d9ce77be3da99924f6ca807ccf35812540a97061f6",
       "bytes": 6369,
       "signature": "valid",
-      "signatureKey": "unbolt-2026"
+      "signatureKey": "unbolt-2026",
+      "featured": false,
+      "description": "Eighties sunset: four-stop magenta-to-amber washes, 28 dp soft corners, display-weight type, big icons and the value above the title.",
+      "tags": [
+        "retro",
+        "warm",
+        "gradient",
+        "bold"
+      ],
+      "preview": "previews/retro-sunset.png"
     }
   ]
 }

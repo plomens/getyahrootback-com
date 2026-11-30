@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
     <title>Rabbit R1 — TWRP, root and what it runs | Unbolt Inc.</title>
     <meta name="description" content="The Rabbit R1 on our bench: what it runs, a working TWRP 3.7.1 build with its download and checksum, the root route, and the hard limits before you flash.">
     <meta property="og:title" content="Rabbit R1 journey — Unbolt Inc.">
@@ -13,7 +13,7 @@
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:url" content="https://www.getyahrootback.com/rabbit-r1/">
-    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/assets/style.css?v=c44ef828">
   <link rel="stylesheet" href="/assets/r1.css?v=live-20261127">
   <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
   <script src="/assets/theme.js?v=4fdab31e"></script>
@@ -25,7 +25,7 @@
     <meta name="color-scheme" content="dark light">
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
     <link rel="canonical" href="https://www.getyahrootback.com/rabbit-r1/">
-  <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+  <link rel="stylesheet" href="/assets/perf.css?v=87a0d5eed9">
 </head>
   <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -73,10 +73,10 @@
         <h2 class="sec-title" id="photos">photos from the bench</h2>
         <p class="muted small">On-device screenshots supplied by the owner, 2026-11-27. These are evidence of the current setup, not an installation guide.</p>
         <div class="r1-photos">
-          <figure><a href="/assets/shots/r1/modules.jpg" target="_blank" rel="noopener"><img src="/assets/shots/r1/modules.jpg" alt="Magisk modules screen on the R1 showing Kali NetHunter 1.4.0 enabled" loading="lazy"></a><figcaption>Modules — Kali NetHunter 1.4.0 enabled alongside BusyBox 1.36.1.</figcaption></figure>
-          <figure><a href="/assets/shots/r1/superuser.jpg" target="_blank" rel="noopener"><img src="/assets/shots/r1/superuser.jpg" alt="Superuser grants for Hijacker, NetHunter, KeX and NetHunter Store" loading="lazy"></a><figcaption>Superuser — Hijacker, NetHunter, KeX and Store hold grants.</figcaption></figure>
-          <figure><a href="/assets/shots/r1/root-shell.jpg" target="_blank" rel="noopener"><img src="/assets/shots/r1/root-shell.jpg" alt="Local root terminal on the Rabbit R1 showing root@localhost" loading="lazy"></a><figcaption>Local root shell — <code>root@localhost:/</code> on the device screen.</figcaption></figure>
-          <figure><a href="/assets/shots/r1/twrp.jpg" target="_blank" rel="noopener"><img src="/assets/shots/r1/twrp.jpg" alt="Team Win Recovery Project 3.7.1_12-r1_techyminati running on the Rabbit R1" loading="lazy"></a><figcaption>Our TWRP <code>3.7.1_12-r1_techyminati</code> running on the R1 — Install, Wipe, Backup, Restore, Mount, Settings, Advanced, Reboot.</figcaption></figure>
+          <figure><a href="/assets/shots/r1/modules.jpg" target="_blank" rel="noopener"><img width="897" height="1000" src="/assets/shots/r1/modules.jpg" alt="Magisk modules screen on the R1 showing Kali NetHunter 1.4.0 enabled" loading="lazy"></a><figcaption>Modules — Kali NetHunter 1.4.0 enabled alongside BusyBox 1.36.1.</figcaption></figure>
+          <figure><a href="/assets/shots/r1/superuser.jpg" target="_blank" rel="noopener"><img width="1000" height="1000" src="/assets/shots/r1/superuser.jpg" alt="Superuser grants for Hijacker, NetHunter, KeX and NetHunter Store" loading="lazy"></a><figcaption>Superuser — Hijacker, NetHunter, KeX and Store hold grants.</figcaption></figure>
+          <figure><a href="/assets/shots/r1/root-shell.jpg" target="_blank" rel="noopener"><img width="1000" height="1000" src="/assets/shots/r1/root-shell.jpg" alt="Local root terminal on the Rabbit R1 showing root@localhost" loading="lazy"></a><figcaption>Local root shell — <code>root@localhost:/</code> on the device screen.</figcaption></figure>
+          <figure><a href="/assets/shots/r1/twrp.jpg" target="_blank" rel="noopener"><img width="1000" height="872" src="/assets/shots/r1/twrp.jpg" alt="Team Win Recovery Project 3.7.1_12-r1_techyminati running on the Rabbit R1" loading="lazy"></a><figcaption>Our TWRP <code>3.7.1_12-r1_techyminati</code> running on the R1 — Install, Wipe, Backup, Restore, Mount, Settings, Advanced, Reboot.</figcaption></figure>
         </div>
       </section>
 
@@ -204,7 +204,7 @@ fastboot reboot                             # lands in TWRP</pre>
 </div>
 </div>
 </footer>
-    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/site.js?v=b9ab729d" defer></script>
     <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
         <nav class="dock" id="dock" aria-label="Primary">
       <span class="dock-pill" aria-hidden="true"></span>

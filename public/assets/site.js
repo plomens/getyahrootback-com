@@ -518,24 +518,9 @@
   function one(sel, root) { return (root || dock).querySelector(sel); }
   function all(sel, root) { return Array.prototype.slice.call((root || dock).querySelectorAll(sel)); }
 
-  /* ---- one panel: brand, grouped rows, reference rows, foot ---- */
-  /* Downloads is a header: its sections sit under it as tabs, never a popup. */
-  (function () {
-    [["dl", "dock-downloads-sub", "dock-dl-sub"], ["wiki", "dock-wiki-sub", null]].forEach(function (spec) {
-      var row = one('a[data-dock="' + spec[0] + '"]');
-      var panel = row ? document.getElementById(row.getAttribute("aria-controls") || "") : null;
-      if (!panel) panel = document.getElementById(spec[1]) || (spec[2] ? document.getElementById(spec[2]) : null);
-      if (!row || !panel) return;
-      row.removeAttribute("data-submenu");
-      row.removeAttribute("aria-haspopup");
-      row.removeAttribute("aria-controls");
-      var arrow = row.querySelector(".dock-arrow");
-      if (arrow) arrow.parentNode.removeChild(arrow);
-      panel.removeAttribute("hidden");
-      panel.classList.add("dock-tabs");
-      panel.setAttribute("role", "group");
-    });
-  })();
+  /* ---- dropdowns: Wiki and Downloads are click-to-open menus, not tabs.
+     Hover-driven opening was removed: pointer movement over cards caused
+     repeated open/close flicker. ---- */
 
   /* Projects: one generated NetHunter row on every page, pointing at the
      real NetHunter Lite section on the Rabbit R1 page. */
@@ -900,34 +885,15 @@
     if (!panel) return;
     parent.setAttribute("role", "button");
     parent.setAttribute("aria-expanded", "false");
+    panel.hidden = true;
     var menu = { key: key, parent: parent, panel: panel, byHover: false };
     MENUS.push(menu);
     parent.addEventListener("click", function (e) {
       e.preventDefault();
-      if (menu.byHover && !panel.hidden) { menu.byHover = false; return; }
       menuOpen(menu, panel.hidden);
     });
     parent.addEventListener("keydown", function (e) {
       if (e.key === " " || e.key === "Spacebar") { e.preventDefault(); menuOpen(menu, panel.hidden); }
-    });
-    var closeTimer = 0;
-    function cancelClose() { if (closeTimer) { clearTimeout(closeTimer); closeTimer = 0; } }
-    function laterClose() {
-      cancelClose();
-      closeTimer = setTimeout(function () { menuOpen(menu, false); }, 220);
-    }
-    parent.addEventListener("pointerenter", function (e) {
-      if (e.pointerType === "touch" || !railMQ.matches) return;
-      cancelClose();
-      if (panel.hidden) { menu.byHover = true; menuOpen(menu, true); }
-    });
-    parent.addEventListener("pointerleave", function (e) {
-      if (e.pointerType === "touch" || !railMQ.matches) return;
-      if (!panel.hidden) laterClose();
-    });
-    panel.addEventListener("pointerenter", function (e) { if (e.pointerType !== "touch") cancelClose(); });
-    panel.addEventListener("pointerleave", function (e) {
-      if (e.pointerType !== "touch" && railMQ.matches) laterClose();
     });
     panel.addEventListener("click", function (e) {
       var link = e.target.closest ? e.target.closest("a") : null;
@@ -1557,7 +1523,7 @@
   /* 8. Home release banner gets a manifest-fed changelog strip. */
   (function () {
     if (location.pathname !== "/") return;
-    var host = document.querySelector(".release-banner") || document.querySelector(".content");
+    var host = document.querySelector(".release-console") || document.querySelector(".release-banner") || document.querySelector(".content");
     if (!host) return;
     fetch("/assets/versions.json").then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {

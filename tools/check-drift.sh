@@ -1,0 +1,75 @@
+#!/usr/bin/env bash
+# One gate for generated-artifact drift. Composes the semantic checks, then
+# regenerates declared outputs and compares them against the current tree.
+set -u
+cd "$(dirname "$0")/.." || exit 1
+
+# Pin generated timestamps to the last commit so regeneration is byte-stable.
+export SOURCE_DATE_EPOCH="${SOURCE_DATE_EPOCH:-$(git log -1 --format=%ct 2>/dev/null || echo 0)}"
+
+fail=0
+run() {
+  label=$1; shift
+  if "$@" >/tmp/opencode/drift-${label}.log 2>&1; then
+    printf 'PASS %s\n' "$label"
+  else
+    printf 'FAIL %s\n' "$label"
+    tail -8 /tmp/opencode/drift-${label}.log | sed 's/^/    /'
+    fail=1
+  fi
+}
+
+run version-drift   python3 tools/check-version-drift.py
+run site-stage      python3 tools/check_site_stage.py
+run assets          python3 tools/check_assets.py
+run counters        python3 tools/check-download-counters.py
+run content         python3 tools/check-content.py
+run pack-integrity  python3 tools/check_pack_integrity.py
+
+OUTS=$(python3 -c 'import json;print(" ".join(json.load(open("tools/generated.json"))))')
+python3 - "$OUTS" <<'PY' || fail=1
+import hashlib, subprocess, sys
+from pathlib import Path
+outs = sys.argv[1].split()
+before = {p: (hashlib.sha256(Path(p).read_bytes()).hexdigest() if Path(p).is_file() else None) for p in outs}
+# Feed ordering depends on page mtimes; snapshot and restore them so a gate run
+# cannot move entries just by touching generated outputs.
+mt = {p.as_posix(): p.stat().st_mtime_ns for p in Path("public").rglob("*") if p.is_file()}
+cmds = [
+    ["python3","tools/build_versions.py"],
+    ["python3","tools/build_feed.py"],
+    ["python3","tools/build_search.py"],
+    ["python3","tools/build_sitemap.py"],
+    ["python3","tools/build_pack_catalogue.py"],
+    ["python3","scripts/build-downloads.py"],
+    ["python3","tools/bump-asset-token.py"],
+]
+import os
+for c in cmds:
+    r = subprocess.run(c, stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT)
+    if r.returncode: print("FAIL regenerate", " ".join(c)); sys.exit(1)
+# downloads SHA256SUMS is rebuilt separately from the files
+r = subprocess.run(["python3","-c",
+  "from pathlib import Path;import hashlib;p=Path('public/downloads');"
+  "f=[x for x in p.iterdir() if x.is_file() and x.name!='SHA256SUMS.txt'];"
+  "(p/'SHA256SUMS.txt').write_text('\\n'.join(hashlib.sha256(x.read_bytes()).hexdigest()+'  '+x.name for x in sorted(f,key=lambda y:y.name))+'\\n')"],
+  stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT)
+if r.returncode: print("FAIL regenerate SHA256SUMS"); sys.exit(1)
+for rel, ns in mt.items():
+    try: Path(rel).utime(ns=ns)
+    except Exception: pass
+# Rebuild the mtime-dependent outputs after restoring mtimes.
+for c in (["python3","tools/build_feed.py"], ["python3","tools/build_search.py"]):
+    subprocess.run(c, stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT)
+after = {p: (hashlib.sha256(Path(p).read_bytes()).hexdigest() if Path(p).is_file() else None) for p in outs}
+drift = [p for p in outs if before[p] != after[p]]
+if drift:
+    print("DRIFT: regeneration changed:"); [print("  "+p) for p in drift]; sys.exit(1)
+print("regeneration: ALL PASS (no drift)")
+PY
+
+if [ "$fail" -ne 0 ]; then
+  echo "CHECK-DRIFT: FAILED"
+  exit 1
+fi
+echo "CHECK-DRIFT: ALL PASS"

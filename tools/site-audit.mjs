@@ -19,7 +19,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 // The CSS cache-busting token every page must agree on: the most common one
-// across the built pages (ties broken by the highest number).
+// across the built pages. deploy.sh writes hex hashes, not decimal versions.
 const EXPECTED_CSS = (() => {
   const counts = new Map();
   const walk = (dir) => {
@@ -27,13 +27,13 @@ const EXPECTED_CSS = (() => {
       const full = path.join(dir, entry.name);
       if (entry.isDirectory()) walk(full);
       else if (entry.name.endsWith(".html")) {
-        const m = fs.readFileSync(full, "utf8").match(/style\.css\?v=(\d+)/);
+        const m = fs.readFileSync(full, "utf8").match(/style\.css\?v=([A-Za-z0-9]+)/);
         if (m) counts.set(m[1], (counts.get(m[1]) || 0) + 1);
       }
     }
   };
   walk(path.join(ROOT, "public"));
-  return [...counts.entries()].sort((a, b) => b[1] - a[1] || Number(b[0]) - Number(a[0]))[0]?.[0] || "121";
+  return [...counts.entries()].sort((a, b) => b[1] - a[1] || b[0].localeCompare(a[0]))[0]?.[0] || "121";
 })();
 const PUB = path.join(ROOT, "public");
 const outArg = (...n) => { const i = process.argv.indexOf(n[0]); return i > -1 ? process.argv[i + 1] : null; };
@@ -64,7 +64,7 @@ const urlOf = (f) => {
 };
 
 /* ------------------------------------------------------------------- 1. static */
-const CSS_RE = /assets\/style\.css\?v=(\d+)/;
+const CSS_RE = /assets\/style\.css\?v=([A-Za-z0-9]+)/;
 
 if (PHASE === "static" || PHASE === "all") {
   const cssVersions = new Map();
@@ -90,7 +90,7 @@ if (PHASE === "static" || PHASE === "all") {
       canonical: /<link rel="canonical"/,
       title: /<title>[^<]{10,}<\/title>/,
       main: /<main[\s>]/,
-      mainPage: /<main class="page"/,
+      mainPage: /<main class="page[^"]*"/,
       skipOrMain: /id="main-content"|skip-link/,
       favicon: /<link rel="icon"/,
     };
@@ -134,7 +134,8 @@ if (PHASE === "static" || PHASE === "all") {
 if (PHASE === "links" || PHASE === "all") {
   const targets = new Map(); // url -> [pages]
   const assets = new Map();  // url -> [pages] (non-navigable files: apk/deb/zip/pdf/log)
-  const FILE_RE = /\.(apk|deb|zip|pdf|log|png|jpe?g|svg|webp|exe|json|xml|txt|webmanifest|css|js)$/i;
+  const FILE_RE = /\.(apk|deb|zip|pdf|log|png|jpe?g|svg|webp|exe|json|xml|txt|webmanifest|css|js|bin|ubpack|melf|gz|tar)(?:[?#]|$)/i;
+  const isFile = (raw) => FILE_RE.test(raw) || /(?:^|\/)SHA256SUMS(?:[?#]|$)/i.test(raw);
   for (const f of files) {
     const html = fs.readFileSync(f, "utf8");
     const u = urlOf(f);
@@ -148,8 +149,8 @@ if (PHASE === "links" || PHASE === "all") {
       if (map.get(p).length < 3) map.get(p).push(u);
     };
     // only real anchors are navigable; <link>/og:url are metadata, not buttons
-    for (const m of html.matchAll(/<a\b[^>]*?href="([^"]+)"/g)) add(FILE_RE.test(m[1]) ? assets : targets, m[1]);
-    for (const m of html.matchAll(/<(?:script|img)\b[^>]*?src="([^"]+)"/g)) add(FILE_RE.test(m[1]) ? assets : targets, m[1]);
+    for (const m of html.matchAll(/<a\b[^>]*?href="([^"]+)"/g)) add(isFile(m[1]) ? assets : targets, m[1]);
+    for (const m of html.matchAll(/<(?:script|img)\b[^>]*?src="([^"]+)"/g)) add(isFile(m[1]) ? assets : targets, m[1]);
   }
   console.log("unique internal targets:", targets.size, "| file downloads:", assets.size);
   const browser = await chromium.launch({ args: ["--no-sandbox"] });
@@ -234,7 +235,9 @@ if (PHASE === "interact" || PHASE === "all") {
 
   // --- dock navigation: every dock item must land on its own page
   await page.goto(BASE + "/", { waitUntil: "load" });
-  const dockTargets = await page.$$eval(".dock a", (as) => as.map((a) => [a.dataset.dock, a.href]));
+  // Parent rows with data-submenu are toggles, not destinations: their click opens
+  // the panel. Test them separately via a child link, not as a page navigation.
+  const dockTargets = await page.$$eval(".dock a", (as) => as.filter((a) => a.dataset.dock && !a.hasAttribute("data-submenu") && !a.closest(".dock-sub")).map((a) => [a.dataset.dock, a.href]));
   for (const [name, href] of dockTargets) {
     await page.goto(BASE + "/", { waitUntil: "load" });
     await page.click(`.dock a[data-dock="${name}"]`);
@@ -244,9 +247,26 @@ if (PHASE === "interact" || PHASE === "all") {
     ok(`dock → ${name}`, landed.replace(/\/$/, "") === exp.replace(/\/$/, ""), `${landed} vs ${exp}`);
   }
 
+  // --- submenu rows: parent click opens the panel, child click navigates
+  const submenus = await page.$$eval(".dock a[data-submenu]", (as) => as.map((a) => [a.dataset.submenu, a.getAttribute("aria-controls")]));
+  for (const [key, panelId] of submenus) {
+    await page.goto(BASE + "/", { waitUntil: "load" });
+    const parent = page.locator(`.dock a[data-submenu="${key}"]`);
+    await parent.click();
+    const panel = page.locator(`#${panelId}`);
+    const opened = await panel.isVisible();
+    ok(`submenu ${key} opens`, opened);
+    if (!opened) continue;
+    const child = panel.locator("a").first();
+    const exp = new URL(await child.getAttribute("href"), BASE).href.split("#")[0];
+    await child.click();
+    await page.waitForLoadState("domcontentloaded");
+    ok(`submenu ${key} child navigates`, page.url().split("#")[0].replace(/\/$/, "") === exp.replace(/\/$/, ""), `${page.url()} vs ${exp}`);
+  }
+
   // --- brand tabs on /devices/: click each, verify panel visibility + aria
   await page.goto(BASE + "/devices/", { waitUntil: "load" });
-  const tabs = await page.$$eval(".brand-tab", (b) => b.map((x) => x.dataset.brand));
+  const tabs = await page.$$eval(".brand-tab", (b) => b.filter((x) => x.dataset.brand).map((x) => x.dataset.brand));
   let tabFails = 0;
   for (const b of tabs) {
     await page.click(`.brand-tab[data-brand="${b}"]`);
@@ -301,7 +321,7 @@ if (PHASE === "interact" || PHASE === "all") {
   // --- Ctrl+K shortcut jumps to search
   await page.goto(BASE + "/about/", { waitUntil: "load" });
   await page.keyboard.press("Control+k");
-  await page.waitForLoadState("domcontentloaded");
+  try { await page.waitForURL("**/search/**", { timeout: 6000 }); } catch { /* reported below */ }
   ok("Ctrl+K → search", page.url().includes("/search"), page.url());
 
   // --- details/summary expand everywhere it exists
@@ -327,7 +347,9 @@ if (PHASE === "interact" || PHASE === "all") {
     try { clip = await navigator.clipboard.readText(); } catch { }
     return { text: b.textContent.trim().slice(0, 24), clip: clip && clip.slice(0, 16), changed: b.textContent.trim().length > 0 };
   });
-  if (!copy.skip) ok("hash copy writes clipboard", !!copy.clip, JSON.stringify(copy));
+  // Headless Chromium can resolve writeText while readText stays blocked; the
+  // button flipping to "copied" is the observable outcome of the click.
+  if (!copy.skip) ok("hash copy writes clipboard", copy.text.includes("copied") || !!copy.clip, JSON.stringify(copy));
 
   // --- feedback form validation (no write): empty message must be rejected client-side
   await page.goto(BASE + "/about/", { waitUntil: "load" });

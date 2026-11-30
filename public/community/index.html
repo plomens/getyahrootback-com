@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
     <title>Community — Unbolt Inc.</title>
     <meta name="description" content="Build logs, teardown notes, and the people who keep Android open. XDA, Reddit, Codeberg and the Unbolt community.">
     <meta property="og:title" content="Community — Unbolt Inc.">
@@ -13,7 +13,7 @@
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:url" content="https://www.getyahrootback.com/community/">
-    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/assets/style.css?v=c44ef828">
   <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
   <script src="/assets/theme.js?v=4fdab31e"></script>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
@@ -24,7 +24,7 @@
     <meta name="color-scheme" content="dark light">
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
     <link rel="canonical" href="https://www.getyahrootback.com/community/">
-  <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+  <link rel="stylesheet" href="/assets/perf.css?v=87a0d5eed9">
 </head>
   <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -41,7 +41,7 @@
       <article class="content">
         
   <h1>Community <span class="term-green">Hub</span></h1>
-  <p class="muted">Build logs, teardown notes, and the people who keep Android open. Start here, ask anything, and document what you learn.</p>
+  <p class="muted">Build logs, teardown notes, and the people who keep Android open. Ask a question, bring your logs, or write up what worked.</p>
   <div class="brand-tabs eco-nav" id="community-nav">
     <a class="brand-tab" href="#spaces">Spaces</a>
     <a class="brand-tab" href="#guidelines">Guidelines</a>
@@ -49,9 +49,9 @@
 </div>
 
   <p class="muted">
-    Bring what you've actually got: the model, the build number, what you tried, and the exact error. That's the
-    difference between a thread that gets solved and one that doesn't. We read all of it, and fixes that work end
-    up on the <a href="/root-tips/">root tips</a> page, with credit on the report.
+    Bring the model, the build number, what you tried, and the exact error. That's enough for someone to help.
+    We read every post, and fixes that hold up go on the <a href="/root-tips/">root tips</a> page with credit to
+    whoever found them.
 </p>
 
   <h2 class="sec-title" id="spaces">where the community lives</h2>
@@ -63,7 +63,7 @@
 </div>
     <div class="method-card">
       <div class="method-head"><span class="method-name">Reddit</span><span class="method-chip green">discussion</span></div>
-      <p class="method-what">Short posts, quick questions, and the pulse of the community. Milestones land here first.</p>
+      <p class="method-what">Short posts and quick questions. Milestones land here first.</p>
       <a class="method-chip blue" href="https://www.reddit.com/r/GalaxyFold/" target="_blank" rel="noopener noreferrer">r/GalaxyFold →</a>
 </div>
     <div class="method-card">
@@ -100,8 +100,8 @@
 
   <div class="wiki-banner" id="share">
     <h2 class="sec-title">share your device</h2>
-    <p class="wiki-big">Documented a device we are missing?</p>
-    <p class="wiki-sub">Send the model, build, unlock status, and what actually worked. We will add it to the wiki with credit.</p>
+    <p class="wiki-big">Got a device we haven't covered?</p>
+    <p class="wiki-sub">Send the model, build, unlock status, and what worked. We'll add it to the wiki with your name on it.</p>
     <div class="dev-cta">
       <a class="btn" href="/devices/submit/">Submit a device</a>
       <a class="btn ghost" href="/devices/plug-in/">Plug in &amp; identify</a>
@@ -143,7 +143,7 @@
 </div>
 </div>
 </footer>
-    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/site.js?v=b9ab729d" defer></script>
     <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
         <nav class="dock" id="dock" aria-label="Primary">
       <span class="dock-pill" aria-hidden="true"></span>

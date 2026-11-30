@@ -370,7 +370,75 @@ def index_page(records) -> str:
     ), with_js=True)
 
 
-def device_page(r) -> str:
+def extra_sections(r, siblings=None) -> str:
+    """Deeper per-device sections, derived only from fields already on the page."""
+    checkm8 = r["bootrom"].lower().startswith("checkm8")
+    marker = ("<b>checkm8 lands at SecureROM (stage 1)</b> — mask ROM, so no update removes it."
+              if checkm8 else
+              "<b>No public bootrom bug</b> — every working route starts above SecureROM, in firmware or userland.")
+    stages = [
+        ("SecureROM", "mask ROM root of trust; the DFU entry point"),
+        ("LLB", "low-level bootloader, loaded from NAND"),
+        ("iBoot", "second-stage loader; signature-checked by SecureROM"),
+        ("kernel + SEP", "XNU kernel and the Secure Enclave processor"),
+        ("userland", "apps, daemons and the sandbox"),
+    ]
+    chain = ("<p>This device is <b>" + esc(r["soc"]) + "</b> (" + esc(r["identifier"]) +
+             "), bootrom status: <b>" + esc(r["bootrom"]) + "</b>. " + marker + "</p>" +
+             '<table class="ios-table"><tbody>' +
+             "".join(f'<tr><th scope="row">{esc(a)}</th><td>{esc(b)}</td></tr>' for a, b in stages) +
+             "</tbody></table>" +
+             '<p class="ios-note">Stage order and the checkm8 position come from '
+             '<a href="/ios/bootchain/">the boot chain page</a>; the status above is the value on this device page.</p>')
+
+    fw = r["firmwares"]
+    if fw:
+        yes = [f for f in fw if f["signed"]]
+        newest = sorted(yes, key=lambda f: version_key(f["version"]), reverse=True)[0] if yes else None
+        bits = [f"<li><b>{len(fw)} releases on record</b>, {len(yes)} signed and {len(fw)-len(yes)} unsigned at build time.</li>"]
+        if newest:
+            bits.append("<li><b>Newest signed build:</b> iOS " + esc(newest["version"]) +
+                        " (" + esc(newest["buildid"]) + "), released " + esc(newest["releasedate"] or "UNVERIFIED") +
+                        " — the latest version Apple still issues for " + esc(r["identifier"]) + ".</li>")
+        else:
+            bits.append("<li><b>No signed firmware:</b> Apple is not issuing any version for this identifier in the cached data.</li>")
+        bits.append("<li><b>What signed means here:</b> Apple will serve that build on demand. An unsigned build cannot be restored through the normal path, regardless of the jailbreak tooling.</li>")
+        signing = ('<ul class="ios-list">' + "".join(bits) + "</ul>" +
+                   '<p class="ios-note">Counts are read from the firmware table on this page, not from a separate claim.</p>')
+    else:
+        signing = '<p class="ios-note">No firmware rows are cached for this identifier, so no signing statement can be made.</p>'
+
+    boot = r["bootrom"].lower()
+    if boot.startswith("checkm8") and any(x in r["soc"] for x in ("A5", "A6", "s5l89")):
+        method = ("This platform predates the tools in our method table. Historically these devices ran "
+                  "firmware-level exploits on builds Apple no longer signs. Nothing here is presented as a current method.")
+    elif boot.startswith("checkm8"):
+        method = ("checkm8 puts the entry point in silicon. The method table lists <b>checkra1n</b> "
+                  "(A7–A11) and <b>palera1n</b> (A8–A11, rootless by default, rootful through a fakefs). "
+                  "Both are semi-tethered: the host re-runs the exploit at each cold boot.")
+    elif "none public" in boot or r["soc"].startswith("unknown"):
+        method = ("There is no public bootrom bug here. The method table covers userland routes such as "
+                  "<b>Dopamine</b>, <b>TrollStore</b> and <b>roothide Bootstrap</b> only on the exact firmware "
+                  "ranges listed there; a row that does not match this build does not apply.")
+    else:
+        method = ("The bootrom status on this page decides the route. Follow the method table and match both "
+                  "the platform and the exact firmware before acting.")
+    related = ""
+    if siblings:
+        related = ('<p class="ios-note"><b>Same SoC on this wiki:</b> ' +
+                   "".join(f'<a class="ios-chip" href="/ios/devices/{esc(s)}/">{esc(s)}</a> ' for s in siblings[:8]) +
+                   "</p>")
+    fit = ("<p>" + method + ' Full ranges, limits and dead ends are in '
+           '<a href="/ios/jailbreaks/">the jailbreak method table</a>.</p>'
+           '<p class="ios-note">We do not claim a method works on this device unless its firmware row matches. '
+           'Nothing here is a signing service or exploit code.</p>' + related)
+
+    return ('<section class="ios-card" id="boot-chain-position">\n  <h2>Boot chain position</h2>\n' + chain + '\n</section>\n\n'
+            '<section class="ios-card" id="signing-snapshot">\n  <h2>Signing snapshot</h2>\n' + signing + '\n</section>\n\n'
+            '<section class="ios-card" id="method-fit">\n  <h2>Methods that fit this device</h2>\n' + fit + '\n</section>\n\n')
+
+
+def device_page(r, siblings=None) -> str:
     checkm8 = r["bootrom"].startswith("checkm8")
     if checkm8:
         meaning = f"""
@@ -474,6 +542,7 @@ def device_page(r) -> str:
   {fw_table}
 </section>
 
+{extra_sections(r, siblings)}
 <section class="ios-card">
   <h2>UNVERIFIED fields</h2>
   {unv_html}
@@ -598,10 +667,15 @@ def main():
     idx = OUT / "index.html"
     idx.write_text(index_page(records), encoding="utf-8")
 
+    by_soc = {}
+    for r in records:
+        if r["soc"] and not r["soc"].startswith("unknown"):
+            by_soc.setdefault(r["soc"], []).append(r["slug"])
     for r in records:
         d = OUT / r["slug"]
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(device_page(r), encoding="utf-8")
+        siblings = [s for s in by_soc.get(r["soc"], []) if s != r["slug"]]
+        (d / "index.html").write_text(device_page(r, siblings), encoding="utf-8")
 
     (OUT / "devices.js").write_text(JS, encoding="utf-8")
     (OUT / "devices.css").write_text(CSS_EXTRA.lstrip("\n"), encoding="utf-8")

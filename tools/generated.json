@@ -1,0 +1,13 @@
+[
+  "public/assets/versions.json",
+  "public/assets/search-index.json",
+  "public/assets/site.js",
+  "public/assets/style.css",
+  "public/build.json",
+  "public/feed.xml",
+  "public/sitemap.xml",
+  "public/site-version.txt",
+  "public/downloads/index.html",
+  "public/downloads/SHA256SUMS.txt",
+  "public/packs/catalogue.json"
+]

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
     <title>iPhone 17 (iPhone18,3) — SoC, bootrom and jailbreak status — Unbolt Inc.</title>
     <meta name="description" content="iPhone 17: unknown (UNVERIFIED), cpid 0x8150, bootrom none public, latest iOS 27.2.1 and full firmware signing list.">
     <meta property="og:title" content="iPhone 17 (iPhone18,3) — SoC, bootrom and jailbreak status — Unbolt Inc.">
@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://www.getyahrootback.com/ios/devices/apple-iphone-17/">
     <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/assets/style.css?v=c44ef828">
     <link rel="stylesheet" href="/ios/ios.css?v=1">
     <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
     <script src="/assets/theme.js?v=4fdab31e"></script>
@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
     <link rel="canonical" href="https://www.getyahrootback.com/ios/devices/apple-iphone-17/">
     <link rel="stylesheet" href="/ios/devices/devices.css?v=1">
-    <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+    <link rel="stylesheet" href="/assets/perf.css?v=87a0d5eed9">
 </head>
   <body class="ios-body">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -119,6 +119,22 @@
   <table class="ios-table"><thead><tr><th scope="col">Version</th><th scope="col">Build</th><th scope="col">Released</th><th scope="col">Signed</th></tr></thead><tbody><tr><td>27.2.1</td><td><code>24B156</code></td><td>2026-11-09</td><td class="ios-signed yes">yes</td></tr><tr><td>27.2</td><td><code>24B119</code></td><td>2026-10-26</td><td class="ios-signed yes">yes</td></tr><tr><td>27.0.1</td><td><code>24A446</code></td><td>2026-09-28</td><td class="ios-signed no">no</td></tr><tr><td>27.0</td><td><code>24A437</code></td><td>2026-09-14</td><td class="ios-signed no">no</td></tr><tr><td>26.6.2</td><td><code>23G90</code></td><td>2026-09-08</td><td class="ios-signed no">no</td></tr><tr><td>26.6.1</td><td><code>23G83</code></td><td>2026-08-17</td><td class="ios-signed no">no</td></tr><tr><td>26.6</td><td><code>23G71</code></td><td>2026-07-27</td><td class="ios-signed no">no</td></tr><tr><td>26.5.2</td><td><code>23F84</code></td><td>2026-06-29</td><td class="ios-signed no">no</td></tr><tr><td>26.5.1</td><td><code>23F81</code></td><td>2026-06-01</td><td class="ios-signed no">no</td></tr><tr><td>26.5</td><td><code>23F77</code></td><td>2026-05-11</td><td class="ios-signed no">no</td></tr><tr><td>26.4.2</td><td><code>23E261</code></td><td>2026-04-22</td><td class="ios-signed no">no</td></tr><tr><td>26.4.1</td><td><code>23E254</code></td><td>2026-04-08</td><td class="ios-signed no">no</td></tr><tr><td>26.4</td><td><code>23E246</code></td><td>2026-03-24</td><td class="ios-signed no">no</td></tr><tr><td>26.3.1</td><td><code>23D8133</code></td><td>2026-03-04</td><td class="ios-signed no">no</td></tr><tr><td>26.3</td><td><code>23D127</code></td><td>2026-02-11</td><td class="ios-signed no">no</td></tr><tr><td>26.2.1</td><td><code>23C71</code></td><td>2026-01-26</td><td class="ios-signed no">no</td></tr><tr><td>26.2</td><td><code>23C55</code></td><td>2025-12-13</td><td class="ios-signed no">no</td></tr><tr><td>26.1</td><td><code>23B85</code></td><td>2025-11-03</td><td class="ios-signed no">no</td></tr><tr><td>26.0.1</td><td><code>23A355</code></td><td>2025-09-29</td><td class="ios-signed no">no</td></tr><tr><td>26.0</td><td><code>23A341</code></td><td>2025-09-15</td><td class="ios-signed no">no</td></tr></tbody></table>
 </section>
 
+<section class="ios-card" id="boot-chain-position">
+  <h2>Boot chain position</h2>
+<p>This device is <b>unknown</b> (iPhone18,3), bootrom status: <b>none public</b>. <b>No public bootrom bug</b> — every working route starts above SecureROM, in firmware or userland.</p><table class="ios-table"><tbody><tr><th scope="row">SecureROM</th><td>mask ROM root of trust; the DFU entry point</td></tr><tr><th scope="row">LLB</th><td>low-level bootloader, loaded from NAND</td></tr><tr><th scope="row">iBoot</th><td>second-stage loader; signature-checked by SecureROM</td></tr><tr><th scope="row">kernel + SEP</th><td>XNU kernel and the Secure Enclave processor</td></tr><tr><th scope="row">userland</th><td>apps, daemons and the sandbox</td></tr></tbody></table><p class="ios-note">Stage order and the checkm8 position come from <a href="/ios/bootchain/">the boot chain page</a>; the status above is the value on this device page.</p>
+</section>
+
+<section class="ios-card" id="signing-snapshot">
+  <h2>Signing snapshot</h2>
+<ul class="ios-list"><li><b>20 releases on record</b>, 2 signed and 18 unsigned at build time (10% signed).</li><li><b>Newest signed build:</b> iOS 27.2.1 (24B156), released 2026-11-09 — this is the latest version Apple still issues for iPhone18,3.</li><li><b>What signed means here:</b> Apple will serve that build on demand. An unsigned build cannot be restored through the normal path, regardless of the jailbreak tooling.</li></ul>
+<p class="ios-note">Counts are read from the firmware table on this page, not from a separate claim.</p>
+</section>
+
+<section class="ios-card" id="method-fit">
+  <h2>Methods that fit this device</h2>
+<p>There is no public bootrom bug here. The method table covers userland routes such as <b>Dopamine</b>, <b>TrollStore</b> and <b>roothide Bootstrap</b> only on the exact firmware ranges listed there; a row that does not match this build does not apply. Full ranges, limits and dead ends are in <a href="/ios/jailbreaks/">the jailbreak method table</a>.</p><p class="ios-note">We do not claim a method works on this device unless its firmware row matches. Nothing here is a signing service or exploit code.</p>
+</section>
+
 <section class="ios-card">
   <h2>UNVERIFIED fields</h2>
   <ul class="ios-list"><li>SoC: cpid 0x8150 is not in our mapping table</li></ul>
@@ -152,7 +168,7 @@
         </div>
       </div>
     </footer>
-    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/site.js?v=b9ab729d" defer></script>
     <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
   </body>
 </html>

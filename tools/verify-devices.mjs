@@ -61,4 +61,24 @@ for (const d of devices) {
   if (!DRY) fs.writeFileSync(page, html);
 }
 if (!DRY) fs.writeFileSync(INDEX, JSON.stringify(devices, null, 2) + "\n");
+
+// The verified index page is generated from the same index, so its counts and
+// rows can never drift from the verification data.
+const esc = (v) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;")
+  .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const listPage = path.join(ROOT, "public/devices/verified/index.html");
+if (fs.existsSync(listPage)) {
+  let html = fs.readFileSync(listPage, "utf8");
+  const verified = devices.filter((d) => d.verified).sort((a, b) => a.title.localeCompare(b.title));
+  const stubs = devices.length - verified.length;
+  html = html.replace(/\d+ verified, \d+ stubs awaiting an official source\./,
+    `${verified.length} verified, ${stubs} stubs awaiting an official source.`);
+  const rows = verified.map((d) => `<tr><td><a href="../${esc(d.slug)}/">${esc(d.title)}</a></td>`
+    + `<td>${esc(d.android)}</td><td>${esc(d.soc)}</td><td>${esc(d.display)}</td>`
+    + `<td>${esc(d.memory)}</td><td>${esc(d.battery)}</td>`
+    + `<td><a href="${esc(d.official_spec_url)}" target="_blank" rel="noopener noreferrer">official</a></td>`
+    + `<td>${esc(d.spec_checked)}</td></tr>`).join("\n");
+  html = html.replace(/(<tbody>)[\s\S]*?(<\/tbody>)/, (_m, a, b) => `${a}\n${rows}\n${b}`);
+  if (!DRY) fs.writeFileSync(listPage, html);
+}
 console.log(`${DRY ? "would verify" : "verified"} ${updated} devices`);

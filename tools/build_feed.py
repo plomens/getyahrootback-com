@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import datetime as dt
 import html
+import os
 import pathlib
 import re
 
@@ -33,7 +34,12 @@ for p in PUB.rglob("*.html"):
     entries.append((p.stat().st_mtime, url, html.unescape(title), html.unescape(desc)))
 
 entries.sort(reverse=True)
-if entries:
+# Deterministic when SOURCE_DATE_EPOCH is pinned (drift gate), so regeneration
+# cannot move timestamps just because a build touched page mtimes.
+pin = os.environ.get("SOURCE_DATE_EPOCH", "")
+if pin:
+    now = dt.datetime.fromtimestamp(int(pin), dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+elif entries:
     now = dt.datetime.fromtimestamp(max(ts for ts, *_ in entries), dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 else:
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -52,7 +58,8 @@ parts = [
     "  <author><name>Unbolt Inc.</name></author>",
 ]
 for ts, url, title, desc in entries[:30]:
-    stamp = dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    stamp = (dt.datetime.fromtimestamp(int(pin), dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+             if pin else dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     parts += [
         "  <entry>",
         f"    <title>{esc(title)}</title>",

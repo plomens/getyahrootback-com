@@ -319,5 +319,29 @@
     "battery": "5000 mAh",
     "verified_on": "2026-10-30",
     "notes": "Official Sony UK spec page (12 GB / 256 GB model); Sony support lists Android 15 to 16. Announced 2025-05-13, on sale from June 2025."
+  },
+  "google--pixel-8": {
+    "title": "Pixel 8 tech specs — Google Pixel_phone hardware specs",
+    "official_spec_url": "https://support.google.com/pixelphone/answer/7158570?hl=en#pixel8",
+    "android": "14",
+    "soc": "Google Tensor G3",
+    "released": "2023",
+    "display": "6.2-inch (157 mm) Actua OLED, 1080 x 2400, 428 PPI, 60-120 Hz",
+    "memory": "8 GB LPDDR5X",
+    "battery": "4575 mAh typical (4485 mAh minimum)",
+    "verified_on": "2026-12-01",
+    "notes": "Display, memory, battery and processor read from Google Support table \"Pixel 8 phones (2023)\". Google does not list a launch Android version in that table; the index value (14) is carried, not newly verified."
+  },
+  "google--pixel-8-pro": {
+    "title": "Pixel 8 Pro tech specs — Google Pixel phone hardware specs",
+    "official_spec_url": "https://support.google.com/pixelphone/answer/7158570?hl=en#pixel8pro",
+    "android": "14",
+    "soc": "Google Tensor G3",
+    "released": "2023",
+    "display": "6.7-inch (170 mm) Super Actua LTPO OLED, 1344 x 2992, 489 PPI, 1-120 Hz",
+    "memory": "12 GB LPDDR5X",
+    "battery": "5050 mAh typical (4950 mAh minimum)",
+    "verified_on": "2026-12-01",
+    "notes": "Display, memory, battery and processor read from Google Support table \"Pixel 8 phones (2023)\". Google does not list a launch Android version in that table; the index value (14) is carried, not newly verified."
   }
 }

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
     <title>About — Unbolt Inc.</title>
     <meta name="description" content="A small independent lab that roots its own Android hardware, publishes GPL-3.0 tools, and documents every step. No ads, no telemetry, own-device only.">
     <meta property="og:title" content="About — Unbolt Inc.">
@@ -13,7 +13,7 @@
     <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/assets/style.css?v=c44ef828">
   <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
   <script src="/assets/theme.js?v=4fdab31e"></script>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
@@ -24,7 +24,7 @@
       <meta name="color-scheme" content="dark">
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
     <link rel="canonical" href="https://www.getyahrootback.com/about/">
-  <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+  <link rel="stylesheet" href="/assets/perf.css?v=87a0d5eed9">
 </head>
   <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -102,7 +102,7 @@
           The work started with one phone: a Galaxy Z Fold 6 (<code>SM-F956B</code>, q6q, Snapdragon 8 Gen 3)
           whose OEM-unlock toggle vanished after an update. Rather than repeat forum folklore, we dumped the
           boot chain — <code>xbl</code>, <code>abl</code>, TrustZone, <code>vbmeta</code> — and read it. That
-          turned into a device wiki of <strong>292 device pages across 16 brands (26 officially verified)</strong>, a reference map of the
+          turned into a device wiki of <strong>292 device pages across 16 brands (28 officially verified)</strong>, a reference map of the
           Android boot chain, and six shipping tools.
 </p>
         <p>
@@ -119,14 +119,14 @@
           dumps we kept. Where a number appears on this site, it came out of a command.
 </p>
         <p>
-          Which means two things you can hold us to. If a hash doesn't match the file you downloaded, that's a
+          Two things follow from that. If a hash doesn't match the file you downloaded, that's a
           bug and we want the report. If a claim on a page is wrong, we'd rather correct it in public than defend
           it in private. Both have happened, and both are logged in the research section.
 </p>
 
         <h2 class="sec-title" id="tools">the tools</h2>
         <p class="muted">
-          One job each, no overlap by accident. Full artifacts, sizes and hashes on
+          Each tool does one job. Full artifacts, sizes and hashes on
           <a href="/downloads/">Downloads</a>.
 </p>
         <div class="m-table-wrap">
@@ -143,37 +143,37 @@
               <tr>
                 <td><strong>Orbit</strong></td>
                 <td><strong>Samsung firmware straight from FUS</strong><br>full speed, no login, per-partition extraction and decrypt.</td>
-                <td>3.3.33</td>
+                <td>3.3.67</td>
                 <td><a href="/downloads/#pc">download</a> · <a href="/tools/orbit/">docs</a></td>
 </tr>
               <tr>
                 <td><strong>RootForge</strong></td>
                 <td>Profiles the connected phone and ranks every rooting route for that exact build, then fetches the right files.</td>
-                <td>3.3.51</td>
+                <td>3.4.52</td>
                 <td><a href="/downloads/#pc">download</a></td>
 </tr>
               <tr>
                 <td><strong>PolyQon</strong></td>
                 <td>One UI theming without a custom ROM: colour slots, quick settings, clock, battery, edge lighting, boot animations.</td>
-                <td>0.9.330 · module 0.9.58</td>
+                <td>0.9.441 · module 0.9.78</td>
                 <td><a href="/downloads/#apk">download</a> · <a href="/tools/polyqon/">docs</a></td>
 </tr>
               <tr>
                 <td><strong>Unbolt Hub</strong></td>
                 <td>The control panel: device dashboard, tool launcher, update checks, PolyQon accent sync and the offline Playground.</td>
-                <td>0.17.12</td>
+                <td>0.18.3</td>
                 <td><a href="/downloads/#apk">download</a></td>
 </tr>
               <tr>
                 <td><strong>Unbolt Manager</strong></td>
                 <td>The root manager: Command Center, Module Lab with trial installs and a post-boot check, module store, WebUI sandbox, Xposed, Superuser, Terminal and App Control.</td>
-                <td>1.1.54</td>
+                <td>1.1.80</td>
                 <td><a href="/downloads/#apk">download</a></td>
 </tr>
               <tr>
                 <td><strong>Unbolt Home</strong></td>
-                <td>A One UI-style Android launcher: app grid, dock, drawer, folders, gestures, hidden apps, notification dots, Spaces layout presets, app-pair shortcuts and backup/restore. Optional PolyQon theme sync. Requires Android 8+ (min SDK 26); the current build is 0.21.46.</td>
-                <td>0.21.51</td>
+                <td>A One UI-style Android launcher: app grid, dock, drawer, folders, gestures, hidden apps, notification dots, Spaces layout presets, app-pair shortcuts and backup/restore. Optional PolyQon theme sync. Requires Android 8+ (min SDK 26).</td>
+                <td>0.21.52</td>
                 <td><a href="/downloads/#apk">download</a> · <a href="/tools/unbolt-home/">docs</a></td>
 </tr>
 </tbody>
@@ -296,7 +296,7 @@
 </p>
         <p>
           That is also why root here is <strong>temporary</strong>: KernelSU-Next through a kernel exploit,
-          re-applied after each reboot, with the bootloader still locked. It does not pretend to be permanent, and it is enough
+          re-applied after each reboot, with the bootloader still locked. It isn't permanent, but it's enough
           to do real work.
 </p>
 
@@ -339,7 +339,7 @@
                 <p>
                   The Android boot-chain map, the unlock-gate anatomy, the partition tables and the hashed
                   artifacts from our own phone are published as one reference. The device wiki passes
-                  292 device pages across 16 brands (26 officially verified).
+                  292 device pages across 16 brands (28 officially verified).
 </p>
 </div>
 </div>
@@ -391,7 +391,7 @@
                 <p>
                   The launcher is release-signed at 0.14.4. Current features include the One UI preset, Spaces
                   layout presets, app-pair shortcuts, JSON settings profiles, per-display layouts and PolyQon
-                  theme sync. 0.14.4 itself is a branding cleanup; Simple/Advanced modes are not shipped yet.
+                  theme sync. 0.14.4 itself was a branding cleanup; Simple/Advanced modes were still to come.
                   Follow the <a href="/#log">log</a>.
 </p>
 </div>
@@ -437,7 +437,7 @@
 </div>
           <div class="method-card">
             <div class="method-head"><span class="method-name">Device wiki</span><span class="method-chip amber">contribute</span></div>
-            <p class="method-what">Documented a device we are missing? Send the model, build and what worked.</p>
+            <p class="method-what">Got a device we haven't covered? Send the model, build and what worked.</p>
             <a class="method-chip blue" href="/devices/submit/">Submit a device →</a>
 </div>
 </div>
@@ -446,8 +446,8 @@
         <p class="muted">
           Spotted a bug, or got a feature you want? Leave a note — it drops straight into our inbox.
 </p>
-        <form id="feedback-form" class="feedback-form" autocomplete="off">
-          <label for="fb-name">Name <span class="muted">(optional)</span></label><input type="text" id="fb-name" maxlength="120" placeholder="Anon is fine"><label for="fb-type">What Is It?</label><select id="fb-type"><option value="suggestion">Suggestion</option><option value="bug">Bug Report</option><option value="feature">Feature Request</option><option value="other">Other</option></select><label for="fb-message">Message</label><textarea id="fb-message" rows="5" maxlength="4000" placeholder="Tell us what you think…" required></textarea><input type="text" name="website" id="fb-website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit" class="btn primary" id="fb-send">Send</button>
+        <form id="feedback-form" class="feedback-form" autocomplete="off" novalidate>
+          <label for="fb-name">Name <span class="muted">(optional)</span></label><input type="text" id="fb-name" maxlength="120" placeholder="Anon is fine"><label for="fb-type">What is it?</label><select id="fb-type"><option value="suggestion">Suggestion</option><option value="bug">Bug Report</option><option value="feature">Feature Request</option><option value="other">Other</option></select><label for="fb-message">Message</label><textarea id="fb-message" rows="5" maxlength="4000" placeholder="Tell us what you think…" required></textarea><input type="text" name="website" id="fb-website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit" class="btn primary" id="fb-send">Send</button>
           <div id="fb-status" class="muted" role="status"></div>
 </form>
         <script src="/assets/feedback.js?v=2" defer></script>
@@ -489,7 +489,7 @@
 </div>
 </div>
 </footer>
-    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/site.js?v=b9ab729d" defer></script>
     <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
   <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
 </html>

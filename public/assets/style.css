@@ -7083,3 +7083,73 @@ details.ux-detail[open] > summary::before { content: "− "; }
 /* Program release banner: screenshot thumbnails stand in for app icons. */
 .prog-banner .rb-icon img { width:56px; height:38px; object-fit:cover; object-position:top left; border-radius:6px; }
 .prog-banner .rb-icon { min-width:64px; }
+
+/* Owner: one consolidated release console replaces three stacked banner cards. */
+.release-console {
+  max-width: var(--w);
+  margin: 12px auto 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--border2);
+  border-radius: 14px;
+  background: rgba(13, 18, 28, 0.72);
+  overflow: hidden;
+}
+.release-console > .release-banner { max-width: none; margin: 0; padding: 0; }
+.release-console .release-banner + .release-banner { border-left: 1px solid var(--border2); }
+.release-console .rb-link {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  height: 100%;
+  padding: 18px 18px 16px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+}
+.release-console .rb-link::after { display: none !important; }
+.release-console .rb-tag { font-size: 9px; letter-spacing: 1.2px; padding: 3px 7px; }
+.release-console .rb-title { font-size: 18px; line-height: 1.16; margin: 10px 0 6px; letter-spacing: -0.6px; }
+.release-console .rb-sub { font-size: 12.5px; line-height: 1.45; margin: 0 0 12px; }
+.release-console .rb-cta { margin-top: auto; font-size: 10px; }
+.release-console .rb-icons { gap: 6px; margin-bottom: 12px; }
+.release-console .rb-icon { width: auto; flex: 1; height: 56px; border-radius: 8px; }
+.release-console .rb-icon img { width: 26px; height: 26px; }
+.release-console .rb-icon b { font-size: 9px; }
+.release-console .ux-changelog {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 12px 18px 14px;
+  border-top: 1px solid var(--border2);
+  background: rgba(255, 255, 255, 0.02);
+}
+.release-console .ux-changelog ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+}
+.release-console .ux-changelog li { font-size: 12px; line-height: 1.5; }
+
+@media (max-width: 820px) {
+  .release-console { grid-template-columns: 1fr; margin: 10px 12px 0; }
+  .release-console .release-banner + .release-banner { border-left: 0; border-top: 1px solid var(--border2); }
+  .release-console .ux-changelog ul { grid-template-columns: 1fr; }
+}
+
+/* Owner: click-to-open dropdown menus. No hover handlers in site.js, so
+   pointer movement over cards cannot flicker them open and shut. */
+@keyframes dockDrop {
+  from { opacity: 0; transform: translate3d(0, -8px, 0); }
+  to   { opacity: 1; transform: none; }
+}
+.dock .dock-sub:not([hidden]) {
+  animation: dockDrop 0.18s ease-out both;
+  will-change: transform, opacity;
+}
+@media (prefers-reduced-motion: reduce) {
+  .dock .dock-sub:not([hidden]) { animation: none; will-change: auto; }
+}

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
     <title>Unbolt Home — Unbolt Inc.</title>
     <meta name="description" content="Unbolt Home — a One UI-style launcher with configurable grid, dock, app drawer, folders, gestures, Spaces presets, app pairs and backup/restore. Optional PolyQon sync.">
     <meta property="og:title" content="Unbolt Home — Unbolt Inc.">
@@ -13,7 +13,7 @@
     <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/assets/style.css?v=c44ef828">
   <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
   <script src="/assets/theme.js?v=4fdab31e"></script>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
@@ -25,7 +25,7 @@
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
     <link rel="canonical" href="https://www.getyahrootback.com/tools/unbolt-home/">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Unbolt Home", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android", "description": "Android launcher", "url": "https://www.getyahrootback.com/tools/unbolt-home/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://www.gnu.org/licenses/gpl-3.0.html"}</script>
-    <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+    <link rel="stylesheet" href="/assets/perf.css?v=87a0d5eed9">
 </head>
   <body>
 <nav class="dock" id="dock" aria-label="Primary">
@@ -72,11 +72,11 @@
           folders, gestures, hidden apps and notification dots, with five clear settings destinations,
           Simple and Advanced modes, Spaces layout presets with Undo, two-app pair shortcuts and
           backup/restore. Layout presets have a try-on preview; page transitions are Barrel-style; and
-          Auto/Full/Balanced/Reduced motion profiles scale from 120 Hz flagships to low-RAM phones. Optional PolyQon theme sync. Requires Android 8+ (min SDK 26); the current build is 0.21.51. Currently tested
+          Auto/Full/Balanced/Reduced motion profiles scale from 120 Hz flagships to low-RAM phones. Optional PolyQon theme sync. Requires Android 8+ (min SDK 26); the current build is 0.21.52. Currently tested
           on our Fold 6.
 </p>
         <div class="hero-cta">
-          <a class="btn" href="/downloads/UnboltHome-0.21.51-release.apk" download>Download 0.21.51 (release)</a>
+          <a class="btn" href="/downloads/UnboltHome-0.21.52-release.apk" download>Download 0.21.52 (release)</a>
           <a class="btn ghost" href="https://codeberg.org/getbacktoyahroots/unbolt-home" target="_blank" rel="noopener noreferrer">Source on Codeberg (main)</a>
 </div>
 
@@ -97,7 +97,7 @@
 </div>
           <div class="track blue">
             <div class="track-top"><span class="track-name">Launcher controls</span><span class="status in progress"><span class="led"></span>shipping</span></div>
-            <p>Gestures, dock pages, icon swipe actions, hidden apps, notification dots, Nova backup import and full ZIP backup/restore. Nested folders are not shipped yet.</p>
+            <p>Gestures, dock pages, icon swipe actions, hidden apps, notification dots, Nova backup import and full ZIP backup/restore.</p>
 </div>
           <div class="track amber">
             <div class="track-top"><span class="track-name">PolyQon sync</span><span class="status public"><span class="led"></span>optional</span></div>
@@ -170,10 +170,10 @@
 
         <div class="wiki-banner">
           <h2 class="sec-title">get it</h2>
-          <p class="wiki-big">Unbolt Home 0.21.51 is ready for testing.</p>
+          <p class="wiki-big">Unbolt Home 0.21.52 is ready for testing.</p>
           <p class="wiki-sub">Release-signed APK, in the Unbolt One download set. Requires Android 8+ (min SDK 26). Keep your current launcher installed as a fallback and tell us what breaks.</p>
           <div class="dev-cta">
-            <a class="btn" href="/downloads/UnboltHome-0.21.51-release.apk" download>Download 0.21.51 APK (release)</a>
+            <a class="btn" href="/downloads/UnboltHome-0.21.52-release.apk" download>Download 0.21.52 APK (release)</a>
             <a class="btn ghost" href="/downloads/">All downloads</a>
             <a class="btn ghost" href="/community/">Report a bug</a>
 </div>
@@ -213,7 +213,7 @@
 </div>
 </div>
 </footer>
-    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/site.js?v=b9ab729d" defer></script>
     <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
   <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
 </html>

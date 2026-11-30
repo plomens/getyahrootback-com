@@ -28,3 +28,7 @@ tools/compat-out/
 *.elf
 *.mbn
 *.hex
+
+__pycache__/
+*.pyc
+tools/audit-out/

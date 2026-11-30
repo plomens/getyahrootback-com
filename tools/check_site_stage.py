@@ -5,8 +5,8 @@ from pathlib import Path
 SITE=Path(__file__).resolve().parent.parent
 ONE=Path('/home/plomens/Desktop/Unbolt One')
 d=json.loads((SITE/'public/assets/versions.json').read_text())
-expect={'unbolt-hub':'0.17.17','polyqon':'0.9.419','polyqon-xposed':'0.9.78',
-        'unbolt-manager':'1.1.65','unbolt-home':'0.21.52','rootforge':'3.4.41'}
+expect={'unbolt-hub':'0.18.3','polyqon':'0.9.441','polyqon-xposed':'0.9.78',
+        'unbolt-manager':'1.1.80','unbolt-home':'0.21.52','rootforge':'3.4.52'}
 fails=[]
 for k,v in expect.items():
     got=d['tools'][k]['version']
