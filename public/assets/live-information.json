@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "announcements": [
+    {
+      "text": "Unbolt One is the first stable wave — the biggest updates yet across Unbolt Home, Unbolt Hub, PolyQon, RootForge, Orbit and Unbolt Manager. Staged for review.",
+      "url": "https://www.getyahrootback.com/feed.xml",
+      "active": true,
+      "test": false
+    }
+  ],
+  "features": {}
+}

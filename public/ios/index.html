@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html data-section="ios" data-theme="ios" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>iOS lab — boot chain, firmware and jailbreak status — Unbolt Inc.</title>
+    <meta name="description" content="What actually works on Apple hardware, device by device: the boot chain that decides it, the firmware versions that changed the rules, and an honest table of which jailbreaks exist — including the ones that are dead.">
+    <meta property="og:title" content="iOS lab — boot chain, firmware and jailbreak status — Unbolt Inc.">
+    <meta property="og:description" content="What actually works on Apple hardware, device by device: the boot chain that decides it, the firmware versions that changed the rules, and an honest table of which jailbreaks exist — including the ones that are dead.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/ios/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/ios/ios.css?v=1">
+    <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+    <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0b0d10">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark light">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/ios/">
+    <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body class="ios-body">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+      </div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+      </div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+    </nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="ios-flag"><span class="ios-dot" aria-hidden="true"></span><b>iOS</b>&nbsp;lab notebook</span>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page ios-page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Apple devices, same rules as the Android side: tested, sourced, no hype.</span></nav>
+
+      <article class="content ios-content">
+
+<section class="ios-hero">
+  <p class="ios-kicker">iOS lab</p>
+  <h1>Apple devices, same rules as the Android side: tested, sourced, no hype.</h1>
+  <p class="ios-lede">
+    Everything here was either run on hardware we own or is cited to the primary source.
+    Where something is reported but unverified we say so. Where a jailbreak is dead, we say that too.
+  </p>
+  <div class="ios-chips">
+    <a class="ios-chip" href="/ios/devices/">Device wiki</a>
+    <a class="ios-chip" href="/ios/identify/">Identify</a>
+    <a class="ios-chip" href="/ios/bootchain/">Boot chain</a>
+    <a class="ios-chip" href="/ios/firmware/">Firmware matrix</a>
+    <a class="ios-chip" href="/ios/signing/">Signed vs unsigned</a>
+    <a class="ios-chip" href="/ios/jailbreaks/">Jailbreak methods</a>
+    <a class="ios-chip" href="/ios/research/">Our findings</a>
+  </div>
+</section>
+
+<section class="ios-card">
+  <h2>Where to start</h2>
+  <p>
+    Work in this order and the answer falls out of the data. Skip a step and every claim after it is a
+    guess about hardware you have not identified yet.
+  </p>
+  <ol class="ios-steps">
+    <li><b>Identify the hardware.</b> Match the phone to its identifier, and note the version and build
+        you are actually on: <a href="/ios/identify/">model name, identifier and version/build</a>.</li>
+    <li><b>Read the bootrom line on its page.</b> checkm8 means the entry point is in silicon and no
+        update removes it; "none public" means everything after that is firmware-gated.
+        <a href="/ios/bootchain/">That distinction is the whole story</a>.</li>
+    <li><b>Check the firmware and its signing state.</b> What you can install today is a signing
+        question before it is a jailbreak question:
+        <a href="/ios/signing/">signed, unsigned and blobs</a>.</li>
+    <li><b>Only then pick a method.</b> Rows that cover your device <i>and</i> your exact build count;
+        the rest are someone else's phone: <a href="/ios/jailbreaks/">the method table</a>.</li>
+  </ol>
+  <p class="ios-note">
+    If those four steps land on "userland only" plus a version past the end of the table, the honest
+    answer is that no public method exists for that phone on that firmware — not that one is hiding.
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>What this section covers</h2>
+  <table class="ios-table">
+    <thead><tr><th>Page</th><th>The question it answers</th></tr></thead>
+    <tbody>
+      <tr><td><a href="/ios/devices/">Device wiki</a></td><td>67 iPhone identifiers: SoC, cpid, board, bootrom, latest iOS, and the full firmware list with signing state.</td></tr>
+      <tr><td><a href="/ios/identify/">Identify</a></td><td>Name to identifier to page, version and build, and what every field on a device page means.</td></tr>
+      <tr><td><a href="/ios/bootchain/">Boot chain</a></td><td>Five boot stages, where checkm8 lands, and which protection stops what.</td></tr>
+      <tr><td><a href="/ios/firmware/">Firmware matrix</a></td><td>The releases that changed what is possible, and which door each one closed.</td></tr>
+      <tr><td><a href="/ios/signing/">Signed vs unsigned</a></td><td>What the Signed column means, what blobs do and do not buy, and why checkm8 is the exception.</td></tr>
+      <tr><td><a href="/ios/jailbreaks/">Jailbreak methods</a></td><td>Every public method, with the firmware range it actually covers and where it stops.</td></tr>
+      <tr><td><a href="/ios/research/">Our findings</a></td><td>The one device we have taken apart: rootful on 16.7.14 / A11, with the panic that explains it.</td></tr>
+      <tr><td><a href="/ios/method/">Method</a></td><td>How we work — the chain model, the surfaces, and what we refuse to publish.</td></tr>
+      <tr><td><a href="/ios/surface/">Attack surface</a></td><td>152 UserClient classes counted from the 16.7.14 kernel, published as a starting map.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="ios-card">
+  <h2>Device wiki</h2>
+  <p>
+    Every iPhone identifier Apple ever shipped, on one page each: the SoC, the cpid, whether a bootrom
+    bug exists, the last iOS it can run, and the full firmware list with signing state taken from
+    <a href="https://api.ipsw.me/" rel="nofollow noopener">ipsw.me</a>.
+  </p>
+  <p>
+    <a class="ios-chip" href="/ios/devices/">Open the iPhone device wiki →</a>
+  </p>
+  <p class="ios-note">
+    Filter by name, cpid or bootrom, or jump straight to the checkm8 set. cpids we cannot map
+    confidently are marked <code>unknown (UNVERIFIED)</code> instead of guessed.
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>How the device pages are organised</h2>
+  <p>
+    One page per identifier, 67 of them, collected on the wiki index in 17 SoC groups that run from
+    pre-A5 to the t8140, t8150 and t8160 platforms. The grouping is deliberately not by release year:
+    the SoC is what answers the bootrom question, so it is what the index sorts on.
+  </p>
+  <ul class="ios-list">
+    <li><b>The index is one table per group</b> — device, identifier, SoC, bootrom, release date,
+        latest iOS and a jailbreak column — with filter and sort running in your browser. You can
+        search by name, cpid or bootrom, or tick "checkm8 devices only".</li>
+    <li><b>Each identifier page carries four things</b>: specifications, a plain-language "what this
+        means for jailbreaking" paragraph, the full firmware list with signing state, and an
+        UNVERIFIED card that names every limit rather than hiding it.</li>
+    <li><b>URLs key on the identifier family</b>: <code>/ios/devices/apple-iphone-x-global/</code>,
+        not "iPhone X". Where one marketing name covers two hardware variants — the iPhone X and the
+        iPhone 8 families both split GSM and Global — each variant gets its own page and its own
+        firmware list.</li>
+    <li><b>Two devices, two pages, one row each</b>: nothing is merged to make the table look tidier.
+        If a model is missing, it is missing on purpose until the identifier is confirmed.</li>
+  </ul>
+</section>
+
+<section class="ios-card">
+  <h2>The one fact that decides everything</h2>
+  <p>
+    iPhone jailbreaks split on a single question: <b>is there a bootrom bug?</b>
+    <code>checkm8</code> is a USB DFU vulnerability in Apple's SecureROM affecting
+    <b>A5 through A11</b>. It cannot be patched by software, so those devices stay exploitable forever —
+    and A11 (iPhone 8 / 8 Plus / X) is the last one.
+  </p>
+  <p>
+    From <b>A12 onward</b> there is no public bootrom bug. Every jailbreak there has to get kernel
+    read/write through a userland exploit chain, on a specific firmware, before Apple ships a fix.
+    That is why the A12+ table is short and version-specific while the checkm8 table is long.
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>Device matrix</h2>
+  <table class="ios-table">
+    <thead><tr><th>SoC</th><th>Examples</th><th>Bootrom bug</th><th>What that means</th></tr></thead>
+    <tbody>
+      <tr><td>A5–A9</td><td>4S … 6s, SE1, iPad 5</td><td>checkm8</td><td>tethered-style boot via USB host; mature tooling</td></tr>
+      <tr><td>A10</td><td>iPhone 7 / 7 Plus, iPad 6</td><td>checkm8</td><td>same, plus SEP handling</td></tr>
+      <tr><td><b>A11</b></td><td><b>iPhone 8 / 8 Plus / X</b></td><td>checkm8</td><td>last bootrom-exploitable iPhone; passcode must be off</td></tr>
+      <tr><td>A12–A16</td><td>XS … iPhone 14/15 family</td><td>none public</td><td>userland jailbreaks, firmware- and version-gated</td></tr>
+      <tr><td>A17+</td><td>15 Pro and later</td><td>none public</td><td>no public full jailbreak as of writing; tweak-side only</td></tr>
+    </tbody>
+  </table>
+  <p class="ios-note">
+    A12+ rows are the honest state of the public scene, not a verdict on what is possible with
+    enough research.
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>Jailbreak status by iOS version</h2>
+  <p>
+    Split the way the hardware splits it. The left column is the checkm8 set, where the entry point is
+    in silicon and survives any update; the right column is A12 and newer, where every answer is tied
+    to one firmware and expires with it.
+  </p>
+  <table class="ios-table">
+    <thead><tr><th>iOS version</th><th>checkm8 devices (A5–A11, 22 pages)</th><th>A12 and newer (45 pages)</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>14.x and earlier</td>
+        <td>checkra1n (A7–A11), rootful, final release 0.12.4 — historical on this bench. A5 and A6
+            hardware tops out below this at 9.3.6 / 10.3.3.</td>
+        <td>no full jailbreak in our method table; TrollStore from 14.0b2</td>
+      </tr>
+      <tr>
+        <td>15.0 – 16.6.1</td>
+        <td>palera1n (A8–A11): rootless by default, rootful via a fakefs; semi-tethered. A5–A7 stop
+            before 15.0 and are not covered by it.</td>
+        <td>Dopamine (A12–A16), rootless; TrollStore; roothide Bootstrap</td>
+      </tr>
+      <tr>
+        <td>16.7 RC (20H18)</td>
+        <td>palera1n; the CoreTrust multi-signer bug is still present on this build</td>
+        <td>TrollStore works on this build and nowhere else in 16.7; no Bootstrap, because 16.7.x is
+            excluded from it</td>
+      </tr>
+      <tr>
+        <td>16.7.x final</td>
+        <td>palera1n; rootful verified on 16.7.14 / A11 in <a href="/ios/research/">our findings</a></td>
+        <td>no TrollStore, no Bootstrap, no Dopamine entry — nothing in our table covers this row</td>
+      </tr>
+      <tr>
+        <td>17.0</td>
+        <td>palera1n</td>
+        <td>TrollStore (the last compatible release); roothide Bootstrap; Dopamine on some devices</td>
+      </tr>
+      <tr>
+        <td>17.0.1 and later</td>
+        <td>palera1n still applies where the model runs the release: the bootrom bug does not care
+            which version you are on</td>
+        <td>no public full jailbreak and no TrollStore; Dopamine on 26.0–26.1 is
+            <span class="ios-flag-inline">reported</span> press coverage only</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="ios-note">
+    Three limits. A11 stops at 16.7.16 in our device data, so the later rows only exist on A12+
+    hardware. The newest build anywhere in that data is 27.2.1, on 35 of the 67 pages, and no method on
+    this site claims it. And where the A12+ cell says "nothing in our table", the honest reading is
+    "not covered", not "coming soon".
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>What "persistent" really means on iPhone</h2>
+  <p>
+    There is no public untethered jailbreak for iOS 15 and later. checkm8 gives code execution
+    from USB at every boot, so the exploit must be re-run from a computer each cold boot —
+    that is <b>semi-tethered</b>. Anything on the device that survives a reboot is data, not
+    executable state: the kernel patch lives in RAM only.
+  </p>
+  <p>
+    The practical mitigations are on the host side: a script or a small USB host that runs
+    <code>palera1n</code> the moment the device appears in DFU, and launchd daemons that bring
+    services back the instant the jailbreak is up. Both are documented in
+    <a href="/ios/research/">our findings</a>.
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>What this section does not cover</h2>
+  <ul class="ios-list">
+    <li><b>iPhones only.</b> All 67 identifiers are iPhones. There are no iPad, iPod touch, Apple Watch
+        or Apple TV pages here, so nothing on this site should be read as a statement about them.</li>
+    <li><b>No exploit code and no signing service.</b> We publish method, diffs and negative results;
+        we do not publish weaponised primitives, and we do not issue tickets or host blobs. The
+        <a href="/ios/method/">method page</a> says where that line is.</li>
+    <li><b>No untethered claim for iOS 15 or later.</b> There is no public untether. Any product
+        advertising one is a red flag, not a shortcut.</li>
+    <li><b>"Reported" is not "verified".</b> The Dopamine 26.0–26.1 row rests on press coverage; it is
+        labelled as such and should be re-checked on your own device before you act on it.</li>
+    <li><b>One device has been through the bench.</b> The rootful work was measured on an iPhone10,3
+        running 16.7.14. Everything else in these tables is sourced from ipsw.me and the primary
+        documentation, not tested by us — and it is labelled that way.</li>
+  </ul>
+  <p class="ios-note">
+    If a row here contradicts your own device, the row is wrong: send the identifier, version and build
+    through <a href="/corrections/">corrections</a> and we will fix it.
+  </p>
+</section>
+
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">
+          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+        </div>
+        <div>
+          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+        </div>
+        <div class="footer-links">
+          <a href="/ios/">iOS</a>
+          <a href="/devices/">Devices</a>
+          <a href="/methods/">Rooting</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/corrections/">Corrections</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
+  </body>
+</html>

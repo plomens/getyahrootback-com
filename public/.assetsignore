@@ -1,0 +1,21 @@
+downloads/UnboltHome-0.13-release.apk
+downloads/UnboltHome-0.13.1-release.apk
+downloads/UnboltHome-0.13.3-release.apk
+# 29.9 MiB — over the 25 MiB Workers asset limit; served from the R2 binding.
+downloads/UnboltHome-0.19.5-release.apk
+
+# Over the 25 MiB Workers asset limit — uploaded to the unbolt-downloads bucket
+# and served by the R2_DOWNLOADS map in src/index.js.
+downloads/polyqon-app-0.9.248-webview.apk
+downloads/UnboltHome-0.21.41-debug.apk
+downloads/Orbit.exe
+downloads/RootForge.exe
+downloads/Orbit-setup.exe
+downloads/RootForge-setup.exe
+downloads/PolyQon.exe
+downloads/UnboltHub.exe
+downloads/UnboltHub-0.17.12.apk
+downloads/NetHunterKeX.apk
+downloads/NetHunter.apk
+downloads/UnboltHub-setup.exe
+downloads/PolyQon-setup.exe

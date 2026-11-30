@@ -1,0 +1,175 @@
+<!doctype html>
+<html data-theme="wiki" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+  <title>Glossary — Unbolt Inc.</title>
+  <meta name="description" content="Android boot chain, root and Samsung firmware terms, one line each: ABL, AVB, vbmeta, PIT, Knox, KernelSU, EDL and more.">
+  <meta property="og:title" content="Glossary — Unbolt Inc.">
+<meta property="og:description" content="Android boot chain, root and Samsung firmware terms, one line each: ABL, AVB, vbmeta, PIT, Knox, KernelSU, EDL and more.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.getyahrootback.com/glossary/">
+<meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+<meta property="og:site_name" content="Unbolt Inc.">
+<meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.getyahrootback.com/glossary">
+  <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+  <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4fdab31e"></script>
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+      <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+<body>
+<nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+</div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+</div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+</div>
+</header>
+  <main class="page" id="main-content">
+  <article class="content readable">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="/">home</a><span>/</span><span>glossary</span>
+</nav>
+
+  <h1>Glossary <span class="accent">/ boot and root terms</span></h1>
+  <p class="muted">Every term used across the wiki and the research pages, one line each. Filter by name or meaning.</p>
+  <div class="gloss-tools">
+    <label class="sr-only" for="gloss-filter">Filter terms</label>
+    <input id="gloss-filter" type="search" placeholder="Filter terms — try vbmeta, Knox or A/B" autocomplete="off">
+    <span class="muted" id="gloss-count">47 terms</span>
+</div>
+  <div class="gloss-list" id="gloss-list">
+<details class="gloss" id="g-a-b" data-term="a/b two identical system slots an update writes the inactive one and switches on reboot samsung flagships use a single nonab system with a super partition instead"><summary>A/B</summary><p>Two identical system slots; an update writes the inactive one and switches on reboot. Samsung flagships use a single non-A/B system with a super partition instead.</p></details>
+<details class="gloss" id="g-adb" data-term="adb android debug bridge the commandline link between a computer and a phone needs developer options and usb debugging"><summary>ADB</summary><p>Android Debug Bridge. The command-line link between a computer and a phone; needs Developer options and USB debugging.</p></details>
+<details class="gloss" id="g-abl" data-term="abl application bootloader the qualcomm uefi stage that picks what to boot checks the unlock state and hands off to android"><summary>ABL</summary><p>Application BootLoader. The Qualcomm UEFI stage that picks what to boot, checks the unlock state and hands off to Android.</p></details>
+<details class="gloss" id="g-apk" data-term="apk android package the installable app container signed by its developer"><summary>APK</summary><p>Android package. The installable app container, signed by its developer.</p></details>
+<details class="gloss" id="g-apatch" data-term="apatch a kernelpatching root method patches the boot image directly and keeps a module loader an alternative to magisk and kernelsu"><summary>APatch</summary><p>A kernel-patching root method. Patches the boot image directly and keeps a module loader; an alternative to Magisk and KernelSU.</p></details>
+<details class="gloss" id="g-avb" data-term="avb android verified boot hashtrees the boot chain so each stage verifies the next vbmeta holds the keys and flags"><summary>AVB</summary><p>Android Verified Boot. Hash-trees the boot chain so each stage verifies the next; vbmeta holds the keys and flags.</p></details>
+<details class="gloss" id="g-bootrom" data-term="bootrom the first code that runs burned into the soc on qualcomm it speaks saharafirehose edl it cannot be changed by flashing"><summary>BootROM</summary><p>The first code that runs, burned into the SoC. On Qualcomm it speaks Sahara/Firehose (EDL); it cannot be changed by flashing.</p></details>
+<details class="gloss" id="g-bootloader" data-term="bootloader the chain that starts android bootrom  xbl  abl  trustzone  kernel unlocking it means letting it boot nonofficial images"><summary>bootloader</summary><p>The chain that starts Android: BootROM → XBL → ABL → TrustZone → kernel. "Unlocking" it means letting it boot non-official images.</p></details>
+<details class="gloss" id="g-build-number" data-term="build number the firmware version string on samsung the digit after the model prefix is the binaryupdate bit eg f956bxxs4dzi1 is bit 4"><summary>build number</summary><p>The firmware version string. On Samsung the digit after the model prefix is the binary/update bit, e.g. F956BXXS4DZI1 is bit 4.</p></details>
+<details class="gloss" id="g-csc" data-term="csc consumer software customisation the region and carrier package in samsung firmware normally wipes userdata when flashed"><summary>CSC</summary><p>Consumer Software Customisation. The region and carrier package in Samsung firmware; normally wipes userdata when flashed.</p></details>
+<details class="gloss" id="g-dev-block" data-term="dev/block where linux exposes raw partitions reading here needs root writing the wrong one bricks the phone"><summary>dev/block</summary><p>Where Linux exposes raw partitions. Reading here needs root; writing the wrong one bricks the phone.</p></details>
+<details class="gloss" id="g-devinfo" data-term="devinfo a small partition holding bootloader state including whether the device is unlocked"><summary>devinfo</summary><p>A small partition holding bootloader state, including whether the device is unlocked.</p></details>
+<details class="gloss" id="g-dm-verity" data-term="dm-verity a kernel check that hashes every block of the system partition at read time disabling it trips the verifiedboot state"><summary>dm-verity</summary><p>A kernel check that hashes every block of the system partition at read time. Disabling it trips the verified-boot state.</p></details>
+<details class="gloss" id="g-dtbo" data-term="dtbo device tree blob overlay boardspecific hardware descriptions passed to the kernel"><summary>DTBO</summary><p>Device Tree Blob Overlay. Board-specific hardware descriptions passed to the kernel.</p></details>
+<details class="gloss" id="g-edl" data-term="edl emergency download mode qualcomm bootrom mode for raw partition access on samsung it is normally closed on production devices"><summary>EDL</summary><p>Emergency Download mode. Qualcomm BootROM mode for raw partition access; on Samsung it is normally closed on production devices.</p></details>
+<details class="gloss" id="g-efuse" data-term="efuse oneway hardware memory once burned it cannot be reset samsung uses it for the oemlock and antirollback state"><summary>eFuse</summary><p>One-way hardware memory. Once burned it cannot be reset; Samsung uses it for the OEM-lock and anti-rollback state.</p></details>
+<details class="gloss" id="g-fastboot" data-term="fastboot the bootloadermode flashing protocol samsung retail devices mostly refuse it download modeodin is the supported path"><summary>fastboot</summary><p>The bootloader-mode flashing protocol. Samsung retail devices mostly refuse it; Download Mode/Odin is the supported path.</p></details>
+<details class="gloss" id="g-fastbootd" data-term="fastbootd fastboot running inside userspace recovery used for dynamic partitions on devices that support it"><summary>fastbootd</summary><p>Fastboot running inside userspace recovery, used for dynamic partitions on devices that support it.</p></details>
+<details class="gloss" id="g-fus" data-term="fus firmware update server samsungs firmware delivery service orbit downloads from it directly"><summary>FUS</summary><p>Firmware Update Server. Samsung’s firmware delivery service; Orbit downloads from it directly.</p></details>
+<details class="gloss" id="g-gki" data-term="gki generic kernel image the shared android kernel with vendor modules loaded separately kmi"><summary>GKI</summary><p>Generic Kernel Image. The shared Android kernel with vendor modules loaded separately (KMI).</p></details>
+<details class="gloss" id="g-gpt" data-term="gpt guid partition table the partition map on the storage device back it up before any write"><summary>GPT</summary><p>GUID Partition Table. The partition map on the storage device. Back it up before any write.</p></details>
+<details class="gloss" id="g-hal" data-term="hal hardware abstraction layer the interface between android framework and vendor drivers including the oemlock hal"><summary>HAL</summary><p>Hardware Abstraction Layer. The interface between Android framework and vendor drivers, including the OEM-lock HAL.</p></details>
+<details class="gloss" id="g-home-csc" data-term="home_csc the same region package as csc but without the data wipe so apps and files survive a flash"><summary>HOME_CSC</summary><p>The same region package as CSC but without the data wipe, so apps and files survive a flash.</p></details>
+<details class="gloss" id="g-init-boot" data-term="init_boot on gki devices the partition holding the generic ramdisk and the firststage init magisk patches it here"><summary>init_boot</summary><p>On GKI devices, the partition holding the generic ramdisk and the first-stage init. Magisk patches it here.</p></details>
+<details class="gloss" id="g-kmi" data-term="kmi kernel module interface the versioned symbol set a vendor module must match eg android14515"><summary>KMI</summary><p>Kernel Module Interface. The versioned symbol set a vendor module must match (e.g. android14-5.15).</p></details>
+<details class="gloss" id="g-kernelsu" data-term="kernelsu a kernelbased root solution the manager grants root inkernel with modules loaded by ksud"><summary>KernelSU</summary><p>A kernel-based root solution: the manager grants root in-kernel, with modules loaded by ksud.</p></details>
+<details class="gloss" id="g-knox" data-term="knox samsungs security platform tripping the warranty fuse is permanent and some apps refuse to run afterwards"><summary>Knox</summary><p>Samsung’s security platform. Tripping the warranty fuse is permanent and some apps refuse to run afterwards.</p></details>
+<details class="gloss" id="g-knoxguard" data-term="knoxguard a carrierlease lock that can block download mode and custom images its state is checked in trustzone"><summary>KnoxGuard</summary><p>A carrier/lease lock that can block Download Mode and custom images; its state is checked in TrustZone.</p></details>
+<details class="gloss" id="g-lkm" data-term="lkm loadable kernel module kernelsunext can load its root module after boot without a custom kernel"><summary>LKM</summary><p>Loadable Kernel Module. KernelSU-Next can load its root module after boot without a custom kernel.</p></details>
+<details class="gloss" id="g-lsposed" data-term="lsposed an xposed framework implementation for modern android modules hook apps and the system at runtime"><summary>LSPosed</summary><p>An Xposed framework implementation for modern Android. Modules hook apps and the system at runtime.</p></details>
+<details class="gloss" id="g-magisk" data-term="magisk the classic systemless root patches the boot ramdisk mounts modules over the system and hides root from apps"><summary>Magisk</summary><p>The classic systemless root: patches the boot ramdisk, mounts modules over the system and hides root from apps.</p></details>
+<details class="gloss" id="g-odin" data-term="odin samsungs flashing tool for full firmware in download mode it verifies the tarmd5 before writing"><summary>Odin</summary><p>Samsung’s flashing tool for full firmware in Download Mode. It verifies the .tar.md5 before writing.</p></details>
+<details class="gloss" id="g-oem-unlock" data-term="oem unlock the developeroptions switch that records an unlock request the actual unlock happens in the bootloader and wipes data"><summary>OEM unlock</summary><p>The developer-options switch that records an unlock request. The actual unlock happens in the bootloader and wipes data.</p></details>
+<details class="gloss" id="g-ota" data-term="ota overtheair update a patch delivered by the vendor not the full firmware package"><summary>OTA</summary><p>Over-the-air update. A patch delivered by the vendor, not the full firmware package.</p></details>
+<details class="gloss" id="g-pit" data-term="pit partition information table maps partition names to offsets and sizes inside samsung firmware"><summary>PIT</summary><p>Partition Information Table. Maps partition names to offsets and sizes inside Samsung firmware.</p></details>
+<details class="gloss" id="g-ramdisk" data-term="ramdisk the small filesystem packed with the kernel that runs init and mounts the real system"><summary>ramdisk</summary><p>The small filesystem packed with the kernel that runs init and mounts the real system.</p></details>
+<details class="gloss" id="g-recovery" data-term="recovery the maintenance mode used for updates and factory reset on ab devices it lives in the boot ramdisk"><summary>recovery</summary><p>The maintenance mode used for updates and factory reset. On A/B devices it lives in the boot ramdisk.</p></details>
+<details class="gloss" id="g-rpmb" data-term="rpmb replay protected memory block a tamperresistant area in storage used for keys and rollback counters"><summary>RPMB</summary><p>Replay Protected Memory Block. A tamper-resistant area in storage used for keys and rollback counters.</p></details>
+<details class="gloss" id="g-sahara" data-term="sahara the qualcomm protocol that uploads a loader in edl mode before firehose takes over"><summary>Sahara</summary><p>The Qualcomm protocol that uploads a loader in EDL mode before Firehose takes over.</p></details>
+<details class="gloss" id="g-selinux" data-term="selinux mandatory access control for android root does not disable it a permissive domain or a policy rule is needed"><summary>SELinux</summary><p>Mandatory access control for Android. Root does not disable it; a permissive domain or a policy rule is needed.</p></details>
+<details class="gloss" id="g-seccomp" data-term="seccomp a syscall filter some exploits must survive it or turn it off for the process they target"><summary>seccomp</summary><p>A syscall filter. Some exploits must survive it or turn it off for the process they target.</p></details>
+<details class="gloss" id="g-super" data-term="super the dynamic partition that holds system vendor product and odm images on modern devices"><summary>super</summary><p>The dynamic partition that holds system, vendor, product and odm images on modern devices.</p></details>
+<details class="gloss" id="g-sw-rev" data-term="sw rev the bootloader revision also called the binary or update bit a device refuses firmware with a lower revision than its fuse"><summary>SW REV</summary><p>The bootloader revision (also called the binary or update bit). A device refuses firmware with a lower revision than its fuse.</p></details>
+<details class="gloss" id="g-tee-trustzone" data-term="tee / trustzone the secure world it holds the keys and decides fuse writes the unlock path ends here"><summary>TEE / TrustZone</summary><p>The secure world. It holds the keys and decides fuse writes; the unlock path ends here.</p></details>
+<details class="gloss" id="g-vbmeta" data-term="vbmeta the avb metadata partition signing keys flags and the hash tree for boot and system images"><summary>vbmeta</summary><p>The AVB metadata partition: signing keys, flags and the hash tree for boot and system images.</p></details>
+<details class="gloss" id="g-xposed" data-term="xposed a hooking framework for modules that change app and system behaviour without reflashing"><summary>Xposed</summary><p>A hooking framework for modules that change app and system behaviour without reflashing.</p></details>
+<details class="gloss" id="g-zygisk" data-term="zygisk magisks inprocess hooking layer loaded by zygisk next on kernelsu or apatch"><summary>Zygisk</summary><p>Magisk’s in-process hooking layer, loaded by Zygisk Next on KernelSU or APatch.</p></details>
+</div>
+  <p class="muted small" id="gloss-empty" hidden>No term matches that. Try a shorter word, or <a href="/search/">search the site</a>.</p>
+
+<nav class="related" aria-label="Related pages">
+  <span class="related-kicker">related</span>
+  <div class="dev-cta"><a class="btn ghost" href="/firmware/">Firmware</a><a class="btn ghost" href="/adb/">ADB reference</a><a class="btn ghost" href="/start/">Start here</a></div>
+</nav>
+</article>
+</main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">
+          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+</div>
+        <div>
+          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+</div>
+        <div class="footer-links">
+          <a href="/devices/">Devices</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/corrections/">Corrections</a>
+          <a href="/donate/">Donate</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>
+                  <a href="/start/">Start here</a>
+          
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span>
+          <span class="visit-total" id="visit-total">—</span> views
+          <span class="visit-sep">·</span>
+          <span class="visit-today" id="visit-today">—</span> today
+</div>
+</div>
+</footer>
+    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
+  <script src="/assets/glossary.js?v=1" defer></script>
+  <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
+</html>

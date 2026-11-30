@@ -1,0 +1,25 @@
+{
+  "project": "unbolt-nethunter",
+  "version": "1.0.0",
+  "target_device": "SM-F956B (q6q, Snapdragon 8 Gen 3)",
+  "verified_firmware": "F956BXXS4DZI1",
+  "root": "KernelSU-Next 3.4.2 (uapi 5), LKM late-load, locked bootloader",
+  "upstream_release": "2026.3",
+  "upstream_zip": "https://kali.download/nethunter-images/current/kali-nethunter-2026.3-generic-arm64-full.zip",
+  "upstream_zip_sha256": "838642d47250fbc70520fea6ad7937af2ab074db86708193c50a5679b7743814",
+  "rootfs_sha256": "cc677eac68d6699873b1d617dda2957506665e71f9910923584248c80e1ec007",
+  "nethunter_apk_sha256": "8bd29db16a06f22c3ef341849bd13b73338d0be1f4f8a75bab5d50b0fbf52f10",
+  "packages": [
+    "com.offsec.nethunter",
+    "com.offsec.nethunter.kex",
+    "com.offsec.nethunter.store",
+    "com.offsec.nethunter.store.privileged",
+    "com.offsec.nhterm"
+  ],
+  "known_limits": [
+    "No Wi-Fi injection or internal-radio monitor mode without a rebuilt kernel",
+    "HID / USB gadget and CAN are enabled in the app UI but not hardware-verified",
+    "Root is per boot: re-root and tap START again after a reboot",
+    "No KSU metamodule: /system-based Busybox version field stays blank"
+  ]
+}

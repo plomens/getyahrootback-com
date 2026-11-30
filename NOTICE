@@ -1,0 +1,22 @@
+getyahrootback.com
+Copyright (C) 2026 Unbolt Inc.
+
+This site's code and text are free software: you can redistribute them and/or
+modify them under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. See LICENSE for the full text (GPL-3.0-or-later).
+
+Third-party components: none are bundled. The site ships no third-party fonts,
+CSS frameworks or JavaScript libraries — the stylesheets, scripts and icons in
+`public/` are the project's own, and fonts are taken from the visitor's system.
+
+Build- and deploy-time tools, not part of the published site:
+
+- Wrangler 4.157.0 (host CLI, `MIT OR Apache-2.0` per its npm package metadata)
+- Python 3 standard library — PSF License Agreement
+
+Download payloads served from the `unbolt-downloads` R2 bucket are the project's
+own builds and carry their own LICENSE and NOTICE inside each package.
+
+Device names, model numbers and firmware identifiers are the property of their
+respective manufacturers and are used descriptively only.

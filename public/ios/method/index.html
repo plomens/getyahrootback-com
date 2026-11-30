@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html data-theme="ios" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>How we hunt — method before claims — Unbolt Inc.</title>
+    <meta name="description" content="How this lab looks for iOS bugs: the exploit-chain model, the surfaces worth attacking, the techniques we actually use, and the rules that keep the write-ups honest.">
+    <meta property="og:title" content="How we hunt — method before claims — Unbolt Inc.">
+    <meta property="og:description" content="How this lab looks for iOS bugs: the exploit-chain model, the surfaces worth attacking, the techniques we actually use, and the rules that keep the write-ups honest.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/ios/method/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/ios/ios.css?v=1">
+    <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+    <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0b0d10">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark light">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/ios/method/">
+    <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body class="ios-body">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="/methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="ios" href="/ios/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M8.5 5.5h7M10.5 19h3"/></svg><span class="dock-label">iOS</span></a>
+  <a data-dock="android" href="/evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" data-submenu="dl" aria-haspopup="true" aria-controls="dock-dl-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-dl-sub" role="navigation" aria-label="Downloads" hidden>
+        <a data-dock="dl-home" href="/downloads/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">All downloads</span></a>
+        <a data-dock="dl-audit" href="/downloads/audit-swam/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Audit swam</span></a>
+      </div>
+  <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="wins" href="/breakthroughs/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+  <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="ios-flag"><span class="ios-dot" aria-hidden="true"></span><b>iOS</b>&nbsp;lab notebook</span>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page ios-page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/ios/">iOS lab</a><span>/</span><span>Nobody finds a kernel bug by wanting one. They find it by narrowing the search.</span></nav>
+
+      <article class="content ios-content">
+
+<section class="ios-hero">
+  <p class="ios-kicker">Method</p>
+  <h1>Nobody finds a kernel bug by wanting one. They find it by narrowing the search.</h1>
+  <p class="ios-lede">
+    This page documents how we work, so the results elsewhere can be judged against a method
+    instead of taken on faith.
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>The chain model</h2>
+  <p>Modern iOS does not fall to one bug. A jailbreak is a chain, and each link needs its own bug:</p>
+  <ol class="ios-steps">
+    <li><b>Userland code execution</b> in a reachable context — WebKit is the classic, but a sandboxed daemon with a network or file parser works too.</li>
+    <li><b>Kernel read/write</b> — usually a memory-safety bug in an IOKit user-client or a Mach message path, giving controlled read/write or a strong info leak.</li>
+    <li><b>Bypass code signing / page protection</b> — AMFI, PPL and, on newer SoCs, KIP; without this you have kernel rw that cannot run unsigned code.</li>
+    <li><b>Persistence</b> — the part everyone forgets: on a stock boot nothing on the data volume executes, so a chain that survives reboot needs more than the chain.</li>
+  </ol>
+</section>
+
+<section class="ios-card">
+  <h2>Surfaces worth attacking</h2>
+  <table class="ios-table">
+    <thead><tr><th>Surface</th><th>Why it is interesting</th><th>Why it is hard</th></tr></thead>
+    <tbody>
+      <tr><td>WebKit / JavaScriptCore</td><td>full parser, attacker-controlled input, historically the richest source of first-stage bugs</td><td>hardened, heavily fuzzed by everyone, JIT cages</td></tr>
+      <tr><td>IOKit user-clients</td><td>structs copied from userland straight into kernel decision-making; GPU/ANE/camera drivers churn between releases</td><td>needs entitlements for many clients; PAC on vtables</td></tr>
+      <tr><td>Mach message / IPC</td><td>complex type descriptors, port rights, out-of-line data</td><td>long-audited core code</td></tr>
+      <tr><td>Network stack</td><td>pre-auth reachable from the LAN or the baseband</td><td>NECP/segment routing, tight review</td></tr>
+      <tr><td>Kernel extensions added per SoC</td><td>new silicon = new code paths, least reviewed</td><td>needs the right hardware to test</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="ios-card">
+  <h2>Techniques, in the order we use them</h2>
+  <dl class="ios-defs">
+    <dt>1. Kernelcache differential</dt>
+    <dd>Download two kernelcaches for the same device, unwrap IM4P/LZFSE, diff functions and strings.
+        What Apple changed is a map of what was wrong. This is how most n-day chains begin, and it needs
+        no device access at all.</dd>
+    <dt>2. Attack-surface inventory</dt>
+    <dd>Enumerate every IOKit service and Mach endpoint a sandboxed process can reach on a specific
+        build. The list is finite, changes between releases, and nobody publishes it cleanly.</dd>
+    <dt>3. Static review of the changed code</dt>
+    <dd>Read the patched function, work out the bug class (overflow, UAF, type confusion), and decide
+        whether the input is attacker-controlled at that point.</dd>
+    <dt>4. Instrumentation</dt>
+    <dd>Developer Mode plus a debugger/Frida on real hardware, to confirm reachability and to catch the
+        crash when the hypothesis is right.</dd>
+    <dt>5. Fuzzing</dt>
+    <dd>Only after 1–4 point somewhere specific. Coverage-guided fuzzing of a whole kernel is a waste of
+        a month; fuzzing one parser that a diff made suspicious is often a day.</dd>
+  </dl>
+</section>
+
+<section class="ios-card">
+  <h2>What we publish, and what we do not</h2>
+  <ul class="ios-list">
+    <li><b>Published:</b> method, hashes, diffs, panics, screenshots of command output, negative results.</li>
+    <li><b>Published:</b> "this looks reachable" — always marked as an assessment, never as a working exploit.</li>
+    <li><b>Not published:</b> exploit code, weaponised primitives, or anything that turns a finding into a
+        tool for someone else's device.</li>
+    <li><b>Rule of thumb:</b> if a sentence would still be true after we were wrong about everything else,
+        it belongs in the write-up. If it only works because we want it to, it gets deleted.</li>
+  </ul>
+</section>
+
+<section class="ios-card">
+  <h2>Status on this bench</h2>
+  <table class="ios-table">
+    <thead><tr><th>Step</th><th>State</th></tr></thead>
+    <tbody>
+      <tr><td>Kernelcache extraction by HTTP range request (no full IPSW)</td><td><strong>working</strong><br>16.7.14 kernel pulled, 18 MB of a 6.17 GB image</td></tr>
+      <tr><td>AMFI / signing surface mapped on 16.7.14</td><td><strong>done</strong><br>see <a href="/ios/research/">findings</a></td></tr>
+      <tr><td>26.1 → 26.2.1 kernel differential (A15)</td><td><strong>done</strong><br>one CVE in the window (CVE-2025-46285, already fixed on our build); CoreTrust unchanged</td></tr>
+      <tr><td>Attack-surface inventory, 16.7.14 kernel</td><td>counted from the kernel's own strings: <b>152 UserClient classes</b>, 292 service/controller/driver classes</td></tr>
+      <tr><td>Attack-surface inventory for A15 / 26.2.1</td><td>queued behind the differential</td></tr>
+      <tr><td>Instrumented device (Developer Mode + debugger)</td><td><strong>blocked</strong><br>unit is unactivated</td></tr>
+    </tbody>
+  </table>
+  <p class="ios-note">
+    A chain needs every link. We are at the first link and saying so.
+  </p>
+</section>
+
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">
+          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+        </div>
+        <div>
+          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+        </div>
+        <div class="footer-links">
+          <a href="/ios/">iOS</a>
+          <a href="/devices/">Devices</a>
+          <a href="/methods/">Rooting</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/corrections/">Corrections</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
+  </body>
+</html>

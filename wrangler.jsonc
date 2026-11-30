@@ -1,0 +1,41 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "getyahrootback",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-23",
+  "workers_dev": false,
+  "preview_urls": false,
+  "keep_vars": true,
+  "triggers": { "crons": ["23 2 * * *"] },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "build": {
+    "command": "python3 tools/check_assets.py && python3 tools/check-download-counters.py && python3 tools/build_versions.py && python3 tools/build_feed.py && python3 tools/build_search.py && python3 tools/build_sitemap.py && python3 tools/bump-asset-token.py && python3 tools/build_site_version.py"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "VISITS_DO", "class_name": "VisitCounterV2" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["VisitCounter"] },
+    { "tag": "v2", "renamed_classes": [{ "from": "VisitCounter", "to": "VisitCounterV2" }] }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "VISITS",
+      "id": "b9949d1e7c2448f0a178d426000bd9b8"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "DOWNLOADS",
+      "bucket_name": "unbolt-downloads"
+    }
+  ]
+}

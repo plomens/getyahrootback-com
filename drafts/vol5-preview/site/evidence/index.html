@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html data-theme="android" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Android — Unbolt Inc.</title>
+    <meta name="description" content="The Android ecosystem, end to end — boot chain, unlock gates, partitions, verified boot, glossary.">
+    <meta property="og:title" content="Android — Unbolt Inc.">
+    <meta property="og:description" content="The Android ecosystem, end to end — boot chain, unlock gates, partitions, verified boot, glossary.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/evidence/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../assets/style.css?v=120">
+  <link rel="stylesheet" href="/assets/light.css?v=1" media="(prefers-color-scheme: light)" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4"></script>
+    <link rel="icon" type="image/png" href="../assets/favicon.png">
+      <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+      <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  </head>
+  <body>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="../devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="../methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="android" href="../evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" href="../downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <a data-dock="community" href="../community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="../credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="about" href="../about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+  <a data-dock="donate" href="../donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="../"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page">
+      <article class="content">
+        <h1>
+          The Android <span class="accent">ecosystem</span>
+        </h1>
+        <p class="muted">
+          From silicon to su — every layer of the stack, every lock, every term. The reference page.
+        </p>
+        <p class="muted">
+          <strong>Scope:</strong> the brand-agnostic <strong>Android chain</strong> comes first — the
+          chain, the gates, the OS layers, partitions, verified boot, updates, vendors and the evidence —
+          then the <strong>brand chains</strong>: <strong>Samsung</strong> first, built from our own
+          <code>SM-F956B</code> (q6q) hardware and firmware, then the other vendors. A brand is only
+          marked <em>documented</em> once we have real evidence for it; everything else stays
+          <em>pending</em>.
+        </p>
+        <div class="term m-term">
+          <div class="term-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term-title">unbolt@root: ~/ecosystem</span>
+          </div>
+          <div class="term-body">
+            <span class="term-prompt">$</span> unbolt --ecosystem<br><span class="term-out">chain&nbsp;&nbsp; = <span class="term-green">bootrom → xbl → abl → trustzone → android</span><br>gates&nbsp;&nbsp; = <span class="term-green">qfprom · rpmb · pdb flag · knox · anti-rollback</span><br>map&nbsp;&nbsp;&nbsp;&nbsp; = <span class="term-green">289 device pages · 25 official-verified</span></span><br><span class="term-prompt">$</span> <span class="caret">_</span>
+          </div>
+        </div>
+        <div class="brand-tabs eco-nav" id="eco-nav">
+          <a class="brand-tab" href="#standard">Android Chain</a><a class="brand-tab" href="#gates">Gates</a><a class="brand-tab" href="#os">OS Layers</a><a class="brand-tab" href="#parts">Partitions</a><a class="brand-tab" href="#vb">Verified Boot</a><a class="brand-tab" href="#updates">Updates</a><a class="brand-tab" href="#vendors">Vendors</a><a class="brand-tab" href="#evidence">Evidence</a><a class="brand-tab" href="#tools">Tools</a><a class="brand-tab" href="#glossary">Glossary</a><a class="brand-tab" href="#samsung">Samsung</a><a class="brand-tab" href="#others">Other Brands</a>
+        </div>
+        <h2 class="sec-title" id="standard">the standard android chain (brand-agnostic)
+        </h2>
+        <p>
+          Every Android phone walks the same seven stages. What changes per brand is <em>who writes
+          stages 2–4</em> and which keys they trust — not the shape of the chain. Learn this once and
+          every vendor map becomes a variation on it.
+        </p>
+        <svg class="gfx" viewBox="0 0 900 660" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="standard Android boot chain, seven stages">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2a3544"/>
+    </marker>
+    <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="660" fill="#0d1219" rx="14"/>
+  <text x="30" y="34" font-family="monospace" font-size="15" fill="#4ade80">// the standard android chain — one shape, every brand</text>
+  <text x="30" y="56" font-family="monospace" font-size="11.5" fill="#7d8794">stages 1–4 decide. stages 5–7 only report, or ask.</text>
+
+  <g font-family="monospace">
+    <rect x="200" y="80"  width="430" height="58" fill="#141b25" stroke="#f59e0b" stroke-width="1.5" rx="9"/>
+    <text x="216" y="104" font-size="14" fill="#e6edf3" font-weight="bold">1 · Root of trust</text>
+    <text x="216" y="124" font-size="11.5" fill="#7d8794">BootROM — keys fused in silicon</text>
+
+    <rect x="200" y="158" width="430" height="58" fill="#141b25" stroke="#f59e0b" stroke-width="1.5" rx="9"/>
+    <text x="216" y="182" font-size="14" fill="#e6edf3" font-weight="bold">2 · Primary bootloader</text>
+    <text x="216" y="202" font-size="11.5" fill="#7d8794">XBL / PBL / iBoot — fuse + RPMB state, anti-rollback</text>
+
+    <rect x="200" y="236" width="430" height="58" fill="#1d5a34" stroke="#4ade80" stroke-width="2" rx="9"/>
+    <text x="216" y="260" font-size="14" fill="#4ade80" font-weight="bold">3 · Secondary bootloader</text>
+    <text x="216" y="280" font-size="11.5" fill="#9cc7a8">ABL / LK / fastboot — verified boot + the unlock interface</text>
+
+    <rect x="200" y="314" width="430" height="58" fill="#141b25" stroke="#f59e0b" stroke-width="1.5" rx="9"/>
+    <text x="216" y="338" font-size="14" fill="#e6edf3" font-weight="bold">4 · Secure world</text>
+    <text x="216" y="358" font-size="11.5" fill="#7d8794">TrustZone / TEE — unlock fuse, keymaster, KnoxGuard</text>
+
+    <rect x="200" y="392" width="430" height="58" fill="#141b25" stroke="#3787ff" stroke-width="1.5" rx="9"/>
+    <text x="216" y="416" font-size="14" fill="#e6edf3" font-weight="bold">5 · Verified boot metadata</text>
+    <text x="216" y="436" font-size="11.5" fill="#7d8794">vbmeta / AVB — hash tree over the boot partitions</text>
+
+    <rect x="200" y="470" width="430" height="58" fill="#141b25" stroke="#3787ff" stroke-width="1.5" rx="9"/>
+    <text x="216" y="494" font-size="14" fill="#e6edf3" font-weight="bold">6 · Kernel</text>
+    <text x="216" y="514" font-size="11.5" fill="#7d8794">Linux / GKI — SELinux, dm-verity, module signing</text>
+
+    <rect x="200" y="548" width="430" height="58" fill="#141b25" stroke="#3787ff" stroke-width="1.5" rx="9"/>
+    <text x="216" y="572" font-size="14" fill="#e6edf3" font-weight="bold">7 · Android framework</text>
+    <text x="216" y="592" font-size="11.5" fill="#7d8794">AOSP + OEM skin — the OEM-unlock toggle lives here</text>
+  </g>
+
+  <!-- flow arrows -->
+  <g stroke="#2a3544" stroke-width="1.5" marker-end="url(#ar)">
+    <line x1="415" y1="138" x2="415" y2="156"/>
+    <line x1="415" y1="216" x2="415" y2="234"/>
+    <line x1="415" y1="294" x2="415" y2="312"/>
+    <line x1="415" y1="372" x2="415" y2="390"/>
+    <line x1="415" y1="450" x2="415" y2="468"/>
+    <line x1="415" y1="528" x2="415" y2="546"/>
+  </g>
+
+  <!-- decision band -->
+  <g stroke="#f59e0b" stroke-width="1.5">
+    <path d="M 655 108 L 665 108 L 665 344 L 655 344" fill="none"/>
+  </g>
+  <text x="678" y="196" font-family="monospace" font-size="12.5" fill="#f59e0b">the decision</text>
+  <text x="678" y="216" font-family="monospace" font-size="11" fill="#7d8794">hardware + firmware.</text>
+  <text x="678" y="232" font-family="monospace" font-size="11" fill="#7d8794">no app reaches it.</text>
+
+  <!-- request arrow: framework -> secondary bootloader, dashed -->
+  <path d="M 200 577 L 60 577 L 60 265 L 198 265" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arw)"/>
+  <text x="70" y="405" font-family="monospace" font-size="11.5" fill="#f59e0b">the toggle can only ask</text>
+  <text x="70" y="422" font-family="monospace" font-size="10.5" fill="#7d8794">request ≠ unlock</text>
+
+  <g font-family="monospace" font-size="11" fill="#5b6675">
+    <text x="30" y="640">same seven stages on every Android phone · only stages 2–4 change hands per brand</text>
+  </g>
+</svg>
+        <p class="muted">
+          Practical consequence: a toggle in Settings can only ever <em>request</em> stage 3 to act.
+          The decision lives in stages 1–4, so a visible toggle is not an unlocked bootloader.
+        </p>
+        <h2 class="sec-title" id="gates">the unlock gates
+        </h2>
+        <p class="muted">
+          Every lock between you and root, and where it lives.
+        </p>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead>
+              <tr>
+                <th>
+                  gate
+                </th>
+                <th>
+                  lives in
+                </th>
+                <th>
+                  what it gates
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="m-brand">
+                  QFPROM fuse
+                </td>
+                <td class="m-route">
+                  silicon, one-way
+                </td>
+                <td class="m-note">
+                  the unlock verdict — burned once, never unburned
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  RPMB
+                </td>
+                <td class="m-route">
+                  TrustZone-protected storage
+                </td>
+                <td class="m-note">
+                  unlock state + keymaster keys — the thing a boot-chain bypass flips
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  PDB flag
+                </td>
+                <td class="m-route">
+                  persistent partition (software)
+                </td>
+                <td class="m-note">
+                  the software side of OEM unlock — proven TRUE on bit-4 builds, and ignored by the abl
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  OEM toggle
+                </td>
+                <td class="m-route">
+                  developer options
+                </td>
+                <td class="m-note">
+                  the user-facing switch — removed entirely on One UI 8
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  Knox warranty bit
+                </td>
+                <td class="m-route">
+                  e-fuse
+                </td>
+                <td class="m-note">
+                  trips the moment anything custom boots — permanent
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  Anti-rollback (SW REV)
+                </td>
+                <td class="m-route">
+                  fuses checked by XBL
+                </td>
+                <td class="m-note">
+                  blocks downgrades — the "SW REV CHECK FAIL" wall
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="sec-title" id="os">the os layers
+        </h2>
+        <p class="muted">
+          What actually runs when Android runs.
+        </p>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">Kernel</span><span class="method-chip green">linux</span>
+            </div>
+            <p class="method-what">
+              The Linux kernel with Android patches — drivers, memory, scheduling. LTS branches per SoC; GKI splits vendor modules out of it.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">HALs</span><span class="method-chip green">treble</span>
+            </div>
+            <p class="method-what">
+              Hardware Abstraction Layers — the stable interface between the framework and every piece of hardware.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">ART</span><span class="method-chip green">runtime</span>
+            </div>
+            <p class="method-what">
+              The Android Runtime — runs your apps byte-for-byte, JIT + AOT.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">Framework</span><span class="method-chip green">services</span>
+            </div>
+            <p class="method-what">
+              System services and the API surface — where systemui, settings and everything OEM lives (and what modules patch).
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">Apps</span><span class="method-chip green">sandboxed</span>
+            </div>
+            <p class="method-what">
+              Every app in its own UID + SELinux domain + seccomp filter. The walls an exploit has to climb.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">Security Stack</span><span class="method-chip green">selinux + avb</span>
+            </div>
+            <p class="method-what">
+              SELinux enforcing, Verified Boot, scoped storage — the layered defence between a user and root.
+            </p>
+            <a class="method-chip blue" href="../research/">Our Research →</a>
+          </div>
+        </div>
+        <h2 class="sec-title" id="parts">partitions &amp; images
+        </h2>
+        <p class="muted">
+          The flash layout — what each slice is for.
+        </p>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead>
+              <tr>
+                <th>
+                  partition
+                </th>
+                <th>
+                  role
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="m-brand">
+                  boot
+                </td>
+                <td class="m-note">
+                  kernel + ramdisk — what Magisk patches
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  init_boot
+                </td>
+                <td class="m-note">
+                  the ramdisk that starts init (GKI devices patch this instead)
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  vendor_boot
+                </td>
+                <td class="m-note">
+                  vendor ramdisk for the GKI split
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  vbmeta
+                </td>
+                <td class="m-note">
+                  Verified Boot metadata — the signed hash chain
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  super
+                </td>
+                <td class="m-note">
+                  dynamic partitions (system/vendor/product/odm live inside)
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  system / vendor / product
+                </td>
+                <td class="m-note">
+                  the read-only OS images
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  userdata
+                </td>
+                <td class="m-note">
+                  your data — encrypted, FBE
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  metadata
+                </td>
+                <td class="m-note">
+                  OTA + rollback bookkeeping
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  persistent
+                </td>
+                <td class="m-note">
+                  small durable flags (the PDB unlock flag lives here)
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  devinfo
+                </td>
+                <td class="m-note">
+                  device state flags (the "SAMANDR-BOOT!" partition)
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  abl / xbl / tz / hyp
+                </td>
+                <td class="m-note">
+                  the bootloader + secure-world images themselves
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  recovery / fastbootd
+                </td>
+                <td class="m-note">
+                  recovery and userspace fastboot
+                </td>
+              </tr>
+              <tr>
+                <td class="m-brand">
+                  efisp
+                </td>
+                <td class="m-note">
+                  UEFI system partition — the GBL staging path on some devices
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h2 class="sec-title" id="vb">verified boot
+        </h2>
+        <p class="muted">
+          vbmeta signs a hash chain over every boot image. Device states: <span class="method-chip green">green</span> locked + verified · <span class="method-chip amber">yellow</span> locked, custom keys · <span class="method-chip amber">orange</span> unlocked · <span class="method-chip lava">red</span> failed verification. Unlocking moves you to orange — and trips Knox on Samsung.
+        </p>
+        <h2 class="sec-title" id="updates">the update flow
+        </h2>
+        <p class="muted">
+          FOTA delivers delta packages; A/B slots swap cleanly and keep a rollback target; SW REV fuses refuse downgrades. GKI means the kernel updates separately from the vendor layer — and why Samsung ships monthly kernel patches that close the door on exploits like GhostLock. <a href="../methods/">What the patches change →</a>
+        </p>
+        <h2 class="sec-title" id="vendors">the vendor layers
+        </h2>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">Samsung</span><span class="method-chip green">knox + one ui</span>
+            </div>
+            <p class="method-what">
+              Knox e-fuse, KG trustlet, One UI skin. The OEM-unlock toggle vanished on One UI 8 — the reason the locked models need a chain.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">Xiaomi</span><span class="method-chip green">hyperos + mi unlock</span>
+            </div>
+            <p class="method-what">
+              HyperOS + the Mi Unlock account flow. Older builds had the public GBL chain (patched in 3.0.304.0).
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">Qualcomm</span><span class="method-chip green">edl + sahara + firehose</span>
+            </div>
+            <p class="method-what">
+              The chipset layer: Emergency Download mode, Sahara protocol, signed firehose loaders — the deepest tool in the box.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">MediaTek</span><span class="method-chip green">brom + sp flash</span>
+            </div>
+            <p class="method-what">
+              BootROM download mode + SP Flash Tool — the MediaTek equivalent of EDL.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">Google</span><span class="method-chip green">pixel + gki</span>
+            </div>
+            <p class="method-what">
+              Tensor, fastboot flashing unlock, GKI kernels — the most open ecosystem of the lot.
+            </p>
+            <a class="method-chip blue" href="../devices/google--pixel-11/">Pixel 11 →</a>
+          </div>
+        </div>
+        <h2 class="sec-title" id="evidence">the research evidence
+        </h2>
+        <div class="manifesto-body eco-note">
+          The SM8650 firehose was free the whole time — buried in a public repo. A vendor wrapped it in AES, renamed it <code>.rtc</code>, and sold the key. We found the plaintext, verified it, and published the entire route: <strong>$0 + a $10 cable</strong>.
+        </div>
+        <h2>
+          CVE-2026-24090 — the unlock, stage by stage
+        </h2>
+        <svg class="gfx" viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="cve 2026 24090 flow">
+  <rect x="0" y="0" width="900" height="420" fill="#0d1219" rx="14"/>
+  <text x="30" y="38" font-family="monospace" font-size="15" fill="#4ade80">// CVE-2026-24090 — the unlock exploit, stage by stage</text>
+  <g font-family="monospace">
+    <rect x="30"  y="80"  width="170" height="80" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="44" y="108" font-size="13.5" fill="#e6edf3" font-weight="bold">1. rename vbmeta</text>
+    <text x="44" y="128" font-size="11.5" fill="#7d8794">vbmeta → xbmeta</text>
+    <text x="44" y="144" font-size="11.5" fill="#7d8794">(GPT surgery, backed up)</text>
+
+    <rect x="250" y="80"  width="170" height="80" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="264" y="108" font-size="13.5" fill="#e6edf3" font-weight="bold">2. boot → NO_AVB</text>
+    <text x="264" y="128" font-size="11.5" fill="#7d8794">the milestone check skips</text>
+    <text x="264" y="144" font-size="11.5" fill="#7d8794">AVB = not required</text>
+
+    <rect x="470" y="80"  width="170" height="80" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="484" y="108" font-size="13.5" fill="#e6edf3" font-weight="bold">3. load keymaster TA</text>
+    <text x="484" y="128" font-size="11.5" fill="#7d8794">qseecom LOAD_APP</text>
+    <text x="484" y="144" font-size="11.5" fill="#7d8794">(the MINK door)</text>
+
+    <rect x="690" y="80"  width="170" height="80" fill="#54420f" stroke="#e3b341" rx="8"/>
+    <text x="704" y="108" font-size="13.5" fill="#e3b341" font-weight="bold">4. READ 0x202</text>
+    <text x="704" y="128" font-size="11.5" fill="#d9c58a">read the device state</text>
+    <text x="704" y="144" font-size="11.5" fill="#d9c58a">(zero risk — done next)</text>
+
+    <rect x="360" y="240" width="170" height="80" fill="#5c1f1c" stroke="#f85149" rx="8"/>
+    <text x="374" y="268" font-size="13.5" fill="#f85149" font-weight="bold">5. WRITE 0x203</text>
+    <text x="374" y="288" font-size="11.5" fill="#e8a9a4">flip is_unlocked</text>
+    <text x="374" y="304" font-size="11.5" fill="#e8a9a4">(needs approval!)</text>
+
+    <rect x="360" y="360" width="170" height="52" fill="#1d5a34" stroke="#4ade80" rx="8"/>
+    <text x="374" y="390" font-size="13.5" fill="#4ade80" font-weight="bold">6. reboot → UNLOCKED</text>
+  </g>
+  <g stroke="#3fb950" stroke-width="2" fill="none">
+    <path d="M 200 120 L 250 120"/>
+    <path d="M 420 120 L 470 120"/>
+    <path d="M 640 120 L 690 120"/>
+    <path d="M 775 160 L 775 240 L 530 240"/>
+    <path d="M 445 320 L 445 360"/>
+  </g>
+  <g font-family="monospace" font-size="11" fill="#4ade80">
+    <text x="600" y="230">needs the right TA name</text>
+  </g>
+</svg>
+        <h2>
+          the MINK chain — opened, verified live
+        </h2>
+        <svg class="gfx" viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="mink chain">
+  <rect x="0" y="0" width="900" height="380" fill="#0d1219" rx="14"/>
+  <text x="30" y="38" font-family="monospace" font-size="15" fill="#4ade80">// the MINK chain — the secure-world door, opened (verified live)</text>
+  <g font-family="monospace">
+    <rect x="30"  y="90"  width="180" height="76" fill="#1d5a34" stroke="#4ade80" rx="8"/>
+    <text x="44" y="118" font-size="13.5" fill="#4ade80" font-weight="bold">/dev/smcinvoke</text>
+    <text x="44" y="138" font-size="11.5" fill="#9cc7a8">the SMC-invoke transport</text>
+    <text x="44" y="153" font-size="11.5" fill="#9cc7a8">chmod 666 = gate opened</text>
+
+    <rect x="250" y="90"  width="180" height="76" fill="#1d5a34" stroke="#4ade80" rx="8"/>
+    <text x="264" y="118" font-size="13.5" fill="#4ade80" font-weight="bold">libminkdescriptor</text>
+    <text x="264" y="138" font-size="11.5" fill="#9cc7a8">the client env (the CBOR</text>
+    <text x="264" y="153" font-size="11.5" fill="#9cc7a8">descriptors)</text>
+
+    <rect x="470" y="90"  width="180" height="76" fill="#1d5a34" stroke="#4ade80" rx="8"/>
+    <text x="484" y="118" font-size="13.5" fill="#4ade80" font-weight="bold">AppLoader (obj 3)</text>
+    <text x="484" y="138" font-size="11.5" fill="#9cc7a8">loads the keymaster</text>
+    <text x="484" y="153" font-size="11.5" fill="#9cc7a8">TA image</text>
+
+    <rect x="690" y="90"  width="180" height="76" fill="#1d5a34" stroke="#4ade80" rx="8"/>
+    <text x="704" y="118" font-size="13.5" fill="#4ade80" font-weight="bold">CKMHal (0x96)</text>
+    <text x="704" y="138" font-size="11.5" fill="#9cc7a8">GET_VERSION answered:</text>
+    <text x="704" y="153" font-size="11.5" fill="#9cc7a8">Keymaster 5.3</text>
+
+    <rect x="250" y="240" width="180" height="76" fill="#54420f" stroke="#e3b341" rx="8"/>
+    <text x="264" y="268" font-size="13.5" fill="#e3b341" font-weight="bold">READ 0x202</text>
+    <text x="264" y="288" font-size="11.5" fill="#d9c58a">executed: ret=0</text>
+    <text x="264" y="303" font-size="11.5" fill="#d9c58a">rsp -15 = the gate</text>
+
+    <rect x="470" y="240" width="180" height="76" fill="#5c1f1c" stroke="#f85149" rx="8"/>
+    <text x="484" y="268" font-size="13.5" fill="#f85149" font-weight="bold">the milestone</text>
+    <text x="484" y="288" font-size="11.5" fill="#e8a9a4">set by the normal AVB2 boot</text>
+    <text x="484" y="303" font-size="11.5" fill="#e8a9a4">= the TA refuses</text>
+
+    <rect x="690" y="240" width="180" height="76" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="704" y="268" font-size="13.5" fill="#e6edf3" font-weight="bold">vbmeta-rename</text>
+    <text x="704" y="288" font-size="11.5" fill="#7d8794">the NO_AVB boot = the</text>
+    <text x="704" y="303" font-size="11.5" fill="#7d8794">milestone never called</text>
+  </g>
+  <g stroke="#3fb950" stroke-width="2" fill="none">
+    <path d="M 210 128 L 250 128"/>
+    <path d="M 430 128 L 470 128"/>
+    <path d="M 650 128 L 690 128"/>
+    <path d="M 780 166 L 780 240 L 650 240"/>
+    <path d="M 340 240 L 470 240"/>
+    <path d="M 650 278 L 690 278"/>
+  </g>
+  <g font-family="monospace" font-size="11" fill="#4ade80">
+    <text x="218" y="120">1</text>
+    <text x="438" y="120">2</text>
+    <text x="658" y="120">3</text>
+    <text x="768" y="230">4</text>
+    <text x="380" y="232">5</text>
+    <text x="660" y="268">6</text>
+  </g>
+</svg>
+        <h2 class="sec-title" id="testlab">test on real devices
+        </h2>
+        <p class="muted">
+          No device? Stream real hardware into your browser — this is how we live-test on One UI 9.
+        </p>
+        <div class="dev-cta">
+          <a class="btn" href="https://developer.samsung.com/remote-test-lab" target="_blank" rel="noopener noreferrer">Samsung Remote Test Lab</a><a class="btn ghost" href="https://testingbot.com" target="_blank" rel="noopener noreferrer">TestingBot</a>
+        </div>
+        <h2 class="sec-title" id="tools">our tools
+        </h2>
+        <div class="track-grid">
+          <a class="track blue" href="../downloads/">
+            <div class="track-top">
+              <span class="track-name">RootForge</span><span class="status public"><span class="led"></span>live</span>
+            </div>
+            <p>
+              The all-in-one rooting toolkit.
+            </p>
+            <span class="track-go">Open →</span></a><a class="track blue" href="../downloads/">
+              <div class="track-top">
+                <span class="track-name">Orbit</span><span class="status public"><span class="led"></span>live</span>
+              </div>
+              <p>
+                Firmware straight from FUS.
+              </p>
+              <span class="track-go">Open →</span></a><a class="track green" href="../downloads/">
+                <div class="track-top">
+                  <span class="track-name">PolyQon</span><span class="status public"><span class="led"></span>live</span>
+                </div>
+                <p>
+                  Free One UI theming.
+                </p>
+                <span class="track-go">Open →</span></a><a class="track amber" href="../downloads/">
+                  <div class="track-top">
+                    <span class="track-name">Unbolt Hub</span><span class="status public"><span class="led"></span>live</span>
+                  </div>
+                  <p>
+                    The control panel — site in your pocket.
+                  </p>
+                  <span class="track-go">Open →</span></a>
+                  </div>
+                  <h2 class="sec-title" id="glossary">glossary
+                  </h2>
+                  <p class="muted">
+                    Every term, one line. Click to expand.
+                  </p>
+                  <details class="gloss">
+                    <summary>
+                      ABL
+                    </summary>
+                    <p>
+                      Application BootLoader — the Qualcomm UEFI stage that decides what boots.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      AVB
+                    </summary>
+                    <p>
+                      Android Verified Boot — the vbmeta-signed chain that proves the OS is untouched.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      BootROM / PBL
+                    </summary>
+                    <p>
+                      The immutable first-stage loader burned into the silicon.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      CSC
+                    </summary>
+                    <p>
+                      Country Specific Code — Samsung region/carrier software slice.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      EDL
+                    </summary>
+                    <p>
+                      Emergency Download mode — Qualcomm’s low-level flash mode.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      eFuse / QFPROM
+                    </summary>
+                    <p>
+                      One-time-programmable fuses — Knox, anti-rollback and unlock verdicts live here.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      FOTA
+                    </summary>
+                    <p>
+                      Firmware Over The Air — the delta update path.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      GKI
+                    </summary>
+                    <p>
+                      Generic Kernel Image — the standard kernel split that makes KernelSU portable.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      GPT
+                    </summary>
+                    <p>
+                      GUID Partition Table — the map of every partition on the flash.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      HAL
+                    </summary>
+                    <p>
+                      Hardware Abstraction Layer — the Treble interface to hardware.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      init_boot
+                    </summary>
+                    <p>
+                      The ramdisk partition that GKI devices patch instead of boot.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      Knox
+                    </summary>
+                    <p>
+                      Samsung’s e-fuse security stack — trips permanently on custom code.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      LKM
+                    </summary>
+                    <p>
+                      Loadable Kernel Module — how KernelSU-Next loads without a custom kernel.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      OEM unlock
+                    </summary>
+                    <p>
+                      The user-facing bootloader unlock switch — gone on One UI 8.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      RPMB
+                    </summary>
+                    <p>
+                      Replay-Protected Memory Block — the secure storage that holds the unlock state.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      Sahara
+                    </summary>
+                    <p>
+                      The BootROM protocol that talks to EDL — the surface the write-what-where bug lives in.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      SELinux
+                    </summary>
+                    <p>
+                      The mandatory access control layer — domains like untrusted_app and shell.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      seccomp
+                    </summary>
+                    <p>
+                      Syscall filtering — another wall between apps and the kernel.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      vbmeta
+                    </summary>
+                    <p>
+                      The Verified Boot metadata image — signed, hashed, tamper-evident.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      Zygisk
+                    </summary>
+                    <p>
+                      The Magisk hooking layer that lives in the Zygote process.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      fastbootd
+                    </summary>
+                    <p>
+                      Userspace fastboot — flashes dynamic (super) partitions.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      TrustZone / TEE
+                    </summary>
+                    <p>
+                      The secure world — a second OS that owns keys, DRM and unlock state.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      Anti-rollback
+                    </summary>
+                    <p>
+                      SW REV fuses that refuse older firmware — the downgrade wall.
+                    </p>
+                  </details>
+                  <details class="gloss">
+                    <summary>
+                      Xposed / LSPosed
+                    </summary>
+                    <p>
+                      Runtime hooking framework — the engine behind PolyQon’s module.
+                    </p>
+                  </details>
+                  <h2 class="sec-title" id="brands">brand chains — samsung first
+        </h2>
+        <p>
+          Same seven stages, different owners. Each brand gets its own chain underneath; a brand is
+          only filled in when we have hardware or primary firmware for it.
+        </p>
+        <h3 id="samsung">Samsung · q6q (our device)</h3>
+        <p class="muted">
+          Samsung replaces stages 2–4 with its own XBL, ABL (Odin download mode) and TrustZone stack —
+          and adds KnoxGuard on top. Everything below was measured on our own <code>SM-F956B</code>.
+        </p>
+        
+        <svg class="gfx" viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="boot chain crypto map">
+  <rect x="0" y="0" width="900" height="620" fill="#0d1219" rx="14"/>
+  <text x="30" y="38" font-family="monospace" font-size="15" fill="#4ade80">// the boot chain — every locked door, in order</text>
+  <!-- boxes -->
+  <g font-family="monospace">
+    <rect x="30"  y="70"  width="240" height="64" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="44" y="96"  font-size="14" fill="#e6edf3" font-weight="bold">1. BootROM</text>
+    <text x="44" y="116" font-size="11.5" fill="#7d8794">key burned in silicon — untouchable</text>
+
+    <rect x="30"  y="170" width="240" height="64" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="44" y="196" font-size="14" fill="#e6edf3" font-weight="bold">2. XBL  (RISC-V security chip)</text>
+    <text x="44" y="216" font-size="11.5" fill="#7d8794">decrypts the bootloader + burns fuses</text>
+
+    <rect x="30"  y="270" width="240" height="64" fill="#1d5a34" stroke="#4ade80" rx="8"/>
+    <text x="44" y="296" font-size="14" fill="#4ade80" font-weight="bold">3. ABL — CRACKED ✔</text>
+    <text x="44" y="316" font-size="11.5" fill="#9cc7a8">encrypted on disk — we pulled the</text>
+    <text x="44" y="331" font-size="11.5" fill="#9cc7a8">plaintext from live RAM</text>
+
+    <rect x="30"  y="370" width="240" height="64" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="44" y="396" font-size="14" fill="#e6edf3" font-weight="bold">4. TrustZone OS  (tz.mbn)</text>
+    <text x="44" y="416" font-size="11.5" fill="#7d8794">the secure world — runs the TAs</text>
+
+    <rect x="30"  y="470" width="240" height="64" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="44" y="496" font-size="14" fill="#e6edf3" font-weight="bold">5. keymaster  (the vault)</text>
+    <text x="44" y="516" font-size="11.5" fill="#7d8794">keys + the unlock state in RPMB</text>
+
+    <!-- right column -->
+    <rect x="330" y="170" width="240" height="64" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="344" y="196" font-size="14" fill="#e6edf3" font-weight="bold">vbmeta  (Verified Boot)</text>
+    <text x="344" y="216" font-size="11.5" fill="#7d8794">the signed hash-tree certificate</text>
+
+    <rect x="330" y="270" width="240" height="64" fill="#54420f" stroke="#e3b341" rx="8"/>
+    <text x="344" y="296" font-size="14" fill="#e3b341" font-weight="bold">GPT  (partition table)</text>
+    <text x="344" y="316" font-size="11.5" fill="#d9c58a">the 24090 target — the crypto flaw</text>
+    <text x="344" y="331" font-size="11.5" fill="#d9c58a">lives in how it parses entries</text>
+
+    <rect x="330" y="370" width="240" height="64" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="344" y="396" font-size="14" fill="#e6edf3" font-weight="bold">libQSEEComAPI</text>
+    <text x="344" y="416" font-size="11.5" fill="#7d8794">the door to the secure world</text>
+
+    <!-- right-right -->
+    <rect x="630" y="70" width="240" height="64" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="644" y="96" font-size="14" fill="#e6edf3" font-weight="bold">Android  (us)</text>
+    <text x="644" y="116" font-size="11.5" fill="#4ade80">uid=0 on a locked bootloader</text>
+
+    <rect x="630" y="270" width="240" height="64" fill="#141b25" stroke="#2a3544" rx="8"/>
+    <text x="644" y="296" font-size="14" fill="#e6edf3" font-weight="bold">MINK descriptor</text>
+    <text x="644" y="316" font-size="11.5" fill="#7d8794">the per-app TEE ticket — the last</text>
+    <text x="644" y="331" font-size="11.5" fill="#7d8794">puzzle piece we are forging</text>
+
+    <rect x="630" y="470" width="240" height="64" fill="#1c3a5c" stroke="#58a6ff" rx="8"/>
+    <text x="644" y="496" font-size="14" fill="#58a6ff" font-weight="bold">unlock state  (RPMB)</text>
+    <text x="644" y="516" font-size="11.5" fill="#9cc7e8">"ANDROID-BOOT!" — the prize</text>
+  </g>
+  <!-- arrows -->
+  <g stroke="#3fb950" stroke-width="2" fill="none">
+    <path d="M 270 102 L 320 102 L 320 170 L 330 202" marker-end="none"/>
+    <path d="M 150 134 L 150 170"/>
+    <path d="M 150 234 L 150 270"/>
+    <path d="M 150 334 L 150 370"/>
+    <path d="M 150 434 L 150 470"/>
+    <path d="M 570 202 L 630 202 L 630 102"/>
+    <path d="M 570 302 L 600 302 L 600 302 L 630 302"/>
+    <path d="M 750 134 L 750 270"/>
+    <path d="M 750 334 L 750 470"/>
+  </g>
+  <g font-family="monospace" font-size="11" fill="#4ade80">
+    <text x="288" y="96">verifies</text>
+    <text x="160" y="160">decrypts</text>
+    <text x="160" y="260">loads</text>
+    <text x="160" y="360">hosts</text>
+    <text x="160" y="460">stores keys</text>
+    <text x="640" y="192">certifies</text>
+    <text x="640" y="292">the flaw</text>
+    <text x="758" y="260">talks through</text>
+    <text x="758" y="460">the prize</text>
+  </g>
+</svg>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">BootROM</span><span class="method-chip green">silicon</span>
+            </div>
+            <p class="method-what">
+              The first code that runs — burned into the chip at the factory. Talks Sahara/EDL, hands off to the next stage. Immutable, unpatchable.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">XBL</span><span class="method-chip green">fuses + keys</span>
+            </div>
+            <p class="method-what">
+              Secondary bootloader. Decrypts the next stage, burns anti-rollback fuses, and enforces the fuse state from here on.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">ABL</span><span class="method-chip green">the gate</span>
+            </div>
+            <p class="method-what">
+              Qualcomm UEFI bootloader. The stage that reads the OEM-unlock flag — and the bit-4 build that ignores it entirely.
+            </p>
+            <a class="method-chip blue" href="../devices/fold6/">Read the Verdict →</a>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">TrustZone</span><span class="method-chip green">secure world</span>
+            </div>
+            <p class="method-what">
+              The TEE: tz + tz_kg trustlets. Runs the secure OS that owns the unlock state, KG, and the QFPROM hardware.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">VaultKeeper + Keymaster</span><span class="method-chip green">RPMB vault</span>
+            </div>
+            <p class="method-what">
+              Replay-protected storage holding keys and the unlock state — the "ANDROID-BOOT!" prize.
+            </p>
+          </div>
+          <div class="method-card">
+            <div class="method-head">
+              <span class="method-name">Android</span><span class="method-chip green">userspace</span>
+            </div>
+            <p class="method-what">
+              vbmeta, the GPT, SELinux and everything you see. Where root lives once a chain lands.
+            </p>
+            <a class="method-chip blue" href="../methods/">How Root Works →</a>
+          </div>
+        </div>
+        <h3 id="others">Other brands</h3>
+        <p>
+          Samsung has its own map above — this section is every <em>other</em> vendor. A brand is only
+          marked <em>documented</em> when the map was built from hardware we own or from primary
+          firmware; everything else stays <em>pending</em>, however obvious it looks.
+        </p>
+        <div class="compat-grid">
+          
+          <div class="compat-card">
+            <div class="compat-head">
+              <span class="compat-name">Google Pixel</span><span class="compat-badge">pending</span>
+            </div>
+            <div class="compat-rows">
+              <div class="compat-row"><span class="compat-os">Interface</span><span class="compat-val">fastboot</span></div>
+              <div class="compat-row"><span class="compat-os">Unlock gate</span><span class="compat-val">AVB + Titan M</span></div>
+            </div>
+            <p class="compat-note">No Odin equivalent; `fastboot flashing unlock`. Map not built — no device.</p>
+          </div>
+          <div class="compat-card">
+            <div class="compat-head">
+              <span class="compat-name">OnePlus / OPPO / realme</span><span class="compat-badge">pending</span>
+            </div>
+            <div class="compat-rows">
+              <div class="compat-row"><span class="compat-os">Interface</span><span class="compat-val">fastboot (+ Deep Testing app)</span></div>
+              <div class="compat-row"><span class="compat-os">Unlock gate</span><span class="compat-val">regional policy / account</span></div>
+            </div>
+            <p class="compat-note">Region-dependent; several models refuse unlock outright. Map pending.</p>
+          </div>
+          <div class="compat-card">
+            <div class="compat-head">
+              <span class="compat-name">Xiaomi / Redmi / POCO</span><span class="compat-badge">pending</span>
+            </div>
+            <div class="compat-rows">
+              <div class="compat-row"><span class="compat-os">Interface</span><span class="compat-val">fastboot + Mi Unlock</span></div>
+              <div class="compat-row"><span class="compat-os">Unlock gate</span><span class="compat-val">account binding + waiting period</span></div>
+            </div>
+            <p class="compat-note">Time-gated rather than hardware-gated. Map pending.</p>
+          </div>
+          <div class="compat-card">
+            <div class="compat-head">
+              <span class="compat-name">Motorola</span><span class="compat-badge">pending</span>
+            </div>
+            <div class="compat-rows">
+              <div class="compat-row"><span class="compat-os">Interface</span><span class="compat-val">fastboot</span></div>
+              <div class="compat-row"><span class="compat-os">Unlock gate</span><span class="compat-val">vendor unlock code</span></div>
+            </div>
+            <p class="compat-note">Code issued per-device by the vendor site. Map pending.</p>
+          </div>
+          <div class="compat-card">
+            <div class="compat-head">
+              <span class="compat-name">Nothing</span><span class="compat-badge">pending</span>
+            </div>
+            <div class="compat-rows">
+              <div class="compat-row"><span class="compat-os">Interface</span><span class="compat-val">fastboot</span></div>
+              <div class="compat-row"><span class="compat-os">Unlock gate</span><span class="compat-val">AVB</span></div>
+            </div>
+            <p class="compat-note">Community-friendly historically. Map pending.</p>
+          </div>
+          <div class="compat-card">
+            <div class="compat-head">
+              <span class="compat-name">Sony</span><span class="compat-badge">pending</span>
+            </div>
+            <div class="compat-rows">
+              <div class="compat-row"><span class="compat-os">Interface</span><span class="compat-val">fastboot</span></div>
+              <div class="compat-row"><span class="compat-os">Unlock gate</span><span class="compat-val">vendor unlock code</span></div>
+            </div>
+            <p class="compat-note">Historically documented by the vendor. Map pending.</p>
+          </div>
+          <div class="compat-card">
+            <div class="compat-head">
+              <span class="compat-name">vivo / iQOO / Honor</span><span class="compat-badge">pending</span>
+            </div>
+            <div class="compat-rows">
+              <div class="compat-row"><span class="compat-os">Interface</span><span class="compat-val">restricted</span></div>
+              <div class="compat-row"><span class="compat-os">Unlock gate</span><span class="compat-val">no public unlock path</span></div>
+            </div>
+            <p class="compat-note">No public unlock route we can verify. Listed so it is not assumed.</p>
+          </div>
+        </div>
+        <h2 class="sec-title" id="explore">keep exploring
+                  </h2>
+                  <div class="dev-cta">
+                    <a class="btn" href="../devices/">Browse the Wiki</a><a class="btn ghost" href="../devices/plug-in/">Plug In &amp; Identify</a><a class="btn ghost" href="../methods/">Rooting Methods</a><a class="btn ghost" href="../credits/">Credits</a>
+                  </div>
+                  <h2 class="sec-title" id="artifacts">artifacts
+                  </h2>
+                  <p class="muted">
+                    The receipts — names, sizes and hashes from our own device. The binaries themselves are not redistributed.
+                  </p>
+                  <div class="art"><span class="art-name">abl.elf.encrypted</span><span class="art-size">2.3 MB</span><span class="art-desc">the bootloader, encrypted at rest</span></div><div class="art"><span class="art-name">abl.elf</span><span class="art-size">2.3 MB</span><span class="art-desc">the SAME bootloader, decrypted — pulled live from RAM</span></div><div class="art"><span class="art-name">xbl_s.melf</span><span class="art-size">1.0 MB</span><span class="art-desc">the RISC-V security-chip firmware (anti-rollback brain)</span></div><div class="art"><span class="art-name">tz.mbn</span><span class="art-size">3.9 MB</span><span class="art-desc">the TrustZone OS image</span></div><div class="art"><span class="art-name">keymint.mbn</span><span class="art-size">0.4 MB</span><span class="art-desc">the boot keymaster TA (the 24090 target)</span></div><div class="art"><span class="art-name">vaultkeeper.mbn</span><span class="art-size">1.0 MB</span><span class="art-desc">the VaultKeeper TA (the boot-lock state)</span></div><div class="art"><span class="art-name">uefi.elf</span><span class="art-size">2.9 MB</span><span class="art-desc">the UEFI firmware (the DXE drivers came from here)</span></div><div class="art"><span class="art-name">libQSEEComAPI.so</span><span class="art-size">0.1 MB</span><span class="art-desc">the secure-world door library we reverse-engineered (binaries removed from the public site; hashes kept in the build notes)</span></div>
+                </article>
+              </main>
+              <footer class="footer">
+                <div class="footer-in">
+                  <div class="footer-company">
+                    Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+                  </div>
+                  <div>
+                    <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+                    </div>
+                    <div class="footer-links">
+                      <a href="../devices/">Devices</a>
+                      <a href="../downloads/">Downloads</a>
+                      <a href="../community/">Community</a>
+                      <a href="/search/">Search</a>
+                      <a href="../about/">About</a>
+                      <a href="../donate/">Donate</a>
+                    <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start</a>
+          <a href="/tools/">Tools</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+                    <div class="visit-counter" id="visit-counter" title="live site traffic">
+                      <span class="visit-pip"></span>
+                      <span class="visit-total" id="visit-total">—</span> views
+                        <span class="visit-sep">·</span>
+                        <span class="visit-today" id="visit-today">—</span> today
+                        </div>
+                      </div>
+                    </footer>
+                    <script src="../assets/site.js?v=41" defer></script><script src="../assets/lightbox.js?v=1" defer></script>
+                  <script src="/assets/achievements.js?v=8" defer></script></body>
+                </html>

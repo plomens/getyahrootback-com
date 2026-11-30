@@ -1,0 +1,27 @@
+/* Device wiki */
+.ios-filter{ display:flex; flex-wrap:wrap; gap:.7rem 1rem; align-items:center; }
+.ios-filter label{ font-size:.86rem; color:var(--ios-muted); }
+.ios-filter input[type="search"]{
+  font:inherit; font-size:.92rem; color:var(--ios-text); background:rgba(0,0,0,.25);
+  border:1px solid var(--ios-line); border-radius:10px; padding:.5rem .7rem; min-width:16rem;
+}
+.ios-filter input[type="search"]:focus-visible{ outline:2px solid var(--ios-blue); outline-offset:2px; }
+.ios-filter-check{ display:inline-flex; align-items:center; gap:.4rem; }
+.ios-filter-count{ flex:1 1 100%; margin:0; font-size:.82rem; color:var(--ios-muted); }
+.ios-sort{
+  font:inherit; font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; font-weight:600;
+  color:var(--ios-muted); background:none; border:0; padding:0; cursor:pointer;
+  display:inline-flex; align-items:center; gap:.3rem;
+}
+.ios-sort:hover, .ios-sort:focus-visible{ color:var(--ios-text); text-decoration:underline; }
+.ios-sort::after{ content:"↕"; opacity:.55; font-size:.72rem; }
+.ios-sort[aria-sort="ascending"]::after{ content:"↑"; }
+.ios-sort[aria-sort="descending"]::after{ content:"↓"; }
+.ios-jb.yes{ color:#7ee2a8; }
+.ios-signed.yes{ color:#7ee2a8; }
+.ios-jb.no, .ios-signed.no{ color:var(--ios-muted); }
+.ios-group h2{ margin-top:.2rem; }
+@media (prefers-color-scheme: light){
+  .ios-filter input[type="search"]{ background:#fff; }
+  .ios-jb.yes, .ios-signed.yes{ color:#0f7a41; }
+}

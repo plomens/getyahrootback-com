@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-theme="android">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samsung LOKE download mode — verified on hardware — Unbolt Inc.</title>
+<meta name="description" content="The Samsung LOKE (Odin) USB protocol as measured on a Galaxy Z Fold 6: handshake, 1024-byte request box, session negotiation, PIT and DevInfo layouts, and the DVIF device record — every fact observed on the device, not copied from a doc.">
+<link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="canonical" href="https://www.getyahrootback.com/edl/loke/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="topbar"><div class="topbar-in"><a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a></div></header>
+<nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+      </div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+      </div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+    </nav>
+<nav class="page-jump" aria-label="Sections"><a href="#main-content">This page</a> <a href="/edl/">Loaders</a> <a href="/edl/verified/">Verified</a> <a href="/edl/scene/">Scene</a></nav>
+<main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/edl/">EDL / firehose</a><span>/</span><span>Samsung LOKE download mode</span></nav>
+
+<article class="content">
+<h1>Samsung LOKE download mode — measured, not quoted</h1>
+<p class="lede">Everything below was observed on a retail Galaxy Z Fold 6 (SM-F956B, SM8650) with software written for the job. Where a detail comes from a document instead of the wire, it says so.</p>
+
+<h2>Transport</h2>
+<ul>
+<li>Download mode enumerates as <code>04e8:685d</code>. Sibling PIDs: <code>6601</code>, <code>68c3</code>, <code>68ef</code>, <code>4eee</code>, <code>4eef</code>.</li>
+<li>Two interfaces. Interface 0 is CDC-Communication with a single interrupt endpoint. <strong>Interface 1 is CDC-Data</strong>, bulk OUT <code>0x01</code> / bulk IN <code>0x81</code>, 512-byte packets — the protocol lives here.</li>
+<li>The device stays silent until the CDC line coding and DTR/RTS control transfers are sent (115200 8N1, <code>SET_CONTROL_LINE_STATE</code>). Claim interface 0 and you get "no reply" forever.</li>
+</ul>
+
+<h2>Handshake</h2>
+<p>Host writes <code>ODIN</code> (4 bytes); the device answers <code>LOKE</code>. There is no version negotiation at this step.</p>
+
+<h2>Request box</h2>
+<p>Every command is a 1024-byte little-endian structure:</p>
+<table>
+<tr><th>Offset</th><th>Size</th><th>Field</th></tr>
+<tr><td>0x000</td><td>4</td><td>id — 0x64 session, 0x65 PIT, 0x66 file, 0x67 end, 0x69 devinfo</td></tr>
+<tr><td>0x004</td><td>4</td><td>data — sub-command</td></tr>
+<tr><td>0x008</td><td>36</td><td>intData[9]</td></tr>
+<tr><td>0x02C</td><td>128</td><td>charData</td></tr>
+<tr><td>0x0AC</td><td>32</td><td>md5 (reserved)</td></tr>
+</table>
+<p>The reply is 8 bytes: <code>id</code> at 0, <code>ack</code> at 4. Failure sets <code>id = 0xFFFFFFFF</code>. Newer units can send longer replies, so read at least 512 bytes or the USB layer reports an overflow.</p>
+
+<h2>Session</h2>
+<p><code>0x64/0x00</code> with <code>intData[0] = 0x7FFFFFFF</code> returned <code>0x38000</code> on this device: <strong>protocol version 3 with LZ4 support</strong> (bit 0x8000), 1 MiB transfer parts. <code>0x64/0x05</code> sets the part size and returns 0.</p>
+
+<h2>PIT</h2>
+<p><code>0x65/0x01</code> returns <code>0x8000</code> — 32,768 bytes of partition table. <code>0x65/0x02</code> with a block index returns <strong>raw 512-byte blocks, not an 8-byte ack</strong>; reading it as a response produces a bogus status and then a timeout. Parsed on this unit: <strong>94 entries</strong>, gang <code>COM_TAR2</code>, project <code>SM8650</code>, every entry device type 8. <code>0x65/0x03</code> ends the dump.</p>
+
+<h2>DevInfo</h2>
+<p><code>0x69/0x00</code> returns <code>0x1F4</code> (500 bytes), then raw blocks via <code>0x69/0x01</code>. Layout, verified byte by byte:</p>
+<pre><code>0x00  magic 0x12345678
+0x04  count
+0x08  count x (type, offset, size)
+      record at offset: (type, size, data)
+      types: 0 model, 1 serial, 2 sales code, 3 carrier id</code></pre>
+<p>Decoded from the device: model <code>SM-F956B</code>, sales code <code>VAU</code>.</p>
+
+<h2>Text commands</h2>
+<p>Sent as plain ASCII <strong>before</strong> the handshake:</p>
+<ul>
+<li><code>DVIF</code> — returns the bootloader's own device record: model, unique number, storage vendor and part number, firmware version, provisioning result, sales code, build, device id.</li>
+<li><code>PROMPT …</code> — answers <code>FAILunknown command</code> on this build. The U-Boot-style environment interface documented for older LOKEs is absent here.</li>
+</ul>
+
+<h2>One session per entry</h2>
+<p>After <code>end_session</code>, or after a malformed packet, the device stays enumerated but stops answering <code>ODIN</code>. Plan for one power-cycle per experiment — this is the single most common source of "the tool is broken" reports.</p>
+
+<h2>How this was checked</h2>
+<p>A partition read performed by this client was compared against the same read by an independent open-source client: identical SHA-256. The PIT and DevInfo decoders were checked against the values the device reports for itself.</p>
+
+<p class="note">No unlock, root or bypass claim is made here. This page documents a USB protocol.</p>
+</article>
+</main>
+<footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">
+          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+        </div>
+        <div>
+          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+        </div>
+        <div class="footer-links">
+          <a href="/devices/">Devices</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/donate/">Donate</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a></div>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span>
+          <span class="visit-total" id="visit-total">—</span> views
+          <span class="visit-sep">·</span>
+          <span class="visit-today" id="visit-today">—</span> today
+        </div>
+      </div>
+    </footer>
+</body>
+</html>

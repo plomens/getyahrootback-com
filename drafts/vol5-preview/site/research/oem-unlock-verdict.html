@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html data-theme="research" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Oem-unlock verdict — Unbolt Inc.</title>
+    <meta name="description" content="The OEM-unlock flag experiment on the bit-4 Fold 6: what was written as uid 0, what the bootloader did, and why the path is closed.">
+    <meta property="og:title" content="Oem-unlock verdict — Unbolt Inc.">
+    <meta property="og:description" content="The OEM-unlock flag experiment on the bit-4 Fold 6: what was written as uid 0, what the bootloader did, and why the path is closed.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/research/oem-unlock-verdict">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/style.css?v=120">
+  <link rel="stylesheet" href="/assets/light.css?v=1" media="(prefers-color-scheme: light)" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+      <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+      <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  </head>
+  <body>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="../devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="../methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="android" href="../evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" href="../downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <a data-dock="community" href="../community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="../credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="about" href="../about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+  <a data-dock="donate" href="../donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="/">home</a><span>/</span><a href="/research/">research</a><span>/</span><span>Oem-unlock verdict</span>
+        </nav>
+        <aside class="toc">
+          <div class="toc-title">
+            On this page
+          </div>
+          <a class="toc-lvl2" href="/research/oem-unlock-verdict/#the-gate-stack-decompiled-from-servicesjar-build-f956bxxs4dzi1">The gate stack (decompiled from services.jar, build F956BXXS4DZI1)</a><a class="toc-lvl2" href="/research/oem-unlock-verdict/#the-write-uid-0">The write (uid 0)</a><a class="toc-lvl2" href="/research/oem-unlock-verdict/#notes">Notes</a>
+        </aside>
+        <article class="content">
+          <h1>
+            OEM-unlock flag experiment — the verdict (Track A closed)
+          </h1>
+          <p>
+            <strong>Question:</strong> does the bit-4 bootloader still <em>read</em> the OEM-unlock flag, or is the
+              unlock path stripped entirely?
+            </p>
+            <p>
+              <strong>Method:</strong> write the official flag ourselves, as uid 0, through the official service
+                path, then reboot and observe.
+              </p>
+              <h2 id="the-gate-stack-decompiled-from-servicesjar-build-f956bxxs4dzi1">
+                The gate stack (decompiled from <code>services.jar</code>, build F956BXXS4DZI1)
+              </h2>
+              <ul>
+                <li>
+                  <code>OemLockService</code> uses the <strong><code>PersistentDataBlockLock</code></strong> backend.
+                  Measured, not inferred: a framework write lands as the last byte of the persistent partition, and
+                  the digest at offset 0 is recomputed with it.
+                </li>
+                <li>
+                  The &quot;carrier&quot; gate is not a carrier check at all. It is a system user restriction:
+                </li>
+              </ul>
+              <pre><code>// PersistentDataBlockLock
+isOemUnlockAllowedByCarrier() =
+    !UserManager.hasUserRestriction("no_oem_unlock", USER_SYSTEM);
+
+setOemUnlockAllowedByCarrier(z, sig) {
+    // logs "Signature provided but is not being used"
+    setUserRestriction("no_oem_unlock", !z, USER_SYSTEM);
+    if (!z &amp;&amp; flashLocked) pdb.setOemUnlockEnabled(false);   // side effect, see notes
+}
+
+// gates: (1) no_factory_reset restriction, (2) the restriction above, then the device flag
+setOemUnlockAllowedByUser(z) { ... pdb.setOemUnlockEnabled(z); }</code></pre>
+              <ul>
+                <li>
+                  The device flag is the <strong>last byte of the persistent partition</strong>, and the service also
+                  writes a SHA-256 digest at offset 0. Going around the service (writing the byte yourself) leaves
+                  the digest stale, so every getter keeps reporting false. Do not shortcut this one.
+                </li>
+              </ul>
+              <pre><code>// PersistentDataBlockService.doSetOemUnlockEnabledLocked
+channel.position(getBlockDeviceSize() - 1);
+channel.write(z ? 1 : 0);          // then computeAndWriteDigestLocked()</code></pre>
+              <p>
+                Binder transactions on this build: <code>1</code>=getLockName, <code>2</code>=setCarrier,
+                <code>3</code>=isCarrier, <code>4</code>=setUser, <code>5</code>=isUser (reads the device flag),
+                <code>6</code>=isOemUnlockAllowed, <code>7</code>=isDeviceOemUnlocked
+                (reads <code>ro.boot.flash.locked</code>).
+              </p>
+              <h2 id="the-write-uid-0">
+                The write (uid 0)
+              </h2>
+              <p>
+                Kernel-context root shells can&#x27;t reach servicemanager — fix with <code>runcon</code> while keeping
+                uid 0:
+              </p>
+              <pre><code>runcon u:r:shell:s0 /system/bin/sh -c 'service call oem_lock 2 i32 1'   # clear no_oem_unlock
+runcon u:r:shell:s0 /system/bin/sh -c 'service call oem_lock 4 i32 1'   # write device flag</code></pre>
+              <pre><code>tx3/5/6 = TRUE, PDB getter = TRUE, persistent last byte = 0x01, digest valid.</code></pre>
+              <p>
+                Rebooted. <code>ro.boot.other.locked=1</code>, <code>flash.locked=1</code>,
+                <code>vbmeta.device_state=locked</code>, <code>warranty_bit=1</code>. The flag was written, the
+                digest was valid, every getter said yes, and the bootloader did not care.
+              </p>
+
+<div class="verdict-update">
+  <h3>Updated verdict (Oct 25, 2026): the unlock routine exists inside the compressed UEFI volume</h3>
+  <p>
+    <strong>Correction to our earlier initial scan:</strong> running <code>strings</code> directly against
+    the raw <code>abl.elf</code> container returned zero hits for <code>oem_unlock</code> because the
+    LinuxLoader EFI application is wrapped inside an <strong>LZMA-compressed UEFI Firmware Volume</strong>
+    at offset <code>0x59000</code>.
+  </p>
+  <p>
+    After decompressing the 1,648 KB payload to its full 5,976 KB image (22 PE32 EFI modules), the entire
+    Fastboot unlock implementation is still present inside the binary, including
+    <code>OemCheckResetDevInfo</code>, <code>WriteToPartition: devinfo</code>, and
+    <code>Display VerifiedBootMenu</code>.
+  </p>
+  <p>
+    <strong>How Samsung blocks it on One UI 8.5:</strong> instead of stripping the unlock code from the
+    bootloader, <code>SecUpdateCmdLine</code> appends <code>androidboot.other.locked=1</code> alongside
+    <code>ROC=1</code> on the kernel command line, which instructs Android Settings to hide the OEM Unlock
+    toggle while SBL1 blocks standard Fastboot entry on normal boot.
+  </p>
+  <p>
+    The PDB write still succeeds (uid 0, <code>service call oem_lock 2/4 i32 1</code>), but the bootloader
+    ignores the flag: <code>ro.boot.other.locked=1</code> is re-applied on every boot.
+  </p>
+  <p>
+    <strong>Partly superseded on 2026-11-05.</strong> "The code was never removed" was too strong. The
+    verifier still has its setters, but the <em>flasher</em> does not: compared with the bit-2 build, the
+    OEM-unlock strings are gone from <code>Odin.efi</code> (details below). The gate is also not the QFPROM
+    fuse: the boot path reads a state bit that is re-derived from the Engineering Mode token on every boot.
+  </p>
+</div>
+
+<div class="verdict-update">
+  <h3>Update (Nov 5, 2026): where the unlock decision actually comes from</h3>
+  <p>
+    We stopped guessing at the gate and read the decision itself out of <code>ll_dzi1.pe</code>
+    (PE32+ EFI, image base 0, so virtual address equals file offset). The boot path is five instructions:
+  </p>
+  <pre><code>0x990C  bl   0xaf4b0        ; load EM state
+0x9910  mov  w0, #3         ; bit 3
+0x9914  bl   0xaf120        ; get_bit(3)
+0x9920  cset w0, ne         ; 0 or 1
+0x9924  bl   0x416f8        ; SetLockState(mode, value=0)</code></pre>
+  <p>
+    <code>0xaf120</code> is a plain bit test, no storage access:
+    <code>(*(u64*)(0x1F45C0 + 8*(n&gt;&gt;6)) &gt;&gt; n) &amp; 1</code>. Bit 3 means unlocked, bit 4 means
+    critical-unlocked (that second one is an inference from the setter's two modes, not a string I can point
+    at), and the pair maps onto the setter's two modes.
+  </p>
+  <p>
+    Then we looked for anything that writes bit 3. There is nothing. Every set-bit call site in the image
+    writes bits <code>0x00</code>, <code>0x0A</code>, <code>0x28</code> or <code>0x3D</code>. Bits 3 and 4 have
+    no writer at all.
+  </p>
+  <p>
+    The block does get filled. One reference sits outside the accessor block, at <code>0xB09E8</code>, and it
+    is a 32-byte copy:
+  </p>
+  <pre><code>adrp x0, #0x1f4000 ; add x0,x0,#0x5c0   ; dest 0x1F45C0
+add  x1, x20, #0x116                     ; source: parsed EM structure
+mov  w2, #0x20                           ; 32 bytes
+bl   0x5e20                              ; memcpy</code></pre>
+  <p>
+    That function starts at <code>0xAFE90</code>, is called with <code>w0=0x19</code> by <code>0xAFE00</code>,
+    and <code>0xAFE00</code> is called by <code>0xAF4B0</code>, the same routine the boot path runs at
+    <code>0x990C</code>. So the order on every boot is: load the Engineering Mode state, copy 32 bytes into the
+    block, then read bit 3. Whatever the token says is what the boot sees.
+  </p>
+  <p>
+    This also kills the idea of planting the bit on disk. The loader runs before the read, so anything written at
+    rest is overwritten before it can matter. The buffer it loads into is <code>0x11000</code> bytes
+    (<code>0xAE3C4</code>), which is exactly the EM token ceiling.
+  </p>
+  <h3>What bit 4 removed, concretely</h3>
+  <p>
+    Same-size comparison of the two builds' flasher (<code>Odin.efi</code>, 978,944 bytes each). The OEM-unlock
+    code is in the flasher, not the verifier, and it is present in bit 2 and absent in bit 4:
+  </p>
+  <pre><code>                            bit 2 (UI7)   bit 4 (DZI1)
+OEM LOCK :                     2              0
+[OEM]Oem unlock value is       1              0
+[FRP][OEM] init succeed        1              0
+[OEM]PLC:                      1              0</code></pre>
+  <p>
+    The verifier still has its setters and its "Unable set the unlock value" path. What is gone is the
+    download-mode handler that used to feed them. A byte-level diff is useless here (same size, 60% of bytes
+    different, different compiler revision), and those strings have no direct code references and no pointer
+    table entries in either image, so they sit behind an offset-indexed string table.
+  </p>
+  <h3>The toggle does cause a chain reaction, just not a useful one</h3>
+  <p>
+    Flipping the switch by hand, with a full logcat capture running, produces a real write and a real
+    cross-component signal:
+  </p>
+  <pre><code>02:28:07  oem_unlock_enable CHANGED value=0        ; switch off
+          OemUnlockPreferenceController: send event to kmx, false
+          ActivityManager: Start proc com.samsung.android.kmxservice
+          TrustChain::EventReceiver: requestDailySecurityScan in 5 mins
+02:28:19  oem_unlock_enable CHANGED value=1        ; switch on
+          send event to kmx, true  ->  same scan request</code></pre>
+  <p>
+    Turning it off cleared the persistent byte (<code>0x01</code> to <code>0x00</code>, digest recomputed) and
+    dropped transactions 3, 5 and 6 to false. So the switch is not inert inside Android. It wakes Knox Matrix
+    (<code>com.samsung.android.kmxservice</code>) and schedules a trust-chain security scan. Nothing on the
+    bootloader side moved, because the bootloader is not reading that byte.
+  </p>
+  <p>
+    One trap worth writing down: switching it off also sets the carrier restriction, which greys the row out
+    again. To get it back, call transaction 2 with <code>i32 1</code>, then transaction 4 with <code>i32 1</code>.
+    Never call transaction 2 without the argument, that means <code>setCarrier(false)</code>.
+  </p>
+</div>
+
+<h2 id="notes">
+                Notes
+              </h2>
+              <ul>
+                <li>
+                  An earlier no-arg <code>service call oem_lock 2</code> probe accidentally called
+                  <code>setCarrier(false, null)</code> → set <code>no_oem_unlock=true</code> <strong>and</strong> cleared the PDB flag
+                  (the flash-locked side effect above). That self-inflicted the &quot;Carrier does not allow&quot;
+                  refusals seen mid-session. Cleared with the <code>i32 1</code> call.
+                </li>
+                <li>
+                  The Settings toggle, if it existed, would call exactly these transactions — it&#x27;s
+                  irrelevant; the consumer of the flag (the abl) is the missing piece.
+                </li>
+              </ul>
+            </article>
+          </main>
+          <footer class="footer">
+            <div class="footer-in">
+              <div class="footer-company">
+                Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+              </div>
+              <div>
+                <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+                </div>
+                <div class="footer-links">
+                  <a href="/devices/">Devices</a>
+                  <a href="/downloads/">Downloads</a>
+                  <a href="/community/">Community</a>
+                  <a href="/search/">Search</a>
+                  <a href="/about/">About</a>
+                  <a href="/donate/">Donate</a>
+                <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start</a>
+          <a href="/tools/">Tools</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+                <div class="visit-counter" id="visit-counter" title="live site traffic">
+                  <span class="visit-pip"></span>
+                  <span class="visit-total" id="visit-total">—</span> views
+                    <span class="visit-sep">·</span>
+                    <span class="visit-today" id="visit-today">—</span> today
+                    </div>
+                  </div>
+                </footer>
+                <script src="../assets/site.js?v=41" defer></script><script src="../assets/lightbox.js?v=1" defer></script>
+              <script src="/assets/achievements.js?v=8" defer></script></body>
+            </html>

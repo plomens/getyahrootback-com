@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html data-theme="manager" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Root tips — Zygisk Next + LSPosed on late-load root — Unbolt Inc.</title>
+    <meta name="description" content="Field fixes for Zygisk Next + LSPosed on late-load KernelSU: module activation, the android.ext.services crash, RescueParty recovery, logs and a recovery matrix.">
+    <meta property="og:title" content="Root tips — Zygisk Next + LSPosed on late-load root — Unbolt Inc.">
+    <meta property="og:description" content="Field fixes for Zygisk Next + LSPosed on late-load KernelSU: module activation, the android.ext.services crash, RescueParty recovery, logs and a recovery matrix.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/root-tips/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../assets/style.css?v=e5c14e57">
+  <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="../assets/favicon.png">
+    <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/root-tips/">
+  <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+</div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+</div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="../"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+</div>
+</header>
+    <main class="page" id="main-content">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="../">home</a><span>/</span><span>root tips</span>
+</nav>
+      <aside class="toc">
+        <div class="toc-title">On this page</div>
+        <a class="toc-lvl2" href="#answers">At a glance</a>
+        <a class="toc-lvl2" href="#first">First 60 seconds</a>
+        <a class="toc-lvl2" href="#stack">Tested stack</a>
+        <a class="toc-lvl2" href="#triage">Quick triage</a>
+        <a class="toc-lvl2" href="#activate">Modules inactive</a>
+        <a class="toc-lvl2" href="#crash">system_server crash</a>
+        <a class="toc-lvl2" href="#retry">Daemon restarts</a>
+        <a class="toc-lvl2" href="#safe-mode">Safe mode</a>
+        <a class="toc-lvl2" href="#db">Empty module DB</a>
+        <a class="toc-lvl2" href="#scope">System scope</a>
+        <a class="toc-lvl2" href="#logs">Capture logs</a>
+        <a class="toc-lvl2" href="#recovery">Recovery matrix</a>
+        <a class="toc-lvl2" href="#dont">Do not do this</a>
+</aside>
+      <article class="content">
+        <h1>
+          Root tips <span class="accent">/ Zygisk Next + LSPosed</span>
+</h1>
+        <nav class="brand-tabs eco-nav" aria-label="Rooting">
+  <a class="brand-tab" href="/methods/">Methods</a>
+  <a class="brand-tab active" href="/root-tips/">Root Tips</a>
+  <a class="brand-tab" href="/status/">Unlock status</a>
+  <a class="brand-tab" href="/root-payloads/">Payloads</a>
+</nav>
+        <p class="dl-hero-lead">
+          Field fixes for <strong>Zygisk Next + LSPosed when root is loaded after boot</strong> ("late-load").
+          The symptoms below are not Samsung-specific — they follow from late-loading root on any Android
+          phone. What <em>is</em> specific is the test bed: every step here was verified on our own handset.
+</p>
+        <p class="dl-hero-sub">
+          Test bed: SM-F956B, One UI 8.5 / Android 16, KernelSU-Next 3.4.2, Zygisk Next 1.5.2 (864),
+          LSPosed 2.2 (3080). Every symptom below comes from one fact: Zygisk and LSPosed expect to be
+          running <strong>before</strong> zygote and system_server start, and late-load arrives after both.
+</p>
+        <div class="trust-strip" aria-label="Tested stack">
+          <span class="method-chip green">SM-F956B · DZI1</span>
+          <span class="method-chip green">Android 16 / One UI 8.5</span>
+          <span class="method-chip blue">KernelSU-Next 3.4.2</span>
+          <span class="method-chip blue">Zygisk Next 1.5.2</span>
+          <span class="method-chip amber">LSPosed 2.2</span>
+</div>
+
+        <div class="alert-banner">
+          <strong>If you only do one thing:</strong> keep LSPosed out of <code>system_server</code>.
+          Disable the LSPosed module before restarting zygote. The <code>android.ext.services</code>
+          stub does not fix the crash.
+</div>
+
+        <h2 class="sec-title" id="answers">at a glance</h2>
+        <div class="method-grid">
+          <a class="method-card" href="#activate">
+            <div class="method-head"><span class="method-name">Zygisk not loaded</span><span class="method-chip amber">zygote_states:0</span></div>
+            <p class="method-what">Replay <code>ksud post-fs-data</code> and <code>ksud services</code>, then restart zygote.</p>
+</a>
+          <a class="method-card" href="#crash">
+            <div class="method-head"><span class="method-name">system_server crash</span><span class="method-chip lava">bootloop</span></div>
+            <p class="method-what">Disable LSPosed before the next restart. The <code>ext.services</code> stub does not fix it.</p>
+</a>
+          <a class="method-card" href="#safe-mode">
+            <div class="method-head"><span class="method-name">Safe mode</span><span class="method-chip amber">RescueParty</span></div>
+            <p class="method-what">Reboot, reset the rescue props, then leave it alone for 5–10 minutes.</p>
+</a>
+          <a class="method-card" href="#db">
+            <div class="method-head"><span class="method-name">Empty module DB</span><span class="method-chip blue">modules ls</span></div>
+            <p class="method-what">Stop vectord, delete <code>modules_config.db*</code>, restart the service.</p>
+</a>
+          <a class="method-card" href="#scope">
+            <div class="method-head"><span class="method-name">System-scoped module</span><span class="method-chip lava">scope.list</span></div>
+            <p class="method-what">Audit every module. Anything with <code>system</code> is a landmine on late-load.</p>
+</a>
+          <a class="method-card" href="#recovery">
+            <div class="method-head"><span class="method-name">No ADB</span><span class="method-chip amber">recovery</span></div>
+            <p class="method-what">Reboot, use safe mode to disable the Xposed module, and do not factory reset.</p>
+</a>
+</div>
+
+        <h2 class="sec-title" id="first">first 60 seconds</h2>
+        <p>
+          Capture the build and root state before changing anything. If the phone is already in a
+          crash loop, get these first, then move to recovery.
+</p>
+        <pre class="codeblock"><code>adb devices
+adb shell su -c id
+adb shell getprop ro.boot.flash.locked
+adb shell getprop ro.boot.verifiedbootstate
+adb shell getprop ro.build.fingerprint
+adb shell zygiskd64 status</code></pre>
+        <p>
+          Expected on a working late-load setup: <code>uid=0(root)</code> with
+          <code>u:r:ksu:s0</code>, <code>ro.boot.flash.locked=1</code>, and
+          <code>zygote_states:1</code>. If <code>zygote_states:0</code>, Zygisk is not in zygote yet.
+</p>
+
+        <h2 class="sec-title" id="stack">tested stack</h2>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead><tr><th>Component</th><th>Version</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>Device</td><td>SM-F956B (q6q)</td><td>Bit-4 retail, bootloader locked, DZI1 build</td></tr>
+              <tr><td>System</td><td>Android 16 / One UI 8.5</td><td>September 2026 patch; October SMR not installed</td></tr>
+              <tr><td>Root</td><td>KernelSU-Next 3.4.2</td><td>LKM, late-load, per boot</td></tr>
+              <tr><td>Zygisk</td><td>Zygisk Next 1.5.2 (864)</td><td>Loads after boot; not part of the original zygote</td></tr>
+              <tr><td>Xposed</td><td>LSPosed 2.2 (3080)</td><td>Stable only when it does not inject system_server</td></tr>
+</tbody>
+</table>
+</div>
+        <p class="dl-note">
+          This is the only stack we tested. Treat other builds, kernels and module versions as
+          untested until you capture the same checks.
+</p>
+
+        <h2 class="sec-title" id="triage">quick triage</h2>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead><tr><th>Check</th><th>What it tells you</th></tr></thead>
+            <tbody>
+              <tr><td><code>zygiskd64 status | grep zygote_states</code></td><td><code>0</code> = Zygisk is not in zygote, so no Xposed module can work. <code>1</code> = injection is live.</td></tr>
+              <tr><td><code>grep -E "Failed to inject|Restarting system_server" /data/adb/lspd/log/verbose_*.log</code></td><td><strong>LSPosed tried to restart system_server</strong><br>the crash path in §2.</td></tr>
+              <tr><td><code>getprop persist.sys.rescue_level</code></td><td>Above 0 = RescueParty is escalating toward safe mode.</td></tr>
+              <tr><td><code>unzip -p module.apk META-INF/xposed/scope.list</code></td><td>Contains <code>system</code>? That module loads into system_server — risky here.</td></tr>
+              <tr><td><code>ps -A | grep -E "vectord|zygiskd"</code></td><td>Shows whether the userspace daemons are alive after late-load.</td></tr>
+</tbody>
+</table>
+</div>
+
+        <h2 class="sec-title" id="activate">1. modules never activate (<code>zygote_states:0</code>)</h2>
+        <p>
+          With late-load root, KernelSU's <code>post-fs-data</code> and <code>service</code> stages run
+          long after zygote is up. Replay them, then restart zygote so the new one loads
+          <code>libzygisk.so</code>:
+</p>
+        <pre class="codeblock"><code>su -c 'ksud post-fs-data'      # starts zygiskd
+su -c 'ksud services'          # starts vectord
+su -c 'setprop ctl.restart zygote'
+zygiskd64 status | grep -E 'zygote_states|modules64'</code></pre>
+        <p>
+          Expected: <code>zygote_states:1</code> and your modules listed under <code>modules64</code>.
+          If the status stays at 0, check that the Zygisk Next module is enabled and that
+          <code>ksud</code> actually ran as root.
+</p>
+        <p class="dl-note">
+          On a stock One UI 8.5 build this zygote restart can hit the system_server crash in §2.
+          Disable LSPosed first if it has system scope.
+</p>
+
+        <h2 class="sec-title" id="crash">2. bootloop: <code>android.ext.services</code> missing</h2>
+        <p>
+          After the zygote restart, <code>system_server</code> may crash-loop with:
+</p>
+        <pre class="codeblock"><code>Required services extension package is missing,
+config_servicesExtensionPackage had defined with android.ext.services</code></pre>
+        <p>
+          The package is not missing: Samsung ships <code>com.google.android.ext.services</code> and
+          overrides the config through an RRO. LSPosed's injected system_server reads the base framework
+          value (the AOSP default <code>android.ext.services</code>) instead, so the lookup fails and
+          PackageManagerService aborts.
+</p>
+        <div class="alert-banner">
+          <strong>Tested and failed:</strong> installing a stub package named
+          <code>android.ext.services</code> was tried on 2026-10-30. The stub installed,
+          <code>pm path android.ext.services</code> resolved, it was enabled — and the crash still
+          reproduced the moment LSPosed injected <code>system_server</code>. Our 2026-10-29 "fixed"
+          result was a false positive: the framework was not actually injected into system_server in
+          that run.
+</div>
+        <p>
+          <strong>What works:</strong> keep LSPosed out of <code>system_server</code>. On this build the
+          stable configurations are:
+</p>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead><tr><th>Configuration</th><th>Result</th></tr></thead>
+            <tbody>
+              <tr><td>Root only, LSPosed disabled</td><td>Stable. KernelSU modules and ADB work; Xposed modules stay inert.</td></tr>
+              <tr><td>Root + PolyQon fabricated overlays</td><td>Stable. Theming works without Xposed.</td></tr>
+              <tr><td>Root + LSPosed injecting system_server</td><td>Crash loop. This is the failure in this section.</td></tr>
+              <tr><td>Root + LSPosed with the ext.services stub</td><td>Still crashes. The stub is diagnostic only.</td></tr>
+</tbody>
+</table>
+</div>
+        <p>
+          Disable LSPosed before the next zygote restart:
+</p>
+        <pre class="codeblock"><code>su -c 'touch /data/adb/modules/zygisk_vector/disable'
+su -c 'setprop ctl.restart zygote'
+zygiskd64 status | grep zygote_states</code></pre>
+        <p>
+          The stub APK below is kept only as a diagnostic artefact. Do not install it expecting a fix.
+</p>
+        <article class="dl-card">
+          <div class="dl-card-head">
+            <h3 class="dl-name">android.ext.services stub</h3>
+            <span class="dl-badge">diagnostic only</span>
+</div>
+          <p class="dl-kind">APK · no code · no permissions</p>
+          <p class="dl-desc">
+            Tested 2026-10-30 — <strong>does not stop the crash</strong>. Kept for reproduction and
+            upstream debugging. sha256
+            <code>d57cd1e6fc25393de24cd8f0712c372afff2a21af8266e4925be28161356257c</code>
+</p>
+          <p>
+            <a class="btn ghost" href="/downloads/android-ext-services-stub.apk" download>Download (diagnostic)</a>
+</p>
+</article>
+
+        <h2 class="sec-title" id="retry">3. the daemon restarts system_server</h2>
+        <p>
+          On late-load, LSPosed's daemon can never attach to the already-running system_server. With a
+          retry count above zero it restarts it — which is the crash in §2. Run the daemon with the retry
+          disabled and an absolute path (the relative path causes an <code>UnsatisfiedLinkError</code>):
+</p>
+        <pre class="codeblock"><code># /data/adb/modules/zygisk_vector/service.sh
+MODDIR=${0%/*}
+cd "$MODDIR" || exit 1
+nohup "$MODDIR/daemon" --system-server-max-retry=0 &gt; /tmp/vec.log 2&gt;&amp;1 &lt;/dev/null &amp;</code></pre>
+        <p>
+          Check the log after the next boot:
+</p>
+        <pre class="codeblock"><code>su -c 'tail -n 80 /tmp/vec.log'</code></pre>
+
+        <h2 class="sec-title" id="safe-mode">4. safe mode after a crash loop</h2>
+        <p>
+          Repeated system_server deaths trip RescueParty into safe mode
+          (<code>reboot,rescueparty_by_bootchecker</code>). A normal reboot exits safe mode; then, with root:
+</p>
+        <pre class="codeblock"><code>su -c 'setprop persist.sys.rescue_level 0'
+su -c 'setprop sys.rescue_boot_count 0'</code></pre>
+        <p>Leave the phone alone for 5–10 minutes so the level resets on its own.</p>
+        <p class="dl-note">
+          If ADB is alive in safe mode, disable LSPosed before the next zygote restart. If ADB is not
+          alive, reboot normally and wait for the next window; do not factory reset just to clear the
+          loop.
+</p>
+
+        <h2 class="sec-title" id="db">5. <code>modules ls</code> says "No records found"</h2>
+        <p>
+          A stale module database after install/uninstall churn. Stop the daemon, delete the DB, start it
+          again — it rebuilds clean:
+</p>
+        <pre class="codeblock"><code>su -c 'pkill -f vectord'
+su -c 'rm -f /data/adb/lspd/config/modules_config.db*'
+su -c 'sh /data/adb/modules/zygisk_vector/service.sh'</code></pre>
+        <p>
+          Then confirm the daemon is alive:
+</p>
+        <pre class="codeblock"><code>ps -A | grep -E 'vectord|zygiskd'</code></pre>
+
+        <h2 class="sec-title" id="scope">6. system-scoped modules are landmines</h2>
+        <p>
+          If <code>META-INF/xposed/scope.list</code> contains <code>system</code>, the module loads into
+          system_server. On a build where injection is already fragile, remove it. CorePatch N-1.0,
+          Hide My Applist 3.8.3 and Enable Screenshot 5.0.1 all declare it.
+</p>
+        <p>
+          Audit every installed module in one pass:
+</p>
+        <pre class="codeblock"><code>adb shell su -c 'for apk in /data/adb/modules/*/module.apk; do echo "== $apk"; unzip -p "$apk" META-INF/xposed/scope.list 2&gt;/dev/null; done'</code></pre>
+        <p>
+          If a module you need is system-scoped, disable it until you have a build where system_server
+          injection is stable. Do not assume a module is app-only because its settings screen says so.
+</p>
+
+        <h2 class="sec-title" id="logs">7. capture logs before rebooting</h2>
+        <p>
+          A crash loop is easier to fix with the first failure, not the tenth. Pull the log bundle while
+          ADB is still alive:
+</p>
+        <pre class="codeblock"><code>adb shell su -c 'logcat -d -b all &gt; /sdcard/root-tips.log'
+adb pull /sdcard/root-tips.log
+adb shell su -c 'tar -czf /sdcard/lspd-logs.tgz /data/adb/lspd/log'
+adb pull /sdcard/lspd-logs.tgz</code></pre>
+        <p>Include these in a report:</p>
+        <ul>
+          <li>Build fingerprint and patch level.</li>
+          <li>KernelSU-Next, Zygisk Next and LSPosed versions.</li>
+          <li>The module's <code>scope.list</code>.</li>
+          <li>The first <code>Failed to inject</code> or <code>Restarting system_server</code> line.</li>
+          <li>Whether <code>zygote_states</code> was 0 or 1 before the crash.</li>
+</ul>
+
+        <h2 class="sec-title" id="recovery">8. recovery matrix</h2>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead><tr><th>Symptom</th><th>First move</th><th>If that fails</th></tr></thead>
+            <tbody>
+              <tr><td><code>zygote_states:0</code></td><td>Replay <code>ksud post-fs-data</code> and <code>ksud services</code>, then restart zygote.</td><td>Check the Zygisk module is enabled; capture logs before another restart.</td></tr>
+              <tr><td>system_server crash loop</td><td>Disable the Xposed module, reboot, confirm <code>zygote_states:0</code>.</td><td>Stay root-only; use PolyQon overlays for theming.</td></tr>
+              <tr><td>RescueParty safe mode</td><td>Normal reboot; reset <code>persist.sys.rescue_level</code> and <code>sys.rescue_boot_count</code>.</td><td>Leave it alone for 5–10 minutes; do not factory reset.</td></tr>
+              <tr><td><code>modules ls</code> empty</td><td>Stop vectord, delete <code>modules_config.db*</code>, restart the service.</td><td>Rebuild the module list from the Zygisk/LSPosed UI.</td></tr>
+              <tr><td>No ADB</td><td>Reboot normally and wait for a window.</td><td>Use safe mode to disable the Xposed module; do not flash a locked device.</td></tr>
+</tbody>
+</table>
+</div>
+
+        <h2 class="sec-title" id="dont">9. do not do this</h2>
+        <ul>
+          <li>Do not install the <code>android.ext.services</code> stub expecting it to fix the bootloop.</li>
+          <li>Do not restart zygote while LSPosed is system-scoped. Disable it first.</li>
+          <li>Do not run <code>ksud soft-reboot</code> on late-load; it unloads the LKM and loses root.</li>
+          <li>Do not factory reset before pulling logs. The first crash is the useful one.</li>
+          <li>Do not flash a custom boot image on the locked bit-4 device.</li>
+</ul>
+        <p>
+          If only the UI needs a repaint, use <code>ksud services</code> plus
+          <code>killall com.android.systemui</code>, not a full soft reboot.
+</p>
+
+        <h2 class="sec-title" id="more-fixes">more field fixes</h2>
+        <div class="method-grid">
+          <a class="method-card" href="/root-tips/f956b-usb-audio-qmi/">
+            <div class="method-head"><span class="method-name">USB-C car audio silent</span><span class="method-chip green">QMI helper</span></div>
+            <p class="method-what">SM-F956B / Pixel GKI 6.1.124: the DAC is seen and routed, but Samsung’s <code>snd-usb-audio-qmi</code> fails on two missing tracepoints. Shim + module; V4A can stay enabled.</p>
+</a>
+</div>
+
+        <h2 class="sec-title" id="more">more</h2>
+        <p>
+          The full write-up with log excerpts lives in our research notes. Related upstream threads:
+          JingMatrix/LSPosed #1015 (system_server attach cannot recover) and #996 (late-load KernelSU
+          daemon/injection failures).
+</p>
+        <p>
+          <a class="btn ghost" href="../downloads/">All downloads</a>
+          <a class="btn ghost" href="../status/">Unlock status</a>
+          <a class="btn ghost" href="../devices/samsung--galaxy-z-fold-6/">Fold 6 page</a>
+</p>
+</article>
+</main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones</div>
+        <div class="footer-links">
+          <a href="../devices/">Devices</a>
+          <a href="../downloads/">Downloads</a>
+          <a href="../community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="../about/">About</a>
+          <a href="/corrections/">Corrections</a>
+          <a href="../donate/">Donate</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>
+                  <a href="/start/">Start here</a>
+          
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span>
+          <span class="visit-total" id="visit-total">—</span> views
+          <span class="visit-sep">·</span>
+          <span class="visit-today" id="visit-today">—</span> today
+</div>
+</div>
+</footer>
+    <script src="../assets/site.js?v=1270e0f7" defer></script>
+    <script src="../assets/lightbox.js?v=fb9fee5d" defer></script>
+  <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
+</html>

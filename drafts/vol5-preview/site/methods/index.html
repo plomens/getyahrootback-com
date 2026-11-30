@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html data-theme="manager" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Rooting — Unbolt Inc.</title>
+    <meta name="description" content="Every rooting method with its trade-offs: Magisk, KernelSU, APatch, temp root — the ups, the downs, and which phone each is for.">
+    <meta property="og:title" content="Rooting — Unbolt Inc.">
+    <meta property="og:description" content="Every rooting method with its trade-offs: Magisk, KernelSU, APatch, temp root — the ups, the downs, and which phone each is for.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/methods/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../assets/style.css?v=120">
+  <link rel="stylesheet" href="/assets/light.css?v=1" media="(prefers-color-scheme: light)" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4"></script>
+    <link rel="icon" type="image/png" href="../assets/favicon.png">
+      <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+      <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  </head>
+  <body>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="../devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="../methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="android" href="../evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" href="../downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <a data-dock="community" href="../community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="../credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="about" href="../about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+  <a data-dock="donate" href="../donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="../"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="../">home</a><span>/</span><a href="./">methods</a><span>/</span><span>Rooting</span>
+        </nav>
+        <article class="content readable">
+          <h1>
+            Rooting Methods <span class="accent">/ The Full Menu</span>
+          </h1>
+          <nav class="brand-tabs eco-nav" aria-label="Rooting">
+  <a class="brand-tab active" href="/methods/">Methods</a>
+  <a class="brand-tab" href="/root-tips/">Root Tips</a>
+  <a class="brand-tab" href="/status/">Unlock status</a>
+  <a class="brand-tab" href="/root-payloads/">Payloads</a>
+</nav>
+          <div class="brand-tabs eco-nav" aria-label="Root methods">
+            <a class="brand-tab active" href="/methods/">Overview</a>
+            <a class="brand-tab" href="/methods/magisk/">Magisk</a>
+            <a class="brand-tab" href="/methods/kernelsu/">KernelSU</a>
+            <a class="brand-tab" href="/methods/apatch/">APatch</a>
+            <a class="brand-tab" href="/methods/temp-root/">Per-boot root</a>
+          </div>
+          <div class="term m-term">
+            <div class="term-bar">
+              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term-title">unbolt@root: ~/methods</span>
+            </div>
+            <div class="term-body">
+              <span class="term-prompt">$</span> unbolt --list-methods<br><span class="term-out">magisk <span class="term-green">[classic]</span> · kernelsu <span class="term-green">[stealth]</span> · apatch <span class="term-green">[advanced]</span><br>temp-root <span class="term-green">[locked-only]</span> · unlock-routes <span class="term-green">[the gate]</span></span><br><span class="term-prompt">$</span> <span class="caret">_</span>
+            </div>
+          </div>
+          <p class="muted">
+            Every route to root we know of, with the trade-offs written down instead of sold. These methods are
+            <strong>brand-agnostic</strong> — Magisk, KernelSU, APatch and per-boot root (root that has to be re-applied
+            after each restart) behave the same on a Pixel, a Xiaomi or a Samsung. What changes is the gate the
+            manufacturer puts in front of them: a switch you're allowed to flip, a code you have to request, or
+            nothing at all. That part gets its own section at the bottom.
+          </p>
+          <div class="method-grid">
+            <div class="method-card">
+              <div class="method-head">
+                <span class="method-name">Magisk</span><span class="method-chip green">classic</span>
+              </div>
+              <p class="method-what">
+                Systemless root via a patched boot image — modules load without touching /system.
+              </p>
+              <div class="method-cols">
+                <div class="method-col">
+                  <span class="method-h ups">ups</span>
+                  <ul class="m-ups">
+                    <li>
+                      biggest module ecosystem (Zygisk, Play Integrity workarounds)
+                    </li>
+                    <li>
+                      simplest flow in rooting: patch → flash → done
+                    </li>
+                    <li>
+                      massive community + docs, works on nearly every unlockable device
+                    </li>
+                  </ul>
+                </div>
+                <div class="method-col">
+                  <span class="method-h downs">downs</span>
+                  <ul class="m-downs">
+                    <li>
+                      needs an unlocked bootloader first
+                    </li>
+                    <li>
+                      detection cat-and-mouse with banking apps, forever
+                    </li>
+                    <li>
+                      on Samsung, Knox trips the moment anything custom boots
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <p class="m-for">
+                <span class="method-h">for</span> almost every unlockable phone — the default choice.
+                </p>
+              </div>
+              <div class="method-card">
+                <div class="method-head">
+                  <span class="method-name">KernelSU / Next</span><span class="method-chip blue">stealth</span>
+                </div>
+                <p class="method-what">
+                  Root that lives inside the kernel (GKI) — apps never see a patched ramdisk.
+                </p>
+                <div class="method-cols">
+                  <div class="method-col">
+                    <span class="method-h ups">ups</span>
+                    <ul class="m-ups">
+                      <li>
+                        much harder to detect than userspace root
+                      </li>
+                      <li>
+                        per-app root grants out of the box
+                      </li>
+                      <li>
+                        clean module system (same format as Magisk)
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="method-col">
+                    <span class="method-h downs">downs</span>
+                    <ul class="m-downs">
+                      <li>
+                        needs kernel support: stock GKI, a patched kernel, or an LKM
+                      </li>
+                      <li>
+                        smaller ecosystem than Magisk
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <p class="m-for">
+                  <span class="method-h">for</span> GKI devices, and anyone who wants root that stays quiet.
+                  </p>
+                </div>
+                <div class="method-card">
+                  <div class="method-head">
+                    <span class="method-name">APatch</span><span class="method-chip blue">advanced</span>
+                  </div>
+                  <p class="method-what">
+                    Patches the kernel and Android; KernelPatch modules (KPM) can hook deep.
+                  </p>
+                  <div class="method-cols">
+                    <div class="method-col">
+                      <span class="method-h ups">ups</span>
+                      <ul class="m-ups">
+                        <li>
+                          works on non-GKI kernels where KernelSU won’t
+                        </li>
+                        <li>
+                          very flexible — kernel-level hooks for hiding and beyond
+                        </li>
+                      </ul>
+                    </div>
+                    <div class="method-col">
+                      <span class="method-h downs">downs</span>
+                      <ul class="m-downs">
+                        <li>
+                          more technical than the others
+                        </li>
+                        <li>
+                          smaller community, fewer ready-made modules
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="m-for">
+                    <span class="method-h">for</span> non-GKI kernels and power users.
+                    </p>
+                  </div>
+                  <div class="method-card">
+                    <div class="method-head">
+                      <span class="method-name">Temp Root</span><span class="method-chip amber">locked-only</span>
+                    </div>
+                    <p class="method-what">
+                      A kernel exploit grants uid 0 for the current boot session. The bootloader stays locked.
+                    </p>
+                    <div class="method-cols">
+                      <div class="method-col">
+                        <span class="method-h ups">ups</span>
+                        <ul class="m-ups">
+                          <li>
+                            the ONLY route on devices with no unlock at all
+                          </li>
+                          <li>
+                            nothing permanent — reboot and the phone is stock again
+                          </li>
+                        </ul>
+                      </div>
+                      <div class="method-col">
+                        <span class="method-h downs">downs</span>
+                        <ul class="m-downs">
+                          <li>
+                            lost on every reboot; re-run per boot
+                          </li>
+                          <li>
+                            one-shot reliability: races, timing, device noise all matter
+                          </li>
+                          <li>
+                            not for daily-driver root — it’s a bridge, not a home
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <p class="m-for">
+                      <span class="method-h">for</span> locked One UI 8 Samsungs and any device with no unlock path.
+                      </p>
+                    </div>
+                    <div class="method-card">
+                      <div class="method-head">
+                        <span class="method-name">Unlock Routes</span><span class="method-chip lava">the gate</span>
+                      </div>
+                      <p class="method-what">
+                        Every unlock flow — the door you need open before most of the above.
+                      </p>
+                      <div class="method-cols">
+                        <div class="method-col">
+                          <span class="method-h ups">ups</span>
+                          <ul class="m-ups">
+                            <li>
+                              OEM unlock toggle — Samsung international and others
+                            </li>
+                            <li>
+                              Mi Unlock — Xiaomi / Redmi / POCO (account + waiting period)
+                            </li>
+                            <li>
+                              fastboot flashing unlock — Pixel, Nothing (community)
+                            </li>
+                            <li>
+                              official codes — Sony, Motorola, HTC (emailed per IMEI)
+                            </li>
+                            <li>
+                              Deep Testing apps — Oppo / Realme
+                            </li>
+                            <li>
+                              EDL / Sahara — Qualcomm emergency download (mostly closed)
+                            </li>
+                            <li>
+                              research chains — GBL/EFI staging bugs, community, evolving fast
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="method-col">
+                          <span class="method-h downs">downs</span>
+                          <ul class="m-downs">
+                            <li>
+                              every route has trade-offs: wipes, warranties, DRM keys, waiting periods
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                      <p class="m-for">
+                        <span class="method-h">for</span> see the matrix below for which brand uses which route.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="method-card">
+                      <div class="method-head"><span class="method-name">per-boot root payloads (CVE-2026-43499)</span><span class="method-chip green">new</span></div>
+                      <p class="method-what">
+                        Late-load root that modifies no boot image: root arrives after boot, is gone on reboot, and
+                        never trips AVB. We index every public payload by model, build and kernel, with its licence and
+                        verification level — so you can find one for your firmware instead of guessing.
+                      </p>
+                      <p><a class="btn ghost" href="../root-payloads/">Open the payload library</a></p>
+                    </div>
+                    <h2 class="sec-title">which method for which phone
+                    </h2>
+                    <div class="m-table-wrap">
+                      <table class="m-table">
+                        <thead>
+                          <tr>
+                            <th>
+                              brand
+                            </th>
+                            <th>
+                              most used route
+                            </th>
+                            <th>
+                              notes
+                            </th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td class="m-brand">
+                              samsung
+                            </td>
+                            <td class="m-route">
+                              OEM unlock → Magisk / KSU
+                            </td>
+                            <td class="m-note">
+                              One UI 8 removed the toggle — locked models: temp root only
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="m-brand">
+                              xiaomi / redmi / poco
+                            </td>
+                            <td class="m-route">
+                              Mi Unlock → Magisk / KSU
+                            </td>
+                            <td class="m-note">
+                              older HyperOS had a public GBL chain (patched)
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="m-brand">
+                              google pixel
+                            </td>
+                            <td class="m-route">
+                              fastboot flashing unlock → Magisk
+                            </td>
+                            <td class="m-note">
+                              easiest unlock in Android
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="m-brand">
+                              oneplus
+                            </td>
+                            <td class="m-route">
+                              fastboot → Magisk / KSU
+                            </td>
+                            <td class="m-note">
+                              unlock wipes data
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="m-brand">
+                              oppo / realme
+                            </td>
+                            <td class="m-route">
+                              mtkclient / EDL → Magisk
+                            </td>
+                            <td class="m-note">
+                              Deep Testing server down (2026) — MTK: mtkclient seccfg unlock, Snapdragon: Qualcomm Toolbox EDL, Unisoc: SPD tool
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="m-brand">
+                              motorola / sony
+                            </td>
+                            <td class="m-route">
+                              official codes → Magisk
+                            </td>
+                            <td class="m-note">
+                              warranty / DRM trade-offs
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="m-brand">
+                              huawei / honor
+                            </td>
+                            <td class="m-route">
+                              closed
+                            </td>
+                            <td class="m-note">
+                              no official route since 2018
+                            </td>
+                          </tr>
+                          <tr>
+                            <td class="m-brand">
+                              vivo / tecno
+                            </td>
+                            <td class="m-route">
+                              closed
+                            </td>
+                            <td class="m-note">
+                              no official route
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                    <h2 class="sec-title">where we specialise: Samsung
+                    </h2>
+                    <p class="muted">
+                      Everything above applies to any Android phone. This is the part we can speak about from
+                      our own hardware rather than from other people's reports — a retail Galaxy with the
+                      bootloader locked and the OEM-unlock toggle removed by an update.
+                    </p>
+                    <div class="method-grid">
+                      <a class="method-card" href="/status/">
+                        <div class="method-head"><span class="method-name">Unlock status</span><span class="method-chip amber">live</span></div>
+                        <p class="method-what">Where our own Fold 6 stands right now — what is proven, what is blocked, and why.</p>
+                      </a>
+                      <a class="method-card" href="/root-tips/">
+                        <div class="method-head"><span class="method-name">Root tips</span><span class="method-chip green">field fixes</span></div>
+                        <p class="method-what">Late-load root on One UI: Zygisk Next, Vector, safe mode and recovery.</p>
+                      </a>
+                      <a class="method-card" href="/root-payloads/">
+                        <div class="method-head"><span class="method-name">Payloads by build</span><span class="method-chip blue">library</span></div>
+                        <p class="method-what">Per-boot root payloads indexed by model and firmware, plus the Samsung one we ship.</p>
+                      </a>
+                      <a class="method-card" href="/research/">
+                        <div class="method-head"><span class="method-name">Boot chain research</span><span class="method-chip blue">deep dive</span></div>
+                        <p class="method-what">XBL, ABL, TrustZone and vbmeta taken apart — the Fold 6 technical library.</p>
+                      </a>
+                    </div>
+                    <h2 class="sec-title">the short answer
+                    </h2>
+                    <div class="term m-term">
+                      <div class="term-bar">
+                        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term-title">unbolt@root: ~/ranking</span>
+                      </div>
+                      <div class="term-body">
+                        <span class="term-prompt">$</span> unbolt --rank<br><span class="term-out">best daily driver&nbsp; = <span class="term-green">magisk / kernelsu on an unlockable phone</span><br>best stealth&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = <span class="term-green">kernelsu / apatch</span><br>only option locked = <span class="term-green">temp root</span><br>rule of thumb&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = <span class="term-green">one wrong file can brick — check the device page for your exact model before flashing anything</span></span><br><span class="term-prompt">$</span> <span class="caret">_</span>
+                      </div>
+                    </div>
+                  </article>
+                </main>
+                <footer class="footer">
+                  <div class="footer-in">
+                    <div class="footer-company">
+                      Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+                    </div>
+                    <div>
+                      <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+                      </div>
+                      <div class="footer-links">
+                        <a href="../devices/">Devices</a>
+                        <a href="../downloads/">Downloads</a>
+                        <a href="../community/">Community</a>
+                        <a href="/search/">Search</a>
+                        <a href="../about/">About</a>
+                        <a href="../donate/">Donate</a>
+                      <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start</a>
+          <a href="/tools/">Tools</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+                      <div class="visit-counter" id="visit-counter" title="live site traffic">
+                        <span class="visit-pip"></span>
+                        <span class="visit-total" id="visit-total">—</span> views
+                          <span class="visit-sep">·</span>
+                          <span class="visit-today" id="visit-today">—</span> today
+                          </div>
+                        </div>
+                      </footer>
+                      <script src="../assets/site.js?v=41" defer></script><script src="../assets/lightbox.js?v=1" defer></script>
+                    <script src="/assets/achievements.js?v=8" defer></script></body>
+                  </html>

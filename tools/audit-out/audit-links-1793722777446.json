@@ -1,0 +1,203 @@
+{
+ "files": 355,
+ "findings": [
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/community/",
+   "detail": "→ https://www.getyahrootback.com/community/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/community/reddit-journey-progress.html",
+   "detail": "→ https://www.getyahrootback.com/community/reddit-journey-progress failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/community/reddit-short-punchy.html",
+   "detail": "→ https://www.getyahrootback.com/community/reddit-short-punchy failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/community/reddit-technical-root.html",
+   "detail": "→ https://www.getyahrootback.com/community/reddit-technical-root failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/credits/",
+   "detail": "→ https://www.getyahrootback.com/credits/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/google--pixel-9-pro/",
+   "detail": "→ https://www.getyahrootback.com/devices/google--pixel-9-pro/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/google--pixel-9/",
+   "detail": "→ https://www.getyahrootback.com/devices/google--pixel-9/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/oneplus--oneplus-12/",
+   "detail": "→ https://www.getyahrootback.com/devices/oneplus--oneplus-12/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/oneplus--oneplus-13/",
+   "detail": "→ https://www.getyahrootback.com/devices/oneplus--oneplus-13/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/samsung--galaxy-s26-ultra/",
+   "detail": "→ https://www.getyahrootback.com/devices/samsung--galaxy-s26-ultra/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/samsung--galaxy-z-fold-6/",
+   "detail": "→ https://www.getyahrootback.com/devices/samsung--galaxy-z-fold-6/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/sony--xperia-1-vii/",
+   "detail": "→ https://www.getyahrootback.com/devices/sony--xperia-1-vii/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/verified/",
+   "detail": "→ https://www.getyahrootback.com/devices/verified/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/xiaomi--17/",
+   "detail": "→ https://www.getyahrootback.com/devices/xiaomi--17/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/downloads/",
+   "detail": "→ /downloads/UnboltHome-0.19.5-release.apk failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/downloads/",
+   "detail": "→ /downloads/polyqon-app-0.6.5-webview.apk failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/downloads/",
+   "detail": "→ /downloads/polyqon-xposed-0.3.8.apk failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/downloads/",
+   "detail": "→ /downloads/UnboltHub-0.9.6.apk failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/downloads/",
+   "detail": "→ /downloads/unbolt-hub_0.7.0_all.deb failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/downloads/",
+   "detail": "→ /downloads/UnboltManager-1.1.1-release.apk failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/downloads/",
+   "detail": "→ /downloads/rootforge_2.7.0_all.deb failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/downloads/",
+   "detail": "→ /downloads/orbit-fusclient_2.6.0_all.deb failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/downloads/",
+   "detail": "→ /downloads/polyqon_0.5.0_all.deb failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/playground/",
+   "detail": "→ https://www.getyahrootback.com/playground/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/privacy/",
+   "detail": "→ https://www.getyahrootback.com/privacy/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/kernel-root.html",
+   "detail": "→ /research/logs/root-session-20261028-084213.redacted.log failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/root-tips/f956b-usb-audio-qmi/",
+   "detail": "→ /root-tips/f956b-usb-audio-qmi/f956b-usb-qmi-fix-v1.0.zip failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/root-tips/f956b-usb-audio-qmi/",
+   "detail": "→ /root-tips/f956b-usb-audio-qmi/REPORT.pdf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/root-tips/",
+   "detail": "→ /downloads/android-ext-services-stub.apk failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/search/",
+   "detail": "→ https://www.getyahrootback.com/search/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/security/",
+   "detail": "→ https://www.getyahrootback.com/security/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/terms/",
+   "detail": "→ https://www.getyahrootback.com/terms/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/tools/unbolt-home/",
+   "detail": "→ https://www.getyahrootback.com/tools/unbolt-home/ failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  }
+ ]
+}

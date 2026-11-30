@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html data-theme="research" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Iccc / tz_iccc tz write primitive — Unbolt Inc.</title>
+    <meta name="description" content="A reverse-engineered Samsung ICCC trustlet with a live read channel and a TZ write primitive on a locked Z Fold 6 — no flash, no persistence.">
+    <meta property="og:title" content="Iccc / tz_iccc tz write primitive — Unbolt Inc.">
+    <meta property="og:description" content="A reverse-engineered Samsung ICCC trustlet with a live read channel and a TZ write primitive on a locked Z Fold 6 — no flash, no persistence.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/research/iccc-tz">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/style.css?v=120">
+  <link rel="stylesheet" href="/assets/light.css?v=1" media="(prefers-color-scheme: light)" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+      <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+      <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  </head>
+  <body>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="../devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="../methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="android" href="../evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" href="../downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <a data-dock="community" href="../community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="../credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="about" href="../about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+  <a data-dock="donate" href="../donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="/">home</a><span>/</span><a href="/research/">research</a><span>/</span><span>Iccc / tz_iccc tz write primitive</span>
+        </nav>
+        <aside class="toc">
+          <div class="toc-title">
+            On this page
+          </div>
+          <a class="toc-lvl2" href="/research/iccc-tz/#what-iccc-is">What ICCC is</a><a class="toc-lvl2" href="/research/iccc-tz/#how-we-reach-it-bypassing-the-hal">How we reach it (bypassing the HAL)</a><a class="toc-lvl2" href="/research/iccc-tz/#object-layout-verified-by-disassembly">Object layout (verified by disassembly)</a><a class="toc-lvl2" href="/research/iccc-tz/#wire-format">Wire format</a><a class="toc-lvl2" href="/research/iccc-tz/#hal-impl-gates-corrected">HAL impl gates (corrected)</a><a class="toc-lvl2" href="/research/iccc-tz/#ta-internals">TA internals</a><a class="toc-lvl3" href="/research/iccc-tz/#parameter-namespace-validator-ta-0x760">Parameter namespace validator (TA @0x760)</a><a class="toc-lvl3" href="/research/iccc-tz/#per-component-layout-from-the-ta-jump-tables">Per-component layout (from the TA jump tables)</a><a class="toc-lvl3" href="/research/iccc-tz/#other-ta-facts">Other TA facts</a><a class="toc-lvl2" href="/research/iccc-tz/#live-read-map-one-representative-boot">Live read map (one representative boot)</a><a class="toc-lvl2" href="/research/iccc-tz/#writability-matrix-rawwrite-bypasses-the-hal-whitelist">Writability matrix (rawwrite bypasses the HAL whitelist)</a><a class="toc-lvl2" href="/research/iccc-tz/#key-findings">Key findings</a><a class="toc-lvl2" href="/research/iccc-tz/#honest-assessment">Honest assessment</a><a class="toc-lvl2" href="/research/iccc-tz/#tooling">Tooling</a><a class="toc-lvl2" href="/research/iccc-tz/#credits">Credits</a>
+        </aside>
+        <article class="content">
+          <h1>
+            ICCC / tz_iccc trustlet — TZ write primitive (Track E)
+          </h1>
+          <p>
+            <strong>Status (2026-10-23):</strong> The Samsung ICCC secure store (<code>tz_iccc</code>) is fully
+              reverse-engineered and <strong>driveable from the REE</strong> on a locked-bootloader Z Fold 6.
+              We have a live read channel, a documented wire format, a complete namespace/field
+              map, and a proven TZ write primitive — including one field that accepts <strong>arbitrary
+              values both directions</strong> and two fields that are <strong>monotonic one-way locks</strong>.
+              Nothing is flashed; nothing persists across reboots (ABL re-writes these records
+              each boot).
+            </p>
+            <h2 id="what-iccc-is">
+              What ICCC is
+            </h2>
+            <p>
+              ICCC = Samsung &quot;secure component status&quot; store. ABL writes per-component structs
+              over SCM (<code>tzbsp_oem_write_iccc_bl_info</code>, <code>..._rot_bl_info</code>, <code>..._svb_bl_info</code>,
+              <code>..._kern_info</code>, <code>..._bldp_info</code>) into a trustlet <code>tz_iccc</code>. The trustlet lives in
+              the <strong>QSEE</strong> world (not TEEGRIS): only <code>/dev/qseecom</code> exists, <code>ro.config.iccc_version=3.0</code>,
+              and <code>get_chipset_id() == 0x33</code>. The TA is ~2 MB and has <strong>no symtab</strong> — every
+              readable name is a <code>__func__</code> string literal attributed to functions by resolving
+              <code>adrp</code>+<code>add</code> references.
+            </p>
+            <h2 id="how-we-reach-it-bypassing-the-hal">
+              How we reach it (bypassing the HAL)
+            </h2>
+            <p>
+              The HIDL service <code>/vendor/bin/hw/vendor.samsung.hardware.tlc.iccc@1.0-service</code>
+              (<code>iccserv</code>) is <code>oneshot</code> + <code>disabled</code> and is not running by default. We bypass it
+              entirely and <code>dlopen</code> the implementation library directly:
+            </p>
+            <pre><code>/vendor/lib64/vendor.samsung.hardware.tlc.iccc@1.0-impl.so
+</code></pre>
+            <p>
+              Bootstrap symbols used by our client (<code>iccc_cli</code>, aarch64, NDK r29):
+            </p>
+            <ul>
+              <li>
+                <code>p_g_tlc_tz_iccc_ctx</code> — <code>ctx**</code> global
+              </li>
+              <li>
+                <code>g_tlc_tz_iccc_ctx</code> — 24-byte ctx struct
+              </li>
+              <li>
+                <code>TZ_ICCC_initialize_TLC(tlc_tz_iccc_ctx**)</code>
+              </li>
+              <li>
+                <code>TZ_ICCC_read_TLC(ctx, param, u32*)</code>
+              </li>
+              <li>
+                <code>TZ_ICCC_write_TLC(ctx, param, value)</code>
+              </li>
+              <li>
+                <code>TZ_ICCC_device_status_TLC(ctx, type, buf, len)</code>
+              </li>
+            </ul>
+            <h2 id="object-layout-verified-by-disassembly">
+              Object layout (verified by disassembly)
+            </h2>
+            <p>
+              <code>create_comm_ctx</code> (libtlc_comm_iccc.so @0x1020) allocates <code>0x18</code> bytes and calls
+              the open method at vtable <code>+0x28</code> (returns bit 0 set on success). On failure it
+              calls the destructor at vtable <code>+0x08</code>.
+            </p>
+            <pre><code>ctx        = { comm(+0x00), send_buf(+0x08), recv_buf(+0x10) }
+comm       = *(void**)ctx
+vtable[1]  = +0x08   destructor  -&gt; QSEECom_shutdown_app
+vtable[4]  = +0x20   comm_request(comm, cmd)
+</code></pre>
+            <p>
+              <code>TZ_ICCC_read_TLC</code> (@0x5924) and <code>TZ_ICCC_write_TLC</code> (@0x59e0) both do exactly
+              <code>x0 = [ctx]; x8 = [x0]; x8 = [x8+0x20]; blr x8</code> — confirmed.
+            </p>
+            <h2 id="wire-format">
+              Wire format
+            </h2>
+            <pre><code>send[+0x10] = cmd       (2 = write/save, 3 = read)
+send[+0x14] = param
+send[+0x18] = value     (write only)
+comm_request(comm, cmd)
+recv[+0x00] = cmd | 0x80000000
+recv[+0x18] = value     (read)
+recv[+0x1C] = tz return code
+</code></pre>
+            <p>
+              Buffers are <code>0x201c</code> bytes. TA path <code>/vendor/firmware_mnt/image</code>, TA name <code>tz_iccc</code>.
+            </p>
+            <h2 id="hal-impl-gates-corrected">
+              HAL impl gates (corrected)
+            </h2>
+            <ul>
+              <li>
+                Caller uid must be 0 or 1000.
+              </li>
+              <li>
+                <strong>Write</strong> allowed only in <code>0xFF200xxx</code> <strong>except <code>0xFF200001</code>, which is explicitly
+                  denied</strong> (the exclusion itself is the interesting field). Reads are unfiltered.
+                </li>
+                <li>
+                  <code>ret = 5</code> = <code>&quot;ICCC permission denied!&quot;</code>.
+                </li>
+              </ul>
+              <p>
+                Calling <code>comm_request</code> (vtable <code>+0x20</code>) directly bypasses the HAL whitelist, so
+                <code>0xFF200001</code> becomes writable at the communication layer — but the trustlet still
+                rejects it (see below).
+              </p>
+              <h2 id="ta-internals">
+                TA internals
+              </h2>
+              <h3 id="parameter-namespace-validator-ta-0x760">
+                Parameter namespace validator (TA @0x760)
+              </h3>
+              <p>
+                <code>w8 = param &amp; 0xFFF00000</code>, returns 1 = allowed, 0 = reject. Allowed:
+                <code>0xFF000000 0xFF100000 0xFF200000 0xFF300000 0xFF400000 0xFFF00000</code>.
+              </p>
+              <h3 id="per-component-layout-from-the-ta-jump-tables">
+                Per-component layout (from the TA jump tables)
+              </h3>
+              <p>
+                Records live on <code>0x100</code>-byte boundaries inside the TZ ICCC buffer.
+              </p>
+              <table>
+                <thead>
+                  <tr>
+                    <th>
+                      namespace
+                    </th>
+                    <th>
+                      component
+                    </th>
+                    <th>
+                      fields (param -&gt; offset/size)
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <code>0xFF000000</code>
+                    </td>
+                    <td>
+                      TA
+                    </td>
+                    <td>
+                      0..6 -&gt; 0x904..0x91C/4, 7 -&gt; 0x920/0x20
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>0xFF100000</code>
+                    </td>
+                    <td>
+                      KERN
+                    </td>
+                    <td>
+                      <code>0xFF100000</code> -&gt; 0xA04/4 ; <code>0xFF100001</code> -&gt; 0xA08/0x20
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>0xFF200000</code>
+                    </td>
+                    <td>
+                      SYS
+                    </td>
+                    <td>
+                      <code>0xFF200000</code> -&gt; 0xB04/4 ; <code>0xFF200001</code> -&gt; 0xB08/4 ; <code>0xFF200002</code> -&gt; 0xB0C/4
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>0xFF300000</code>
+                    </td>
+                    <td>
+                      ROT
+                    </td>
+                    <td>
+                      n=0..0xD -&gt; 0xC04,0xC08,0xC0C,0xC10, 0xC14/0x20, ..., 0xC34,0xC38 ; <code>0xFF30FFFF</code> -&gt; whole struct 0xC00/0x3C
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>0xFF400000</code>
+                    </td>
+                    <td>
+                      BLDP
+                    </td>
+                    <td>
+                      <code>0xFF400000</code> -&gt; 0xD50/0x100 ; <code>0xFF400001</code> -&gt; 0xD50/0x20
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <code>0xFFF00000</code>
+                    </td>
+                    <td>
+                      (none)
+                    </td>
+                    <td>
+                      unknown type -&gt; -1 (no handler)
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+              <h3 id="other-ta-facts">
+                Other TA facts
+              </h3>
+              <ul>
+                <li>
+                  <code>CICCCReadData_readData</code> @0x3ec (internal cmd <code>0x111</code>); <code>CICCCSaveData_saveData</code> @0x5bc (internal cmd <code>0x110</code>).
+                </li>
+                <li>
+                  <code>process_update_lock_req</code> logs <code>&quot;error! updates locked. type:%#x lock:%d&quot;</code>.
+                </li>
+                <li>
+                  ABL-side SCM writers: <code>tzbsp_oem_write_iccc_bl_info/rot_bl_info/svb_bl_info/kern_info/bldp_info</code> with <code>&quot;BL/ROT/SYS/KERN struct size mismatch detected!&quot;</code>.
+                </li>
+              </ul>
+              <h2 id="live-read-map-one-representative-boot">
+                Live read map (one representative boot)
+              </h2>
+              <pre><code>ROT: [0]=0  [1]=1  [2]=0x40000  [3]=0x1A9  [0xC]=0x29A9  [0xD]=0x29A9
+SYS: [0]=FFFFFFFF  [1]=0  [2]=FFFFFFFF
+KERN: [0]=0
+TA:  [0..5]=FFFFFFFF  [6]=0
+BLDP: size mismatch (0x100)        0xFFF00000: no response
+</code></pre>
+              <h2 id="writability-matrix-rawwrite-bypasses-the-hal-whitelist">
+                Writability matrix (rawwrite bypasses the HAL whitelist)
+              </h2>
+              <p>
+                <code>tzrc = 0</code> means the trustlet accepted the write.
+              </p>
+              <table>
+                <thead>
+                  <tr>
+                    <th>
+                      field
+                    </th>
+                    <th>
+                      param
+                    </th>
+                    <th>
+                      read value
+                    </th>
+                    <th>
+                      write result
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      KERN[0]
+                    </td>
+                    <td>
+                      <code>0xFF100000</code>
+                    </td>
+                    <td>
+                      0
+                    </td>
+                    <td>
+                      <strong>FULLY WRITABLE</strong> — arbitrary values both directions (tested 0, FFFFFFFF, 0x12345678). tzrc=0.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        SYS[0]
+                      </td>
+                      <td>
+                        <code>0xFF200000</code>
+                      </td>
+                      <td>
+                        FFFFFFFF
+                      </td>
+                      <td>
+                        <strong>MONOTONIC</strong> — FFFFFFFF-&gt;0 accepted (tzrc=0), 0-&gt;FFFFFFFF rejected (tzrc=0x1D).
+                        </td>
+                      </tr>
+                      <tr>
+                        <td>
+                          SYS[2]
+                        </td>
+                        <td>
+                          <code>0xFF200002</code>
+                        </td>
+                        <td>
+                          FFFFFFFF
+                        </td>
+                        <td>
+                          <strong>MONOTONIC</strong> (same pattern as SYS[0]).
+                          </td>
+                        </tr>
+                        <tr>
+                          <td>
+                            SYS[1]
+                          </td>
+                          <td>
+                            <code>0xFF200001</code>
+                          </td>
+                          <td>
+                            0
+                          </td>
+                          <td>
+                            <strong>PROTECTED</strong> — always tzrc=0x1D (HAL also denies).
+                            </td>
+                          </tr>
+                          <tr>
+                            <td>
+                              ROT[0..3]
+                            </td>
+                            <td>
+                              <code>0xFF300000..03</code>
+                            </td>
+                            <td>
+                              0,1,0x40000,0x1A9
+                            </td>
+                            <td>
+                              <strong>PROTECTED</strong> — tzrc=0x1D.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                KERN blob
+                              </td>
+                              <td>
+                                <code>0xFF100001</code>
+                              </td>
+                              <td>
+                                (0x20 blob)
+                              </td>
+                              <td>
+                                <strong>PROTECTED</strong> — tzrc=0x1D.
+                                </td>
+                              </tr>
+                              <tr>
+                                <td>
+                                  TA[0]
+                                </td>
+                                <td>
+                                  <code>0xFF000000</code>
+                                </td>
+                                <td>
+                                  FFFFFFFF
+                                </td>
+                                <td>
+                                  <strong>PROTECTED</strong> — tzrc=0x2.
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td>
+                                    TA[1]
+                                  </td>
+                                  <td>
+                                    <code>0xFF000001</code>
+                                  </td>
+                                  <td>
+                                    FFFFFFFF
+                                  </td>
+                                  <td>
+                                    <strong>PROTECTED</strong> — tzrc=0x2.
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                      ROT[4..0xD], TA[2..6], BLDP
+                                    </td>
+                                    <td>
+                                      —
+                                    </td>
+                                    <td>
+                                      —
+                                    </td>
+                                    <td>
+                                      untested
+                                    </td>
+                                  </tr>
+                                </tbody>
+                              </table>
+                              <p>
+                                tzrc codes: <code>0</code> = accepted, <code>0x2</code> = rejected (TA), <code>0x1D</code> (29) = rejected (protected),
+                                <code>0x1C</code> (28) = invalid param (unknown field).
+                              </p>
+                              <h2 id="key-findings">
+                                Key findings
+                              </h2>
+                              <ol>
+                                <li>
+                                  <strong>Real TZ write primitive exists</strong>: KERN[0] accepts arbitrary values both directions;
+                                    SYS[0]/SYS[2] are monotonic one-way locks (FFFFFFFF-&gt;0 only).
+                                  </li>
+                                  <li>
+                                    <strong>The sub-index is NOT an attacker-controlled offset</strong> — offsets are fixed per field in
+                                      the TA jump tables. The out-of-bounds write hypothesis is NOT supported.
+                                    </li>
+                                    <li>
+                                      <strong>Values are per-boot</strong>: ABL re-writes these records each boot (via SCM), so writes do
+                                        NOT persist. Within a boot, monotonic locks stick (cannot be reversed).
+                                      </li>
+                                      <li>
+                                        <strong>Protected fields are gated at the TZ level</strong> (tzrc 0x1D/0x2), below the HAL.
+                                        </li>
+                                        <li>
+                                          <strong>Channel dies after ~8-11 calls per boot</strong> (cumulative comm_request count). One
+                                            process per boot, ~10 calls max. Clean shutdown (vtable[1] destructor) does not
+                                            extend it.
+                                          </li>
+                                        </ol>
+                                        <h2 id="honest-assessment">
+                                          Honest assessment
+                                        </h2>
+                                        <p>
+                                          These writes will <strong>not</strong> unlock the bootloader: the bit/ARB check in download mode is
+                                          fuse-based (SW REV), not ICCC-based, and ABL rewrites these records each boot. The lane&#x27;s
+                                          value is the reverse-engineering knowledge (transport, namespaces, wire format, TA
+                                          internals) and a proven monotonic TZ write primitive (KERN[0] arbitrary; SYS[0]/SYS[2]
+                                          one-way locks), which may affect kernel-related attestation/Knox state within a boot.
+                                        </p>
+                                        <h2 id="tooling">
+                                          Tooling
+                                        </h2>
+                                        <ul>
+                                          <li>
+                                            <code>iccc_cli</code> v2+ (aarch64, NDK r29): verbs <code>read write rawread rawwrite sweep status
+  probe exp min..min10</code>. Clean shutdown via vtable[1]. Pushed to <code>/data/local/tmp/iccc_cli*</code>.
+                                          </li>
+                                          <li>
+                                            <code>reroot-ksu.ps1</code>: fixed (variadic <code>Invoke-Adb</code>, positional call sites) — re-roots in ~1 cycle.
+                                          </li>
+                                        </ul>
+                                        <h2 id="credits">
+                                          Credits
+                                        </h2>
+                                        <p>
+                                          Research by the F956B rooting project. Site: https://www.getyahrootback.com
+                                          XDA thread: (see FULL-ROOT-ACHIEVED post). KernelSU-Next: https://github.com/KernelSU-Next/KernelSU-Next
+                                          GhostLock (CVE-2026-43499) primitive: NebuSec IonStack (Apache-2.0), ported to the F956B by this project.
+                                        </p>
+                                      </article>
+                                    </main>
+                                    <footer class="footer">
+                                      <div class="footer-in">
+                                        <div class="footer-company">
+                                          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+                                        </div>
+                                        <div>
+                                          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+                                          </div>
+                                          <div class="footer-links">
+                                            <a href="/devices/">Devices</a>
+                                            <a href="/downloads/">Downloads</a>
+                                            <a href="/community/">Community</a>
+                                            <a href="/search/">Search</a>
+                                            <a href="/about/">About</a>
+                                            <a href="/donate/">Donate</a>
+                                          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start</a>
+          <a href="/tools/">Tools</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+                                          <div class="visit-counter" id="visit-counter" title="live site traffic">
+                                            <span class="visit-pip"></span>
+                                            <span class="visit-total" id="visit-total">—</span> views
+                                              <span class="visit-sep">·</span>
+                                              <span class="visit-today" id="visit-today">—</span> today
+                                              </div>
+                                            </div>
+                                          </footer>
+                                          <script src="../assets/site.js?v=41" defer></script><script src="../assets/lightbox.js?v=1" defer></script>
+                                        <script src="/assets/achievements.js?v=8" defer></script></body>
+                                      </html>

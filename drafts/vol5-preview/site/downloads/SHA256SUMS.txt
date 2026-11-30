@@ -1,0 +1,13 @@
+# Unbolt downloads — SHA-256 checksums
+# Verify: sha256sum -c SHA256SUMS.txt  (run it in the folder containing your downloads)
+# The same hashes are published per-artifact in /assets/versions.json and on each release page.
+
+57b19f935918c671504acb21c9a5eb91463587065319c8bfd33a60868fe1a6c7  UnboltHub-0.9.6.apk
+be4721d4f0b48ff4c405705c2ffa4afec3ad010f64784252fbf14f9f5521aad3  unbolt-hub_0.7.0_all.deb
+75b299184f5acefb6b207c384543e88fb4a10f9c8b8c75df27180c6704fe2a04  rootforge_2.7.0_all.deb
+bdd467c70d16b40124bc644db8068f2ca06ffcc19f7050e4274540427240e9a6  orbit-fusclient_2.6.0_all.deb
+7d5a2b3969f92cead3b9b82b2ac81a9f1aedaba3f15475ca7de2fe48f3f7fbe4  polyqon-xposed-0.3.8.apk
+89167ac0f4732bf07a07f42c5235113c3695b7ace608cb924ee27adfa8f41558  polyqon-app-0.6.5-webview.apk
+cb35ed14946540195cd7a6166adacb75d4c344a48637235efd833dc70c7082af  polyqon_0.5.0_all.deb
+2113257b043be9dfcae9e2e9917c127ea624cc7b9849217bde5ec28dad58ea87  UnboltHome-0.20.0-release.apk
+4cf565b2afcd44d613c8bda977de82e9e9a28d02974790e3d163ef2c3145cb9f  UnboltManager-1.1.1-release.apk

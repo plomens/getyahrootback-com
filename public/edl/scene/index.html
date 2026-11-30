@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" data-theme="android">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What you are really buying — EDL loaders — Unbolt Inc.</title>
+<meta name="description" content="Why most loader collections are useless, what the paid services actually sell, and the catch nobody states: a firehose loader repairs stock firmware and cannot install a custom ROM.">
+<link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="canonical" href="https://www.getyahrootback.com/edl/scene/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="topbar"><div class="topbar-in"><a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a></div></header>
+    <nav class="page-jump" aria-label="Sections"><a href="#main-content">This page</a> <a href="/edl/">Loaders</a> <a href="/edl/verified/">Verified</a></nav>
+    <main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/edl/">EDL / firehose</a><span>/</span><span>What you are really buying</span></nav>
+
+<article class="content">
+
+  <div id="danger-banner" class="danger-banner">
+    <div class="db-icon" aria-hidden="true">&#9888;&#65039;</div>
+    <div>
+      <div class="db-title">THE SHORT VERSION, BEFORE ANYTHING ELSE</div>
+      <div class="db-body"><strong>A loader writes partitions. It does not change what your phone boots.</strong> It cannot install a custom ROM, root a device, defeat Knox or remove FRP. The paid services do not sell loaders — they sell one authorised operation at a time. Everything below is that, with the receipts.</div>
+    </div>
+  </div>
+
+  <h1>What you are <span class="accent">really buying</span></h1>
+
+  <div id="twelve" class="twelve-lines">
+    <div class="tl-eyebrow">The whole thing in twelve lines</div>
+    <ol>
+      <li>A loader is a signed file the boot ROM runs so your phone will answer read/write commands in EDL.</li>
+      <li>It gives storage access, not trust: it cannot unlock a bootloader, root a phone, or remove FRP.</li>
+      <li>It repairs stock firmware. Custom software needs an unlocked bootloader — a different mechanism entirely.</li>
+      <li>Verified Boot checks every image on every boot; a locked phone boots only vendor-signed software.</li>
+      <li>The ROM only accepts a loader signed under the root fused into your SoC. Wrong root, <code>0x21</code>, done.</li>
+      <li>Many OEM loaders are range-restricted, so even a "working" one may only touch half the partitions.</li>
+      <li>The paid services do not sell loaders — they sell one authorised operation, per attempt, usually non-refundable: $3 Xiaomi to $60 Pixel.</li>
+      <li>The big repos are unlabelled dumps: 13 of 15 files named <code>.elf</code> in one are not ELF at all.</li>
+      <li>Their catalogues verify nothing — the "Root CA PK_HASH" column is just part of the filename.</li>
+      <li>The model is: dump for reputation, then paywall the files that work behind credits or a DM.</li>
+      <li>A wrong loader writes against another phone's partition map. That is a dead <code>efs</code>, or a dead phone.</li>
+      <li>Check any file yourself: it must start with <code>ELF</code>, carry a published hash, and match the <em>key</em> — not the name.</li>
+    </ol>
+  </div>
+  <p class="muted">The loader scene, honestly described: what the files are, what the sellers sell, what the repos do, and where the money comes from.</p>
+
+  <h2 class="sec-title" id="lies">1. The three claims that are always false</h2>
+  <div class="m-table-wrap"><table class="m-table">
+    <thead><tr><th>claim you will read</th><th>what is actually true</th></tr></thead>
+    <tbody>
+      <tr><td>"This loader unlocks the bootloader"</td><td>It does not. EDL sits <em>below</em> the bootloader; it gives storage access, not trust. Unlocking is a separate OEM decision, wiped and fuse-tracked, and on Samsung from One UI 8 it has been removed entirely on updated devices.</td></tr>
+      <tr><td>"Flash a custom ROM / root your phone"</td><td>Verified Boot 2.0 checks <code>vbmeta</code> against every image at every boot. A locked bootloader boots only vendor-signed software. Custom software needs an unlocked bootloader or a user-settable root of trust (<code>avb_custom_key</code>) — which on secure-boot devices lives in RPMB, where EDL cannot reach.</td></tr>
+      <tr><td>"Works on all Qualcomm phones"</td><td>It cannot. The boot ROM checks the programmer's chain against a <strong>root fused into the SoC</strong>. Wrong root = <code>0x21</code>, session over. And many OEM loaders are <strong>range-restricted</strong>: they only allow reads/writes in specific sector ranges — Motorola's are the canonical example.</td></tr>
+    </tbody>
+  </table></div>
+  <p>None of that makes loaders useless. It makes them a <strong>stock-firmware repair tool</strong>: restore the vendor's own signed images, fix a bad flash, recover a bootloop. That is the whole job. Everything else people expect from them is a different mechanism that a loader has no access to.</p>
+
+  <h2 class="sec-title" id="paid">2. What the paid services actually sell</h2>
+  <p>Not a file. One <strong>authorised operation</strong>: the tool asks the vendor's server for permission for that serial, the server answers with a token, the flash proceeds. It is priced per attempt and commonly non-refundable, because the token is consumed whether or not your phone cooperates.</p>
+  <div class="m-table-wrap"><table class="m-table">
+    <thead><tr><th>service</th><th>typical price 2026</th></tr></thead>
+    <tbody>
+      <tr><td>Xiaomi Qualcomm EDL auth</td><td>$3</td></tr>
+      <tr><td>Xiaomi Fastboot → EDL</td><td>$1</td></tr>
+      <tr><td>Xiaomi FRP</td><td>$2–5</td></tr>
+      <tr><td>Xiaomi MTK V5 / V6 auth</td><td>$3</td></tr>
+      <tr><td>Vivo auth</td><td>$25</td></tr>
+      <tr><td>OnePlus auth</td><td>$25–50</td></tr>
+      <tr><td>Oppo auth</td><td>$40–50</td></tr>
+      <tr><td>Google Pixel auth</td><td>$60</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted small">Sold as credits through resellers, 3–20 per operation, often paid in USDT/BTC, with terms that credits are non-refundable once added. The handshake is fused in hardware and answered server-side — which is why every "no-auth tool" claim dies the moment it meets a working device.</p>
+
+  <h2 class="sec-title" id="repos">3. The repos, one by one</h2>
+  <p>Measured on the files themselves, 18.11.2026, first 15 binaries in each collection:</p>
+  <div class="m-table-wrap"><table class="m-table">
+    <thead><tr><th>collection</th><th>files</th><th>what we found</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Alephgsm/SAMSUNG-EDL-Loaders</strong></td><td>135</td><td><strong>13 of 15</strong> files named <code>.elf</code> are not ELF — they begin <code>2e 72 74 63</code>, a <code>.rtc</code> container, filed under "Generic Samsung Firehose" with no model anywhere.</td></tr>
+      <tr><td><strong>OneLabsTools/Programmers</strong></td><td>606</td><td><strong>7 of 15</strong> not ELF. Names are bare SoC numbers or vendor labels (<code>8926.mbn</code>, <code>Coolpad_MSM8x10.mbn</code>) with nothing tying them to a handset.</td></tr>
+      <tr><td><strong>bkerler/Loaders</strong></td><td>878</td><td><strong>3 of 15</strong> not ELF. Filenames are internal build IDs (<code>009510e100310000_…</code>) — no device, no SoC, so picking correctly is guesswork.</td></tr>
+      <tr><td><strong>Iqinix/Qualcomm-firehoses</strong></td><td>1,065</td><td><strong>3 of 15</strong> not ELF. Retail marketing names with spaces (<code>Honor/50 PRO.elf</code>), not model codes.</td></tr>
+      <tr><td><strong>RenateUSB/loaders</strong></td><td>64</td><td><strong>15 of 15</strong> ELF, named by device codename — the cleanest of the set, and worth saying: this one is not the problem.</td></tr>
+      <tr><td><strong>hoplik/Firehose-Finder</strong></td><td>506</td><td>A Windows GUI; the forks republish someone else's <em>copyrighted</em> loader table verbatim, and nothing in the interface tells you which loader it is about to send.</td></tr>
+      <tr><td><strong>"600+ patched firehose"</strong></td><td>—</td><td>Aggregates Drive, MediaFire, GitHub and Telegram links. Its own page admits some entries are stock rather than patched, and marks others "most likely works" / "doesn't work". 600 is a file count, not a compatibility claim.</td></tr>
+    </tbody>
+  </table></div>
+  <p>And the catalogue that ships with the big dump does not survive a check: it prints a "Root CA PK_HASH" per file, but that column is the filename's third field. We took 25 of its own <em>MATCH</em> rows and none of them reproduce from the certificate inside the file. Its verdicts are self-referential, not verification.</p>
+
+  <h2 class="sec-title" id="pattern">4. How the paywall pattern works</h2>
+  <ol>
+    <li><strong>Dump.</strong> Thousands of files, no hashes, no provenance, names that mean nothing.</li>
+    <li><strong>Rank.</strong> The size of the dump makes the site look like the only place that has everything; forum links and search results do the rest.</li>
+    <li><strong>Meter.</strong> The files that work on current hardware are the ones behind credits, a Telegram DM or a paid "service" — because those are the ones people actually need.</li>
+    <li><strong>Blame the user.</strong> When the file is wrong, it is "wrong model", "wrong firmware", "you flashed it wrong" — never the file.</li>
+  </ol>
+  <p>The people who pay are the ones who cannot check, and a wrong loader does not fail politely: it writes against a partition map from a different phone.</p>
+
+  <h2 class="sec-title" id="damage">5. What a wrong file actually does</h2>
+  <ul>
+    <li><strong>Refused</strong> — <code>0x21</code> from the boot ROM. Harmless. This is the good outcome and it is why most bad files are never noticed.</li>
+    <li><strong>Accepted, wrong device</strong> — Sahara takes it, Firehose starts, and your writes land on another phone's layout. A wiped <code>efs</code>/<code>persist</code> costs IMEI and calibration; a scrambled <code>super</code> or boot slot costs the phone.</li>
+    <li><strong>Accepted, wrong storage</strong> — a loader built for a different UFS/LUN geometry can address sectors that do not exist, or that belong to RPMB. That is how a "successful" flash bricks a device mid-write.</li>
+    <li><strong>Not a programmer at all</strong> — an encrypted container renamed <code>.elf</code> either fails to upload or uploads garbage, and you learn nothing about the phone's real state.</li>
+  </ul>
+
+  <h2 class="sec-title" id="check">6. Check any file yourself, in four commands</h2>
+  <pre class="cmd-block">head -c4 loader.elf        # must print ELF
+sha256sum loader.elf       # compare with the published hash
+readelf -h loader.elf      # EXEC, ARM (0x28) or AArch64 (0xB7), sane program headers
+strings loader.elf | grep -i sahara   # a real programmer carries the protocol strings</pre>
+  <p>If a source cannot give you a hash and a model it can prove, it is asking you to trust it with a phone you cannot un-brick. That is the whole test.</p>
+
+  <h2 class="sec-title" id="ours">7. What we do instead</h2>
+  <p>Every file checked on its own bytes, not on anyone's catalogue: valid ELF structure, certificate chain verified to a self-signed root, and the SHA-256 of <strong>every</strong> <code>PT_LOAD</code> segment present in the file's own hash table — so the signature provably covers the content. Of 1,943 files in the dump we were given, <strong>688 passed</strong>; 856 did not and are not published.</p>
+  <p>Fingerprints are computed here, never copied. Names come from the bytes — architecture, root fingerprint, file hash — because a model cannot be proved from a file, and we will not print a guess next to something that can brick a phone. Green dot means proven on a real handset; yellow means every check that can be run without one.</p>
+  <p><a class="btn" href="/edl/verified/">The verified loaders →</a></p>
+
+  <details class="dl-verify">
+    <summary>Sources</summary>
+    <ul class="muted small">
+      <li>Temblast — EDL utility and loader tables: temblast.com/edl.htm</li>
+      <li>XDA — Identifying EDL (Firehose) loaders: restrictions, patched loaders, signing: xdaforums.com/t/identifying-edl-firehose-loaders.4525079/</li>
+      <li>XDA — loader range restrictions printed by qcomview: xdaforums.com/t/evert-flash-in-edl-mode.4640408/</li>
+      <li>XDA — "no auth" claims refuted by the hardware handshake: xdaforums.com/t/tool-no-auth-xiaomi-edl-flash-tool-supports-a-lot-of-devices.4703461/page-4</li>
+      <li>XDA/Fairphone — cloned QPST builds, password-protected zips, keylogger in the MSI: forum.fairphone.com/t/56355?page=8</li>
+      <li>Auth pricing: authflash.com · hwkey.com · aayush.pro · gsmbazaar.in · gsmearth.com</li>
+      <li>Android Verified Boot — device states and root of trust: source.android.com/docs/security/features/verifiedboot/device-state</li>
+      <li>AVB 2.0 boot flow: axpos.org/docs/knowledge/verifiedboot/</li>
+      <li>avb_custom_key lives in RPMB, EDL cannot reach it: android.stackexchange.com/questions/253944</li>
+      <li>KnoxGuard/KG blocks custom kernels; One UI 8 removes unlock: github.com/salvogiangri/UN1CA/discussions/129</li>
+      <li>Qualcomm EDL programmers and secure boot: alephsecurity.com/2018/01/22/qualcomm-edl-1/</li>
+      <li>"600+ patched firehose" analysed: itechguides.com/patched-firehose-files-for-600-android-devices-compatibility-risks-and-safer-unbrick-options/</li>
+      <li>QFIL is stock-only, does not unlock: flashguidehub.com/flash-stock-rom-qfil/</li>
+    </ul>
+  </details>
+</article>
+</main>
+<footer class="footer"><p class="muted small">Unbolt Inc. · GPL-3.0 · <a href="/privacy/">privacy</a></p></footer>
+<script src="/assets/site.js" defer></script>
+<nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+      </div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+      </div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+    </nav>
+</body>
+</html>

@@ -1,0 +1,128 @@
+/* Rabbit R1 project skin — warm amber hardware, cyan console, static paint. */
+html[data-section="rabbit-r1"] {
+  --page-accent: #ff8a3d;
+  --page-accent-soft: rgba(255, 138, 61, .2);
+  --section-hue: #ff8a3d !important;
+  --r1-amber: #ff8a3d;
+  --r1-gold: #ffc857;
+  --r1-cyan: #35e0ff;
+  --r1-line: rgba(255, 138, 61, .28);
+}
+html[data-section="rabbit-r1"] body { background: #0b0806; }
+
+.r1-hero {
+  position: relative; overflow: hidden; margin: 0 0 30px;
+  padding: clamp(26px, 4vw, 52px); border: 1px solid var(--r1-line); border-radius: 20px;
+  background:
+    radial-gradient(620px 340px at 88% 6%, rgba(255, 138, 61, .2), transparent 65%),
+    radial-gradient(560px 380px at 6% 110%, rgba(53, 224, 255, .12), transparent 62%),
+    linear-gradient(145deg, rgba(42, 24, 12, .94), rgba(9, 7, 6, .97));
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .07);
+}
+.r1-hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .3;
+  background-image: radial-gradient(rgba(255, 138, 61, .22) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: linear-gradient(to bottom, #000, transparent 85%);
+}
+.r1-hero > * { position: relative; }
+.r1-kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 800 10px/1 var(--mono); letter-spacing: 2.2px; text-transform: uppercase;
+  color: var(--r1-gold); border: 1px solid rgba(255, 200, 87, .35);
+  background: rgba(255, 200, 87, .08); padding: 8px 12px; border-radius: 999px;
+}
+.r1-kicker::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--r1-amber); box-shadow: 0 0 12px var(--r1-amber); }
+.r1-title {
+  margin: 16px 0 10px; font: 900 clamp(40px, 7vw, 82px)/.95 var(--sans);
+  letter-spacing: -3px; text-transform: uppercase;
+  background: linear-gradient(94deg, #fff 10%, var(--r1-gold) 46%, var(--r1-amber) 80%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.r1-title .r1-word { display: block; font-size: .42em; letter-spacing: 8px; color: var(--r1-cyan); -webkit-text-fill-color: var(--r1-cyan); }
+.r1-lede { max-width: 74ch; margin: 0; color: #d9cbbb; font-size: clamp(14px, 1.6vw, 18px); line-height: 1.65; }
+.r1-lede strong { color: #fff; }
+.r1-meta { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
+.r1-chip {
+  font: 700 11px/1 var(--mono); letter-spacing: .5px; padding: 9px 12px;
+  border-radius: 999px; border: 1px solid var(--r1-line); color: #ffd2a8;
+  background: rgba(255, 138, 61, .08); text-decoration: none;
+}
+.r1-chip.cyan { color: #b6f0ff; border-color: rgba(53, 224, 255, .35); background: rgba(53, 224, 255, .07); }
+.r1-chip:hover { border-color: var(--r1-amber); }
+
+html[data-section="rabbit-r1"] .content h2.sec-title { color: #fff; }
+html[data-section="rabbit-r1"] .content h2.sec-title::before { background: var(--r1-amber); box-shadow: 0 0 12px rgba(255, 138, 61, .45); }
+html[data-section="rabbit-r1"] .m-table { border-color: var(--r1-line); }
+html[data-section="rabbit-r1"] .m-table th { color: var(--r1-gold); }
+html[data-section="rabbit-r1"] code { color: #ffcfa4; }
+html[data-section="rabbit-r1"] .dl-card,
+html[data-section="rabbit-r1"] .dl-vol5 {
+  border-color: var(--r1-line);
+  background: linear-gradient(160deg, rgba(42, 24, 12, .62), rgba(10, 8, 6, .86));
+}
+html[data-section="rabbit-r1"] .dl-vol5-kicker { color: var(--r1-gold); }
+
+@media (max-width: 700px) {
+  .r1-title { letter-spacing: -1px; }
+  .r1-hero { padding: 22px; }
+}
+
+/* What we actually achieved — status cards under the hero. */
+.r1-status { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin: 0 0 30px; }
+.r1-status article {
+  padding: 16px 18px; border: 1px solid var(--r1-line); border-radius: 14px;
+  background: linear-gradient(155deg, rgba(42, 24, 12, .6), rgba(10, 8, 6, .85));
+}
+.r1-status b { display: block; font: 800 11px/1.3 var(--mono); letter-spacing: 1px; text-transform: uppercase; color: var(--r1-gold); margin-bottom: 8px; }
+.r1-status p { margin: 0; color: #d9cbbb; font-size: 13px; line-height: 1.6; }
+.r1-status .done { color: var(--r1-cyan); }
+.r1-status .planned { color: #ffb27a; }
+
+/* Owner photos from the bench. */
+.r1-photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 14px; }
+.r1-photos figure { margin: 0; padding: 10px; border: 1px solid var(--r1-line); border-radius: 14px; background: rgba(10, 8, 6, .7); }
+.r1-photos img { display: block; width: 100%; height: 240px; object-fit: cover; object-position: top center; border-radius: 9px; }
+.r1-photos figcaption { margin-top: 9px; font: 600 11px/1.5 var(--mono); color: #d9cbbb; }
+.r1-photos code { color: var(--r1-cyan); }
+
+/* R1 build-journey log. */
+.r1-log { margin: 0 0 30px; }
+.r1-log > h2.sec-title { margin-bottom: 16px; }
+.r1-log article {
+  padding: 16px 18px; margin-bottom: 10px; border: 1px solid var(--r1-line);
+  border-radius: 14px; background: linear-gradient(155deg, rgba(42, 24, 12, .55), rgba(10, 8, 6, .85));
+}
+.r1-log b { display: block; margin-bottom: 8px; font: 800 11px/1.3 var(--mono); letter-spacing: 1px; text-transform: uppercase; color: var(--r1-gold); }
+.r1-log p { margin: 0; color: #d9cbbb; font-size: 14px; line-height: 1.7; }
+.r1-log code { color: #ffcfa4; }
+.r1-log a { color: var(--r1-cyan); }
+
+/* R1 hardware glyph and warmer matched accents. */
+.r1-glyph {
+  position: absolute; right: 10px; top: 10px; width: clamp(130px, 22vw, 250px);
+  height: auto; opacity: .2; pointer-events: none;
+  filter: drop-shadow(0 0 22px rgba(255, 138, 61, .4));
+}
+.r1-glyph path, .r1-glyph rect, .r1-glyph circle { fill: none; stroke: var(--r1-amber); stroke-width: 2.2; stroke-linejoin: round; }
+.r1-glyph .screen { stroke: var(--r1-cyan); }
+.r1-hero { border-color: color-mix(in srgb, var(--r1-amber) 42%, var(--r1-line)); }
+.r1-status article { border-color: color-mix(in srgb, var(--r1-gold) 30%, var(--r1-line)); }
+.r1-log article { border-color: color-mix(in srgb, var(--r1-amber) 28%, var(--r1-line)); }
+
+
+
+/* ── Bench-journal theme: R1 as a field log ──────────────────────────── */
+html[data-section="rabbit"] .r1-hero {
+  border-radius:10px;
+  box-shadow:0 0 0 1px rgba(255,194,87,.18), 0 24px 70px rgba(0,0,0,.55),
+             inset 0 0 60px rgba(255,194,87,.04);
+}
+html[data-section="rabbit"] .r1-status article { border-radius:8px; padding:12px 14px; }
+html[data-section="rabbit"] .r1-status b { font-size:10px; letter-spacing:1.6px; }
+html[data-section="rabbit"] .sec-title {
+  font:800 13px/1.2 var(--mono) !important; letter-spacing:2px !important;
+  text-transform:uppercase !important; color:var(--r1-gold) !important;
+  border-bottom:1px dashed rgba(255,194,87,.3) !important; padding:6px 0 8px !important;
+}
+html[data-section="rabbit"] .sec-title::before { content:"# "; color:var(--r1-cyan); }

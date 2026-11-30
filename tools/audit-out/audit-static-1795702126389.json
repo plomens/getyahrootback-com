@@ -1,0 +1,523 @@
+{
+ "files": 464,
+ "findings": [
+  {
+   "sev": "low",
+   "area": "perf",
+   "page": "/",
+   "detail": "img without loading attribute",
+   "evidence": "<img src=\"/assets/icons/home.png\" alt=\"\">"
+  },
+  {
+   "sev": "low",
+   "area": "cls",
+   "page": "/",
+   "detail": "img without width/height",
+   "evidence": "<img src=\"/assets/icons/home.png\" alt=\"\">"
+  },
+  {
+   "sev": "low",
+   "area": "perf",
+   "page": "/",
+   "detail": "img without loading attribute",
+   "evidence": "<img src=\"/assets/icons/hub.png\" alt=\"\">"
+  },
+  {
+   "sev": "low",
+   "area": "cls",
+   "page": "/",
+   "detail": "img without width/height",
+   "evidence": "<img src=\"/assets/icons/hub.png\" alt=\"\">"
+  },
+  {
+   "sev": "low",
+   "area": "perf",
+   "page": "/",
+   "detail": "img without loading attribute",
+   "evidence": "<img src=\"/assets/icons/manager.png\" alt=\"\">"
+  },
+  {
+   "sev": "low",
+   "area": "cls",
+   "page": "/",
+   "detail": "img without width/height",
+   "evidence": "<img src=\"/assets/icons/manager.png\" alt=\"\">"
+  },
+  {
+   "sev": "low",
+   "area": "perf",
+   "page": "/",
+   "detail": "img without loading attribute",
+   "evidence": "<img src=\"/assets/icons/polyqon.png\" alt=\"\">"
+  },
+  {
+   "sev": "low",
+   "area": "cls",
+   "page": "/",
+   "detail": "img without width/height",
+   "evidence": "<img src=\"/assets/icons/polyqon.png\" alt=\"\">"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/bootchain/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-11-pro-max/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-11-pro/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-11/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-12-mini/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-12-pro-max/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-12-pro/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-12/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-13-mini/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-13-pro-max/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-13-pro/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-13/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-14-plus/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-14-pro-max/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-14-pro/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-14/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-15-plus/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-15-pro-max/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-15-pro/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-15/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-16-plus/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-16-pro-max/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-16-pro/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-16/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-16e/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-17-pro-max/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-17-pro/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-17/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-17e/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-18-pro-max-us/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-18-pro-max/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-18-pro/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-2g/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-3g/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-3gs/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-4-cdma/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-4-gsm-2012/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-4-gsm/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-4s/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-5-global/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-5-gsm/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-5c-global/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-5c-gsm/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-5s-global/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-5s-gsm/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-6-plus/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-6/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-6s-plus/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-6s/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-7-global/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-7-gsm/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-7-plus-global/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-7-plus-gsm/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-8-global/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-8-gsm/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-8-plus-global/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-8-plus-gsm/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-air/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-duo/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-se-2020/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-se-3rd-generation/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-se/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-x-global/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-x-gsm/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-xr/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-xs-max-china/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-xs-max/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/apple-iphone-xs/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/devices/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/firmware/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/identify/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/jailbreaks/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/method/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/research/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/signing/",
+   "detail": "missing mainPage"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/ios/surface/",
+   "detail": "missing mainPage"
+  }
+ ]
+}

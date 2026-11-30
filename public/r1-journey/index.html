@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-section="rabbit-r1" data-theme="hub">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rabbit R1 — the build journey | Unbolt Inc.</title>
+  <meta name="description" content="How we built TWRP for the Rabbit R1, rooted CipherOS, installed Kali NetHunter and wired the phone into the lab — the full, honest build log.">
+  <link rel="canonical" href="https://www.getyahrootback.com/r1-journey/">
+  <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+  <link rel="stylesheet" href="/assets/r1.css?v=live-20261127">
+  <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <meta name="theme-color" content="#0b0806">
+  <meta name="color-scheme" content="dark">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="rabbit" href="/rabbit-r1/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+  <a data-dock="dl" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <a data-dock="nethunter" href="/nethunter/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 7.7 7.5 9 4.4-1.3 7.5-4.4 7.5-9V6z"/><path d="M8.5 10.5 11 13l4.5-4.5"/></svg><span class="dock-label">Nethunter</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+</nav>
+<div class="aurora-particles"></div>
+<header class="topbar"><div class="topbar-in"><a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a><span class="live" title="active research">live<span class="led"></span></span></div></header>
+<main class="page" id="main-content">
+  <article class="content">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/rabbit-r1/">R1</a><span>/</span><span>journey</span></nav>
+    <header class="r1-hero">
+        <svg class="r1-glyph" viewBox="0 0 200 200" aria-hidden="true">
+          <rect x="18" y="18" width="164" height="164" rx="34"/>
+          <rect class="screen" x="38" y="30" width="124" height="140" rx="26"/>
+          <circle cx="150" cy="62" r="12"/>
+          <rect x="62" y="168" width="76" height="6" rx="3"/>
+        </svg>
+      <span class="r1-kicker">Build log / 2026-11</span>
+      <h1 class="r1-title">How we built it<span class="r1-word">the R1 journey</span></h1>
+      <p class="r1-lede">A small red device with no volume buttons, a locked-down boot chain and a MediaTek preloader. This is the actual path we took: identify the hardware, get root, build recovery, split the slots, then put Kali on it. Every step was run on hardware we own.</p>
+      <div class="r1-meta">
+        <span class="r1-chip">start: 2026-11-02</span>
+        <span class="r1-chip cyan">TWRP 3.7.1_12-r1_techyminati</span>
+        <a class="r1-chip cyan" href="/rabbit-r1/">Device facts and photos →</a>
+      </div>
+    </header>
+
+          <aside class="ux-tldr">
+        <b>The short version</b>
+        <ul>
+          <li>Identified the R1 hardware and got root through the MediaTek preloader.</li>
+          <li>Built TWRP 3.7.1 from the R1 device tree and put it on slot B; Android stays on slot A.</li>
+          <li>Installed Kali NetHunter and wired the phone into the lab over Tailscale.</li>
+        </ul>
+        <p>Everything below is the full build log — expand it only if you want the detail.</p>
+      </aside>
+      <details class="ux-detail"><summary>Show the full 9-step build log</summary>
+<section class="r1-log" aria-label="The journey in order">
+      <article><b>01 · Identify the target</b><p>The board is <code>alps r1 (k65v1_64_bsp)</code> on a MediaTek <code>MT6765</code> arm64, A/B slots, running CipherOS 7 (Android 16), kernel <code>4.19.191-g6d50255ed13e</code>. The bootloader was already unlocked on our unit. There are no volume buttons, so a bad boot image cannot be recovered with a key combo.</p></article>
+      <article><b>02 · Get a way in</b><p>Fastboot is reached through the MediaTek preloader serial <code>0e8d:2000</code> with <code>mtkbootcmd.py</code> — not a normal reboot. Cold boot can drop to LK fastboot <code>0e8d:201c</code>, so the rule is: only enter fastboot when the device is reachable again. We pulled stock <code>boot_a</code>, <code>vbmeta_a</code> and <code>init_boot_a</code> to <code>~/r1-stock/wl/</code> before touching anything.</p></article>
+      <article><b>03 · Root slot A</b><p>We patched the active boot with Kitsune Magisk v31.0 (Luoxueowo fork), keeping verity and force-encrypt flags, then flashed <code>boot_a</code> and disabled verification on <code>vbmeta_a</code>. Verified by <code>magiskd</code> running, <code>/system/bin/su</code> resolving to Magisk and <code>/data/adb/modules</code> ready. An official Magisk app left from earlier was removed to avoid two root managers fighting.</p></article>
+      <article><b>04 · Find the recovery shortcut</b><p>A complete TWRP device tree already existed: <code>BenEngel98/custom_recovery_rabbitr1</code>, built on the thin AOSP <code>twrp-12.1</code> manifest rather than the 50 GB Omni tree. It carried the full MediaTek fstab, boot control, a prebuilt kernel and DTB. That turned a hand-port into a sync-and-build job.</p></article>
+      <article><b>05 · Actually build it</b><p>Four things had to be fixed: the tree landed in <code>device/rabbit/r1/twrp_r1/</code> but every path expected <code>device/rabbit/r1/</code>; <code>libhealthd.$(PRODUCT_PLATFORM)</code> did not exist; <code>TW_DEVICE_VERSION</code> had a duplicated <code>:=</code>; and the DTB/kernel had to come from our own stock boot, not the repo's older copies. Then the real trap: <code>mka recoveryimage</code> did nothing because this is a recovery-as-boot device — the correct target is <code>mka bootimage</code>.</p></article>
+      <article><b>06 · Make it boot</b><p>The first build reset back to the preloader. Reversing the AOSP init patch showed why: LK passes <code>androidboot.force_normal_boot=1</code>, so a recovery-only ramdisk took the normal Android path and died. The kernel command line needed <code>twrpfastboot=1</code>. With that added, TWRP came up: full UI, adb in recovery as root, USB gadget <code>22d9:2765</code>, version <code>3.7.1_12-r1_techyminati</code>.</p></article>
+      <article><b>07 · Split the slots</b><p>Slot A stayed CipherOS with root. Slot B got our TWRP boot image plus a <code>vbmeta</code> with verification and verity disabled, then we set B active. To enter recovery: bootloader → <code>--set-active=b</code> → reboot. To return: <code>--set-active=a</code> → reboot. Nothing in slot A was overwritten.</p></article>
+      <article><b>08 · Put Kali on it</b><p>NetHunter 2026.3 generic arm64 full was installed as a Kitsune module. The chroot lives at <code>/data/local/nhsystem/kali-arm64</code> (9.3 GB), with <code>nmap</code>, <code>python</code> and <code>sqlmap</code> verified inside it. On-device photos from 2026-11-27 confirm NetHunter 1.4.0, KeX and Store enabled with superuser grants, plus a local <code>root@localhost</code> shell.</p></article>
+      <article><b>09 · Wire it into the lab</b><p>Tailscale puts the R1 on the same mesh as the rig (<code>100.65.40.80</code> ↔ <code>100.105.1.63</code>). A durable tmux session, <code>r1-opencode</code>, runs the AI on the rig while the R1 acts as a thin client. That keeps the GPU work off the phone and the terminal in your pocket.</p></article>
+    </section>
+
+    </details>
+
+<section class="r1-log" aria-label="Hard limits">
+      <h2 class="sec-title">what it is not</h2>
+      <article><b>No buttons, no shortcuts</b><p>Recovery through the preloader serial is the only safe route when boot is broken. Never write <code>super</code> with mtkclient — only <code>boot</code>, <code>vbmeta</code> and <code>frp</code> are safe there.</p></article>
+      <article><b>No magic radio</b><p>Stock wifi has no monitor mode or injection. Real radio work needs an Alfa AWUS036ACHM on a powered OTG hub plus a custom kernel — a separate, larger project.</p></article>
+      <article><b>Backups or nothing</b><p>Anything staged only in <code>/tmp</code> was lost on reboot. The real backups are the images in <code>~/r1-stock/wl/</code>; the rest is documented history, not a recovery path.</p></article>
+    </section>
+
+    <section class="r1-log" aria-label="Evidence">
+      <h2 class="sec-title">evidence from the bench</h2>
+      <div class="r1-photos">
+        <figure><a href="/assets/shots/r1/twrp.jpg" target="_blank" rel="noopener"><img src="/assets/shots/r1/twrp.jpg" alt="TWRP 3.7.1 running on the Rabbit R1" loading="lazy"></a><figcaption>The finished TWRP on slot B.</figcaption></figure>
+        <figure><a href="/assets/shots/r1/modules.jpg" target="_blank" rel="noopener"><img src="/assets/shots/r1/modules.jpg" alt="NetHunter module enabled on the R1" loading="lazy"></a><figcaption>Kali NetHunter 1.4.0 enabled.</figcaption></figure>
+        <figure><a href="/assets/shots/r1/superuser.jpg" target="_blank" rel="noopener"><img src="/assets/shots/r1/superuser.jpg" alt="Superuser grants on the R1" loading="lazy"></a><figcaption>Superuser grants for NetHunter and friends.</figcaption></figure>
+        <figure><a href="/assets/shots/r1/root-shell.jpg" target="_blank" rel="noopener"><img src="/assets/shots/r1/root-shell.jpg" alt="Local root shell on the R1" loading="lazy"></a><figcaption>Local root shell on the device.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="r1-log" aria-label="Credits">
+      <h2 class="sec-title">credits &amp; custom work</h2>
+      <article><b>Upstream</b><p>NetHunter is by Offensive Security. The R1 TWRP device tree is by techyminati (<code>BenEngel98/custom_recovery_rabbitr1</code>). Kitsune is the Luoxueowo fork. Our build changes and documentation are published under GPL-3.0.</p></article>
+      <article><b>Want one built for your kernel?</b><p>NetHunter has to match the kernel and root solution you actually run. For a custom build for KernelSU or SU Next, email <a href="mailto:support@getyahrootback.com?subject=Custom%20NetHunter%20build">support@getyahrootback.com</a>.</p></article>
+    </section>
+  </article>
+</main>
+<footer class="footer"><div class="footer-in"><div class="footer-company">Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones</div><div><span class="logo-prompt">$</span> All research is tested on our own hardware.</div></div></footer>
+<script src="/assets/site.js?v=1270e0f7" defer></script>
+</body>
+</html>

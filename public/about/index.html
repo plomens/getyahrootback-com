@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html data-section="about" data-theme="manager" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>About — Unbolt Inc.</title>
+    <meta name="description" content="A small independent lab that roots its own Android hardware, publishes GPL-3.0 tools, and documents every step. No ads, no telemetry, own-device only.">
+    <meta property="og:title" content="About — Unbolt Inc.">
+    <meta property="og:description" content="A small independent lab that roots its own Android hardware, publishes GPL-3.0 tools, and documents every step. No ads, no telemetry, own-device only.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/about/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+  <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+      <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+      <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/about/">
+  <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+</div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+</div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+</div>
+</header>
+    <main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>About</span></nav>
+
+      <article class="content">
+        <h1>
+          About <span class="accent">/ Unbolt Inc.</span>
+</h1>
+        <p class="muted">
+          We're a small, independent lab. We buy retail Android phones, work out how they boot, and publish
+          the tools and the notes we make on the way. Nothing goes up here because it sounded right: it goes
+          up because we ran it, and because we kept the output.
+</p>
+        <div class="brand-tabs eco-nav" id="about-nav">
+          <a class="brand-tab" href="#what">What it is</a>
+          <a class="brand-tab" href="#made">Made by hand</a>
+          <a class="brand-tab" href="#tools">Tools</a>
+          <a class="brand-tab" href="#principles">Principles</a>
+          <a class="brand-tab" href="#testing">Testing</a>
+          <a class="brand-tab" href="#lab">The lab</a>
+          <a class="brand-tab" href="#timeline">Timeline</a>
+          <a class="brand-tab" href="#contact">Contact</a>
+</div>
+
+        <h2 class="sec-title" id="what">what unbolt is</h2>
+        <p>
+          Unbolt Inc. is a research outfit, not a store. We take retail Android phones — the ones with the
+          bootloader locked and the interesting parts hidden — and work out how they boot, what signs what,
+          and where the locks actually live. Then we build the tools that make that knowledge usable:
+          firmware downloaders, a rooting toolkit, a theming suite, a launcher.
+</p>
+        <p>
+          Our beat is <strong>Android as a whole</strong>. The device wiki covers 16 brands, the method matrix
+          scores Magisk, KernelSU, APatch and per-boot root for any phone that can run them, and the payload
+          library indexes public late-load payloads by build rather than by brand.
+          <strong>Samsung is our speciality</strong> — that is where we own the hardware, take the boot chain
+          apart ourselves, and can say a thing is verified instead of repeated.
+</p>
+        <p>
+          The work started with one phone: a Galaxy Z Fold 6 (<code>SM-F956B</code>, q6q, Snapdragon 8 Gen 3)
+          whose OEM-unlock toggle vanished after an update. Rather than repeat forum folklore, we dumped the
+          boot chain — <code>xbl</code>, <code>abl</code>, TrustZone, <code>vbmeta</code> — and read it. That
+          turned into a device wiki of <strong>292 device pages across 16 brands (26 officially verified)</strong>, a reference map of the
+          Android boot chain, and six shipping tools.
+</p>
+        <p>
+          Everything we publish is free and GPL-3.0. There is no account, no paid tier, no “pro” build, and no
+          support contract. If a page here helps you open a phone you already own, it is doing its job. If a page is
+          wrong, <a href="/devices/submit/">tell us</a> and we'll fix the page rather than the sentence.
+</p>
+
+        <h2 class="sec-title" id="made">how this site is made</h2>
+        <p>
+          The 292 device pages are seeded from a spec list and tagged as stubs until someone checks them against
+          the manufacturer's own sheet. 26 have been through that check, so they carry the source link and the
+          date. The research pages are different: they're written by hand, after the work, from the logs and
+          dumps we kept. Where a number appears on this site, it came out of a command.
+</p>
+        <p>
+          Which means two things you can hold us to. If a hash doesn't match the file you downloaded, that's a
+          bug and we want the report. If a claim on a page is wrong, we'd rather correct it in public than defend
+          it in private. Both have happened, and both are logged in the research section.
+</p>
+
+        <h2 class="sec-title" id="tools">the tools</h2>
+        <p class="muted">
+          One job each, no overlap by accident. Full artifacts, sizes and hashes on
+          <a href="/downloads/">Downloads</a>.
+</p>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead>
+              <tr>
+                <th>tool</th>
+                <th>what it does</th>
+                <th>current</th>
+                <th>where</th>
+</tr>
+</thead>
+            <tbody>
+              <tr>
+                <td><strong>Orbit</strong></td>
+                <td><strong>Samsung firmware straight from FUS</strong><br>full speed, no login, per-partition extraction and decrypt.</td>
+                <td>3.3.33</td>
+                <td><a href="/downloads/#pc">download</a> · <a href="/tools/orbit/">docs</a></td>
+</tr>
+              <tr>
+                <td><strong>RootForge</strong></td>
+                <td>Profiles the connected phone and ranks every rooting route for that exact build, then fetches the right files.</td>
+                <td>3.3.51</td>
+                <td><a href="/downloads/#pc">download</a></td>
+</tr>
+              <tr>
+                <td><strong>PolyQon</strong></td>
+                <td>One UI theming without a custom ROM: colour slots, quick settings, clock, battery, edge lighting, boot animations.</td>
+                <td>0.9.330 · module 0.9.58</td>
+                <td><a href="/downloads/#apk">download</a> · <a href="/tools/polyqon/">docs</a></td>
+</tr>
+              <tr>
+                <td><strong>Unbolt Hub</strong></td>
+                <td>The control panel: device dashboard, tool launcher, update checks, PolyQon accent sync and the offline Playground.</td>
+                <td>0.17.12</td>
+                <td><a href="/downloads/#apk">download</a></td>
+</tr>
+              <tr>
+                <td><strong>Unbolt Manager</strong></td>
+                <td>The root manager: Command Center, Module Lab with trial installs and a post-boot check, module store, WebUI sandbox, Xposed, Superuser, Terminal and App Control.</td>
+                <td>1.1.54</td>
+                <td><a href="/downloads/#apk">download</a></td>
+</tr>
+              <tr>
+                <td><strong>Unbolt Home</strong></td>
+                <td>A One UI-style Android launcher: app grid, dock, drawer, folders, gestures, hidden apps, notification dots, Spaces layout presets, app-pair shortcuts and backup/restore. Optional PolyQon theme sync. Requires Android 8+ (min SDK 26); the current build is 0.21.46.</td>
+                <td>0.21.51</td>
+                <td><a href="/downloads/#apk">download</a> · <a href="/tools/unbolt-home/">docs</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+
+        <h2 class="sec-title" id="principles">principles</h2>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Own device only</span><span class="method-chip green">rule</span></div>
+            <p class="method-what">
+              We root hardware we own or have written permission to touch. We do not unlock someone else's
+              phone, bypass a lock you cannot prove is yours, or run a remote-unlock service. The second Fold 6
+              in the lab is a <strong>read-only donor</strong>: firmware and partition dumps, never a flash.
+</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">GPL-3.0, source open</span><span class="method-chip green">licence</span></div>
+            <p class="method-what">
+              Every tool is GPL-3.0-or-later, including Unbolt Home; its upstream Launcher3/AOSP-derived parts
+              keep their Apache-2.0 notices. Full source is published on Codeberg for every tag that has been
+              cut. Ports and ideas are attributed on the <a href="/credits/">credits page</a> — if we missed
+              you, it gets fixed.
+</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">No telemetry</span><span class="method-chip green">privacy</span></div>
+            <p class="method-what">
+              No analytics SDK, no crash reporter, no advertising ID, no account. The apps make exactly the
+              calls you can see: an update check against this site's manifest, a firmware download you start,
+              and the Hub's public view counter. This site sets no cookies.
+</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">No ads, no paywall</span><span class="method-chip green">free</span></div>
+            <p class="method-what">
+              Nothing here is sponsored, gated, or “free for now”. There is a <a href="/donate/">donate page</a>
+              if you want to keep the lab running; it buys nothing and unlocks nothing.
+</p>
+</div>
+</div>
+        <p>
+          Too many Android rooting tools take public exploits or leaked Qualcomm loaders, wrap them in
+          encrypted containers, and charge a rental fee to use them. We got tired of hitting paywalls while
+          trying to root our own Fold 6, so we started writing our own GPL-3.0 tools and publishing our
+          notes for free.
+</p>
+        <p class="muted">
+          What we are not: an unlocking service, a repair shop, a ROM kitchen, or a source of pre-rooted
+          firmware for someone else's device. If a request needs a phone we cannot hold, we say no.
+</p>
+
+        <h2 class="sec-title" id="testing">how we test</h2>
+        <p>
+          A release is not “done” because it compiles. The order is always the same:
+</p>
+        <ol>
+          <li><strong>Real hardware first.</strong> Every build is installed on the lab Fold 6 — daily driver,
+              bit 4, bootloader locked — before it is published. No emulator-only releases.</li>
+          <li><strong>State the risk, then the recovery.</strong> Before a step that can brick or wipe, the
+              recovery path is written down and tested: which partition image, which mode, which command.</li>
+          <li><strong>Verify the claim.</strong> If a page says a flag changed, we show the before/after dump.
+              If a tool says root is active, it runs <code>su</code> and shows the uid. Screenshots come from
+              the device, not a mockup.</li>
+          <li><strong>Second device for reads.</strong> The bit-2 Fold 6 is used to compare firmware and
+              partition dumps against the bit-4 phone — read-only, no writes, no leftover files.</li>
+          <li><strong>Cloud coverage.</strong> UI and compatibility runs go through TestingBot (Android 13–17)
+              and Samsung Remote Test Lab (One UI 9) when a physical device is not available.</li>
+          <li><strong>Publish the receipt.</strong> Every artifact ships with its byte size and SHA-256 in
+              <a href="/assets/versions.json">versions.json</a>, and the same numbers are printed on the
+              download card.</li>
+</ol>
+
+        <h2 class="sec-title" id="lab">the device lab</h2>
+        <p>
+          The lab is deliberately small: two phones, a Linux workstation, and a lot of logs.
+</p>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead>
+              <tr>
+                <th>role</th>
+                <th>hardware</th>
+                <th>state</th>
+</tr>
+</thead>
+            <tbody>
+              <tr>
+                <td>exploit test state</td>
+                <td>Galaxy Z Fold 6 <code>SM-F956B</code> · q6q · Snapdragon 8 Gen 3 · <code>F956BXXS4DZI1</code> (Sept 2026 patch, bit 4)</td>
+                <td>bootloader locked · active per-boot root via <code>CVE-2026-43499</code> + KernelSU-Next (<code>0x400</code> slab stride build)</td>
+</tr>
+              <tr>
+                <td>firmware analysis image</td>
+                <td>Galaxy Z Fold 6 <code>SM-F956B</code> · <code>F956BXXU4EZIH</code> (One UI 8.5 / bit 4)</td>
+                <td>offline <code>abl.elf</code> UEFI decompression, partition diffing, PolyQon One UI 8.5 verification</td>
+</tr>
+              <tr>
+                <td>read-only donor</td>
+                <td>Galaxy Z Fold 6 <code>SM-F956B</code> · bit 2 firmware</td>
+                <td><strong>stock, unmodified</strong><br>dumps and comparisons only</td>
+</tr>
+              <tr>
+                <td>workstation</td>
+                <td>Linux · adb, fastboot, Heimdall, Odin, lz4, Ghidra</td>
+                <td>builds, packages, signs, hashes</td>
+</tr>
+</tbody>
+</table>
+</div>
+        <p>
+          The Fold 6 story is the whole reason this site exists. Samsung shipped the phone with an OEM-unlock
+          toggle, then an update hid it. The common answer was “Samsung removed the unlock code”. That is
+          wrong: the code is still in the bit-4 <code>abl</code>. A single boot flag,
+          <code>androidboot.other.locked=1</code>, hides the row. With temporary root,
+          <code>resetprop -n ro.boot.other.locked 0</code> brings it back — and tapping it really does set the
+          unlock request. It still does not unlock the phone: Download Mode refuses, because the decision is a
+          one-way QFPROM fuse written in TrustZone. The full map, the dumps and the dead ends are in
+          <a href="/evidence/">the Android reference</a> and on <a href="/status/">the live status page</a>.
+</p>
+        <p>
+          That is also why root here is <strong>temporary</strong>: KernelSU-Next through a kernel exploit,
+          re-applied after each reboot, with the bootloader still locked. It does not pretend to be permanent, and it is enough
+          to do real work.
+</p>
+
+        <h2 class="sec-title" id="timeline">timeline</h2>
+        <div class="timeline">
+          <div class="tl-item hot">
+            <div class="tl-date">2026-11-09</div>
+            <div class="tl-body">
+              <h2>Unbolt One — the first stable release</h2>
+              <div class="tl-content">
+                <p>
+                  The whole family is built and released in one wave: every desktop tool rebuilt and verified, and the
+                  biggest Android update we have made — the launcher, the control panel, the theming
+                  suite and the root manager. Unbolt One is the first release we call stable. Alongside it the
+                  site gains the reference hub: start, tools, glossary, firmware, ADB, method pages, the
+                  CVE tracker and troubleshooting.
+</p>
+</div>
+</div>
+</div>
+          <div class="tl-item hot">
+            <div class="tl-date">2026-11-01</div>
+            <div class="tl-body">
+              <h2>The Alive wave</h2>
+              <div class="tl-content">
+                <p>
+                  Every app keeps the five plain destinations and adds a shared motion language: spring press,
+                  accent glow, staggered cards, animated preset previews and busy-status motion. Auto / Full /
+                  Balanced / Reduced profiles scale the effects from 120 Hz flagships to low-RAM phones, and just
+                  as importantly, turn them off when the hardware or the user asks for less. Nothing was removed.
+</p>
+</div>
+</div>
+</div>
+          <div class="tl-item">
+            <div class="tl-date">2026-10</div>
+            <div class="tl-body">
+              <h2>The reference goes up</h2>
+              <div class="tl-content">
+                <p>
+                  The Android boot-chain map, the unlock-gate anatomy, the partition tables and the hashed
+                  artifacts from our own phone are published as one reference. The device wiki passes
+                  292 device pages across 16 brands (26 officially verified).
+</p>
+</div>
+</div>
+</div>
+          <div class="tl-item">
+            <div class="tl-date">2026-10-26</div>
+            <div class="tl-body">
+              <h2>Orbit, RootForge and PolyQon go public</h2>
+              <div class="tl-content">
+                <p>
+                  First public builds: a FUS firmware downloader, a rooting toolkit, and a One UI theming
+                  suite. Linux <code>.deb</code> and Windows <code>.exe</code>, no installer tricks, no
+                  bundled offers.
+</p>
+</div>
+</div>
+</div>
+          <div class="tl-item hot">
+            <div class="tl-date">2026-10-28</div>
+            <div class="tl-body">
+              <h2>The OEM-unlock row comes back — the gate does not</h2>
+              <div class="tl-content">
+                <p>
+                  On the bit-4 Fold 6 the hidden Developer-options row is restored with temporary root and the
+                  unlock request is set. Download Mode still refuses and the bootloader stays locked; the
+                  write-up names the fuse, the TrustZone call and the KnoxGuard state as the remaining gate.
+                  Same day: Unbolt Home enters production.
+</p>
+</div>
+</div>
+</div>
+          <div class="tl-item hot">
+            <div class="tl-date">2026-10-29</div>
+            <div class="tl-body">
+              <h2>Tool refresh and a rebuilt downloads page</h2>
+              <div class="tl-content">
+                <p>
+                  RootForge 2.4.5, PolyQon 0.2.19 with module 0.3.5, and Unbolt Hub 0.6.3 (release-signed APK).
+                  The downloads page is rebuilt around per-tool cards with screenshots, sizes and hashes.
+</p>
+</div>
+</div>
+</div>
+          <div class="tl-item">
+            <div class="tl-date">2026-10-31</div>
+            <div class="tl-body">
+              <h2>Unbolt Home reaches 0.14.4</h2>
+              <div class="tl-content">
+                <p>
+                  The launcher is release-signed at 0.14.4. Current features include the One UI preset, Spaces
+                  layout presets, app-pair shortcuts, JSON settings profiles, per-display layouts and PolyQon
+                  theme sync. 0.14.4 itself is a branding cleanup; Simple/Advanced modes are not shipped yet.
+                  Follow the <a href="/#log">log</a>.
+</p>
+</div>
+</div>
+</div>
+</div>
+
+        <h2 class="sec-title" id="contact">contact &amp; community</h2>
+        <p>
+          Three addresses, one inbox behind them. Pick the one that matches what you are writing about so it does
+          not get lost.
+</p>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead><tr><th scope="col">write to</th><th scope="col">about</th></tr></thead>
+            <tbody>
+              <tr>
+                <td data-label="address"><a href="mailto:support@getyahrootback.com">support@getyahrootback.com</a></td>
+                <td data-label="about">Anything general: questions about a guide, a correction, a credit we got wrong, a device or build we are missing, or a bug report. Bug reports are fastest with the model, the build, the region, the exact command and the exact error.</td>
+</tr>
+              <tr>
+                <td data-label="address"><a href="mailto:security@getyahrootback.com">security@getyahrootback.com</a></td>
+                <td data-label="about">A vulnerability in one of our tools, or a problem with this site itself. If it is about someone else's software, tell the people who make it as well.</td>
+</tr>
+              <tr>
+                <td data-label="address"><a href="mailto:loaders@getyahrootback.com">loaders@getyahrootback.com</a></td>
+                <td data-label="about">Samsung Qualcomm EDL loader requests only: the model code and the build string. That is the queue the loader pages refer to, so requests sent anywhere else may sit unread.</td>
+</tr>
+</tbody>
+</table>
+</div>
+        <p class="dl-fineprint">There is also a <a href="/about/#feedback">feedback form</a> if you would rather not use email.</p>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Live status</span><span class="method-chip blue">state</span></div>
+            <p class="method-what">The unlock state of the lab phone, the current build, and what changed last — updated as we go.</p>
+            <a class="method-chip blue" href="/status/">Open the status page →</a>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Community</span><span class="method-chip green">forum + chat</span></div>
+            <p class="method-what">XDA, Reddit and the build-log threads — links and ground rules in one place.</p>
+            <a class="method-chip blue" href="/community/">Open the community page →</a>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Device wiki</span><span class="method-chip amber">contribute</span></div>
+            <p class="method-what">Documented a device we are missing? Send the model, build and what worked.</p>
+            <a class="method-chip blue" href="/devices/submit/">Submit a device →</a>
+</div>
+</div>
+
+        <h2 class="sec-title" id="feedback">feedback</h2>
+        <p class="muted">
+          Spotted a bug, or got a feature you want? Leave a note — it drops straight into our inbox.
+</p>
+        <form id="feedback-form" class="feedback-form" autocomplete="off">
+          <label for="fb-name">Name <span class="muted">(optional)</span></label><input type="text" id="fb-name" maxlength="120" placeholder="Anon is fine"><label for="fb-type">What Is It?</label><select id="fb-type"><option value="suggestion">Suggestion</option><option value="bug">Bug Report</option><option value="feature">Feature Request</option><option value="other">Other</option></select><label for="fb-message">Message</label><textarea id="fb-message" rows="5" maxlength="4000" placeholder="Tell us what you think…" required></textarea><input type="text" name="website" id="fb-website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit" class="btn primary" id="fb-send">Send</button>
+          <div id="fb-status" class="muted" role="status"></div>
+</form>
+        <script src="/assets/feedback.js?v=2" defer></script>
+</article>
+</main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">
+          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+</div>
+        <div>
+          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+</div>
+        <div class="footer-links">
+          <a href="/devices/">Devices</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/corrections/">Corrections</a>
+          <a href="/donate/">Donate</a>
+        <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start here</a>
+          
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span>
+          <span class="visit-total" id="visit-total">—</span> views
+          <span class="visit-sep">·</span>
+          <span class="visit-today" id="visit-today">—</span> today
+</div>
+</div>
+</footer>
+    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
+  <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
+</html>

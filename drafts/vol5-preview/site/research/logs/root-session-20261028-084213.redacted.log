@@ -1,0 +1,14 @@
+=== snapshot 20261028-084213 (auto) ===
+serial:      [redacted]
+model:       SM-F956B
+device:      q6q
+fingerprint: samsung/q6qxxx/q6q:16/BP4A.251205.006/F956BXXS4DZI1:user/release-keys
+build:       BP4A.251205.006.F956BXXS4DZI1
+spl:         2026-09-05
+vbmeta:      green / locked
+warranty:    1  kg=0x1
+rp/bit:      11
+root:        
+ksud:        
+modules:
+  <no kernelsu module>

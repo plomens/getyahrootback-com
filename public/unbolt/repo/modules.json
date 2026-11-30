@@ -1,0 +1,32 @@
+{
+  "name": "Unbolt module catalog",
+  "updated": "2026-11-10",
+  "modules": [
+    {
+      "id": "polyqon_bootanim_bolt_inner",
+      "name": "Bolt boot animation \u2014 inner screen",
+      "version": "1.0",
+      "versionCode": 1,
+      "author": "Unbolt Inc.",
+      "description": "Unbolt bolt intro sized for the Fold's inner display. Systemless Magisk/KernelSU module; the stock animation is never overwritten.",
+      "homepage": "https://www.getyahrootback.com/tools/polyqon/",
+      "download": "https://www.getyahrootback.com/unbolt/repo/unbolt-bolt-inner.zip",
+      "sha256": "e70301af8070a26cbc0cc7942f29ed4abce0a50c3951cfe9c03f4637a7400aa5",
+      "size": 628340,
+      "compatible": []
+    },
+    {
+      "id": "polyqon_bootanim_bolt_cover",
+      "name": "Bolt boot animation \u2014 cover screen",
+      "version": "1.0",
+      "versionCode": 1,
+      "author": "Unbolt Inc.",
+      "description": "The same bolt intro sized for the cover display. Systemable module, removable at any time.",
+      "homepage": "https://www.getyahrootback.com/tools/polyqon/",
+      "download": "https://www.getyahrootback.com/unbolt/repo/unbolt-bolt-cover.zip",
+      "sha256": "6ea22a502e169e597da6c066e5391e29fa99879e27a4abf4316a8876b79f2f01",
+      "size": 260830,
+      "compatible": []
+    }
+  ]
+}

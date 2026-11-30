@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html data-theme="wiki" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Samsung Galaxy Z Fold 7 (SM-F966U) — Unbolt Inc.</title>
+    <meta name="description" content="Samsung Galaxy Z Fold 7: community report of a working systemless root (CVE-2026-43284 / DirtyFrag + KernelSU), bootloader state, specs and gotchas.">
+    <meta property="og:title" content="Samsung Galaxy Z Fold 7 (SM-F966U) — Unbolt Inc.">
+    <meta property="og:description" content="Samsung Galaxy Z Fold 7: community report of a working systemless root (CVE-2026-43284 / DirtyFrag + KernelSU), bootloader state, specs and gotchas.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/devices/samsung--galaxy-z-fold-7/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../../assets/style.css?v=120">
+  <link rel="stylesheet" href="/assets/light.css?v=1" media="(prefers-color-scheme: light)" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4"></script>
+    <link rel="icon" type="image/png" href="../../assets/favicon.png">
+      <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+      <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  </head>
+  <body>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="../../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="../../devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="../../methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="android" href="../../evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" href="../../downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <a data-dock="community" href="../../community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="../../credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="about" href="../../about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+  <a data-dock="donate" href="../../donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="../../"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="../../">home</a><span>/</span><a href="/devices/">devices</a><span>/</span><a href="/devices/samsung/">Samsung</a><span>/</span><span>Samsung Galaxy Z Fold 7 (SM-F966U)</span>
+        </nav>
+        <aside class="toc">
+          <div class="toc-title">
+            On this page
+          </div>
+          <a class="toc-lvl2" href="./#official-specs">Official specifications</a><a class="toc-lvl2" href="./#root-methods-what-works">Root methods (what works)</a><a class="toc-lvl2" href="./#unlock-notes">Unlock notes</a><a class="toc-lvl2" href="./#gotchas">Gotchas</a><a class="toc-lvl2" href="./#sources">Sources</a><a class="toc-lvl2" href="./#submitted-by">Submitted by</a>
+        </aside>
+        <article class="content">
+          <h1>
+            Samsung Galaxy Z Fold 7
+          </h1>
+          <ul>
+            <li>
+              <strong>Brand:</strong> Samsung
+              </li>
+            <li>
+              <strong>Model:</strong> SM-F966U (US carrier models) · SM-F966U1 (US unlocked) · SM-F966B (global)
+              </li>
+            <li>
+              <strong>Released:</strong> July 2025
+              </li>
+            <li>
+              <strong>Android version:</strong> 16 (One UI 8) at launch · reported running 17 (One UI 9)
+              </li>
+            <li>
+              <strong>Kernel:</strong> 6.6.127 (reported on One UI 9)
+              </li>
+            <li>
+              <strong>SoC:</strong> Snapdragon 8 Elite for Galaxy (SM8750-AB)
+              </li>
+            <li>
+              <strong>Bootloader:</strong> locked — no public unlock on One UI 8.5 or 9
+              </li>
+            <li>
+              <strong>Root status:</strong> community report — CVE-2026-43284 (DirtyFrag) + KernelSU fork. Not reproduced by Unbolt Lab.
+              </li>
+            </ul>
+
+          <h2 id="official-specs">
+            Official specifications
+          </h2>
+          <ul>
+            <li><strong>Display:</strong> 8.0&quot; LTPO AMOLED 2X (2184x1968), 1-120 Hz, 2600 nits peak</li>
+            <li><strong>Memory:</strong> 12 / 16 GB RAM, 256 GB / 512 GB / 1 TB</li>
+            <li><strong>Battery:</strong> 4400 mAh, 25 W wired</li>
+            <li><strong>Camera:</strong> 200 MP main + 12 MP ultrawide + 10 MP telephoto</li>
+            <li><strong>Sources:</strong>
+              <a href="https://www.gsmarena.com/samsung_galaxy_z_fold7-13826.php" target="_blank" rel="noopener noreferrer">GSMArena (facts only)</a> ·
+              <a href="https://www.samsung.com/us/smartphones/galaxy-z-fold7/" target="_blank" rel="noopener noreferrer">Samsung US</a>
+              (checked 2026-11-04)</li>
+          </ul>
+
+          <h2 id="root-methods-what-works">
+            Root methods (what works)
+          </h2>
+          <p><strong>Community report — DSrocks690, submitted 2026-10-30.</strong> Reproduced by us: no. Read the verification note before you rely on this.</p>
+          <ul>
+            <li><strong>Systemless root:</strong> CVE-2026-43284 (DirtyFrag) paired with the
+              <a href="https://github.com/diabl0w/KernelSU/releases/tag/samsung-v2.2" target="_blank" rel="noopener noreferrer">diabl0w KernelSU fork (samsung-v2.2)</a>,
+              built from the
+              <a href="https://github.com/mitschud/DirtyFrag/releases/tag/v1.16" target="_blank" rel="noopener noreferrer">DirtyFrag v1.16</a> release.
+              Tester reports it works on One UI 9 / kernel 6.6.127.</li>
+            <li><strong>What the tester states:</strong> Knox does not trip, Play Integrity stays intact, and everything works
+              <em>as long as it stays systemless</em>. Some KernelSU module tweaks (e.g. Frosty) behave badly.</li>
+            <li><strong>Persistent root:</strong> none — the bootloader is locked, so a patched boot image cannot be flashed.</li>
+          </ul>
+
+          <h2 id="unlock-notes">
+            Unlock notes
+          </h2>
+          <ul>
+            <li>The tester reports <strong>no bootloader unlock</strong> on One UI 8.5 / 9, matching the architectural blocker documented for the
+              <a href="../samsung--galaxy-z-fold-6/">SM-F956B</a>: signed PIT, AUTH-gated bootloader writes, and bit-downgrade refusal.</li>
+            <li><strong>Tester speculation (not verified):</strong> if a One UI 8.5 unlock trigger were ever found, most One UI 9 and earlier builds would likely be exploitable the same way.</li>
+          </ul>
+
+          <h2 id="gotchas">
+            Gotchas
+          </h2>
+          <ul>
+            <li><strong>D2 brick risk:</strong> writing to firmware partitions on a locked-bootloader device causes an irreversible D2 brick.</li>
+            <li><strong>OTA closes the window:</strong> later One UI builds are expected to patch CVE-2026-43284 the same way the current SMR patched CVE-2026-43499.
+              Disable OTA services (Shizuku-based tools or LSPosed modules such as OneUI Settings Hook).</li>
+            <li><strong>SU apps are dangerous here:</strong> anything that silently writes <code>/system</code> on a locked device can cause a D2 brick.
+              Research what you install before granting root.</li>
+          </ul>
+
+          <h2 id="sources">
+            Sources
+          </h2>
+          <ul>
+            <li><a href="https://github.com/mitschud/DirtyFrag/releases/tag/v1.16" target="_blank" rel="noopener noreferrer">mitschud/DirtyFrag v1.16</a> — Android chain for CVE-2026-43284.</li>
+            <li><a href="https://github.com/diabl0w/KernelSU/releases/tag/samsung-v2.2" target="_blank" rel="noopener noreferrer">diabl0w/KernelSU samsung-v2.2</a> — Samsung-compatible KernelSU build.</li>
+            <li>CVE-2026-43284 background: xfrm-ESP page-cache write (DirtyFrag family), disclosed 2026-05-07;
+              see <a href="../../research/">our research notes</a> and <a href="https://github.com/V4bel/dirtyfrag" target="_blank" rel="noopener noreferrer">V4bel/dirtyfrag</a>.</li>
+            <li>Device identity and specs: Samsung US product page + GSMArena (facts only).</li>
+          </ul>
+
+          <h2 id="submitted-by">
+            Submitted by
+          </h2>
+          <p>DSrocks690, 2026-10-30, via the device submission form.</p>
+          <p class="muted"><strong>Verification (2026-11-04):</strong> we checked that SM-F966U is the US Galaxy Z Fold 7, that both linked repositories resolve,
+            and that CVE-2026-43284 is the DirtyFrag xfrm-ESP page-cache write — which our own kernel-CVE research already documents, including the
+            "later SMRs patch it" risk. The root result, the Knox state and the Play Integrity claim were <strong>not</strong> reproduced on hardware we own.
+            Treat this as a lead to test, not a verified method.</p>
+          <span class="fresh-badge unknown">community report — sources checked, not reproduced by us</span>
+          <div class="dev-foot">
+            <a class="btn ghost" href="../../methods/">What Do These Methods Mean?</a><a class="btn ghost" href="../submit/">Correct This Page</a>
+          </div>
+                        </article>
+                      </main>
+<footer class="footer">
+                        <div class="footer-in">
+                          <div class="footer-company">
+                            Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+                          </div>
+                          <div>
+                            <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+                            </div>
+                            <div class="footer-links">
+                              <a href="../">Devices</a>
+                              <a href="../../downloads/">Downloads</a>
+                              <a href="../../community/">Community</a>
+                              <a href="/search/">Search</a>
+                              <a href="../../about/">About</a>
+                              <a href="../../donate/">Donate</a>
+                            <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start</a>
+          <a href="/tools/">Tools</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+                            <div class="visit-counter" id="visit-counter" title="live site traffic">
+                              <span class="visit-pip"></span>
+                              <span class="visit-total" id="visit-total">—</span> views
+                                <span class="visit-sep">·</span>
+                                <span class="visit-today" id="visit-today">—</span> today
+                                </div>
+                              </div>
+                            </footer>
+                            <script src="../../assets/site.js?v=41" defer></script><script src="../../assets/lightbox.js?v=1" defer></script>
+                          <script src="/assets/achievements.js?v=8" defer></script></body>
+                        </html>

@@ -1,0 +1,128 @@
+{
+  "schema": 3,
+  "ecosystemApi": 1,
+  "channel": "stable",
+  "channels": [
+    "stable"
+  ],
+  "updated": "2026-11-24T12:37:53Z",
+  "tools": {
+    "unbolt-hub": {
+      "version": "0.17.12",
+      "notes": "Unbolt Hub 0.17.12 \u2014 suite chrome across the app, the live site as the front page, 1 dp hairlines at every density and status icons that follow light mode.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
+      "desktopVersion": "3.3.43",
+      "whatsNew": [
+        "Updates can now install every family app: verified SHA-256 download, silent root install, Update all.",
+        "Live site sync \u2014 the app follows the published manifest and falls back to the bundled copy offline.",
+        "Tools and Updates now use the Playground card style."
+      ],
+      "apk": "/downloads/UnboltHub-0.17.12.apk",
+      "apkVersion": "0.17.12",
+      "apkSize": 21829779,
+      "apkSha256": "c4ac69c1093e6f7219a850fd875327a4982ed6357e104085158236f9545d5651",
+      "deb": "/downloads/hub-qt_3.3.43_all.deb",
+      "debSize": 574380,
+      "debSha256": "c471c75be17dcdd92cec41713dde2ce613c8a4d9b90df17ed605d1274999f59e",
+      "exe": "/downloads/UnboltHub.exe",
+      "exeSize": 77904042,
+      "exeSha256": "1ada6acb2fa313472e570cabd5b9cc6274280a36e79ce403117f01c51e514692"
+    },
+    "rootforge": {
+      "version": "3.3.51",
+      "notes": "RootForge 3.3.51 \u2014 reads the connected phone, ranks the rooting routes that fit it and fetches the matching files, with LSPosed, superuser and a gated temp-root chain.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge/archive/vol5.tar.gz",
+      "whatsNew": [
+        "LSPosed and superuser management in the same window.",
+        "Gated temp-root chain \u2014 every destructive step still asks first.",
+        "Device-matched root matrix, unlock wizard and firmware flash.",
+        "Verified-boot, SELinux, Zygisk and module status on the overview."
+      ],
+      "deb": "/downloads/rootforge-qt_3.3.51_all.deb",
+      "debSize": 3474716,
+      "debSha256": "808a1d56b13a58128774a104c60104986d37d5a4f5ca00f1c21326958d5633bb",
+      "exe": "/downloads/RootForge.exe",
+      "exeSize": 78979757,
+      "exeSha256": "cadb4ed5867c241c5afae537dbad596bf54ee3fc49f0e8c1ddd4eec0a113402c"
+    },
+    "orbit": {
+      "version": "3.3.33",
+      "notes": "Orbit 3.3.33 \u2014 Samsung FUS firmware download and per-partition extraction, with an anti-rollback gate and a background firmware watcher.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/orbit/archive/vol5.tar.gz",
+      "whatsNew": [
+        "Anti-rollback gate blocks or warns before a lower update bit is downloaded.",
+        "Firmware watcher re-checks Samsung's server and reports new builds.",
+        "Flat seamless shell with accent cards and recent activity.",
+        "Direct FUS download, decryption and per-partition extraction, no account."
+      ],
+      "deb": "/downloads/orbit-qt_3.3.33_all.deb",
+      "debSize": 4730486,
+      "debSha256": "3e9174c42af89df3700e41d4070cd84f14292c14ac393b2221dd1114f245a1f1",
+      "exe": "/downloads/Orbit.exe",
+      "exeSize": 78019613,
+      "exeSha256": "f281fb3889a65b03c68e31166a31bc4937a1a144f45456f259742373508ffb30"
+    },
+    "polyqon-xposed": {
+      "version": "0.9.58",
+      "notes": "PolyQon Xposed module 0.9.58 \u2014 pure libxposed API 102, remote-preferences transport, a DexKit resolver, the status-bar clock gradient rendering across the full width, a crash guard that keeps SystemUI up, and a file-only transport marker so the gradient controls can be driven from a shell.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon-xposed/archive/vol5.tar.gz",
+      "whatsNew": [
+        "A marker file (/data/local/tmp/polyqon-conf-file-only) makes the module read its conf from the file directly, so a shell can drive every gradient control.",
+        "New tools/gradient-controls-check.sh applies and clears every gradient control in one pass, two SystemUI restarts total."
+      ],
+      "apk": "/downloads/polyqon-xposed-0.9.58.apk",
+      "apkVersion": "0.9.58",
+      "apkSize": 1140209,
+      "apkSha256": "a38b5793e363a95096867ee371be925ae66bb983986b8257161d7f0b4f514bc6"
+    },
+    "polyqon": {
+      "version": "0.9.330",
+      "notes": "PolyQon 0.9.330 \u2014 per-setting Apply and Reset, a boot catalogue preview sheet, a One UI 7 support card, the overlay enabled with --user 0, and target API 37, desktop 3.4.59.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
+      "desktopVersion": "3.4.59",
+      "whatsNew": [
+        "A status-bar inset bridge so no header sits under the clock.",
+        "An app-icon picker with four looks.",
+        "Saved and Community headings centred and tidy."
+      ],
+      "apk": "/downloads/polyqon-app-0.9.330-webview.apk",
+      "apkVersion": "0.9.330",
+      "apkSize": 24349041,
+      "apkSha256": "a7838a613efb988fb97c655ef9a22e197e3d9ed77c3fd6a0df9d452aed2ae13a",
+      "deb": "/downloads/polyqon-qt_3.4.59_all.deb",
+      "debSize": 9573614,
+      "debSha256": "40b86f40ab8678d3ad08692a9214cb2eee6d7b25995691f0d5cf0f892827ce1c",
+      "exe": "/downloads/PolyQon.exe",
+      "exeSize": 105538739,
+      "exeSha256": "863582a26195fd2c94456c817273c2a9f90dc398dcb2c6ba048b52bcc6bf3b07"
+    },
+    "unbolt-home": {
+      "version": "0.21.51",
+      "notes": "Unbolt Home 0.21.51 \u2014 rotation and fold layout fixed (profile recreate), release-signed. Tested on One UI 8.5 and 7.0 and on the API 35/36 emulator matrix.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
+      "whatsNew": [
+        "Four app-icon looks, switched live from Appearance.",
+        "A header title that names the tab you are on.",
+        "A tutorial on first launch, replayable from More."
+      ],
+      "apk": "/downloads/UnboltHome-0.21.51-release.apk",
+      "apkVersion": "0.21.51",
+      "apkSize": 20024750,
+      "apkSha256": "acd0947863b3a00fb2ba80e562e4bf3fecc1fcc26c7b33e03b22f35b3e67c4c8"
+    },
+    "unbolt-manager": {
+      "version": "1.1.54",
+      "notes": "Unbolt Manager 1.1.54 \u2014 targets API 36 with JDK 21, ships the AIDL root-service bridge alongside the five-tab dock and Module Lab.",
+      "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
+      "whatsNew": [
+        "Reboot targets: system, recovery, download mode, EDL, SystemUI restart and power off.",
+        "An app-icon picker with four looks, and a light theme that is properly readable.",
+        "Xposed repo rows show each module's summary before you open it."
+      ],
+      "apk": "/downloads/UnboltManager-1.1.54-release.apk",
+      "apkVersion": "1.1.54",
+      "apkSize": 15188118,
+      "apkSha256": "d17f32b4a1b51f9222e1e4655148dbed981d84bc04022b6cd0119379b228b4be"
+    }
+  }
+}

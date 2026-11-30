@@ -1,0 +1,4168 @@
+{
+ "files": 355,
+ "findings": [
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/404.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/404.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/about/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/about/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/community/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/community/reddit-journey-progress.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/community/reddit-short-punchy.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/community/reddit-technical-root.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/credits/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--rog-phone-6/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--rog-phone-6/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--rog-phone-9/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--rog-phone-9/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--zenfone-12-ultra/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--zenfone-12-ultra/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--zenfone-8/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--zenfone-8/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--zenfone-9/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus--zenfone-9/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/asus/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/fold6/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/fold6/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-10-pro-xl/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-10-pro-xl/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-10-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-10-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "low",
+   "area": "cls",
+   "page": "/devices/google--pixel-10-pro/",
+   "detail": "img without width/height",
+   "evidence": "<img class=\"dev-photo\" src=\"../../assets/devices/google--pixel-10-pro.jpg\" alt=\"Google Pix"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-10/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-10/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-10a/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-10a/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-11-pro-fold/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-11-pro-fold/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-11/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-11/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-8-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-8-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-8/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-8/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-9-pro-fold/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-9-pro-fold/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-9-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-9/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-9a/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google--pixel-9a/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/google/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--50/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--50/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--gt/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--gt/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--magic8-lite/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--magic8-lite/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--play-20/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--play-20/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--x7/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--x7/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--x8-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--x8-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--x8/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor--x8/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/honor/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--honor-magic-6-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--honor-magic-6-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--mate-50/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--mate-50/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--mate-60/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--mate-60/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--mate-70/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--mate-70/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--mate-xt-ultimate-design/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--mate-xt-ultimate-design/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-8/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-8/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-8i/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-8i/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-9/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-9/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-y60/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-y60/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-y61/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-y61/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-y90/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-y90/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-y91/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--nova-y91/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--p50/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--p50/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--pura-80/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--pura-80/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--pura-x/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei--pura-x/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/huawei/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/meizu--18/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/meizu--18/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/meizu/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/meizu/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--edge-20/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--edge-20/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--edge-50-neo/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--edge-50-neo/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--edge-60-series/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--edge-60-series/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--edge-s/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--edge-s/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--moto-e12/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--moto-e12/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--moto-g-2026/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--moto-g-2026/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--moto-g54-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola--moto-g54-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/motorola/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--1-4/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--1-4/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--2660-flip/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--2660-flip/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--2780-flip/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--2780-flip/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--3210/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--3210/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c10/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c10/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c12/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c12/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c20/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c20/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c200/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c200/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c21/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c21/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c22/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c22/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c30/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c30/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c31/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c31/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c32/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--c32/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g10/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g10/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g100/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g100/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g300/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g300/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g50/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g50/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g60/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--g60/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--hmd-100/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--hmd-100/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--hmd-barbie-phone/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--hmd-barbie-phone/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--hmd-pulse/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--hmd-pulse/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--hmd-touch-4g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--hmd-touch-4g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--x10/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--x10/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--x30/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--x30/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--xr20/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia--xr20/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nokia/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--cmf-phone-2-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--cmf-phone-2-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-1/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-1/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-2/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-2/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-2a-2a-plus/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-2a-2a-plus/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-3/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-3/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-3a-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing--phone-3a-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/nothing/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--10-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--10-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--10t/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--10t/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--11/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--11/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--9/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--9/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--nord-2t-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--nord-2t-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--nord-3-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--nord-3-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--nord-n200-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--nord-n200-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--oneplus-12/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--oneplus-13/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--oneplus-14/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--oneplus-14/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--open-2/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--open-2/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--open/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus--open/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oneplus/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a17/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a17/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a18/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a18/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a5/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a5/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a54/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a54/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a55/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a55/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a58/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a58/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a94/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--a94/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-n2/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-n2/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-x6/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-x6/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-x7/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-x7/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-x8/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-x8/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-x9/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--find-x9/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--oneplus-nord-ce-3-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--oneplus-nord-ce-3-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--oneplus-nord-ce4/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--oneplus-nord-ce4/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--reno5-z/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--reno5-z/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--reno9/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo--reno9/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/oppo/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/plug-in/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/plug-in/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--8/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--8/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--c21/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--c21/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--c30/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--c30/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--gt/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--gt/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--narzo-30-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme--narzo-30-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/realme/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a02/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a02/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a03/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a03/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a03s/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a03s/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a04/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a04/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a05/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a05/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a05s/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a05s/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a06-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a06-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a06/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a06/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a07/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a07/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a13-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a13-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a14/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a14/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a15/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a15/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a16/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a16/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a17-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a17-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a17/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a17/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a22/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a22/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a23/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a23/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a24/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a24/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a25-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a25-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a26-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a26-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a32/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a32/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a33-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a33-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a34-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a34-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a35-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a35-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a36-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a36-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a36/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a36/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a37-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a37-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a52/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a52/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a53-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a53-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a54-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a54-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a55-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a55-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a56-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a56-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a56/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a56/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a57-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a57-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a72/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a72/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a73-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a73-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a82-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-a82-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f04/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f04/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f15-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f15-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f16/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f16/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f23-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f23-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f42-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f42-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f52-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f52-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f62/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-f62/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m13/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m13/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m14-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m14-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m16/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m16/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m22/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m22/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m23-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m23-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m32/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m32/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m33-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m33-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m34-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m34-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m35-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m35-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m36-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m36-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m52-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m52-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m53-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m53-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m54-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m54-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m55-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-m55-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s21-fe/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s21-fe/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s21-series/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s21-series/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s21-ultra/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s21-ultra/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s22-series/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s22-series/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s22-ultra/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s22-ultra/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s22/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s22/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s23-series/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s23-series/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s23/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s23/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s24-series/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s24-series/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s24-ultra/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s24-ultra/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s24/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s24/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s25-fe/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s25-fe/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s25-series/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s25-series/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s25-ultra/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s25-ultra/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s25/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s25/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s26-plus/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s26-plus/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s26-series/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s26-series/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-s26-ultra/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "low",
+   "area": "cls",
+   "page": "/devices/samsung--galaxy-s26-ultra/",
+   "detail": "img without width/height",
+   "evidence": "<img class=\"dev-photo\" src=\"../../assets/devices/samsung--galaxy-s26-ultra.jpg\" alt=\"Samsu"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-xcover-5/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-xcover-5/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-xcover-7/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-xcover-7/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-3/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-3/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-4/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-4/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-5/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-5/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-6/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-6/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-7-fe/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-7-fe/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-7/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-flip-7/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-3/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-3/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-4/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-4/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-5/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-5/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-6-bit2/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-6-bit2/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-6/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "low",
+   "area": "cls",
+   "page": "/devices/samsung--galaxy-z-fold-6/",
+   "detail": "img without width/height",
+   "evidence": "<img class=\"dev-photo\" src=\"../../assets/devices/samsung--galaxy-z-fold-6.jpg\" alt=\"Samsun"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-7/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-7/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-8/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-fold-8/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-trifold/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung--galaxy-z-trifold/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/samsung/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-1-iii/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-1-iii/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-1-iv/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-1-iv/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-1-vii/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-1-viii/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-1-viii/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-10-iii/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-10-iii/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-10-iv/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-10-iv/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-10-vi/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-10-vi/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-5-iii/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-5-iii/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-5-v/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-5-v/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-ace-ii/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-ace-ii/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-pro-i/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony--xperia-pro-i/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/sony/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/submit/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/submit/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--camon-17/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--camon-17/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--camon-18/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--camon-18/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--camon-20/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--camon-20/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--phantom-v-flip/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--phantom-v-flip/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--spark-10/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--spark-10/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--spark-20/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--spark-20/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--spark-8/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--spark-8/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--spark-9/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno--spark-9/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/tecno/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--v50/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--v50/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--x-fold/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--x-fold/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--x100/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--x100/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--x90/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--x90/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y02/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y02/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y20g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y20g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y21/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y21/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y31d/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y31d/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y56/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo--y56/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/vivo/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--11t/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--11t/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--12-lite/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--12-lite/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--12/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--12/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--12t/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--12t/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13-lite/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13-lite/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13t-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13t-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13t/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--13t/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--14/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--14/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--14t-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--14t-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--14t/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--14t/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--15/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--15/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--15t-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--15t-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--15t/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--15t/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--17-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--17-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--17-ultra/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--17-ultra/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--17/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "low",
+   "area": "cls",
+   "page": "/devices/xiaomi--17/",
+   "detail": "img without width/height",
+   "evidence": "<img class=\"dev-photo\" src=\"../../assets/devices/xiaomi--17.jpg\" alt=\"Xiaomi 17\" loading=\""
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--17t-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--17t-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--17t/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--17t/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--black-shark-4/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--black-shark-4/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--civi/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--civi/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-11-lite/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-11-lite/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-11-ultra/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-11-ultra/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-11/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-11/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-11i/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-11i/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-mix-4/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-mix-4/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-mix-fold/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mi-mix-fold/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mix-fold-2/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mix-fold-2/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mix-fold-3/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mix-fold-3/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mix-fold-4/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--mix-fold-4/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--poco-f3/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--poco-f3/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--poco-f4/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--poco-f4/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--poco-m5/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--poco-m5/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--poco-x3-pro/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--poco-x3-pro/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-10-5g/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-10-5g/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-10/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-10/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-10a/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-10a/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-10c/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-10c/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-12/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-12/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-12c/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-12c/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-13/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-13/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-13c/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-13c/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-15/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-15/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-15c/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-15c/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-a1/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-a1/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-a2/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-a2/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-a3/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-a3/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-k40/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-k40/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-k50/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-k50/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-k60/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-k60/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-k70/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-k70/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-10/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-10/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-11/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-11/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-12/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-12/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-12s/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-12s/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-13/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-13/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-15/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi--redmi-note-15/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/devices/xiaomi/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/donate/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/donate/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/downloads/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/downloads/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/evidence/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/evidence/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/methods/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/methods/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/offline/",
+   "detail": "missing footer"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/offline/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/privacy/",
+   "detail": "missing main"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/privacy/",
+   "detail": "missing favicon"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/bootchain-map.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/bootchain-map.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/cve-24088-24090-verdict.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/cve-24088-24090-verdict.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/cve-landscape.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/cve-landscape.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/cve-tracker.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/cve-tracker.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/decompile-toolchain.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/decompile-toolchain.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/fus-protocol.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/fus-protocol.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/iccc-tz.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/iccc-tz.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/kernel-root.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/kernel-root.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "low",
+   "area": "cls",
+   "page": "/research/kernel-root.html",
+   "detail": "img without width/height",
+   "evidence": "<img alt=\"KernelSU-Next manager v3.4.2: Working — LKM (GKI2), Jailbreak mode\" src=\"/assets"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/kg-prenormal.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/kg-prenormal.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/mink-chain.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/mink-chain.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/oem-unlock-gate-stack.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/oem-unlock-gate-stack.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/oem-unlock-verdict.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/oem-unlock-verdict.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/temp-root-persistence.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/temp-root-persistence.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/temp-root.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/temp-root.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/track-a-bl-history.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/track-a-bl-history.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/track-b-root-history.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/track-b-root-history.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/track-c-orbit.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/track-c-orbit.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/uefi-config.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/uefi-config.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/vb-protocol-poc.html",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/research/vb-protocol-poc.html",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/root-tips/f956b-usb-audio-qmi/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/root-tips/f956b-usb-audio-qmi/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/root-tips/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/root-tips/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/status/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/status/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/terms/",
+   "detail": "missing main"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/terms/",
+   "detail": "missing favicon"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/tools/orbit/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/tools/orbit/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "low",
+   "area": "headings",
+   "page": "/tools/orbit/",
+   "detail": "h1 → h3"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/tools/polyqon/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/tools/polyqon/",
+   "detail": "missing skipOrMain"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/vol4-preview/",
+   "detail": "missing canonical"
+  },
+  {
+   "sev": "medium",
+   "area": "shell",
+   "page": "/vol4-preview/",
+   "detail": "missing skipOrMain"
+  }
+ ]
+}

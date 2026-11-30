@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html data-theme="polyqon" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Showcase — Unbolt Inc.</title>
+    <meta name="description" content="Unbolt One in detail — Unbolt Home, Unbolt Hub, Unbolt Manager, PolyQon and its Xposed module, RootForge and Orbit: how each one works, what it ships with, and where to get it.">
+    <meta property="og:title" content="Showcase — Unbolt Inc.">
+    <meta property="og:description" content="The Unbolt One family in detail: how each tool works, what it ships with, and where to get it.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/showcase/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://www.getyahrootback.com/showcase/">
+    <link rel="stylesheet" href="/assets/style.css?v=6a427658">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  </head>
+  <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="../devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="../methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="android" href="../evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" href="../downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <a data-dock="community" href="../community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="../credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="about" href="../about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+  <a data-dock="donate" href="../donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Showcase</span></nav>
+
+            <aside class="toc">
+        <div class="toc-title">On this page</div>
+        <a class="toc-lvl2" href="#new-in-this-build">new in this build</a>
+        <a class="toc-lvl2" href="#unbolt-home">unbolt home</a>
+        <a class="toc-lvl2" href="#unbolt-hub">unbolt hub</a>
+        <a class="toc-lvl2" href="#unbolt-manager">unbolt manager</a>
+        <a class="toc-lvl2" href="#polyqon">polyqon</a>
+        <a class="toc-lvl2" href="#polyqon-xposed-module">polyqon xposed module</a>
+        <a class="toc-lvl2" href="#rootforge">rootforge</a>
+        <a class="toc-lvl2" href="#orbit">orbit</a>
+</aside>
+<article class="content">
+
+        <section class="dl-vol5 show-hero" aria-label="Showcase">
+          <p class="dl-vol5-kicker">Unbolt One · the family</p>
+          <h1>Showcase</h1>
+          <p class="dl-vol5-sub">Six tools built to the same rules. Unbolt Home is the launcher, Unbolt Hub is the dashboard
+            with this site inside it, Unbolt Manager is the root manager, PolyQon is the theming engine (with an optional
+            Xposed module beside it), RootForge finds the root route that fits the phone in front of you, and Orbit pulls
+            firmware straight from Samsung. One licence (GPL-3.0), one shell, six family presets, no account, no telemetry —
+            and every file is published with its SHA-256.</p>
+          <div class="dl-hero-facts">
+            <span>GPL-3.0</span>
+            <span>no account</span>
+            <span>no telemetry</span>
+            <span>One UI 7 · 8.5 tested</span>
+          </div>
+        </section>
+
+        <nav class="page-jump show-jump" aria-label="Products">
+          <a href="#home">Home</a>
+          <a href="#hub">Hub</a>
+          <a href="#manager">Manager</a>
+          <a href="#polyqon">PolyQon</a>
+          <a href="#module">Xposed module</a>
+          <a href="#rootforge">RootForge</a>
+          <a href="#orbit">Orbit</a>
+        </nav>
+
+        <!-- ---------------------------------------------------- Unbolt Home -->
+        <section class="show-prod" id="new">
+  <h2 class="sec-title" id="new-in-this-build">new in this build</h2>
+  <div class="dl-card">
+    <ul class="dl-features">
+      <li><strong>Unbolt Home</strong> — four app-icon looks switched live from Appearance, a per-tab header title, and a tutorial that only appears on first launch.</li>
+      <li><strong>Unbolt Hub</strong> — Updates can install every family app (verified SHA-256, silent root install, Update all), with live site sync and an offline fallback; Tools and Updates now wear the Playground card style.</li>
+      <li><strong>Unbolt Manager</strong> — reboot targets (system, recovery, download mode, EDL, SystemUI, power off), a four-look app-icon picker, a readable light theme, and Xposed repo rows that show each module's summary first.</li>
+      <li><strong>PolyQon</strong> — the status-bar inset bridge (no header under the clock), a four-look app-icon picker, and centred, tidier Saved/Community headings.</li>
+      <li><strong>Whole suite</strong> — one shared bolt glyph, the root pill's blue/green outline animation, matching More tabs, and GPL-3.0 licensing with trademarks in every app.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="show-prod" id="home">
+          <h2 class="sec-title" id="unbolt-home">unbolt home</h2>
+          <p class="show-what">A One UI-style Android launcher — configurable grid, dock, drawer, folders, gestures and
+            saved layout presets, built on AOSP Launcher3.</p>
+
+          <h3>How it works</h3>
+          <div class="show-body">
+            <p>Unbolt Home is a fork of AOSP Launcher3, so the workspace, the app drawer, folders, drag and drop and the
+              gesture handling are the platform launcher's own code. The Unbolt layer sits on top of that base rather
+              than replacing it, and the release build keeps the Quickstep integration the system expects for recents
+              and gesture navigation.</p>
+            <p>The settings half is a Material 3 shell around that engine, rebuilt around the Unbolt Home wordmark with
+              five destinations and Simple and Advanced modes. A preset engine sits behind it: six family presets shared
+              with the desktop tools, each with its own dark and light palette and corner radius, plus the One UI preset
+              (4-column drawer, 3&times;3 folders, One UI page dots, always-on page indicator) and Spaces — saved layouts
+              made of grid, dock, page dots, search bar, labels, icon pack and wallpaper, with Undo and an active-slot
+              indicator.</p>
+            <p>On a foldable the launcher keeps a layout per display: the cover screen and the inner screen each carry
+              their own grid, dock and drawer column counts, and the 0.21.51 build fixes rotation and fold layout by
+              recreating the profile instead of reflowing the old one.</p>
+            <p>Theme is bridged, not forced. The launcher reads PolyQon's palette from a read-only provider at
+              <code>content://com.polyqon.app.theme/theme</code>, so changing the seed in PolyQon moves the launcher
+              accent, icon shape and theme with it; with no PolyQon installed it keeps your manual theme and nothing
+              breaks.</p>
+          </div>
+
+          <h3>Features</h3>
+          <ul class="dl-features">
+            <li>Per-display layout: separate cover and inner grid, dock and drawer column counts on foldables and tablets.</li>
+            <li>A dock with no forced slots — leave it empty if that is how you work.</li>
+            <li>Spaces: save and switch grid, dock, page dots, search bar, labels, icon pack and wallpaper, with Undo.</li>
+            <li>Layout presets with a try-on preview, and a path back through Restore One UI preset.</li>
+            <li>Six family presets shared with the desktop tools, each with a dark and light palette and corner radius.</li>
+            <li>One UI preset: 4-column drawer, 3&times;3 folders, One UI page dots and an always-on page indicator.</li>
+            <li>App-pair shortcuts that pin two apps together; split screen depends on the device.</li>
+            <li>Nova backup import, validated JSON settings profiles and a separate full ZIP backup for layout, folders, widgets and wallpaper.</li>
+            <li>Widget stacking, per-display folders, hidden apps, notification dots, drawer sort and icon swipe actions.</li>
+            <li>Auto, Full, Balanced and Reduced motion profiles, from 120&nbsp;Hz flagships down to low-RAM phones.</li>
+            <li>Optional PolyQon theme sync over a read-only provider; no PolyQon, no breakage.</li>
+            <li>GPL-3.0-or-later, upstream Launcher3 notices Apache-2.0, no ads, no trackers, no account.</li>
+          </ul>
+
+          <div class="show-gal">
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-home-1.jpg" data-full="/assets/shots/downloads/unbolt-home-1.jpg" data-cap="Unbolt Home · dashboard — one card per module"><img src="/assets/shots/downloads/unbolt-home-1.jpg" alt="Unbolt Home · dashboard — one card per module" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-home-2.jpg" data-full="/assets/shots/downloads/unbolt-home-2.jpg" data-cap="Unbolt Home · modules and settings"><img src="/assets/shots/downloads/unbolt-home-2.jpg" alt="Unbolt Home · modules and settings" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-home-3.jpg" data-full="/assets/shots/downloads/unbolt-home-3.jpg" data-cap="Unbolt Home · Appearance — presets and corner radius"><img src="/assets/shots/downloads/unbolt-home-3.jpg" alt="Unbolt Home · Appearance — presets and corner radius" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-home-4.jpg" data-full="/assets/shots/downloads/unbolt-home-4.jpg" data-cap="Unbolt Home · Saved — save and reapply a look"><img src="/assets/shots/downloads/unbolt-home-4.jpg" alt="Unbolt Home · Saved — save and reapply a look" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+          </div>
+
+          <div class="dl-cta show-get">
+            <a class="btn dl-os" href="https://www.getyahrootback.com/downloads/UnboltHome-0.21.51-release.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10a5 5 0 0 1 10 0v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M9 6 7.7 3.4M15 6l1.3-2.6M10 13.5h.01M14 13.5h.01"/></svg><span>Android</span><b>v0.21.51</b></a>
+            <a class="btn ghost dl-os" href="/downloads/"><span>All downloads</span></a>
+            <a class="dl-more" href="/tools/unbolt-home/">Docs &amp; release notes →</a>
+          </div>
+        </section>
+
+        <!-- ----------------------------------------------------- Unbolt Hub -->
+        <section class="show-prod" id="hub">
+          <h2 class="sec-title" id="unbolt-hub">unbolt hub</h2>
+          <p class="show-what">The phone's own dashboard — what the device is, what is installed, and an offline copy of
+            this site that travels with the app.</p>
+
+          <h3>How it works</h3>
+          <div class="show-body">
+            <p>Hub is a native app with five native tabs, and the site page sits beside them rather than replacing them.
+              The chrome is the suite chrome: the same header, chips, cards, radii and hairlines as Home, Manager and
+              PolyQon. Those hairlines are a real 1&nbsp;dp at every density — dividers no longer render thick on some
+              screens — and the status-bar icons follow light mode instead of staying white on a light background.</p>
+            <p>The front page is this site rendered inside the app, with the site's own side rail behind the hamburger,
+              and a bundled offline copy so the docs still open with no signal. The device side reads the phone itself:
+              model, Android and One UI version, build, root state, storage and battery on one screen.</p>
+            <p>The Playground uses the phone's own sensors instead of a network: the Pocket Lab drop shipped Tilt Maze,
+              Field, Pulse, Buzz and Gravity, and the line has grown to nine toys. Nine themes and a per-theme corner
+              radius carry the same look across the app.</p>
+            <p>The desktop build reads the same data over adb, so the two never disagree about the phone.</p>
+          </div>
+
+          <h3>Features</h3>
+          <ul class="dl-features">
+            <li>One screen for the phone: model, Android and One UI version, build, root state, storage and battery.</li>
+            <li>An offline copy of this site, so the documentation travels with the app.</li>
+            <li>Nine Playground toys built from the phone's own sensors — no network.</li>
+            <li>Nine themes with a per-theme corner radius.</li>
+            <li>Five native tabs with the site page beside them.</li>
+            <li>Suite chrome: the same header, chips, cards, radii and hairlines as Home, Manager and PolyQon.</li>
+            <li>Hairlines are a real 1&nbsp;dp at every density.</li>
+            <li>Status-bar icons follow light mode.</li>
+            <li>No account, no telemetry, nothing to sign in to.</li>
+            <li>Desktop build over adb: the same dashboard, the same theme set.</li>
+          </ul>
+
+          <div class="show-gal">
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-hub-1.jpg" data-full="/assets/shots/downloads/unbolt-hub-1.jpg" data-cap="Unbolt Hub · the site as the front page"><img src="/assets/shots/downloads/unbolt-hub-1.jpg" alt="Unbolt Hub · the site as the front page" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-hub-2.jpg" data-full="/assets/shots/downloads/unbolt-hub-2.jpg" data-cap="Unbolt Hub · Playground — offline sensor toys"><img src="/assets/shots/downloads/unbolt-hub-2.jpg" alt="Unbolt Hub · Playground — offline sensor toys" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-hub-3.jpg" data-full="/assets/shots/downloads/unbolt-hub-3.jpg" data-cap="Unbolt Hub · Tools — phone apps and install state"><img src="/assets/shots/downloads/unbolt-hub-3.jpg" alt="Unbolt Hub · Tools — phone apps and install state" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-hub-4.jpg" data-full="/assets/shots/downloads/unbolt-hub-4.jpg" data-cap="Unbolt Hub · Tools — desktop apps"><img src="/assets/shots/downloads/unbolt-hub-4.jpg" alt="Unbolt Hub · Tools — desktop apps" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+          </div>
+
+          <div class="dl-cta show-get">
+            <a class="btn dl-os" href="https://www.getyahrootback.com/downloads/UnboltHub-0.17.12.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10a5 5 0 0 1 10 0v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M9 6 7.7 3.4M15 6l1.3-2.6M10 13.5h.01M14 13.5h.01"/></svg><span>Android</span><b>v0.17.12</b></a>
+            <a class="btn ghost dl-os" href="https://www.getyahrootback.com/downloads/hub-qt_3.3.44_all.deb" download><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg><span>Linux .deb</span><b>v3.3.33</b></a>
+            <a class="btn ghost dl-os" href="https://www.getyahrootback.com/downloads/UnboltHub.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Windows .exe</span><b>v3.3.33</b></a>
+            <a class="btn ghost dl-os" href="/downloads/"><span>All downloads</span></a>
+            <a class="dl-more" href="/apks/">Docs &amp; cards →</a>
+          </div>
+        </section>
+
+        <!-- ------------------------------------------------- Unbolt Manager -->
+        <section class="show-prod" id="manager">
+          <h2 class="sec-title" id="unbolt-manager">unbolt manager</h2>
+          <p class="show-what">The root manager — what state root is in, what modules are loaded, and what a module zip
+            will do before it is installed.</p>
+
+          <h3>How it works</h3>
+          <div class="show-body">
+            <p>Manager talks to the phone's root backend over <code>su</code>, and ships an AIDL root-service bridge for
+              the root tab so the app is not spawning a shell for every read. The Status card then reports backend and
+              version, SELinux, Zygisk, verified boot and module count, and names the checks that failed rather than
+              painting the whole card red or green.</p>
+            <p>Module Lab screens a module zip before it touches the phone, and can trial-install it disabled so you
+              confirm the boot before it is armed. The module store works over your own repositories with update checks,
+              and the LSPosed panel speaks to whichever framework is actually installed.</p>
+            <p>The temp-root path is a gated chain: Gh0stLock on supported Samsung builds spells out each gate state, so
+              you can see why a step is blocked instead of watching a button do nothing. Diagnostics are copy-ready.</p>
+            <p>It is one dock of five tabs: status, modules, Xposed, superuser grants and the rest — the same surface the
+              Xposed work and RootForge both hand off to.</p>
+          </div>
+
+          <h3>Features</h3>
+          <ul class="dl-features">
+            <li>Root health in one card: backend and version, SELinux, Zygisk, verified boot, module count — and the failed checks.</li>
+            <li>Module Lab screens a zip before install and can trial-install it disabled until you confirm the boot.</li>
+            <li>Module store over your own repositories, with update checks.</li>
+            <li>LSPosed panel for whichever framework is actually installed.</li>
+            <li>Per-app root grants on the Super tab.</li>
+            <li>Gh0stLock temp-root flow on supported Samsung builds, with the gate states spelled out.</li>
+            <li>Five-tab dock and Module Lab.</li>
+            <li>Nine presets, a per-theme corner radius and a coloured dock.</li>
+            <li>Copy-ready diagnostics for a bug report.</li>
+            <li>Targets API 36, built on JDK 21.</li>
+          </ul>
+
+          <div class="show-gal">
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-manager-1.jpg" data-full="/assets/shots/downloads/unbolt-manager-1.jpg" data-cap="Unbolt Manager · Status — root health and modules"><img src="/assets/shots/downloads/unbolt-manager-1.jpg" alt="Unbolt Manager · Status — root health and modules" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-manager-2.jpg" data-full="/assets/shots/downloads/unbolt-manager-2.jpg" data-cap="Unbolt Manager · Modules — enable, remove, details"><img src="/assets/shots/downloads/unbolt-manager-2.jpg" alt="Unbolt Manager · Modules — enable, remove, details" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-manager-3.jpg" data-full="/assets/shots/downloads/unbolt-manager-3.jpg" data-cap="Unbolt Manager · Xposed modules — repo and scope"><img src="/assets/shots/downloads/unbolt-manager-3.jpg" alt="Unbolt Manager · Xposed modules — repo and scope" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/unbolt-manager-4.jpg" data-full="/assets/shots/downloads/unbolt-manager-4.jpg" data-cap="Unbolt Manager · Super — per-app root grants"><img src="/assets/shots/downloads/unbolt-manager-4.jpg" alt="Unbolt Manager · Super — per-app root grants" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+          </div>
+
+          <div class="dl-cta show-get">
+            <a class="btn dl-os" href="https://www.getyahrootback.com/downloads/UnboltManager-1.1.54-release.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10a5 5 0 0 1 10 0v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M9 6 7.7 3.4M15 6l1.3-2.6M10 13.5h.01M14 13.5h.01"/></svg><span>Android</span><b>v1.1.54</b></a>
+            <a class="btn ghost dl-os" href="/downloads/"><span>All downloads</span></a>
+            <a class="dl-more" href="/apks/">Docs &amp; cards →</a>
+          </div>
+        </section>
+
+        <!-- ------------------------------------------------------- PolyQon -->
+        <section class="show-prod" id="polyqon">
+          <h2 class="sec-title" id="polyqon">polyqon</h2>
+          <p class="show-what">Theming and boot animations for Android — recolour One UI through overlays, swap the boot
+            animation in place, and drive the same engine from the desktop over adb.</p>
+
+          <h3>How it works</h3>
+          <div class="show-body">
+            <p>Recolouring goes through Android's own overlay engine, not a ROM: PolyQon fabricates two overlays
+              (framework and SystemUI) with <code>cmd overlay fabricate</code>, writing 121 source-verified Samsung
+              <code>sesl_*</code>, <code>qs_*</code> and <code>qp_*</code> accent slots, then enables them with
+              <code>cmd overlay enable --user 0</code> so the overlay turns on for the primary user. No reboot is needed
+              and every change is a layer you can switch off.</p>
+            <p>The colour engine is self-contained: Oklab with exact ARGB round-trips, tonal palettes, hue rotation and
+              Material You schemes built from one seed. Every row in the app writes only its own key, and Reset restores
+              that one default — per-setting Apply and Reset rather than one global push.</p>
+            <p>Boot animations are a format problem before they are a download problem. One UI plays
+              <code>bootsamsung.qmg</code> and ignores <code>bootanimation.zip</code>, so the app refuses the wrong file
+              before anything is written, and the preview sheet shows the animation and its QMG sizes before it
+              installs. All 52 animations go into one module and are swapped in place — no uninstall, no per-animation
+              module.</p>
+            <p>Everything an overlay cannot reach is left to the Xposed module. The desktop build is the same engine with
+              the same destinations, driving the phone over adb, and a CLI covers the headless path.</p>
+          </div>
+
+          <h3>Features</h3>
+          <ul class="dl-features">
+            <li>52 boot animations in one menu — 40 Samsung QMG packs plus 12 we render — swapped into one module in place.</li>
+            <li>Format-aware: One UI plays <code>bootsamsung.qmg</code> and ignores zips, so the wrong file is refused before anything is written.</li>
+            <li>Overlays, not a ROM: every change is a layer you can switch off, with no reboot.</li>
+            <li>121 source-verified Samsung accent slots across framework and SystemUI.</li>
+            <li>Six mood presets — Calm, Ocean, Ember, Forest, Violet and Amber — each a full look, not a tint.</li>
+            <li>Nine shell themes with a per-theme corner radius, plus the gradient and colour tools the desktop family shares.</li>
+            <li>Per-setting Apply and Reset: every row writes only its own key, and Reset restores that one default.</li>
+            <li>A One UI 7 card that reports what the current build supports, so unsupported controls are labelled instead of dead.</li>
+            <li>Emergency kill reverts the theme and every tweak and leaves PolyQon off.</li>
+            <li>Signature-gated theme provider — only family-signed apps can read the theme.</li>
+            <li>Desktop build with full phone parity, driven over adb; CLI with 17 commands.</li>
+            <li>Targets API 37 (Android 17).</li>
+          </ul>
+
+          <div class="show-gal">
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/polyqon-1.jpg" data-full="/assets/shots/downloads/polyqon-1.jpg" data-cap="PolyQon · dashboard and the One UI 7 card"><img src="/assets/shots/downloads/polyqon-1.jpg" alt="PolyQon · dashboard and the One UI 7 card" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/polyqon-2.jpg" data-full="/assets/shots/downloads/polyqon-2.jpg" data-cap="PolyQon · panels, lock screen and navigation"><img src="/assets/shots/downloads/polyqon-2.jpg" alt="PolyQon · panels, lock screen and navigation" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/polyqon-3.jpg" data-full="/assets/shots/downloads/polyqon-3.jpg" data-cap="PolyQon · home, motion and boot modules"><img src="/assets/shots/downloads/polyqon-3.jpg" alt="PolyQon · home, motion and boot modules" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+            <a class="dl-shot-frame tool-shot-link" href="/assets/shots/downloads/polyqon-4.jpg" data-full="/assets/shots/downloads/polyqon-4.jpg" data-cap="PolyQon · Appearance — themes, accent and corners"><img src="/assets/shots/downloads/polyqon-4.jpg" alt="PolyQon · Appearance — themes, accent and corners" width="540" height="628" loading="lazy"><span class="dl-zoom">enlarge</span></a>
+          </div>
+
+          <div class="dl-cta show-get">
+            <a class="btn dl-os" href="https://www.getyahrootback.com/downloads/polyqon-app-0.9.341-webview.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10a5 5 0 0 1 10 0v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M9 6 7.7 3.4M15 6l1.3-2.6M10 13.5h.01M14 13.5h.01"/></svg><span>Android</span><b>v0.9.311</b></a>
+            <a class="btn ghost dl-os" href="https://www.getyahrootback.com/downloads/polyqon-qt_3.4.71_all.deb" download><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg><span>Linux .deb</span><b>v3.4.22</b></a>
+            <a class="btn ghost dl-os" href="https://www.getyahrootback.com/downloads/PolyQon.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Windows .exe</span><b>v3.4.22</b></a>
+            <a class="btn ghost dl-os" href="/downloads/"><span>All downloads</span></a>
+            <a class="dl-more" href="/tools/polyqon/">Docs &amp; research →</a>
+          </div>
+        </section>
+
+        <!-- ------------------------------------------- PolyQon Xposed module -->
+        <section class="show-prod" id="module">
+          <h2 class="sec-title" id="polyqon-xposed-module">polyqon xposed module</h2>
+          <p class="show-what">The optional half of PolyQon: the 33 hooks that reach what an overlay cannot — clock,
+            battery, Quick Settings and notifications.</p>
+
+          <h3>How it works</h3>
+          <div class="show-body">
+            <p>The module is built on libxposed API 102, so hooks register through the modern API with no legacy bridge.
+              Targets are found by fingerprint through a DexKit resolver rather than by hardcoded class names, which is
+              what keeps it working when Samsung renames a class between builds.</p>
+            <p>One build probes both One UI 7 (<code>PhoneStatusBarClockManager</code>) and One UI 8.5
+              (<code>PhoneStatusBarViewController</code>) class paths, so the same APK covers both — the status-bar clock
+              gradient also ramps across the whole width now that the ticker <code>scrollX</code> offset bug is fixed.</p>
+            <p>Settings reach the module through a signature-guarded remote-preferences provider, with the file store as
+              the fallback, and the status report is mirrored to <code>/data/adb/polyqon_state/</code> for the app to
+              read. A crash guard catches and logs a hook that throws, so SystemUI keeps running.</p>
+            <p>It is genuinely optional: nothing loads without LSPosed (or Vector), and PolyQon's overlay half works
+              without it. With Unbolt Home present, the module binds to the launcher's public bridge and re-applies the
+              theme on resume.</p>
+          </div>
+
+          <h3>Features</h3>
+          <ul class="dl-features">
+            <li>Status-bar clock: position, colour, size, hide and 12/24-hour.</li>
+            <li>Lockscreen clock and battery hide.</li>
+            <li>Quick Settings column count and transparency.</li>
+            <li>Notification card styling.</li>
+            <li>33 hooks in total, all off by default.</li>
+            <li>Nothing loads without LSPosed or Vector — PolyQon works without it.</li>
+            <li>Hooks resolve their targets by fingerprint, not by hardcoded class names.</li>
+            <li>Crash guard keeps SystemUI up if a hook throws.</li>
+            <li>Remote preferences behind a signature-guarded provider.</li>
+            <li>Status mirrored to <code>/data/adb/polyqon_state/</code> for the app to read.</li>
+          </ul>
+
+          <div class="dl-cta show-get">
+            <a class="btn dl-os" href="https://www.getyahrootback.com/downloads/polyqon-xposed-0.9.61.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10a5 5 0 0 1 10 0v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M9 6 7.7 3.4M15 6l1.3-2.6M10 13.5h.01M14 13.5h.01"/></svg><span>Xposed module</span><b>v0.9.56</b></a>
+            <a class="btn ghost dl-os" href="/downloads/"><span>All downloads</span></a>
+            <a class="dl-more" href="/tools/polyqon/">PolyQon docs →</a>
+          </div>
+          <p class="muted small">Needs a framework (LSPosed or Vector) and root. Tested on One UI 8.5 with Vector, scoped
+            to SystemUI and the launcher.</p>
+        </section>
+
+        <!-- ---------------------------------------------------- RootForge -->
+        <section class="show-prod" id="rootforge">
+          <h2 class="sec-title" id="rootforge">rootforge</h2>
+          <p class="show-what">Desktop tool that profiles the connected phone, ranks the root routes that actually apply,
+            and fetches the files that fit.</p>
+
+          <h3>How it works</h3>
+          <div class="show-body">
+            <p>RootForge reads the phone in front of you over adb — model, build and update bit — and matches it to a
+              device-matched root matrix, so it ranks the routes that apply instead of listing every method ever
+              documented. The files for a chosen route are fetched rather than linked, and Samsung firmware comes
+              straight from Samsung's servers.</p>
+            <p>Before anything runs, a preflight doctor checks battery, storage, SELinux, root, bootloader and backup, and
+              a 20-tool toolchain check names what is missing — adb, fastboot, odin4, mtk, spd_dump, edl, magiskboot and
+              the rest — instead of failing halfway through.</p>
+            <p>Everything destructive is gated: the unlock wizard and the temp-root chain ask before each step. Odin
+              flashing verifies the <code>.tar.md5</code> trailer and extracts members before flashing them, so a bad
+              download stops before the phone sees it.</p>
+            <p>LSPosed and superuser management live in the same window, and it recognises the Unbolt Manager APK: with
+              Manager installed it opens straight on the temp-root screen. GUI and CLI ship together.</p>
+          </div>
+
+          <h3>Features</h3>
+          <ul class="dl-features">
+            <li>Device-matched root matrix: routes ranked for the phone that is actually connected.</li>
+            <li>20-tool toolchain check with what is missing named.</li>
+            <li>Preflight doctor: battery, storage, SELinux, root, bootloader and backup before anything is flashed.</li>
+            <li>Gated temp-root chain — every destructive step still asks first.</li>
+            <li>Unlock wizard and firmware flash in the same window.</li>
+            <li>Odin flashing verifies the <code>.tar.md5</code> trailer and extracts members before flashing.</li>
+            <li>LSPosed and superuser management in the same window.</li>
+            <li>Verified-boot, SELinux, Zygisk and module status on the overview.</li>
+            <li>Detects the Unbolt Manager APK and opens straight on the temp-root screen.</li>
+            <li>Samsung firmware straight from Samsung's own servers.</li>
+            <li>GUI and CLI.</li>
+          </ul>
+
+          <div class="dl-cta show-get">
+            <a class="btn ghost dl-os" href="https://www.getyahrootback.com/downloads/rootforge-qt_3.3.55_all.deb" download><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg><span>Linux .deb</span><b>v3.3.42</b></a>
+            <a class="btn ghost dl-os" href="https://www.getyahrootback.com/downloads/RootForge.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Windows .exe</span><b>v3.3.42</b></a>
+            <a class="btn ghost dl-os" href="/downloads/"><span>All downloads</span></a>
+            <a class="dl-more" href="/programs/">Programs →</a>
+          </div>
+          <p class="muted small">Desktop-only: it works on the phone through adb. Debian/Ubuntu <code>.deb</code> or the
+            standalone Windows <code>.exe</code>.</p>
+        </section>
+
+        <!-- -------------------------------------------------------- Orbit -->
+        <section class="show-prod" id="orbit">
+          <h2 class="sec-title" id="orbit">orbit</h2>
+          <p class="show-what">Samsung FUS firmware download and per-partition extraction — from Samsung's own servers,
+            with no account and no browser dance.</p>
+
+          <h3>How it works</h3>
+          <div class="show-body">
+            <p>Orbit speaks the FUS protocol itself: the modern SmartDownload path and the legacy one, the
+              <code>auth_param.dat</code> handshake with its custom block cipher, the binary XML responses and the
+              <code>cloud-neofussvr.samsungmobile.com/NF_DownloadBinaryForMass.do</code> download shape. That is what
+              lets it take firmware from Samsung rather than from a mirror.</p>
+            <p>Firmware bundles are encrypted zip64 containers, so Orbit makes per-partition range requests and verifies
+              every byte it pulls (CRC32 / md5 / sha256). A single bootloader image moves about 82&nbsp;MB on the wire
+              instead of a 21.6&nbsp;GB bundle, byte-identical to the copies the usual tools hand out.</p>
+            <p>The anti-rollback gate reads the update bit of the target build and of the connected phone, then blocks a
+              lower bit or warns before a floor is raised; the firmware watcher re-checks the server for a saved model
+              and CSC and reports new builds, including whether they raise the bit.</p>
+            <p>The catalogue side covers every released build per model from the SamFrew endpoints, CP auto-resolution,
+              the factory firmware channel and a CSC browser — with GUI and CLI, both dark.</p>
+          </div>
+
+          <h3>Features</h3>
+          <ul class="dl-features">
+            <li>Direct FUS download, decryption and per-partition extraction on your machine, no account.</li>
+            <li>Per-partition extraction: grab just the BL, just the CP, whatever you need.</li>
+            <li>Segmented downloads with pause, resume and cancel.</li>
+            <li>Full hash verification on every file — CRC32, md5 and sha256.</li>
+            <li>Phone auto-detect over adb: model and sales code, then a check for the newest build.</li>
+            <li>Anti-rollback gate: blocks a lower update bit or warns before a floor is raised.</li>
+            <li>Firmware watcher reports new builds for a saved model and CSC.</li>
+            <li>Download history, in-app guides and the factory firmware channel.</li>
+            <li>GUI and CLI, both dark.</li>
+          </ul>
+
+          <div class="dl-cta show-get">
+            <a class="btn ghost dl-os" href="https://www.getyahrootback.com/downloads/orbit-qt_3.3.34_all.deb" download><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg><span>Linux .deb</span><b>v3.3.24</b></a>
+            <a class="btn ghost dl-os" href="https://www.getyahrootback.com/downloads/Orbit.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg><span>Windows .exe</span><b>v3.3.24</b></a>
+            <a class="btn ghost dl-os" href="/downloads/"><span>All downloads</span></a>
+            <a class="dl-more" href="/tools/orbit/">Docs &amp; credits →</a>
+          </div>
+          <p class="muted small">Desktop-only. GPL-3.0, hash on every file. Read the anti-rollback warning before you
+            download a lower update bit.</p>
+        </section>
+
+        <p class="muted small">Versions and file names on this page come from <a href="/assets/versions.json"><code>/assets/versions.json</code></a>;
+          every download and its SHA-256 is listed on <a href="/downloads/">/downloads/</a> and in
+          <a href="/downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">
+          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+        </div>
+        <div>
+          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+        </div>
+        <div class="footer-links">
+          <a href="/devices/">Devices</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/donate/">Donate</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a></div>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span>
+          <span class="visit-total" id="visit-total">—</span> views
+          <span class="visit-sep">·</span>
+          <span class="visit-today" id="visit-today">—</span> today
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=c3a37ca8" defer></script>
+    <script src="/assets/lightbox.js?v=1" defer></script>
+  </body>
+</html>

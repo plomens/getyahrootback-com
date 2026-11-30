@@ -1,0 +1,101 @@
+{
+ "schema": 3,
+ "ecosystemApi": 1,
+ "channel": "stable",
+ "channels": [
+  "stable"
+ ],
+ "updated": "2026-11-05T17:22:03Z",
+ "announcement": {
+  "id": "vol5-release-2026-11-09",
+  "level": "info",
+  "published": "2026-11-09",
+  "title": "Vol.5 is coming on 9 November",
+  "body": "Vol.5 arrives on 9 November 2026: every desktop tool rebuilt and verified, plus the biggest Android update we have ever made. This is our first non-beta release.",
+  "url": "/downloads/",
+  "cta": "See what's in Vol.5"
+ },
+ "tools": {
+  "unbolt-hub": {
+   "version": "0.9.6",
+   "notes": "Unbolt Hub 0.9.6 — APK-aligned Home, Playground, verified-boot chips and the shared Vol.4 dock.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol4.tar.gz",
+   "desktopVersion": "0.7.0",
+   "apk": "/downloads/UnboltHub-0.9.6.apk",
+   "apkVersion": "0.9.6",
+   "apkSize": 2225636,
+   "apkSha256": "57b19f935918c671504acb21c9a5eb91463587065319c8bfd33a60868fe1a6c7",
+   "deb": "/downloads/unbolt-hub_0.7.0_all.deb",
+   "debSize": 186580,
+   "debSha256": "be4721d4f0b48ff4c405705c2ffa4afec3ad010f64784252fbf14f9f5521aad3",
+   "exe": "https://pub-02cbdca8b1e04b4f8c21121d88953e80.r2.dev/UnboltHub.exe",
+   "exeSize": 33442288,
+   "exeSha256": "55af67936b4f9fe5a9513ed8b6b0cbeb155caca9a520896a5a260b84318e24b5"
+  },
+  "rootforge": {
+   "version": "2.7.0",
+   "notes": "RootForge 2.7.0 — Manager Command Center desktop, glow toolbox, shared Vol.4 dock and motion.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge/archive/vol4.tar.gz",
+   "deb": "/downloads/rootforge_2.7.0_all.deb",
+   "debSize": 4077028,
+   "debSha256": "75b299184f5acefb6b207c384543e88fb4a10f9c8b8c75df27180c6704fe2a04",
+   "exe": "https://pub-02cbdca8b1e04b4f8c21121d88953e80.r2.dev/RootForge.exe",
+   "exeSize": 43768679,
+   "exeSha256": "96554fd691678e58549dd17caf564711919dc1169c23cc4364077c6d3378718e"
+  },
+  "orbit": {
+   "version": "2.6.0",
+   "notes": "Orbit 2.6.0 — flat seamless shell, accent cards, quick actions, recent activity and smoother motion.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/orbit/archive/vol4.tar.gz",
+   "deb": "/downloads/orbit-fusclient_2.6.0_all.deb",
+   "debSize": 870624,
+   "debSha256": "bdd467c70d16b40124bc644db8068f2ca06ffcc19f7050e4274540427240e9a6",
+   "exe": "https://pub-02cbdca8b1e04b4f8c21121d88953e80.r2.dev/Orbit.exe",
+   "exeSize": 40470029,
+   "exeSha256": "1f507800b09f7e740c417b8212f494e90043d8391063e28311d1abc30b5687fd"
+  },
+  "polyqon-xposed": {
+   "version": "0.3.8",
+   "notes": "PolyQon Xposed 0.3.8 — hooks the Unbolt Home launcher package (com.unbolt.home).",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon-xposed/archive/vol4.tar.gz",
+   "apk": "/downloads/polyqon-xposed-0.3.8.apk",
+   "apkVersion": "0.3.8",
+   "apkSize": 115908,
+   "apkSha256": "7d5a2b3969f92cead3b9b82b2ac81a9f1aedaba3f15475ca7de2fe48f3f7fbe4"
+  },
+  "polyqon": {
+   "version": "0.6.5",
+   "notes": "PolyQon 0.6.5 — APK-aligned desktop shell, saved themes, mood presets and the shared Vol.4 dock.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol4.tar.gz",
+   "desktopVersion": "0.5.0",
+   "apk": "/downloads/polyqon-app-0.6.5-webview.apk",
+   "apkVersion": "0.6.5",
+   "apkSize": 432555,
+   "apkSha256": "89167ac0f4732bf07a07f42c5235113c3695b7ace608cb924ee27adfa8f41558",
+   "deb": "/downloads/polyqon_0.5.0_all.deb",
+   "debSize": 311626,
+   "debSha256": "cb35ed14946540195cd7a6166adacb75d4c344a48637235efd833dc70c7082af",
+   "exe": "https://pub-02cbdca8b1e04b4f8c21121d88953e80.r2.dev/PolyQon.exe",
+   "exeSize": 33871752,
+   "exeSha256": "be1741d3327d41330bbfd6d2c0252f7461e5646c8092803a3a8c4ce06f683232"
+  },
+  "unbolt-home": {
+   "version": "0.19.5",
+   "notes": "Unbolt Home 0.19.5 — Vol.4 settings spacing, text-load trim and version stamp.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol4.tar.gz",
+   "apk": "/downloads/UnboltHome-0.19.5-release.apk",
+   "apkVersion": "0.19.5",
+   "apkSize": 31346200,
+   "apkSha256": "a4e23cbfac9ce26a2419725e911a58583a922aeed5b3d1f2fd0ccfab6df6b27b"
+  },
+  "unbolt-manager": {
+   "version": "1.1.1",
+   "notes": "Unbolt Manager 1.1.1 — the new all-in-one root manager: Command Center, Module Lab with trial installs and a post-boot check, module store, WebUI sandbox, Xposed, Superuser, Terminal, App Control and PolyQon seed bridge.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol4.tar.gz",
+   "apk": "/downloads/UnboltManager-1.1.1-release.apk",
+   "apkVersion": "1.1.1",
+   "apkSize": 14802135,
+   "apkSha256": "4cf565b2afcd44d613c8bda977de82e9e9a28d02974790e3d163ef2c3145cb9f"
+  }
+ }
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html data-section="fold6" lang="en" data-theme="hub">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
+    <title>Research — Android, rooting and what we have proven | Unbolt Inc.</title>
+    <meta name="description" content="The whole Z Fold 6 journey: bit-4 bootloader locked, temporary root without flashing, the unlock primitive traced to a fuse, and an unpatched pre-auth bootloader bug.">
+    <meta property="og:title" content="Research hub — Android journey — Unbolt Inc.">
+    <meta property="og:description" content="Locked bit-4 Fold 6: temp root, boot chain mapped end to end, one pre-auth bootloader bug Samsung only patched in November.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:url" content="https://www.getyahrootback.com/fold6/">
+    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+  <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark light">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/breakthroughs/research/">
+  <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+</div>
+</header>
+    
+<main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/breakthroughs/">Breakthroughs</a><span>/</span><span>research</span></nav>
+
+  <article class="content">
+    <h1>research <span class="accent">/ android, root, and what we proved</span></h1>
+    <p class="muted">The shared ground under every journey on this site. What Android actually verifies, what root can and cannot reach, and the findings from this lab that are not published anywhere else. Every claim below links to the working that produced it.</p>
+
+    <h2 class="dl-group">Start with the boot chain</h2>
+    <div class="doclist">
+      <div class="dl-card"><ul class="dl-features">
+        <li><strong>Nothing runs unsigned.</strong> Mask ROM reads a hash fused into the SoC, verifies the next stage, and each stage verifies the next. The first reader is silicon and cannot be flashed, which is why every later software layer can be lied to but the decision itself cannot.</li>
+        <li><strong>Verified Boot has four states</strong> — green (locked, verified), yellow (custom key), orange (unlocked), red (failed). They are written into the kernel command line by the bootloader as <code>androidboot.verifiedbootstate</code>.</li>
+        <li><strong>"Locked" is a fuse, not a file.</strong> On this device the state lives in one-way OTP, not in <code>devinfo</code>. Writing <code>is_unlocked=1</code> into that partition does nothing at all — we tested it. <a href="/fold6/">The Fold 6 journey →</a></li>
+</ul></div>
+</div>
+
+    <h2 class="dl-group">What root actually gets you</h2>
+    <div class="doclist">
+      <div class="dl-card"><ul class="dl-features">
+        <li><strong>Kernel-level root (Magisk, KernelSU) owns the non-secure world</strong> — the kernel, its modules, every process, every property. That is enough to hide itself, patch the dashboard, and talk to trustlets through <code>/dev/qseecom</code>.</li>
+        <li><strong>It does not own the secure world.</strong> TrustZone, the boot ROM, and the fuse array are outside it. A root shell cannot convince the TEE of anything the TEE does not already accept — that is the whole design. <a href="/methods/">Rooting methods →</a></li>
+        <li><strong>Hiding root is a dashboard trick, not a lock trick.</strong> Only a handful of binaries read <code>ro.boot.verifiedbootstate</code> on this handset — <code>init</code>, <code>ueventd</code>, two software keymaster libraries and the camera stack. Knox Guard and the warranty bit never travel through properties at all.</li>
+</ul></div>
+</div>
+
+    <h2 class="dl-group">What we proved here that is not published elsewhere</h2>
+    <div class="doclist">
+      <div class="dl-card"><ul class="dl-features">
+        <li><strong>Knox Guard's fuse handoff is fail-closed.</strong> Decompiled from the retail bootloader: a malformed trustlet reply, an all-<code>0xff</code> reply, <code>0xffffffff</code>, or a failed call all resolve to <em>locked</em>, and the response buffer is pre-filled so "no answer" cannot be read as a value. There is no forged-reply path. <a href="/fold6/">Working →</a></li>
+        <li><strong>Engineering Mode is two RPMB records.</strong> The EM trustlet reads RPMB sectors 4 and 5 for a <code>CORE</code> magic; enabling it needs a device-bound, single-use token carrying mode <code>0x1f</code>. The token is verified with RSA-2048 against a public key in the TA — no server lookup, and single-use is enforced by fused hardware state. <a href="/fold6/">Working →</a></li>
+        <li><strong>Every firmware image re-hashes between builds.</strong> Samsung re-issues signing certificates each build, so all 33 images in a bootloader set differ byte-wise while most of the code does not. Compare decompressed payloads, not file hashes. <a href="/firmware/">Firmware tools →</a></li>
+        <li><strong>Three trustlets were hardened between 2024 and 2026</strong> — <code>proca</code> (bounds check: requested vs available output), <code>hwvault</code> (FW_NUM maximum, null-sign guard) and <code>tz_kg</code> (secure-memory and length checks on the command entry). Keymaster gained nothing in the same window. <a href="/cves/">CVE tracker →</a></li>
+</ul></div>
+</div>
+
+    <h2 class="dl-group">Go deeper</h2>
+    <div class="doclist">
+      <a class="doclink" href="/research/"><span class="doclink-name">fold 6 deep-dive library</span><span class="doclink-arrow">→</span></a>
+      <a class="doclink" href="/breakthroughs/"><span class="doclink-name">breakthroughs, with evidence</span><span class="doclink-arrow">→</span></a>
+      <a class="doclink" href="/cves/"><span class="doclink-name">the CVEs we track</span><span class="doclink-arrow">→</span></a>
+      <a class="doclink" href="/glossary/"><span class="doclink-name">glossary</span><span class="doclink-arrow">→</span></a>
+      <a class="doclink" href="/evidence/"><span class="doclink-name">evidence and measurements</span><span class="doclink-arrow">→</span></a>
+      <a class="doclink" href="/start/"><span class="doclink-name">start here</span><span class="doclink-arrow">→</span></a>
+</div>
+</article>
+</main>
+
+        <nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+</div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+</div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <footer class="footer">
+        <div class="footer-in">
+          <div class="footer-company">
+            Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+</div>
+          <div>
+            <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+</div>
+          <div class="footer-links">
+            <a href="/devices/">Devices</a>
+            <a href="/downloads/">Downloads</a>
+            <a href="/community/">Community</a>
+            <a href="/search/">Search</a>
+            <a href="/about/">About</a>
+            <a href="/corrections/">Corrections</a>
+            <a href="/donate/">Donate</a>
+          <a href="/security/">Security</a>
+            <a href="/privacy/">Privacy</a>
+            <a href="/terms/">Terms</a>
+            <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start here</a>
+            
+            <a href="/glossary/">Glossary</a>
+            <a href="/firmware/">Firmware</a>
+            <a href="/adb/">ADB</a>
+            <a href="/cves/">CVEs</a>
+            <a href="/troubleshoot/">Troubleshoot</a>
+            <a href="/devices/compare/">Compare</a>
+</div>
+          <div class="visit-counter" id="visit-counter" title="live site traffic">
+            <span class="visit-pip"></span>
+            <span class="visit-total" id="visit-total">—</span> views
+            <span class="visit-sep">·</span>
+            <span class="visit-today" id="visit-today">—</span> today
+</div>
+</div>
+</footer>
+<script src="/assets/site.js?v=1270e0f7"></script>
+  <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
+</html>

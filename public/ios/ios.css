@@ -1,0 +1,85 @@
+/* iOS lab — Apple-flavoured layer on top of the site theme */
+:root{
+  --ios-blue:#0a84ff; --ios-teal:#40c8e0; --ios-violet:#8b5cf6;
+  --ios-bg:#0b0d10; --ios-card:rgba(255,255,255,.045); --ios-line:rgba(255,255,255,.10);
+  --ios-text:#e8ecf3; --ios-muted:#9aa6b6; --ios-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+html[data-theme="ios"]{ --aurora-1:#0a84ff; --aurora-2:#8b5cf6; --aurora-3:#40c8e0; }
+.ios-body{
+  background:
+    radial-gradient(1100px 520px at 12% -10%, rgba(10,132,255,.16), transparent 60%),
+    radial-gradient(900px 500px at 88% 4%, rgba(139,92,246,.14), transparent 62%),
+    var(--ios-bg);
+}
+.ios-flag{
+  display:inline-flex; align-items:center; gap:.45rem; font-size:.76rem; letter-spacing:.02em;
+  color:var(--ios-muted); border:1px solid var(--ios-line); border-radius:999px;
+  padding:.28rem .7rem; background:rgba(255,255,255,.03);
+}
+.ios-dot{ width:8px; height:8px; border-radius:50%; background:var(--ios-blue); box-shadow:0 0 12px var(--ios-blue); }
+.ios-content{ max-width:1000px; margin:0 auto; padding:0 1rem 4rem; }
+.ios-hero{ padding:2.6rem 0 1.2rem; }
+.ios-kicker{
+  font-size:.74rem; text-transform:uppercase; letter-spacing:.18em; color:var(--ios-blue);
+  margin:0 0 .6rem;
+}
+.ios-hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.6rem); line-height:1.12; margin:0 0 .8rem; letter-spacing:-.02em;
+  color:var(--ios-text);
+}
+.ios-lede{ color:var(--ios-muted); font-size:1.02rem; max-width:70ch; margin:0; }
+.ios-chips{ display:flex; flex-wrap:wrap; gap:.5rem; margin:1.4rem 0 0; }
+.ios-chip{
+  font-size:.84rem; padding:.45rem .85rem; border-radius:999px; text-decoration:none;
+  color:var(--ios-text); border:1px solid var(--ios-line);
+  background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));
+  transition:border-color .15s ease, transform .15s ease;
+}
+.ios-chip:hover{ border-color:var(--ios-blue); transform:translateY(-1px); }
+.ios-card{
+  background:var(--ios-card); border:1px solid var(--ios-line); border-radius:18px;
+  padding:1.35rem 1.4rem; margin:1rem 0;
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset, 0 18px 40px -30px rgba(0,0,0,.9);
+}
+.ios-card h2{
+  font-size:1.06rem; margin:.1rem 0 .8rem; letter-spacing:-.01em; color:var(--ios-text);
+}
+.ios-card p, .ios-card li{ color:var(--ios-text); line-height:1.62; font-size:.95rem; }
+.ios-card a{ color:var(--ios-blue); }
+.ios-note{ color:var(--ios-muted) !important; font-size:.88rem !important; }
+.ios-muted{ color:var(--ios-muted) !important; }
+.ios-table{ width:100%; border-collapse:collapse; margin:.6rem 0 0; font-size:.9rem; display:block; overflow-x:auto; }
+.ios-table th, .ios-table td{
+  text-align:left; padding:.6rem .7rem; border-bottom:1px solid var(--ios-line); vertical-align:top;
+}
+.ios-table th{ color:var(--ios-muted); font-weight:600; font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; }
+.ios-table tr:last-child td{ border-bottom:none; }
+.ios-steps, .ios-list{ margin:.4rem 0 0; padding-left:1.2rem; }
+.ios-steps li, .ios-list li{ margin:.34rem 0; }
+.ios-defs dt{ color:var(--ios-text); font-weight:650; margin:.85rem 0 .2rem; }
+.ios-defs dd{ margin:0; color:var(--ios-muted); font-size:.92rem; line-height:1.6; }
+.ios-code{
+  font-family:var(--ios-mono); font-size:.8rem; line-height:1.55; color:#c9f2ff;
+  background:#07090c; border:1px solid var(--ios-line); border-radius:12px;
+  padding:.9rem 1rem; overflow-x:auto; margin:.6rem 0 0;
+}
+.ios-flag-inline{
+  font-size:.7rem; text-transform:uppercase; letter-spacing:.1em; color:#ffd479;
+  border:1px solid rgba(255,212,121,.35); border-radius:6px; padding:.05rem .35rem;
+}
+.ios-finding h2::before{
+  content:""; display:inline-block; width:8px; height:8px; border-radius:2px; margin-right:.5rem;
+  background:linear-gradient(135deg,var(--ios-blue),var(--ios-violet)); vertical-align:middle;
+}
+@media (max-width:640px){
+  .ios-content{ padding:0 .8rem 3rem; }
+  .ios-card{ padding:1.1rem 1rem; border-radius:16px; }
+  .ios-table{ font-size:.84rem; }
+}
+@media (prefers-color-scheme: light){
+  :root{ --ios-bg:#f2f5f9; --ios-card:rgba(255,255,255,.86); --ios-line:rgba(15,25,40,.12); --ios-text:#101722; --ios-muted:#5b6675; }
+  .ios-body{ background:
+    radial-gradient(1100px 520px at 12% -10%, rgba(10,132,255,.12), transparent 60%),
+    radial-gradient(900px 500px at 88% 4%, rgba(139,92,246,.10), transparent 62%), var(--ios-bg); }
+  .ios-code{ background:#0b0f14; color:#d7f4ff; }
+}

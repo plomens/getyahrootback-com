@@ -1,0 +1,150 @@
+/* EDL page — additions to /assets/style.css
+   ---------------------------------------------------------------------------
+   Load after style.css:
+
+     <link rel="stylesheet" href="/assets/edl.css?v=1">
+
+   Only the loader table needs anything the base sheet does not already have.
+   Everything else on the page uses .sec-title, .dl-group, .m-table-wrap,
+   .m-table, .dl-meta, .method-chip, .dl-fineprint, .news-banner and .btn as
+   they ship. */
+
+
+/* 1. The SHA-256 cell shows eight characters of the hash and expands to all
+      sixty-four. The base sheet has details.gloss, which is a 24px-radius
+      panel built for prose and is far too heavy inside a table row, so the
+      toggle is a bare <details>. A table of static text gives no other sign
+      that this cell opens, so the summary gets a pointer. */
+.fhash > summary {
+  cursor: pointer;
+}
+
+
+/* 2. While a row is expanded, its short hash goes to full brightness. That
+      marks which of sixty rows is open without moving anything on screen. */
+.fhash[open] > summary code {
+  color: var(--text);
+}
+
+
+/* 3. The 64-character digest sits under the short one, one step down the type
+      scale. Block display keeps it below the summary; anywhere-break is
+      inherited from .content code, so the cell never widens the table. The
+      width cap holds the expanded cell near the width of the short hash, so
+      opening one row does not recalculate every column in the table. */
+.fhash > code {
+  display: block;
+  max-width: 26ch;
+  margin-top: 6px;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+
+/* 3b. The root chip is two short tokens, "ROOT 118". Auto table layout
+      narrows that column when a neighbouring cell grows, and without this the
+      chip breaks into "ROOT" over "118". Only the chip is nowrap; the digest
+      in 3 stays breakable. */
+.m-table td > code {
+  white-space: nowrap;
+}
+
+
+/* 4. Model cells carry a second dim line: the marketing name, the build scope.
+      .m-note sets colour only, so the line would inherit the table's 13.5px
+      and add height to every row. At sixty rows the table has to stay compact,
+      so the note drops to 12px and tightens its leading. */
+.m-table td .m-note {
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+
+/* 5. Seven columns cannot fit a 390px phone. Auto layout squashed every cell
+      to a handful of characters and pushed the download link off screen, so
+      under 720px the header is dropped and each row becomes its own card with
+      the column name printed beside its value. No field is hidden and nothing
+      scrolls sideways. The label is absolutely positioned so the value column
+      stays aligned across the two lines a cell can hold.
+      The td needs a data-label attribute for this; the row template carries
+      all seven. */
+@media (max-width: 720px) {
+  .m-table-wrap {
+    border: 0;
+    background: none;
+    border-radius: 0;
+  }
+  .m-table thead { display: none; }
+  .m-table,
+  .m-table tbody,
+  .m-table tr { display: block; width: 100%; }
+  .m-table tr {
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    background: var(--panel);
+    padding: 12px 16px;
+    margin: 0 0 12px;
+  }
+  .m-table td {
+    display: block;
+    border: 0;
+    padding: 6px 0 6px 76px;
+    position: relative;
+  }
+  .m-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 64px;
+    font: 700 10px/1.5 var(--mono);
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    color: var(--dim);
+  }
+  .m-table tr:nth-child(even) td { background: none; }
+}
+
+/* ---- UX pass: prominent search, quick start, calmer warning ------------- */
+html[data-section="edl"] { --section-hue: #ff5a5f !important; }
+
+.edl-search {
+  position: sticky; top: 68px; z-index: 30;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+  margin: 18px 0 14px; padding: 12px 14px;
+  border: 1px solid var(--border2); border-radius: 14px;
+  background: color-mix(in srgb, var(--panel) 92%, transparent);
+  backdrop-filter: blur(8px);
+}
+.edl-search input { flex: 1 1 320px; min-width: 240px; }
+.edl-search p { margin: 0; white-space: nowrap; }
+
+.edl-quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin: 0 0 26px; }
+.edl-quick a {
+  display: grid; grid-template-columns: 34px 1fr; column-gap: 10px; row-gap: 2px;
+  align-items: center; padding: 12px 13px; text-decoration: none;
+  border: 1px solid var(--border2); border-radius: 12px;
+  background: color-mix(in srgb, var(--panel) 65%, transparent);
+  transition: border-color .16s ease, transform .16s ease;
+}
+.edl-quick a:hover { border-color: var(--page-accent); transform: translateY(-2px); }
+.edl-quick b {
+  grid-row: span 2; display: grid; place-items: center; width: 32px; height: 32px;
+  border-radius: 9px; font: 900 12px/1 var(--mono); color: #0b0505; background: var(--page-accent);
+}
+.edl-quick span { font: 800 12px/1.25 var(--sans); color: var(--text); }
+.edl-quick small { font: 600 10px/1.2 var(--mono); color: var(--dim); }
+
+details.edl-warning {
+  border: 1px solid color-mix(in srgb, var(--amber, #ffc857) 40%, var(--border2));
+  border-radius: 14px; padding: 12px 16px; margin: 0 0 22px;
+  background: color-mix(in srgb, var(--amber, #ffc857) 6%, transparent);
+}
+details.edl-warning > summary {
+  cursor: pointer; font: 800 12px/1.4 var(--mono); letter-spacing: .4px;
+  color: var(--amber, #ffc857);
+}
+details.edl-warning .early-banner { margin-top: 14px; border: 0; background: transparent; padding: 0; }
+
+@media (max-width: 700px) { .edl-search { position: static; } }
+

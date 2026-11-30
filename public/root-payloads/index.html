@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html data-theme="manager" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Root payload library — public late-load root payloads, any Android — Unbolt Inc.</title>
+    <meta name="description" content="Every public, source-available late-load root payload we can verify, indexed by model and build: what each covers, its licence, its verification level, and how to check it before running it. Currently Samsung-heavy, because that is where the published set is.">
+    <meta property="og:title" content="Root payload library — public late-load root payloads, any Android — Unbolt Inc.">
+    <meta property="og:description" content="Public late-load root payloads in one place: coverage, licence, verification level, and a checklist to verify them yourself.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/root-payloads/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../assets/style.css?v=e5c14e57">
+  <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="../assets/favicon.png">
+    <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/root-payloads/">
+  <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+</div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+</div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="../"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+</div>
+</header>
+    <main class="page" id="main-content">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="../">home</a><span>/</span><span>root payload library</span>
+</nav>
+      <aside class="toc">
+        <div class="toc-title">On this page</div>
+        <a class="toc-lvl2" href="#glance">At a glance</a>
+        <a class="toc-lvl2" href="#limits">Three rules first</a>
+        <a class="toc-lvl2" href="#library">The library</a>
+        <a class="toc-lvl2" href="#ours">Our own payload</a>
+        <a class="toc-lvl2" href="#autoreroot">Auto re-root scripts</a>
+        <a class="toc-lvl2" href="#verify">Verify before running</a>
+        <a class="toc-lvl2" href="#why">Why an index</a>
+        <a class="toc-lvl2" href="#data">Machine-readable</a>
+</aside>
+      <article class="content">
+        <h1>
+          Root payload library <span class="accent">/ indexed by build, not brand</span>
+</h1>
+        <nav class="brand-tabs eco-nav" aria-label="Rooting">
+          <a class="brand-tab" href="/methods/">Methods</a>
+          <a class="brand-tab" href="/root-tips/">Root Tips</a>
+          <a class="brand-tab" href="/status/">Unlock status</a>
+          <a class="brand-tab active" href="/root-payloads/">Payloads</a>
+</nav>
+        <p class="dl-hero-lead">
+          Every public, source-available <strong>late-load root payload</strong> we can verify, on any Android
+          phone we can document — indexed by what actually decides whether it works: the build and kernel.
+</p>
+        <p class="dl-hero-sub">
+          A payload here is a small program that gives the phone root once it's running. Late-load means that happens
+          <em>after</em> boot: no boot image is patched, nothing is written to a
+          partition, and root is gone again at the next reboot. Today the published payload set is
+          <strong>Samsung-heavy</strong> (the <code>CVE-2026-43499</code> family), and each entry says exactly
+          what it covers rather than implying it is universal. We link to each project's own source instead of
+          bundling its binaries, so the code you run is the code its maintainer shipped.
+</p>
+        <div class="trust-strip" aria-label="Catalogue state">
+          <span class="method-chip green">6 entries</span>
+          <span class="method-chip green">source-available</span>
+          <span class="method-chip blue">Apache-2.0 · GPL-3.0</span>
+          <span class="method-chip amber">no re-hosted binaries</span>
+</div>
+
+        <div class="alert-banner">
+          <strong>If you only remember one thing:</strong> a payload is tied to a <em>build and kernel</em>, not
+          to a model number. "Same phone, newer update" is a different target — Samsung's kernel defences (KDP, RKP
+          and DEFEX, the parts that check a module before they let it run) can refuse a foreign module, or bring
+          the kernel down with it.
+</div>
+
+        <h2 class="sec-title" id="glance">at a glance</h2>
+        <div class="method-grid">
+          <a class="method-card" href="#library">
+            <div class="method-head"><span class="method-name">Root My Galaxy Payloads</span><span class="method-chip green">516★</span></div>
+            <p class="method-what">The largest public set. Exact firmware profiles, exploit source, verified KernelSU late-load artifacts.</p>
+</a>
+          <a class="method-card" href="#library">
+            <div class="method-head"><span class="method-name">Payloads Extended</span><span class="method-chip green">S25 gen</span></div>
+            <p class="method-what">Exact-match profiles with KernelSU 3.3.0 plus KDP/RKP/DEFEX handling. Best One UI 9 notes.</p>
+</a>
+          <a class="method-card" href="#library">
+            <div class="method-head"><span class="method-name">Standalone fork</span><span class="method-chip blue">S22+</span></div>
+            <p class="method-what">Upstream set with one added profile: SM-S906B on kernel 5.10.237.</p>
+</a>
+          <a class="method-card" href="#ours">
+            <div class="method-head"><span class="method-name">Unbolt · Fold 6</span><span class="method-chip green">hardware verified</span></div>
+            <p class="method-what">Our GhostLock chain for F956BXXS4DZI1, shipped in the manager and as a standalone payload.</p>
+</a>
+          <a class="method-card" href="#library">
+            <div class="method-head"><span class="method-name">KernelSU-Next</span><span class="method-chip blue">upstream</span></div>
+            <p class="method-what">The manager half every payload above drives — <code>ksud</code> plus per-KMI <code>kernelsu.ko</code>.</p>
+</a>
+          <a class="method-card" href="#autoreroot">
+            <div class="method-head"><span class="method-name">Auto re-root scripts</span><span class="method-chip blue">any Android</span></div>
+            <p class="method-what">The boot-time trigger that re-runs a payload after every reboot — and why it needs an app or a PC on a locked bootloader.</p>
+</a>
+          <a class="method-card" href="#verify">
+            <div class="method-head"><span class="method-name">Verify first</span><span class="method-chip amber">5 checks</span></div>
+            <p class="method-what">Build match, kernel match, published hashes, licence, and a stock firmware to go back to.</p>
+</a>
+</div>
+
+        <h2 class="sec-title" id="limits">three rules before anything</h2>
+        <p>
+          These apply to every entry below. They are properties of the technique, not of any one project.
+</p>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">per-build, not per-model</span><span class="method-chip amber">read this</span></div>
+            <p class="method-what">
+              The exploit half depends on that kernel's structures and offsets; the KernelSU half is a module
+              built for that exact release. A payload for another firmware is not "probably fine".
+</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">per-boot root</span><span class="method-chip green">by design</span></div>
+            <p class="method-what">
+              Nothing writes a partition, so there is no AVB trip and no brick risk from the payload itself —
+              and also no root after a reboot until the payload runs again.
+</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">the fuse is permanent</span><span class="method-chip lava">one-way</span></div>
+            <p class="method-what">
+              Rooting trips Knox (<code>warranty_bit</code>). Samsung Pay, Secure Folder and some banking apps
+              stop working and cannot be restored. Decide that before you start, not after.
+</p>
+</div>
+</div>
+
+        <h2 class="sec-title" id="library">the library</h2>
+        <p>
+          Ordered roughly by how much of the ecosystem they cover. "Verification" means what the
+          <em>maintainer</em> reports — unless an entry says hardware-verified by us, we have not tested it on
+          our own device.
+</p>
+
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">Root My Galaxy Payloads</span><span class="method-chip green">device-tested</span></div>
+          <p class="method-what">
+            The largest public set and the reference implementation for most of the others. Ships exact firmware
+            profiles, the app-domain CVE-2026-43499 exploit source <em>and</em> its compiled payload, the
+            bootstrap helper, verified KernelSU late-load artifacts, and a machine-readable support feed
+            (schema v3) so an app can select an exact profile at runtime.
+</p>
+          <p>
+            <strong>Coverage:</strong> Galaxy S25 / S25+ / S25 Edge / S25 Ultra (kernel 6.6.98) ·
+            S24 Ultra SM-S928U1 and SM-S9280 (6.1.145) · S24+ SM-S926B (6.1.157) ·
+            A56 5G SM-A566E (6.6.102) · A36 5G SM-A366W (6.6.46) · A53 5G SM-A536E (5.10.237) ·
+            Z Fold4 SM-F9360 (5.10.236) · S23 Ultra SM-S9180 (5.15.189, test in progress) ·
+            S23+ SM-S916B (5.15.189, shell-only experimental) · S23 Ultra SM-S918B (5.15.189, confirmed via app/Shizuku).
+</p>
+          <p class="muted">Apache-2.0 · maintainer <strong>BuSung-dev</strong> · not independently verified by us.</p>
+          <p><a class="btn ghost" href="https://github.com/BuSung-dev/Root-My-Galaxy-Payloads" target="_blank" rel="noopener noreferrer">Source on GitHub</a> <a class="btn ghost" href="https://github.com/BuSung-dev/Root-My-Galaxy" target="_blank" rel="noopener noreferrer">Manager app</a></p>
+</div>
+
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">Root My Galaxy Payloads Extended</span><span class="method-chip green">hardware validated</span></div>
+          <p class="method-what">
+            Exact-match profiles for the S25 generation, with KernelSU 3.3.0 builds that carry Samsung KDP, RKP
+            and DEFEX handling. Its notes are the clearest public write-up of the DEFEX-compatible
+            bind-execution path the root helper needs on One UI 9.
+</p>
+          <p>
+            <strong>Coverage:</strong> SM-S938B S938BXXSBCZG3 (6.6.98) · SM-S937B S937BXXU8CZF1 (verified
+            exact match, 6.6.98) · SM-S938B S938BXXUCZZI4 (One UI 9 beta, 6.6.127, hardware validated) ·
+            SM-S931B S931BXXUCZZI4 (exact-match profile) · SM-S936B (6.6.98, advanced support, unvalidated).
+</p>
+          <p class="muted">Apache-2.0 · maintainer <strong>igorcv88</strong> · not independently verified by us.</p>
+          <p><a class="btn ghost" href="https://github.com/igorcv88/Root-My-Galaxy-Payloads-Extended" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+</div>
+
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">Root My Galaxy Payloads (standalone fork)</span><span class="method-chip blue">fork</span></div>
+          <p class="method-what">
+            A fork of the upstream set that adds one extra profile and otherwise inherits the upstream payload
+            table.
+</p>
+          <p>
+            <strong>Coverage:</strong> Galaxy S22+ <code>SM-S906B</code> <code>S906BXXSNGZD7</code> (kernel
+            5.10.237), plus whatever the upstream repo currently carries.
+</p>
+          <p class="muted">Apache-2.0 · maintainer <strong>Memetic0</strong> · not independently verified by us.</p>
+          <p><a class="btn ghost" href="https://github.com/Memetic0/Root-My-Galaxy-Payloads-standalone" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+</div>
+
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">KernelSU-Next (upstream)</span><span class="method-chip blue">upstream</span></div>
+          <p class="method-what">
+            The root manager every payload on this page drives: <code>ksud</code> plus a per-KMI
+            <code>kernelsu.ko</code>, late-load mode included. If you are auditing a payload, this is where its
+            manager half comes from.
+</p>
+          <p><strong>Coverage:</strong> KMI android12-5.10 through android17-6.18, per-KMI artifacts.</p>
+          <p class="muted">GPL-3.0 · maintainer <strong>KernelSU-Next</strong>.</p>
+          <p><a class="btn ghost" href="https://github.com/KernelSU-Next/KernelSU-Next" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+</div>
+
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">CVE-2026-43499 reference exploit</span><span class="method-chip blue">reading</span></div>
+          <p class="method-what">
+            The published IonStack exploit source that the Samsung payloads above are ports of. If you want to
+            judge whether a port is honest, read the primitive first — it is short, and every port differs only
+            in offsets and in how it survives KDP/RKP.
+</p>
+          <p class="muted">Licence as stated upstream · publisher <strong>NebuSec</strong> (CyberMeowfia / IonStack).</p>
+          <p><a class="btn ghost" href="https://github.com/NebuSec/CyberMeowfia/tree/main/IonStack/CVE-2026-43499/exploit" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
+</div>
+
+        <h2 class="sec-title" id="ours">our own payload — the one we can vouch for</h2>
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">Unbolt · SM-F956B / F956BXXS4DZI1</span><span class="method-chip green">hardware verified</span></div>
+          <p class="method-what">
+            Our GhostLock chain for the Fold 6 on <code>F956BXXS4DZI1</code> (kernel
+            <code>6.1.145-android14-11-33418572-abF956BXXS4DZI1</code>). It ships twice: as the manager's
+            automatic re-root after every boot, and as a standalone folder you can run from a PC when the app
+            cannot start.
+</p>
+          <p>
+            The manager <strong>refuses to run</strong> unless the model is <code>SM-F956B</code>, the bootloader
+            starts with <code>F956BXXS4DZI1</code>, and the kernel starts with <code>6.1.145</code>. The guard
+            reads that from <code>os.version</code> — no shell, no race. On unsupported firmware you get a
+            refusal, not a kernel panic.
+</p>
+          <p class="muted">
+            GPL-3.0 (KernelSU artifacts) · Unbolt project (payload) · verified on the single build it targets,
+            checked end to end: guard passes, <code>kernelsu.ko</code> late-loads, root returns in roughly 200–240&nbsp;s.
+</p>
+          <p><a class="btn ghost" href="../downloads/">Get it from Downloads</a> <a class="btn ghost" href="../root-tips/">Field fixes</a> <a class="btn ghost" href="../status/">Unlock status</a></p>
+</div>
+
+        <h2 class="sec-title" id="autoreroot">auto re-root scripts — any Android phone</h2>
+        <p>
+          The entries above are <em>payloads</em>: they are what creates root on a specific build. This section
+          is the other half — the <strong>trigger</strong> that re-runs autonomously after every reboot. None of
+          these are Samsung-specific; every one works on any Android device, and they are the same hooks used by
+          Magisk, KernelSU, KernelSU-Next, SukiSU and APatch.
+</p>
+
+        <div class="alert-banner">
+          <strong>The one limit that matters:</strong> no script can create root where an exploit does not work.
+          A boot hook also cannot fire <em>before</em> root exists — so on a locked bootloader the trigger has to
+          come from something that already runs without root (an app, or a PC).
+</div>
+
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead>
+              <tr>
+                <th>trigger</th>
+                <th>where it lives</th>
+                <th>root at boot needed?</th>
+                <th>works with locked bootloader?</th>
+</tr>
+</thead>
+            <tbody>
+              <tr>
+                <td>KernelSU / KernelSU-Next / SukiSU / APatch boot scripts</td>
+                <td><code>/data/adb/late-load.d/</code>, <code>/data/adb/service.d/</code>, <code>/data/adb/post-fs-data.d/</code></td>
+                <td><strong>yes</strong><br>the manager must already load</td>
+                <td>no</td>
+</tr>
+              <tr>
+                <td>Magisk general boot scripts</td>
+                <td><code>/data/adb/post-fs-data.d</code>, <code>/data/adb/service.d</code></td>
+                <td><strong>yes</strong><br>Magisk patches the boot image</td>
+                <td>no</td>
+</tr>
+              <tr>
+                <td>Module <code>service.sh</code> / <code>post-fs-data.sh</code></td>
+                <td>inside the module folder under <code>/data/adb/modules/&lt;id&gt;/</code></td>
+                <td>yes</td>
+                <td>no</td>
+</tr>
+              <tr>
+                <td>Termux:Boot</td>
+                <td><code>~/.termux/boot/</code> (runs as the app, no root)</td>
+                <td><strong>no</strong></td>
+                <td><strong>yes</strong></td>
+</tr>
+              <tr>
+                <td>Tasker / MacroDroid "on boot" shell action</td>
+                <td>app automation profile</td>
+                <td><strong>no</strong></td>
+                <td><strong>yes</strong></td>
+</tr>
+              <tr>
+                <td>Root manager app (ours, Root My Galaxy)</td>
+                <td>foreground service + retry loop</td>
+                <td><strong>no</strong></td>
+                <td><strong>yes</strong></td>
+</tr>
+              <tr>
+                <td>PC-side adb watchdog</td>
+                <td>host script that waits for the device</td>
+                <td><strong>no</strong></td>
+                <td><strong>yes</strong></td>
+</tr>
+              <tr>
+                <td><code>init.d</code></td>
+                <td><code>/system/etc/init.d/</code></td>
+                <td><strong>yes</strong><br>and the kernel must support it</td>
+                <td>no</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+        <p>
+          So there are two kinds of trigger. If the bootloader is unlocked, the cleanest auto re-root is a
+          <strong>boot script</strong>: drop one executable file in <code>/data/adb/service.d</code> and the root
+          manager runs it on every start. If the bootloader is locked (our Fold 6), a boot script is useless — the
+          trigger must be an app or a PC, because nothing with root privileges exists yet.
+</p>
+
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">the boot-script pattern (unlocked)</span><span class="method-chip green">portable</span></div>
+          <p class="method-what">
+            One file, executable, correct line endings. KernelSU, KernelSU-Next, SukiSU and APatch all read the
+            same directories; Magisk reads <code>post-fs-data.d</code> and <code>service.d</code>. Prefer the
+            service stage — it is non-blocking; <code>post-fs-data</code> is blocking and time-capped.
+</p>
+          <pre class="codeblock"><code>#!/system/bin/sh
+# /data/adb/service.d/zz-reroot.sh
+# runs as root on every boot (unlocked bootloader / LKM loaded at init)
+
+LOG=/data/local/tmp/reroot.log
+echo "$(date) boot trigger fired" &gt;&gt; $LOG
+
+# already loaded? nothing to do
+grep -q '^kernelsu ' /proc/modules &amp;&amp; exit 0
+
+# otherwise re-apply the payload for THIS build
+/data/local/tmp/unbolt/payload &gt;&gt; $LOG 2&gt;&amp;1
+
+# verify, do not trust the exit code
+for i in $(seq 1 60); do
+  id=$(su -c id 2&gt;/dev/null)
+  case "$id" in *uid=0*) echo "root back after ${i}s" &gt;&gt; $LOG; exit 0;; esac
+  sleep 1
+done
+echo "FAILED to regain root" &gt;&gt; $LOG</code></pre>
+          <p class="muted">
+            Requires <code>chmod +x</code> and LF line endings. <code>su</code> may not exist during the very
+            first seconds — that is why the check loops instead of testing once.
+</p>
+</div>
+
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">the rootless trigger (locked bootloader)</span><span class="method-chip amber">our case</span></div>
+          <p class="method-what">
+            When the bootloader is locked, root does not exist at boot, so the only thing that can re-create it is
+            something already running without root. Three portable options, in order of reliability: a root
+            manager’s own foreground service with retries; <strong>Termux:Boot</strong>
+            (<code>~/.termux/boot/</code>, GPL-3.0 addon, fires after boot as the app user); or a
+            <strong>Tasker/MacroDroid</strong> boot profile that runs the payload binary.
+</p>
+          <p class="muted">
+            All three have the same weakness: Android’s background restrictions. Termux and the trigger app must
+            both be exempt from battery optimisation, or the boot event is dropped — this is the usual reason a
+            working setup silently stops re-rooting.
+</p>
+</div>
+
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">what these scripts cannot do</span><span class="method-chip lava">the limits</span></div>
+          <p class="method-what">
+            They cannot unlock a bootloader, cannot make a payload work on a build it was not built for, and
+            cannot survive a factory reset. A payload that panics the kernel will panic it again on every boot
+            trigger, so a firmware guard in front of the trigger matters more than the trigger itself.
+</p>
+</div>
+
+        <h2 class="sec-title" id="verify">verify before you run</h2>
+        <p>
+          Nothing here is custom-tested by us unless it says hardware-verified. Five minutes of checking beats a
+          patched kernel:
+</p>
+        <pre class="codeblock"><code># 1. what are you actually running?
+adb shell getprop ro.product.model
+adb shell getprop ro.boot.bootloader      # the build the payload must name
+adb shell uname -r                        # the kernel the module was built for
+
+# 2. does the payload name THIS build, or only the model?
+#    read its README / support feed and compare to the two lines above
+
+# 3. if the project publishes hashes, check them before running
+sha256sum payload
+
+# 4. keep the stock firmware for your exact build — it is the only way back</code></pre>
+        <div class="method-card">
+          <div class="method-head"><span class="method-name">the checklist</span><span class="method-chip amber">5 items</span></div>
+          <p class="method-what">
+            <strong>1.</strong> The payload names your <em>exact build</em>, not your model.<br>
+            <strong>2.</strong> Your kernel release matches what it was built for.<br>
+            <strong>3.</strong> It publishes SHA-256 per artifact — compare before running.<br>
+            <strong>4.</strong> The licence is readable (Apache-2.0 / GPL-3.0). Closed blobs are not auditable.<br>
+            <strong>5.</strong> You have the stock firmware for your build. That is the recovery plan.
+</p>
+</div>
+
+        <h2 class="sec-title" id="why">why this is an index, not a download mirror</h2>
+        <p>
+          Repackaging someone else's exploit and KernelSU build under our domain would make us the trust anchor
+          for code we did not write and cannot test on your device. That is exactly how supply chains break. So
+          this page tells you <em>what exists</em>, <em>what it covers</em>, <em>who made it</em>, and
+          <em>how to check it</em> — and the download happens at the source that signs its own releases.
+</p>
+        <p>
+          The single exception is our own Fold 6 payload, because it is ours and we can prove it works on the one
+          build it targets.
+</p>
+
+        <h2 class="sec-title" id="data">machine-readable</h2>
+        <p>
+          The same catalogue is published as JSON so tools can consume it without scraping this page. Unbolt
+          Manager bundles a copy at build time, so the list still works offline.
+</p>
+        <p>
+          <a class="btn ghost" href="../assets/payloads.json">assets/payloads.json</a>
+          <a class="btn ghost" href="../devices/submit/">Submit a payload</a>
+</p>
+        <p class="muted">
+          Spotted a payload we missed, or one that has gone stale or unsafe? Send it and we will add it with
+          credit — or mark it, if it has stopped being safe to run.
+</p>
+</article>
+</main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones</div>
+        <div class="footer-links">
+          <a href="../devices/">Devices</a>
+          <a href="../downloads/">Downloads</a>
+          <a href="../community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="../about/">About</a>
+          <a href="/corrections/">Corrections</a>
+          <a href="../donate/">Donate</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>
+                  <a href="/start/">Start here</a>
+          
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span>
+          <span class="visit-total" id="visit-total">—</span> views
+          <span class="visit-sep">·</span>
+          <span class="visit-today" id="visit-today">—</span> today
+</div>
+</div>
+</footer>
+    <script src="../assets/site.js?v=1270e0f7" defer></script>
+    <script src="../assets/lightbox.js?v=fb9fee5d" defer></script>
+  <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
+</html>

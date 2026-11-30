@@ -1,0 +1,28 @@
+{
+  "id": "/",
+  "name": "Unbolt Inc. — GetYahRootBack",
+  "short_name": "Unbolt",
+  "description": "Android device wiki, rooting methods, and open-source tools — GPL-3.0, free, no accounts.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#0d1219",
+  "theme_color": "#0d1219",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "utilities", "developer"],
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Search", "short_name": "Search", "url": "/search/", "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Downloads", "short_name": "Downloads", "url": "/downloads/", "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Device wiki", "short_name": "Devices", "url": "/devices/", "icons": [{ "src": "/assets/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "screenshots": [
+    { "src": "/assets/shots/unbolt-home-012.jpg", "sizes": "540x675", "type": "image/jpeg", "form_factor": "narrow", "label": "Unbolt Home on the Fold 6" }
+  ]
+}

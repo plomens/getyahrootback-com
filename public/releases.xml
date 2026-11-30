@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Unbolt Inc. — releases</title>
+  <link href="https://www.getyahrootback.com/releases.xml" rel="self"/>
+  <link href="https://www.getyahrootback.com/downloads/"/>
+  <updated>2026-11-09T00:00:00Z</updated>
+  <id>https://www.getyahrootback.com/releases.xml</id>
+  <author><name>Unbolt Inc.</name></author>
+  <entry>
+    <title>Vol.5 — the first stable release</title>
+    <link href="https://www.getyahrootback.com/downloads/"/>
+    <id>https://www.getyahrootback.com/releases/vol5</id>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <summary>Vol.5: the whole family in one wave. Every desktop tool rebuilt and verified, and the biggest Android update we have made — launcher, control panel, theming suite and root manager. This is the first release we call stable.</summary>
+  </entry>
+  <entry>
+    <title>The Alive wave</title>
+    <link href="https://www.getyahrootback.com/about/#timeline"/>
+    <id>https://www.getyahrootback.com/releases/alive-wave</id>
+    <updated>2026-11-01T00:00:00Z</updated>
+    <summary>A shared motion language across the family: spring press, accent glow, staggered cards and Auto / Full / Balanced / Reduced profiles. Nothing was removed.</summary>
+  </entry>
+</feed>

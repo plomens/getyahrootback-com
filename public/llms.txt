@@ -1,0 +1,28 @@
+# Unbolt Inc. — GetYahRootBack
+
+> Android device wiki, bootloader-unlock research, and free open-source tools
+> (Unbolt Home, PolyQon, Unbolt Hub, Unbolt Manager, RootForge, Orbit). GPL-3.0,
+> no accounts, no ads, no trackers, no paywalls. Research is done on our own hardware.
+
+## Main pages
+- [Home](https://www.getyahrootback.com/): the project log and current status.
+- [Device wiki](https://www.getyahrootback.com/devices/): 292 device pages across 16 brands — unlock state, root methods, gotchas. 26 officially verified, 266 stubs awaiting an official source.
+- [Rooting methods](https://www.getyahrootback.com/methods/): what actually works per firmware.
+- [Android / evidence](https://www.getyahrootback.com/evidence/): the standard Android boot chain and the Samsung-specific chain, with hashes.
+- [Root Tips](https://www.getyahrootback.com/root-tips/): field fixes for Zygisk Next + LSPosed on late-load root (Samsung One UI 8.5).
+- [Downloads](https://www.getyahrootback.com/downloads/): APKs, debs and Windows exes with sizes and SHA-256.
+- [Unlock status](https://www.getyahrootback.com/status/): live state of the SM-F956B bootloader research.
+- [Privacy](https://www.getyahrootback.com/privacy/): what is collected (very little) and how to have it removed.
+- [Security](https://www.getyahrootback.com/security/): the deployed security model, headers, DNS controls and download verification.
+- [Security policy](https://www.getyahrootback.com/.well-known/security.txt): RFC 9116 contact for vulnerability reports.
+- [Search](https://www.getyahrootback.com/search/): static full-site search (index built at deploy time).
+
+## Source and mirrors
+- Codeberg: https://codeberg.org/getbacktoyahroots (nine repositories, GPL-3.0).
+- Downloads are also mirrored from R2 via the site; every artifact lists its SHA-256.
+
+## Content policy
+- Content signals: `search=yes`, `ai-input=no`, `ai-train=no` (see /robots.txt).
+- Quoting and summarising pages with attribution is welcome; training models on this
+  content is not permitted without written permission.
+- No credentials, personal data, or paid content are published here.

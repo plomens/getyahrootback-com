@@ -1,0 +1,46 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "getyahrootback-dev",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-23",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "/tmp/unbolt-build/public-dev",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "VISITS_DO",
+        "class_name": "VisitCounterV2"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v2",
+      "new_sqlite_classes": [
+        "VisitCounterV2"
+      ]
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "VISITS",
+      "id": "b9949d1e7c2448f0a178d426000bd9b8"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "DOWNLOADS",
+      "bucket_name": "unbolt-downloads"
+    }
+  ],
+  "vars": {
+    "STAGING_MODE": "1"
+  }
+}

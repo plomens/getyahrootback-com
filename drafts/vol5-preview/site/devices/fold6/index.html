@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html data-theme="wiki" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Fold 6 — Unbolt Inc.</title>
+    <meta name="description" content="Fold 6: specs, Android version, bootloader and OEM-unlock state, and which rooting methods apply — Unbolt device wiki.">
+    <meta property="og:title" content="Fold 6 — Unbolt Inc.">
+    <meta property="og:description" content="Fold 6: specs, Android version, bootloader and OEM-unlock state, and which rooting methods apply — Unbolt device wiki.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/devices/fold6/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="../../assets/style.css?v=120">
+  <link rel="stylesheet" href="/assets/light.css?v=1" media="(prefers-color-scheme: light)" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4"></script>
+    <link rel="icon" type="image/png" href="../../assets/favicon.png">
+      <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+      <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  </head>
+  <body>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="../../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="../../devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="../../methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="android" href="../../evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" href="../../downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <a data-dock="community" href="../../community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="../../credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="about" href="../../about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+  <a data-dock="donate" href="../../donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="../../"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a href="/">home</a><span>/</span><a href="/devices/">devices</a><span>/</span><span>Fold 6</span>
+          </nav>
+      <article class="content">
+        <section class="orbit-hero">
+          <h1>
+            Fold<span class="accent">6</span>
+          </h1>
+          <p class="tagline">
+            SM-F956B (q6q, Snapdragon 8 Gen 3) — the device that started it. Bootloader locked, root temporary, unlock gate fully mapped.
+          </p>
+          <div class="hero-cta">
+            <a class="btn" href="../../research/">research library</a><a class="btn ghost" href="../../research/edl-loader-key-wall">why public EDL loaders fail</a><a class="btn ghost" href="./#log">breakthroughs</a>
+          </div>
+        </section>
+        <section class="timeline" id="log">
+          <h2 class="sec-title">fold 6 breakthroughs
+          </h2>
+          <div class="tl-item">
+            <div class="tl-date">
+              context
+            </div>
+            <div class="tl-body">
+              <h2>
+                Fold 6 breakthroughs
+              </h2>
+              <div class="tl-content">
+                <h2>
+                  Fold 6 breakthroughs
+                </h2>
+              </div>
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">
+              2026-10-25
+            </div>
+            <div class="tl-body">
+              <h2>
+                PolyQon: Samsung's real colour system cracked (SemWT FRRO overlays)
+              </h2>
+              <div class="tl-content">
+                <ul>
+                  <li>
+                    <strong>The render path found:</strong> One UI recolours via <strong>SemWT (Semantic Wallpaper Theme)</strong> — hundreds of
+                      <strong>fabricated RRO overlays</strong> (<code>.frro</code>) in <code>/data/resource-cache/</code>. The framework palette lives in
+                        <code>SemWT_MonetPalette</code> + <code>SemWT_G_MonetPalette</code> (+ one per app).
+                      </li>
+                      <li>
+                        <strong>Format decoded:</strong> <code>FRRO</code> magic + 48-byte header + protobuf mapping <code>system_accent1/2/3_&lt;N&gt;</code>,
+                          <code>neutral1/2_&lt;N&gt;</code>, <code>sem_*</code> slots to 32-bit ARGB (tone = 100 − N/10). Full byte-perfect codec +
+                          HCT recolour generator built (<code>frro.py</code> + <code>monet.py</code>).
+                        </li>
+                        <li>
+                          <strong><code>polyqon recolor --seed</code></strong> now regenerates the overlays for any colour. (Apply still needs a
+                            full reboot — OverlayManager caches in system_server.)
+                          </li>
+                          <li>
+                            See <code>/tools/polyqon/</code> for the full story.
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tl-item">
+                    <div class="tl-date">
+                      2026-10-25
+                    </div>
+                    <div class="tl-body">
+                      <h2>
+                        PolyQon: a free, open-source One UI theming engine (in progress)
+                      </h2>
+                      <div class="tl-content">
+                        <ul>
+                          <li>
+                            <strong>New project: PolyQon</strong> — free Samsung One UI theming, built from scratch in the open.
+                              GPL-3.0, no account.
+                            </li>
+                            <li>
+                              <strong>Theme-system mapped</strong> on a live One UI 8.5 Fold 6: engine = <code>themestore</code>/<code>themecenter</code>, data in
+                                <code>/data/overlays/</code> (<code>currentstyle/</code>, <code>main_packages/</code>, <code>jsonfiles/</code>, …).
+                              </li>
+                              <li>
+                                <strong>Colour-patch core working</strong> — <code>polyqon.py</code> does the ARGB ↔ little-endian hex-patch that Hex
+                                  Installer was famous for.
+                                </li>
+                                <li>
+                                  Roadmap: map live colour slots → re-sign + apply flow → CLI → GitHub. See <code>/tools/polyqon/</code>.
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="tl-item">
+                          <div class="tl-date">
+                            2026-10-24
+                          </div>
+                          <div class="tl-body">
+                            <h2>
+                              FREE SM8650 firehose found + EDL entry solved
+                            </h2>
+                            <div class="tl-content">
+                              <ul>
+                                <li>
+                                  <strong>Free firehose:</strong> <code>S928U_LOADER_BIT4.elf</code> (S24 Ultra, SM8650 = Fold 6 SoC) — a <strong>plaintext ELF</strong>
+                                  in <code>leefshitz2/Qualcomm_Loaders</code> (<code>FirehoseLoaders/Samsung_Loaders/</code>). Verified: <code>devprg</code>,
+                                  <code>lanai</code>/<code>8650</code>, full firehose command set, entry <code>0x22126000</code>.
+                                </li>
+                                <li>
+                                  <strong>The Alephgsm <code>.rtc</code> &quot;encrypted loaders&quot; are the same firehose, just AES-wrapped DRM.</strong> The
+                                    plaintext was sitting free in a third repo the whole time.
+                                  </li>
+                                  <li>
+                                    <strong>EDL entry solved:</strong> XBL contains <code>dpGnd LOW, enter FEDL</code> + <code>boot_fedl_check</code> → the <strong>D+ short
+                                      cable</strong> (D+→GND) is the native EDL trigger, not test points.
+                                    </li>
+                                    <li>
+                                      <strong>Full route is now $0 + ~$10 cable:</strong> firehose free, clients free, GPT map confirmed
+                                        (init_boot=188944, vbmeta=4159488, devinfo=26556, frp=26428).
+                                      </li>
+                                      <li>
+                                        Honest scope unchanged: raw UFS read/write below ABL; does NOT blow QFPROM fuse or bypass AVB.
+                                      </li>
+                                    </ul>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="tl-item">
+                                <div class="tl-date">
+                                  2026-10-24
+                                </div>
+                                <div class="tl-body">
+                                  <h2>
+                                    The abl is LZMA (not encrypted) + the unlock code was never stripped
+                                  </h2>
+                                  <div class="tl-content">
+                                    <ul>
+                                      <li>
+                                        <strong>Overturns two prior conclusions.</strong> The bit-4 <code>abl</code> is NOT AES-encrypted — it&#x27;s an
+                                          LZMA-compressed UEFI Firmware Volume. Extracted the 5 ABL apps (LinuxLoader 2.0 MB, Odin,
+                                          Cryptest, QuestSOD/USB) with fiano. The whole bootloader is now RE-able offline.
+                                        </li>
+                                        <li>
+                                          <strong>The OEM-unlock code was never stripped</strong> — <code>setOEMFlags</code>/<code>IsUnlocked</code>/<code>IsUnlockCritical</code>/
+                                            <code>GetUnlockCount</code>/milestone are present in BOTH bit-2 and bit-4. The real block is one
+                                            hardcoded <code>androidboot.other.locked=1</code> in <code>SecUpdateCmdLine</code> (bit-4 only).
+                                          </li>
+                                          <li>
+                                            <strong>Unlock primitive mapped:</strong> <code>setOEMFlags</code> → SCM <code>0x2000801</code> → vaultkeeper
+                                              <code>qsee_fuse_write(oem_sw_fuse = 0xc1)</code> → QFPROM (one-way OTP, TZ-gated). Confirms the
+                                              milestone/fuse is the one-way gate (the keymaster <code>0x202</code> READ -15).
+                                            </li>
+                                            <li>
+                                              SM8650 VerifiedBoot GUID = <code>{8e5eff91-21b6-47d3-af2b-c15a01e020ec}</code>.
+                                            </li>
+                                            <li>
+                                              CVE-2026-24090 stays ruled out (compile-time VB2 / atlas fix — the runtime <code>GetVbmetaType()</code>
+                                              is Samsung&#x27;s BLDP partition-type tracker, not the libavb VB2 gate).
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="tl-item">
+                                      <div class="tl-date">
+                                        2026-10-23
+                                      </div>
+                                      <div class="tl-body">
+                                        <h2>
+                                          KERNELSU FULL ROOT on the locked bootloader (su = uid 0, u:r:ksu:s0)
+                                        </h2>
+                                        <div class="tl-content">
+                                          <ul>
+                                            <li>
+                                              <code>su -c id</code> from adb shell → <code>uid=0(root) context=u:r:ksu:s0</code>, SELinux Enforcing,
+                                              <code>kernelsu 499712 0 - Live</code> in /proc/modules. KernelSU v3.4.2 (250965249 fork,
+                                              KDP/RKP/DEFEX/NO_PATCH_TEXT, vermagic byte-exact DZI1) loaded at runtime — no
+                                              boot image touched, nothing flashed.
+                                            </li>
+                                            <li>
+                                              Root = per boot. Reboot returns to stock; the re-root runbook takes ~2 min:
+                                              exploit (hits 1/1: CPU-70% limit off + mm_struct_sz 0x400) → one root request
+                                              running f956b-chain.sh (bind ksud→/system/bin/logcat + .ko→/system/etc/hosts,
+                                              <code>logcat insmod /system/etc/hosts allow_shell=1</code> — DEFEX-safe paths, insmod only,
+                                              no post-fs-data → no reboot) → <code>su</code>.
+                                            </li>
+                                            <li>
+                                              Two hidden killers cracked: Samsung&#x27;s restricted_device_performance 70% cap
+                                              (silently destroyed the race timing) and DEFEX Safeplace (kills /data execs from
+                                              root; the bind-over-/system trick + shell-context exec both pass).
+                                            </li>
+                                            <li>
+                                              Loading the module flips SELinux to Enforcing instantly → the bootstrap daemon
+                                              socket dies → all post-load work must be same-request or via su (the BuSung-dev
+                                              PR #317 playbook, verified on our device).
+                                            </li>
+                                            <li>
+                                              The unlock itself remains closed (bit-4 abl ignores the flag — proven). The
+                                              milestone fuse is the gate. Next: QSEE/RPMB research resumes with reliable su.
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="tl-item">
+                                      <div class="tl-date">
+                                        2026-10-23
+                                      </div>
+                                      <div class="tl-body">
+                                        <h2>
+                                          The vbmeta-rename fired: the boot survived, the gate held
+                                        </h2>
+                                        <div class="tl-content">
+                                          <ul>
+                                            <li>
+                                              The GPT surgery executed byte-exact: vbmeta_s → xbmeta_s in both GPT
+                                              copies (the name, the entry CRC recomputed), verified live on the disk.
+                                            </li>
+                                            <li>
+                                              The reboot: the boot SURVIVED (no crash) — but the state = unchanged:
+                                              locked, green, the milestone still set. The READ = still -15.
+                                            </li>
+                                            <li>
+                                              The verdict: the Samsung ABL uses the compile-time VB2 status (the atlas
+                                              fix), so the runtime vbmeta check that the 24090 exploit leans on is not
+                                              present on this build. The milestone fuse = the gate, and it is one-way.
+                                            </li>
+                                            <li>
+                                              The devinfo + the vbmeta-rename = both ruled out. The remaining doors:
+                                              the EDL firehose (no public F956B loader), the KernelSU module (the OSRC
+                                              build), or a TZ-side primitive.
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="tl-item">
+                                      <div class="tl-date">
+                                        2026-10-23
+                                      </div>
+                                      <div class="tl-body">
+                                        <h2>
+                                          “SAMANDR-BOOT!”: the unlock flags live in a plain partition
+                                        </h2>
+                                        <div class="tl-content">
+                                          <ul>
+                                            <li>
+                                              The devinfo partition (4 KB) holds the Samsung device-state struct — the
+                                              magic “SAMANDR-BOOT!” + the is_unlocked / is_unlock_critical flags —
+                                              in a PLAIN, non-AVB-verified partition.
+                                            </li>
+                                            <li>
+                                              The VerifiedBootDxe’s RWDeviceState reads it (“Succeed using
+                                              devinfo!”) — a whole new lever: a 4 KB flag flip with a trivial
+                                              revert, versus the high-risk vbmeta-rename.
+                                            </li>
+                                            <li>
+                                              The patch is staged (the backup + the unlocked variant on disk). Not
+                                              flashed yet — the write awaits the explicit go.
+                                            </li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                    <div class="tl-item">
+                                      <div class="tl-date">
+                                        2026-10-23
+                                      </div>
+                                      <div class="tl-body">
+                                        <h2>
+                                          The Keymaster TA answered (the full MINK chain documented)
+                                        </h2>
+                                        <div class="tl-content">
+                                          <ul>
+                                            <li>
+                                              The MINK secure-world transport = fully alive on the F956B: the AppLoader
+                                              object loaded the keymaster TA, the CKMHal opened, and GET_VERSION answered:
+                                              <strong>Keymaster 5.3, app 5.3000</strong>.
+                                              </li>
+                                              <li>
+                                                <strong>READ_KM_DEVICE_STATE (0x202) EXECUTED</strong> — ret=0, status=0, the TA
+                                                  processed the unlock-state read.
+                                                </li>
+                                                <li>
+                                                  The inner rsp = -15 = decoded: it is the MILESTONE GATE (the normal AVB2
+                                                  boot set the milestone, so the TA refuses the device-state commands — the
+                                                  documented behavior). The buffer was never the problem. The READ/WRITE
+                                                  unlock after the vbmeta-rename → the NO_AVB boot → the milestone never
+                                                  called. One prerequisite left before the unlock state is readable.
+                                                </li>
+                                                <li>
+                                                  The public reference (the kasnria001 noavb poc) is still a work in
+                                                  progress at this step — happy to document the full chain end-to-end for
+                                                  anyone picking it up.
+                                                </li>
+                                              </ul>
+                                            </div>
+                                          </div>
+                                        </div>
+                                        <div class="tl-item">
+                                          <div class="tl-date">
+                                            2026-10-23
+                                          </div>
+                                          <div class="tl-body">
+                                            <h2>
+                                              The 24090 playbook decoded + the keymaster door probed live
+                                            </h2>
+                                            <div class="tl-content">
+                                              <ul>
+                                                <li>
+                                                  Pulled + decoded the atlas4381 CVE-2026-24090 PoC end-to-end: the exact
+                                                  LOAD_APP → SET_MEM_PARAM → GET_VERSION → READ_KM_DEVICE_STATE (0x202)
+                                                  flow, the DeviceInfo layout (magic “ANDROID-BOOT!”, 0xCA8), and the crucial
+                                                  “tolerate the load failure, use the returned app_id” detail.
+                                                </li>
+                                                <li>
+                                                  Extracted libQSEEComAPI.so from the device: TAs register under PLAIN names
+                                                  (vaultkeeper, skm), QSEECom_app_load_query = stubbed in the lib, and the
+                                                  Samsung ioctl scheme is NOT the QCom 0x97 numbers (send_cmd = 0x424).
+                                                </li>
+                                                <li>
+                                                  Built kmstate-read (our READ-only 0x202 probe) + ran it live: qseecom open
+                                                  OK, DMA OK — the boot keymaster LOAD_APP = EINVAL with no app_id returned.
+                                                </li>
+                                                <li>
+                                                  Safeplace hardened since yesterday: the bind-mount trick is flaky now; the
+                                                  workaround = shell-context exec + chmod 666 /dev/qseecom.
+                                                </li>
+                                              </ul>
+                                              <p>
+                                                <strong>One entry per unlock-level discovery</strong> in the SM-F956B (Z Fold 6, q6q, SM8650)
+                                                  bootloader/KernelSU research. Chronological. Every entry links to the detailed repos:
+                                                </p>
+                                                <ul>
+                                                  <li>
+                                                    Device-specific deep dive: <a href="/evidence/" target="_blank" rel="noopener noreferrer">f956b-bootchain-research</a>
+                                                  </li>
+                                                  <li>
+                                                    General knowledge: <a href="/methods/" target="_blank" rel="noopener noreferrer">android-rooting-field-guide</a>
+                                                  </li>
+                                                  <li>
+                                                    Firmware tooling: <a href="/tools/orbit/" target="_blank" rel="noopener noreferrer">Orbit</a>
+                                                  </li>
+                                                </ul>
+                                                <hr>
+                                              </div>
+                                            </div>
+                                          </div>
+                                          <div class="tl-item">
+                                            <div class="tl-date">
+                                              2026-10-22
+                                            </div>
+                                            <div class="tl-body">
+                                              <h2>
+                                                The bootloader ignores the unlock flag (Track A closed with proof)
+                                              </h2>
+                                              <div class="tl-content">
+                                                <p>
+                                                  Wrote the official OEM-unlock flag as uid 0 through the official service path
+                                                  (persistent partition last byte = <code>0x01</code>, valid SHA-256 digest, every service getter
+                                                  <code>TRUE</code>). Reboot: <code>other.locked=1</code>, <code>vbmeta=locked</code>, <code>warranty=1</code>. The bit-4 abl
+                                                  <strong>does not read the flag</strong> — and the flag was <code>TRUE</code> from the factory anyway.
+                                                    The unlock path is stripped from the bootloader, not hidden in the UI.
+                                                  </p>
+                                                  <p>
+                                                    → <code>docs/oem-unlock-verdict.md</code> (device repo)
+                                                  </p>
+                                                </div>
+                                              </div>
+                                            </div>
+                                            <div class="tl-item">
+                                              <div class="tl-date">
+                                                2026-10-22
+                                              </div>
+                                              <div class="tl-body">
+                                                <h2>
+                                                  The OEM-unlock gate stack fully decompiled
+                                                </h2>
+                                                <div class="tl-content">
+                                                  <p>
+                                                    Samsung&#x27;s entire gate chain decoded from <code>services.jar</code>: &quot;carrier&quot; = a user
+                                                    restriction (<code>no_oem_unlock</code>), the carrier signature is ignored, the flag = the last
+                                                    byte of the persistent partition + digest, full IOemLockService transaction map.
+                                                    Includes the self-inflicted-lock pitfall (a no-arg tx2 probe sets the restriction).
+                                                  </p>
+                                                  <p>
+                                                    → <code>docs/oem-unlock-gate-stack.md</code> (field guide)
+                                                  </p>
+                                                </div>
+                                              </div>
+                                            </div>
+                                            <div class="tl-item">
+                                              <div class="tl-date">
+                                                2026-10-22
+                                              </div>
+                                              <div class="tl-body">
+                                                <h2>
+                                                  Temp root with a persistent per-boot su daemon
+                                                </h2>
+                                                <div class="tl-content">
+                                                  <p>
+                                                    GhostLock (CVE-2026-43499) on DZI1: one exploit run per boot, then
+                                                    <code>pompomsu-helper-dzi1 &lt;cmd&gt;</code> = uid 0 from any adb shell until reboot.
+                                                    The stock helper is EZIH-pinned; patch two strings for DZI1 (see
+                                                    <a href="../../research/kernel-root#verification-2026-10-28">verification note</a>).
+                                                  </p>
+                                                  <p>
+                                                    → <code>docs/temp-root.md</code> (device repo)
+                                                  </p>
+                                                </div>
+                                              </div>
+                                            </div>
+                                            <div class="tl-item">
+                                              <div class="tl-date">
+                                                2026-10-22
+                                              </div>
+                                              <div class="tl-body">
+                                                <h2>
+                                                  The variable policy engine ships DISABLED on bit 4
+                                                </h2>
+                                                <div class="tl-content">
+                                                  <p>
+                                                    Confirmed at two independent levels: the UEFI platform config
+                                                    (<code>EnableVariablePolicyEngine = 0</code>, <code>AllowNonPersistentVarsInRetail = 1</code>,
+                                                    <code>SecurityFlag = 0xC4</code> with SecBoot bit clear) <strong>and</strong> the runtime gate flag in
+                                                    <code>uefisecapp</code> (byte <code>0x1f114</code> initializes <code>0x00</code>, never written). The SM8850-class
+                                                    weakness, verified on our own SM8650 firmware.
+                                                  </p>
+                                                  <p>
+                                                    → <code>docs/uefi-config.md</code> (device repo)
+                                                  </p>
+                                                </div>
+                                              </div>
+                                            </div>
+                                            <div class="tl-item">
+                                              <div class="tl-date">
+                                                2026-10-22
+                                              </div>
+                                              <div class="tl-body">
+                                                <h2>
+                                                  The full boot chain mapped: what's encrypted, what's not
+                                                </h2>
+                                                <div class="tl-content">
+                                                  <p>
+                                                    All 33 BL members classified. <code>abl.elf</code> + <code>imagefv.elf</code> = encrypted at rest (why
+                                                    nobody REs them). Everything else plaintext — including the <strong>entire secure-boot
+                                                    library</strong> in <code>uefisecapp</code> (SetupMode/KEK/db/dbx, <code>secboot_hash*</code>, <code>pbl_secx509_*</code>,
+                                                    <code>TzSet/GetVariable</code>, key label <code>SM-F956B_EUR_XX_QKEY1</code>). UEFI auth vars = TZ-stored.
+                                                  </p>
+                                                  <p>
+                                                    → <code>docs/bootchain-map.md</code> (device repo)
+                                                  </p>
+                                                </div>
+                                              </div>
+                                            </div>
+                                            <div class="tl-item">
+                                              <div class="tl-date">
+                                                2026-10-22
+                                              </div>
+                                              <div class="tl-body">
+                                                <h2>
+                                                  The DXE driver set extracted from the encrypted-bootloader firmware
+                                                </h2>
+                                                <div class="tl-content">
+                                                  <p>
+                                                    <code>uefi.elf</code>&#x27;s embedded FVs decompressed with <code>uefi_firmware</code>: <strong>VerifiedBootDxe</strong>
+                                                    (RPMB device-state R/W via QSEE), <strong>VariableDxe</strong> (the policy-engine consumer),
+                                                    <strong>FVUtilsDxe</strong> (<code>LaunchAppFromGuidedFv</code>), <strong>QseeComDxe</strong> (TZ app loader), BDS, and
+                                                      ~100 more drivers — all from the <em>plaintext</em> UEFI stage. Build paths leak
+                                                      <code>LanaiLAA</code> = SM8650.
+                                                    </p>
+                                                  </div>
+                                                </div>
+                                              </div>
+                                              <div class="tl-item">
+                                                <div class="tl-date">
+                                                  2026-10-22
+                                                </div>
+                                                <div class="tl-body">
+                                                  <h2>
+                                                    Our VerifiedBoot protocol GUID identified: {8e5eff91-21b6-47d3-af2b-c15a-01e0-20ec}
+                                                  </h2>
+                                                  <div class="tl-content">
+                                                    <p>
+                                                      Extracted from VerifiedBootDxe&#x27;s protocol-registration table. Matches the public
+                                                      GBL-class PoC exactly (<code>kasnria001/qualcomm_gbl_exploit_poc</code>): an unsigned EFI app
+                                                      calls <code>VBRwDeviceState(WRITE_CONFIG, buf)</code> with <code>buf[0]=1, buf[8]=1</code> and <strong>the ABL&#x27;s
+                                                      own trusted path writes the RPMB unlock state</strong> — pre-TEE-milestone. The unlock
+                                                      primitive is solved; only the staging path is missing (no efisp on Samsung DZI1).
+                                                    </p>
+                                                    <p>
+                                                      → <code>docs/vb-protocol-poc.md</code> (device repo)
+                                                    </p>
+                                                  </div>
+                                                </div>
+                                              </div>
+                                              <div class="tl-item">
+                                                <div class="tl-date">
+                                                  2026-10-22
+                                                </div>
+                                                <div class="tl-body">
+                                                  <h2>
+                                                    KernelSU track opened: app-level root on the locked bootloader is buildable
+                                                  </h2>
+                                                  <div class="tl-content">
+                                                    <p>
+                                                      The complete chain documented by the community and verified against our device:
+                                                      GhostLock-Galaxy (q6q payload family = ours) + RMG&#x27;s Samsung KernelSU recipe
+                                                      (KernelSU v3.2.5 + the <code>samsung-kdp-rkp-defex</code> patch for KDP/RKP/DEFEX) + the
+                                                      ksud-over-logcat bind-mount late-load trick. <strong>The E3Q module (S928U = SM8650,
+                                                      same SoC) is from the same kernel-drop lineage</strong> (vermagic <code>33419968</code> vs ours
+                                                      <code>33418572</code>), and the loader patches vermagic at runtime. Samsung OSRC publishes
+                                                      the F956B source for an exact build as fallback.
+                                                    </p>
+                                                    <p>
+                                                      → <code>CHANGELOG.md</code> (device repo)
+                                                    </p>
+                                                    <hr>
+                                                  </div>
+                                                </div>
+                                              </div>
+                                              <div class="tl-item">
+                                                <div class="tl-date">
+                                                  context
+                                                </div>
+                                                <div class="tl-body">
+                                                  <h2>
+                                                    The three walls (context for every entry)
+                                                    1. **Software flag** → written as root, abl ignores it (proven).
+                                                    2. **Old code transplant** → anti-rollback fuses refuse (proven).
+                                                    3. **Patched code** → boot-chain signatures refuse (no keys, no bootloader bug… yet).
+                                                    Track D exists to find bug #4.
+                                                  </h2>
+                                                  <div class="tl-content"></div>
+                                                </div>
+                                              </div>
+                                              <div class="tl-item">
+                                                <div class="tl-date">
+                                                  context
+                                                </div>
+                                                <div class="tl-body">
+                                                  <h2>
+                                                    2026-10-23 � KernelSU probe: the exploit is self-predicting + the module hunt
+                                                    - **Breakthrough detail:** the payload ships a built-in timing search (FOPS rotation
+                                                    40-90ms with a persistent index surviving reboots). Pinning an env var disables it �
+                                                    the miss streak was self-inflicted plus thermal drift. Recovery: cold + settled +
+                                                    plugged + unlocked = hit on attempt 1, repeatedly.
+                                                    - The E3Q (S928U, SM8650, same KMI) KernelSU module panics on the F956B kernel as
+                                                    the Samsung KDP/RKP/DEFEX docs predict ? exact module build from Samsung's
+                                                    F956B_16_Opensource tree is the confirmed next step.
+                                                    - Community artifacts (RMG/GH) are UTF-16LE-committed in git � raw API serves them
+                                                    doubled; clone for real bytes.
+                                                  </h2>
+                                                  <div class="tl-content"></div>
+                                                </div>
+                                              </div>
+                                              <div class="tl-item">
+                                                <div class="tl-date">
+                                                  context
+                                                </div>
+                                                <div class="tl-body">
+                                                  <h2>
+                                                    2026-10-23 � DEFEX Safeplace bypassed (verified on-device) + the Keymaster door is reachable
+                                                    - Samsung's Safeplace kills /data binaries exec'd from root sh; the bind-mount-over-
+                                                    /system exec bypass is verified working (uid 0, no kill). General-purpose.
+                                                    - The CVE-2026-24090 avb-poc now runs on-device through that bypass (qseecom +
+                                                    DMA heaps OK); the remaining step = the boot-loaded keymaster TA's registry label
+                                                    (in QseeComDxe's KeyStoreLoader table) for the APP_LOADED_QUERY ioctl, then the
+                                                    READ_KM_DEVICE_STATE milestone test.
+                                                  </h2>
+                                                  <div class="tl-content"></div>
+                                                </div>
+                                              </div>
+                                              <div class="tl-item">
+                                                <div class="tl-date">
+                                                  context
+                                                </div>
+                                                <div class="tl-body">
+                                                  <h2>
+                                                    2026-10-23 � Novelty audit + the TME/ARB system cracked open
+                                                    ### ?? First-published-by-us findings (the honest list)
+                                                    1. **The empirical bit-4 verdict** � the abl ignores the OEM-unlock flag (written as
+                                                    uid 0, valid digest, all getters TRUE -> locked after reboot; flag TRUE from factory).
+                                                    2. **Policy-engine-off, double-proven** � EnableVariablePolicyEngine=0 in the UEFI
+                                                    config AND the never-written runtime gate byte (0x1f114) in uefisecapp.
+                                                    3. **Safeplace /data-exec kill -> /system bind-mount bypass, verified live** � a
+                                                    general-purpose DEFEX exec bypass on the F956B.
+                                                    4. **The FOPS self-rotation** � the payload's built-in delay search + persistent
+                                                    index (undocumented publicly).
+                                                    5. **Device-specific maps** � VB protocol GUID 8e5eff91 on Samsung DZI1, the
+                                                    keymaster partition label {a11d2a7c-d82a-4c2f-8a01-1805240e6626}, the full DXE
+                                                    driver extraction, the E3Q-module panic confirmation.
+                                                    ### ?? The ARB system cracked open (building on the gdrci/Research map)
+                                                    - The xbl_s.melf = the TME (Trusted Management Engine) firmware: a RISC-V ELF
+                                                    (e_machine 0xF3 = EM_RISCV; the 0xf3 that broke our AArch64 scan!). The TME =
+                                                    Qualcomm's 'Aurora' security coprocessor running FreeRTOS; the AntiRollbackMgr
+                                                    runs INSIDE it.
+                                                    - TZ side: qsee_sfs_is_anti_rollback_enabled (object 0x91) + an OEM spare-fuse
+                                                    WRITER (permissions 0x12 gate + /ac/oem_regions_config) � the writer exists in
+                                                    the shipped firmware.
+                                                    - Next: RISC-V disasm of the TME's AntiRollbackMgr (capstone CS_ARCH_RISCV) + the
+                                                    fuse-writer gate audit + the hyp PIL ARB table.
+                                                  </h2>
+                                                  <div class="tl-content"></div>
+                                                </div>
+                                              </div>
+                                            </section>
+                                          </article>
+                                        </main>
+                                        <footer class="footer">
+                                          <div class="footer-in">
+                                            <div class="footer-company">
+                                              Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+                                            </div>
+                                            <div>
+                                              <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+                                              </div>
+                                              <div class="footer-links">
+                                                <a href="../">Devices</a>
+                                                <a href="../../downloads/">Downloads</a>
+                                                <a href="../../community/">Community</a>
+                                                <a href="/search/">Search</a>
+                                                <a href="../../about/">About</a>
+                                                <a href="../../donate/">Donate</a>
+                                              <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start</a>
+          <a href="/tools/">Tools</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+                                              <div class="visit-counter" id="visit-counter" title="live site traffic">
+                                                <span class="visit-pip"></span>
+                                                <span class="visit-total" id="visit-total">—</span> views
+                                                  <span class="visit-sep">·</span>
+                                                  <span class="visit-today" id="visit-today">—</span> today
+                                                  </div>
+                                                </div>
+                                              </footer>
+                                              <script src="../../assets/site.js?v=41" defer></script><script src="../../assets/lightbox.js?v=1" defer></script>
+                                            <script src="/assets/achievements.js?v=8" defer></script></body>
+                                          </html>

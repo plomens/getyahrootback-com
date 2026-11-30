@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-section="nethunter">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unbolt NetHunter — Fold 6 field console | Unbolt Inc.</title>
+<meta name="description" content="Kali NetHunter 2026.3 on a bootloader-locked Galaxy Z Fold 6 with KernelSU-Next late-load root. Verified chroot, screenshots, port matrix and honest limits.">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://www.getyahrootback.com/nethunter/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/perf.css">
+<link rel="stylesheet" href="/assets/nethunter.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+  <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+    <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+    <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+    <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+  </div>
+  <a data-dock="nethunter" href="/nethunter/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 7.7 7.5 9 4.4-1.3 7.5-4.4 7.5-9V6z"/><path d="M8.5 10.5 11 13l4.5-4.5"/></svg><span class="dock-label">Nethunter</span></a>
+  <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+</nav>
+<div class="aurora-particles"></div>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+    <span class="live" title="active research">live<span class="led"></span></span>
+  </div>
+</header>
+<main class="page" id="main-content">
+  <article class="content">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Fold 6</span><span>/</span><span>NetHunter</span></nav>
+
+    <header class="nh-hero">
+        <svg class="nh-dragon" viewBox="0 0 240 240" aria-hidden="true">
+          <path d="M36 188c34-8 52-34 48-66-3-26 14-50 42-52 20-2 36 10 39 28 3 15-6 28-19 31-11 3-21-4-22-14"/>
+          <path d="M103 100c14-22 40-30 62-18 18 10 25 31 18 49-7 20-28 30-48 24l-16-6"/>
+          <path d="M165 82l18-24 4 30 22 10-30 8"/>
+          <path d="M113 95c-6-20 4-40 24-47 16-6 32 0 40 12"/>
+          <path class="scale" d="M78 130l-16 10M92 148l-14 12M110 162l-10 16M132 172l-6 18"/>
+          <path d="M60 188c-10 4-20 4-30 0"/>
+        </svg>
+      <span class="nh-kicker">Project / NetHunter</span>
+      <h1 class="nh-title">Unbolt NetHunter<span>Fold 6, locked bootloader</span></h1>
+      <p class="nh-lede">Kali NetHunter 2026.3 running on a <strong>bootloader-locked</strong> Galaxy Z Fold 6 with KernelSU-Next late-load root. No kernel flash, no OEM unlock, no <code>/system</code> writes. Built, staged and proven on our own handset.</p>
+      <div class="nh-meta">
+        <span class="nh-chip green">root: KernelSU-Next 3.4.2 · uapi 5</span>
+        <span class="nh-chip">One UI 8.5 · Android 16</span>
+        <span class="nh-chip">kernel 6.1.145-android14-11</span>
+        <span class="nh-chip pink">staged tab — review copy</span>
+      </div>
+    </header>
+
+    <section class="nh-stats" aria-label="At a glance">
+      <div class="nh-stat"><b>2026.3</b><span>Kali full ARM64 rootfs</span></div>
+      <div class="nh-stat"><b>1787</b><span>packages in chroot</span></div>
+      <div class="nh-stat"><b>9.3 GB</b><span>rootfs on device</span></div>
+      <div class="nh-stat"><b>13/13</b><span>device verification checks</span></div>
+    </section>
+
+    <section class="nh-sec">
+      <h2>Proof on hardware</h2>
+      <p>The NetHunter home screen reports <code>Root Status 3.4.2:KernelSU</code> and the exact Fold 6 kernel string. The Kali terminal opens as <code>root@kali:/#</code> inside the chroot.</p>
+      <figure>
+        <img src="assets/nh-home.jpg" alt="NetHunter home screen showing kernel version and KernelSU root status" loading="lazy">
+        <figcaption>NetHunter system information — KernelSU root and the F956BXXS4DZI1 kernel.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/nh-terminal.jpg" alt="Kali root shell inside the NetHunter terminal" loading="lazy">
+        <figcaption>NetHunter Terminal — a root shell inside the Kali chroot.</figcaption>
+      </figure>
+    </section>
+
+    <section class="nh-sec">
+      <h2>What we built</h2>
+      <p>A small, auditable KernelSU module. It downloads the official generic ARM64 NetHunter 2026.3 archive, checks its SHA-256, stages the Kali rootfs under <code>/data/local/nhsystem/kali-arm64</code>, installs the five upstream APKs, grants the app a KernelSU root profile with chroot capabilities, and writes a launcher that binds <code>/dev</code>, <code>/proc</code> and <code>/sys</code> using NetHunter's own busybox.</p>
+      <ul>
+        <li>Upstream ZIP SHA-256 <code>838642d47250fbc70520fea6ad7937af2ab074db86708193c50a5679b7743814</code> — matched against Kali's published sums.</li>
+        <li>Rootfs TAR SHA-256 <code>cc677eac68d6699873b1d617dda2957506665e71f9910923584248c80e1ec007</code> — matched host to device.</li>
+        <li>Chroot manager shows <code>/data/local/nhsystem/kali-arm64</code> and a green <strong>Running!</strong> state after START.</li>
+        <li>The app's own log confirms <code>proc/sys/dev/dev/pts/system/sdcard</code> mounted; every feature drawer item becomes enabled.</li>
+      </ul>
+    </section>
+
+    <section class="nh-sec">
+      <h2>Port status</h2>
+      <p>The userspace layer is One UI agnostic: any rooted arm64 Samsung can run the same rootfs, APKs and launcher. One UI 7 international models can still unlock the bootloader; One UI 8, 8.5 and 9 removed OEM unlocking, so those rely on the existing temporary-root route. HID, injection and CAN stay per-kernel.</p>
+      <table>
+        <thead><tr><th>Years</th><th>Models</th><th>Userspace</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>2026</td><td>S26 / S26+ / S26 FE / S26 Ultra, Fold8 / Fold8 Ultra</td><td>arm64 + root</td><td>UNVERIFIED</td></tr>
+          <tr><td>2025</td><td>S25 / S25+ / S25 Edge / S25 FE / S25 Ultra, Fold7, TriFold</td><td>arm64 + root</td><td>UNVERIFIED</td></tr>
+          <tr><td>2024</td><td>S24 / S24+ / S24 FE / S24 Ultra, Fold6 / Fold SE</td><td>arm64 + root</td><td>Fold6 VERIFIED — 13/13</td></tr>
+          <tr><td>2023</td><td>S23 / S23+ / S23 FE / S23 Ultra, Fold5</td><td>arm64 + root</td><td>UNVERIFIED</td></tr>
+          <tr><td>2022</td><td>S21 FE, S22 / S22+ / S22 Ultra, Fold4</td><td>arm64 + root</td><td>UNVERIFIED</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="nh-sec">
+      <h2>Honest limits</h2>
+      <p>No internal Wi-Fi injection, no hardware-verified HID/BadUSB or CAN, no KSU metamodule (the app's Busybox version field stays blank), and root is per boot: re-root and tap START again after a reboot. Emulator runs on Android 15 and 16 validated APK installs, app launch and the installer guards, but an x86_64 emulator cannot execute the ARM64 chroot or emulate Samsung kernel features.</p>
+    </section>
+
+    <section class="nh-sec">
+      <h2>Downloads (staged)</h2>
+      <p>These artefacts are in the stage build folder. Copy this <code>downloads/</code> folder alongside the page before publishing.</p>
+      <ul>
+        <li><a href="downloads/unbolt-nethunter-1.0.0.zip">unbolt-nethunter-1.0.0.zip</a> — our KernelSU module (scripts, config, launcher, verify + detector). SHA-256 <code>647927b4b2bab6da8ce65955a6093971eec7b70caa14081126235f3b2631956e</code>.</li>
+        <li><a href="downloads/SHA256SUMS">SHA256SUMS</a> · <a href="downloads/manifest.json">manifest.json</a> — build hash and device/root facts.</li>
+        <li>Upstream APKs (unmodified, Kali-signed): <a href="/downloads/NetHunter.apk">NetHunter</a> · <a href="/downloads/NetHunterKeX.apk">KeX</a> · <a href="downloads/apks/NetHunterStore.apk">Store</a> · <a href="downloads/apks/NetHunterStorePrivilegedExtension.apk">Store privileged extension</a> · <a href="downloads/apks/NetHunterTerminal.apk">Terminal</a>.</li>
+        <li>Full Kali ARM64 rootfs (2026.3, ~1.9 GB) is downloaded and SHA-verified by the installer from <a href="https://kali.download/nethunter-images/current/" rel="noopener noreferrer">kali.download</a> — not hosted here.</li>
+      </ul>
+    </section>
+
+    <section class="nh-sec">
+      <h2>Upstream</h2>
+      <p>Kali NetHunter and its APKs are used unmodified from <code>kali.download</code> and checksum-verified. The installer, root profile, launcher and documentation are ours. Official NetHunter downloads: <a href="https://www.kali.org/get-kali/#kali-mobile" rel="noopener noreferrer">kali.org/get-kali</a>.</p>
+    </section>
+  </article>
+</main>
+<footer class="footer">
+  <div class="footer-in">
+    <div class="footer-company">Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones</div>
+    <div><span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.</div>
+    <div class="footer-links">
+      <a href="/devices/">Devices</a><a href="/downloads/">downloads</a><a href="/rabbit-r1/">Rabbit R1</a>
+      <a href="/community/">Community</a><a href="/about/">About</a><a href="/corrections/">Corrections</a>
+      <a href="/donate/">Donate</a><a href="/search/">Search</a><a href="/security/">Security</a>
+      <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-theme="android">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verified firehose loaders — Unbolt Inc.</title>
+<meta name="description" content="25 loaders proven on hardware and 688 more checked on their own bytes: valid ELF, certificate chain to a self-signed root, and every segment digest present. SHA-256 published for each.">
+<link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<style>
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:middle}
+  .dot.green{background:#3ddc84;box-shadow:0 0 6px #3ddc8499}
+  .dot.yellow{background:#ffc24d;box-shadow:0 0 6px #ffc24d99}
+  .legend{display:flex;gap:22px;flex-wrap:wrap;margin:14px 0 6px;font:600 13px var(--sans)}
+  .legend span{display:inline-flex;align-items:center}
+</style>
+<link rel="canonical" href="https://www.getyahrootback.com/edl/verified/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="topbar"><div class="topbar-in"><a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a></div></header>
+    <nav class="page-jump" aria-label="Sections"><a href="#main-content">This page</a> <a href="/edl/">Loaders</a> <a href="/edl/verified/">Verified</a></nav>
+    <main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/edl/">EDL / firehose</a><span>/</span><span>Verified loaders</span></nav>
+
+<article class="content">
+    <div id="danger-banner" class="danger-banner">
+      <div class="db-icon" aria-hidden="true">&#9888;&#65039;</div>
+      <div>
+        <div class="db-title">STOP — READ THIS BEFORE YOU DOWNLOAD A LOADER</div>
+        <div class="db-body">Most public loader collections are mislabelled, and <strong>a loader only repairs stock firmware — it cannot install a custom ROM, root a phone or remove FRP.</strong> The paid services sell a permission token, not a loader. <a href="/edl/#loader-warning">The details are directly below</a> · <a href="/edl/scene/">the full picture</a>.</div>
+      </div>
+    </div>
+  <h1>Verified <span class="accent">loaders</span></h1>
+  <p class="muted">713 Qualcomm firehose programmers · 263 MB · 384 distinct signing roots.</p>
+
+  <div class="legend">
+    <span><i class="dot green"></i>verified on hardware — we flashed it</span>
+    <span><i class="dot yellow"></i>every offline check passed</span>
+  </div>
+
+  <div class="early-banner banner-green">
+    <strong>We have done everything that can be done without the phone in our hand.</strong>
+    <div>
+      <ul class="warn-list">
+        <li><strong>Green</strong> — the loader was taken into Emergency Download Mode on a real handset and the session completed. That is the only way to prove acceptance.</li>
+        <li><strong>Yellow</strong> — the file is a valid ELF, its certificate chain verifies to a self-signed root, <strong>and the signature covers the content</strong>: the SHA-256 of every <code>PT_LOAD</code> segment is present in the file's own hash table. Fingerprints are computed here, not copied from any catalogue.</li>
+        <li>What yellow cannot tell you is whether a given phone fuses that root. Match <code>root_spki_sha256</code> against your phone's fused root before you flash.</li>
+      </ul>
+      <p class="warn-more"><a href="/edl/scene/"><strong>What a loader can and cannot do — and what the paid services actually sell →</strong></a></p>
+      <div class="warn-ours">No model names are asserted on the yellow rows, because a model cannot be proved from the bytes — and we will not print a guess next to a file that can brick a phone.</div>
+    </div>
+  </div>
+
+  <p class="dl-group-note">Search by root fingerprint, root CA name, architecture or file name. Compare the SHA-256 after download.</p>
+  <input id="q" class="hexbox search-wide" placeholder="Search root, CA, arch, file…" autocomplete="off" aria-label="Filter verified loaders">
+  <div class="pager-row">
+    <p class="muted small" id="count"></p>
+    <span class="muted small" id="pageinfo"></span>
+    <button class="btn ghost" id="prev" type="button">← Prev</button>
+    <button class="btn ghost" id="next" type="button">Next →</button>
+  </div>
+  <div class="m-table-wrap"><table class="m-table" id="tbl">
+    <thead><tr><th></th><th>file</th><th>arch</th><th>size</th><th>signed by</th><th>root SPKI SHA-256</th><th>SHA-256</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</article>
+</main>
+<footer class="footer"><p class="muted small">Unbolt Inc. · GPL-3.0 · <a href="/privacy/">privacy</a></p></footer>
+<script src="/assets/site.js" defer></script>
+<script src="/assets/edl-verified.js" defer></script>
+<nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+      </div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+      </div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+    </nav>
+</body>
+</html>

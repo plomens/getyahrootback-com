@@ -1,0 +1,245 @@
+{
+ "files": 464,
+ "findings": [
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F721B_prog_firehose_ROOT37.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F731N_prog_firehose_ROOT69.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F741N_prog_firehose_ROOT119.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F741U_prog_firehose_ROOT112.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F936B_prog_firehose_ROOT36_bit-C.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F936N_prog_firehose_ROOT41_bit-8.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F946B_prog_firehose_ROOT73_bit-7.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/F956B_BIT4_prog_firehose_melf.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F956B_prog_firehose_ROOT98.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/F956U_prog_firehose_melf_ROOT113.bin failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G990U2_prog_firehose_bit-L.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F711B_prog_firehose.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F711N_prog_firehose.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F926B_prog_firehose_bit-E.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F926B_prog_firehose_bit-I.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F926B_prog_firehose_bit-J.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F926N_prog_firehose_bit-A.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-F926U_prog_firehose_bit-D.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G780G_prog_firehose_bit-H.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G990B_prog_firehose_bit-G.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G990B_prog_firehose_bit-K.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G990B_prog_firehose_bit-L.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G990U_prog_firehose_bit-N.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G9910_prog_firehose_bit-G.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G991U_prog_firehose_bit-G.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G998U_prog_firehose_bit-H.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ https://www.getyahrootback.com/downloads/SM-G998U_prog_firehose_bit-J.elf failed: Error: page.goto: Protocol error (Page.navigate): Cannot nav"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/UnboltHome-0.21.51-release.apk failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/polyqon-xposed-0.9.61.apk failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/polyqon-app-0.9.341-webview.apk failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/polyqon-qt_3.4.71_all.deb failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/PolyQon.exe failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/UnboltHub-0.17.12.apk failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/hub-qt_3.3.44_all.deb failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/UnboltHub.exe failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/UnboltManager-1.1.54-release.apk failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/rootforge-qt_3.3.55_all.deb failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/RootForge.exe failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/orbit-qt_3.3.34_all.deb failed"
+  },
+  {
+   "sev": "high",
+   "area": "asset",
+   "page": "/downloads/",
+   "detail": "→ https://www.getyahrootback.com/downloads/Orbit.exe failed"
+  }
+ ]
+}

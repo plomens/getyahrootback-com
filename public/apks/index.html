@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html data-section="apks" lang="en" data-theme="hub">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
+    <title>Android apps — what each Unbolt APK does and how | Unbolt Inc.</title>
+    <meta name="description" content="The five Unbolt Android apps: what each one does, how it works, and why it is built that way.">
+    <meta property="og:title" content="Unbolt Inc.">
+    <meta property="og:description" content="Locked bit-4 Fold 6: temp root, boot chain mapped end to end, one pre-auth bootloader bug Samsung only patched in November.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:url" content="https://www.getyahrootback.com/fold6/">
+    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+  <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark light">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/apks/">
+  <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+
+<style>
+  .cards { display: grid; gap: 28px; margin: 26px 0 18px; }
+  .cards .dl-card { padding: 24px 26px; }
+  .cards .dl-card .dl-lead { margin: 6px 0 12px; }
+  .cards .dl-card .dl-chips { margin: 0 0 14px; gap: 8px; }
+  .cards .features { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
+  .cards .features li { color: var(--dim); line-height: 1.6; }
+  .cards .features strong { color: var(--text); }
+</style>
+</head>
+  <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+</div>
+</header>
+    <main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Android apps</span></nav>
+
+    <h1>Android apps</h1>
+    <p class="muted">Four apps that share one design language. Files on <a href="/downloads/">Downloads</a>; this page is the detail.</p>
+    <h2 class="sr-only">Android app downloads</h2>
+    <article class="content">
+<h2 class="sec-title">android apps</h2>
+      <div class="cards">      <article class="dl-card dl-card--home">
+        <div class="dl-card-head"><h3 class="dl-name">Unbolt Home</h3><span class="dl-tag">the launcher</span></div>
+        <p class="dl-lead">One UI-style launcher, fold-aware</p>
+        <ul class="dl-chips"><li>Two screens, two layouts</li><li>a dock you can leave empty</li><li>Nova import</li><li>widget stacking</li><li>backup &amp; restore</li></ul>
+        <ul class="features"><li><strong>Cover and inner display get their own grid, dock and widgets</strong> — built for a fold, not squashed into one.</li><li><strong>A dock with no forced slots</strong> — leave it empty if that is how you work.</li><li><strong>Drawer and search that behave</strong> — search resets when you close the drawer instead of reopening full.</li><li><strong>Nova import</strong>, backup and restore, widget stacking, per-display folders.</li><li><strong>New apps land where you tell them</strong> — home screen by default, drawer if you prefer.</li></ul>
+</article>
+      <article class="dl-card dl-card--polyqon">
+        <div class="dl-card-head"><h3 class="dl-name">PolyQon</h3><span class="dl-tag">theming + boot animations</span></div>
+        <p class="dl-lead">Recolour One UI and swap the boot animation</p>
+        <ul class="dl-chips"><li>52 boot animations</li><li>40 Samsung QMG packs</li><li>one module, no reinstalls</li><li>overlays, no ROM</li><li>33 Xposed hooks</li><li>9 shell themes</li></ul>
+        <ul class="features"><li><strong>52 boot animations in one menu</strong> — 40 Samsung QMG packs plus 12 we render. One module, swapped in place: no uninstall, no per-animation module.</li><li><strong>It knows the format</strong> — One UI plays <code>bootsamsung.qmg</code> and ignores <code>bootanimation.zip</code>, so the wrong file is refused before anything is written.</li><li><strong>Overlays, not a ROM</strong> — recolour One UI through Android's own overlay engine; every change is a layer you can switch off.</li><li><strong>Nine shell themes</strong> with per-theme corner radius, plus the gradient and colour tools the desktop family shares.</li><li><strong>The Xposed half is optional</strong> — 33 hooks for clock, battery, Quick Settings and notifications; nothing loads without LSPosed.</li><li><strong>Undo is one press</strong> — Emergency kill reverts the theme and every tweak and leaves PolyQon off.</li></ul>
+      </article>
+      <article class="dl-card dl-card--polyqon dl-card--xposed">
+        <div class="dl-card-head"><h3 class="dl-name">PolyQon Xposed</h3><span class="dl-tag">the optional half</span></div>
+        <p class="dl-lead">33 hooks for what an overlay cannot reach. Needs LSPosed; nothing loads without it.</p>
+        <ul class="dl-chips"><li>33 hooks</li><li>clock + battery</li><li>Quick Settings</li><li>notifications</li><li>off by default</li></ul>
+        <ul class="features">
+          <li><strong>Only for what overlays cannot touch</strong>: status-bar clock, battery styling, parts of Quick Settings, notification cards.</li>
+          <li><strong>Nothing loads without the framework</strong>. Install it only if you already run LSPosed; PolyQon works without it.</li>
+          <li><strong>Undo is one press</strong>: Emergency kill reverts the tweaks and disables the module.</li>
+        </ul>
+      </article>
+      <article class="dl-card dl-card--hub">
+        <div class="dl-card-head"><h3 class="dl-name">Unbolt Hub</h3><span class="dl-tag">the dashboard</span></div>
+        <p class="dl-lead">Everything about the phone on one screen</p>
+        <ul class="dl-chips"><li>device status</li><li>offline docs</li><li>9 playground toys</li><li>9 themes</li><li>zero telemetry</li></ul>
+        <ul class="features"><li><strong>One screen for the phone</strong>: model, Android and One UI version, build, root state, storage, battery.</li><li><strong>An offline copy of this site</strong> — the docs travel with the app.</li><li><strong>Nine playground toys</strong>, nine themes and per-theme corner radius.</li><li><strong>No account, no telemetry</strong>, nothing to sign into.</li></ul>
+</article>
+      <article class="dl-card dl-card--manager">
+        <div class="dl-card-head"><h3 class="dl-name">Unbolt Manager</h3><span class="dl-tag">the root tool</span></div>
+        <p class="dl-lead">Root status, modules and LSPosed, without the guesswork</p>
+        <ul class="dl-chips"><li>root health</li><li>Module Lab</li><li>module store</li><li>LSPosed panel</li><li>Gh0stLock</li><li>9 presets</li></ul>
+        <ul class="features"><li><strong>Root health in one card</strong>: backend and version, SELinux, Zygisk, verified boot, module count — and the checks that failed.</li><li><strong>Module Lab</strong> screens a zip before it touches the phone and can trial-install it disabled until you confirm the boot.</li><li><strong>Module store</strong> over your own repositories, with update checks.</li><li><strong>LSPosed panel</strong> for whichever framework is actually installed.</li><li><strong>Gh0stLock</strong>: the temp-root flow on supported Samsung builds, with the gate states spelled out.</li><li><strong>Nine presets</strong>, per-theme corner radius, coloured dock, copy-ready diagnostics.</li></ul>
+</article>
+</div>
+    <p class="muted small">Every app: GPL-3.0, signed, published with a SHA-256.</p>
+</article>
+</main>
+
+    <nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+</div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+</div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <footer class="footer">
+        <div class="footer-in">
+          <div class="footer-company">
+            Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+</div>
+          <div>
+            <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+</div>
+          <div class="footer-links">
+            <a href="/devices/">Devices</a>
+            <a href="/downloads/">Downloads</a>
+            <a href="/community/">Community</a>
+            <a href="/search/">Search</a>
+            <a href="/about/">About</a>
+            <a href="/corrections/">Corrections</a>
+            <a href="/donate/">Donate</a>
+          <a href="/security/">Security</a>
+            <a href="/privacy/">Privacy</a>
+            <a href="/terms/">Terms</a>
+            <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start here</a>
+            
+            <a href="/glossary/">Glossary</a>
+            <a href="/firmware/">Firmware</a>
+            <a href="/adb/">ADB</a>
+            <a href="/cves/">CVEs</a>
+            <a href="/troubleshoot/">Troubleshoot</a>
+            <a href="/devices/compare/">Compare</a>
+</div>
+          <div class="visit-counter" id="visit-counter" title="live site traffic">
+            <span class="visit-pip"></span>
+            <span class="visit-total" id="visit-total">—</span> views
+            <span class="visit-sep">·</span>
+            <span class="visit-today" id="visit-today">—</span> today
+</div>
+</div>
+</footer>
+<script src="/assets/site.js?v=1270e0f7"></script>
+  <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
+</html>

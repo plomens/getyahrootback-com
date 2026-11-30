@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html data-theme="ios" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>iPhone device wiki — every model, SoC, bootrom and jailbreak status — Unbolt Inc.</title>
+    <meta name="description" content="All 67 iPhone identifiers: SoC, cpid, checkm8 status, last supported iOS, signing state and jailbreak notes.">
+    <meta property="og:title" content="iPhone device wiki — every model, SoC, bootrom and jailbreak status — Unbolt Inc.">
+    <meta property="og:description" content="All 67 iPhone identifiers: SoC, cpid, checkm8 status, last supported iOS, signing state and jailbreak notes.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/ios/devices/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/ios/ios.css?v=1">
+    <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+    <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0b0d10">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark light">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/ios/devices/">
+    <link rel="stylesheet" href="/ios/devices/devices.css?v=1">
+    <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body class="ios-body">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+      </div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+      </div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+    </nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="ios-flag"><span class="ios-dot" aria-hidden="true"></span><b>iOS</b>&nbsp;lab notebook</span>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page ios-page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/ios/">iOS lab</a><span>/</span><span>Every iPhone, with the bootrom fact that decides it.</span></nav>
+
+      <article class="content ios-content">
+
+<section class="ios-hero">
+  <p class="ios-kicker">Device wiki</p>
+  <h1>Every iPhone, with the bootrom fact that decides it.</h1>
+  <p class="ios-lede">
+    67 iPhone identifiers, one row each: the SoC, the cpid, whether a bootrom bug is on
+    the table, the last iOS Apple shipped for it, and what that means for a jailbreak.
+    Firmware lists and signing state come from the ipsw.me v4 API.
+  </p>
+  <div class="ios-chips">
+    <a class="ios-chip" href="/ios/devices/" aria-current="page">Device wiki</a>
+    <a class="ios-chip" href="/ios/bootchain/">Boot chain</a>
+    <a class="ios-chip" href="/ios/firmware/">Firmware matrix</a>
+    <a class="ios-chip" href="/ios/jailbreaks/">Jailbreak methods</a>
+    <a class="ios-chip" href="/ios/research/">Our findings</a>
+    </div>
+</section>
+
+<section class="ios-card">
+  <h2>How to read this table</h2>
+  <p>
+    <b>22</b> of these devices are inside the checkm8 set (A5–A11): the SecureROM bug is in
+    silicon, so no iOS update can take it away and the exploit runs from a USB host at every cold boot.
+    Everything else is <b>userland only</b> — a jailbreak there is a workaround on one firmware, not a
+    property of the hardware.
+  </p>
+  <p class="ios-note">
+    SoC names are mapped from the cpid where the mapping is documented. cpids we cannot map
+    confidently are printed as <code>unknown (UNVERIFIED)</code> on the device page rather than guessed.
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>Filter</h2>
+  <div class="ios-filter">
+    <label for="ios-filter-q">Filter devices</label>
+    <input id="ios-filter-q" type="search" placeholder="iphone x, A11, iPhone10, checkm8…" autocomplete="off">
+    <label class="ios-filter-check"><input id="ios-filter-jb" type="checkbox"> checkm8 devices only</label>
+    <p class="ios-filter-count" id="ios-filter-count" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="ios-card ios-group" id="g-pre-a5" data-group="pre-a5">
+  <h2>Pre-A5 · original, 3G, 3GS, 4</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-2g/">iPhone 2G</a></td><td><code>iPhone1,1</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>UNVERIFIED</td><td>3.1.3</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-3g/">iPhone 3G</a></td><td><code>iPhone1,2</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>UNVERIFIED</td><td>4.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-3gs/">iPhone 3GS</a></td><td><code>iPhone2,1</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>UNVERIFIED</td><td>6.1.6</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-4-cdma/">iPhone 4 (CDMA)</a></td><td><code>iPhone3,3</code></td><td>A4</td><td>none public</td><td>UNVERIFIED</td><td>7.1.2</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-4-gsm-2012/">iPhone 4 (GSM / 2012)</a></td><td><code>iPhone3,2</code></td><td>A4</td><td>none public</td><td>UNVERIFIED</td><td>7.1.2</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-4-gsm/">iPhone 4 (GSM)</a></td><td><code>iPhone3,1</code></td><td>A4</td><td>none public</td><td>UNVERIFIED</td><td>7.1.2</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a5" data-group="a5">
+  <h2>A5 · iPhone 4S</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-4s/">iPhone 4s</a></td><td><code>iPhone4,1</code></td><td>A5</td><td>checkm8 (A5-A11)</td><td>UNVERIFIED</td><td>9.3.6</td><td class="ios-jb yes">checkm8</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a6" data-group="a6">
+  <h2>A6 · iPhone 5 / 5c</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-5c-gsm/">iPhone 5c (GSM)</a></td><td><code>iPhone5,3</code></td><td>A6</td><td>checkm8 (A5-A11)</td><td>2013-09-18</td><td>10.3.3</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-5c-global/">iPhone 5c (Global)</a></td><td><code>iPhone5,4</code></td><td>A6</td><td>checkm8 (A5-A11)</td><td>2013-09-18</td><td>10.3.3</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-5-gsm/">iPhone 5 (GSM)</a></td><td><code>iPhone5,1</code></td><td>A6</td><td>checkm8 (A5-A11)</td><td>UNVERIFIED</td><td>10.3.4</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-5-global/">iPhone 5 (Global)</a></td><td><code>iPhone5,2</code></td><td>A6</td><td>checkm8 (A5-A11)</td><td>UNVERIFIED</td><td>10.3.4</td><td class="ios-jb yes">checkm8</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a7" data-group="a7">
+  <h2>A7 · iPhone 5s</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-5s-gsm/">iPhone 5s (GSM)</a></td><td><code>iPhone6,1</code></td><td>A7</td><td>checkm8 (A5-A11)</td><td>2013-09-18</td><td>12.5.8</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-5s-global/">iPhone 5s (Global)</a></td><td><code>iPhone6,2</code></td><td>A7</td><td>checkm8 (A5-A11)</td><td>2013-09-18</td><td>12.5.8</td><td class="ios-jb yes">checkm8</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a8" data-group="a8">
+  <h2>A8 · iPhone 6 / 6 Plus</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-6/">iPhone 6</a></td><td><code>iPhone7,2</code></td><td>A8</td><td>checkm8 (A5-A11)</td><td>2014-09-17</td><td>12.5.8</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-6-plus/">iPhone 6+</a></td><td><code>iPhone7,1</code></td><td>A8</td><td>checkm8 (A5-A11)</td><td>2014-09-17</td><td>12.5.8</td><td class="ios-jb yes">checkm8</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a9" data-group="a9">
+  <h2>A9 · iPhone 6s / 6s Plus / SE</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-6s/">iPhone 6s</a></td><td><code>iPhone8,1</code></td><td>A9</td><td>checkm8 (A5-A11)</td><td>2015-09-16</td><td>15.8.8</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-6s-plus/">iPhone 6s+</a></td><td><code>iPhone8,2</code></td><td>A9</td><td>checkm8 (A5-A11)</td><td>2015-09-16</td><td>15.8.8</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-se/">iPhone SE</a></td><td><code>iPhone8,4</code></td><td>A9</td><td>checkm8 (A5-A11)</td><td>2016-03-21</td><td>15.8.8</td><td class="ios-jb yes">checkm8</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a10" data-group="a10">
+  <h2>A10 · iPhone 7 / 7 Plus</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-7-gsm/">iPhone 7 (GSM)</a></td><td><code>iPhone9,3</code></td><td>A10</td><td>checkm8 (A5-A11)</td><td>2016-09-13</td><td>15.8.8</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-7-global/">iPhone 7 (Global)</a></td><td><code>iPhone9,1</code></td><td>A10</td><td>checkm8 (A5-A11)</td><td>2016-09-13</td><td>15.8.8</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-7-plus-gsm/">iPhone 7 Plus (GSM)</a></td><td><code>iPhone9,4</code></td><td>A10</td><td>checkm8 (A5-A11)</td><td>2016-09-13</td><td>15.8.8</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-7-plus-global/">iPhone 7 Plus (Global)</a></td><td><code>iPhone9,2</code></td><td>A10</td><td>checkm8 (A5-A11)</td><td>2016-09-13</td><td>15.8.8</td><td class="ios-jb yes">checkm8</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a11" data-group="a11">
+  <h2>A11 · iPhone 8 / 8 Plus / X</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-8-gsm/">iPhone 8 (GSM)</a></td><td><code>iPhone10,4</code></td><td>A11</td><td>checkm8 (A5-A11)</td><td>2017-09-19</td><td>16.7.16</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-8-global/">iPhone 8 (Global)</a></td><td><code>iPhone10,1</code></td><td>A11</td><td>checkm8 (A5-A11)</td><td>2017-09-19</td><td>16.7.16</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-8-plus-gsm/">iPhone 8 Plus (GSM)</a></td><td><code>iPhone10,5</code></td><td>A11</td><td>checkm8 (A5-A11)</td><td>2017-09-19</td><td>16.7.16</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-8-plus-global/">iPhone 8 Plus (Global)</a></td><td><code>iPhone10,2</code></td><td>A11</td><td>checkm8 (A5-A11)</td><td>2017-09-19</td><td>16.7.16</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-x-gsm/">iPhone X (GSM)</a></td><td><code>iPhone10,6</code></td><td>A11</td><td>checkm8 (A5-A11)</td><td>2017-10-31</td><td>16.7.16</td><td class="ios-jb yes">checkm8</td></tr>
+      <tr><td><a href="apple-iphone-x-global/">iPhone X (Global)</a></td><td><code>iPhone10,3</code></td><td>A11</td><td>checkm8 (A5-A11)</td><td>2017-10-31</td><td>16.7.16</td><td class="ios-jb yes">checkm8</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a12" data-group="a12">
+  <h2>A12 · iPhone XS / XS Max / XR</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-xr/">iPhone XR</a></td><td><code>iPhone11,8</code></td><td>A12</td><td>none public</td><td>2018-09-17</td><td>18.7.12</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-xs/">iPhone XS</a></td><td><code>iPhone11,2</code></td><td>A12</td><td>none public</td><td>2018-09-17</td><td>18.7.12</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-xs-max/">iPhone XS Max</a></td><td><code>iPhone11,6</code></td><td>A12</td><td>none public</td><td>2018-09-17</td><td>18.7.12</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-xs-max-china/">iPhone XS Max (China)</a></td><td><code>iPhone11,4</code></td><td>A12</td><td>none public</td><td>2018-09-17</td><td>18.7.12</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a13" data-group="a13">
+  <h2>A13 · iPhone 11 family / SE 2</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-11/">iPhone 11</a></td><td><code>iPhone12,1</code></td><td>A13</td><td>none public</td><td>2019-09-19</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-11-pro/">iPhone 11 Pro</a></td><td><code>iPhone12,3</code></td><td>A13</td><td>none public</td><td>2019-09-19</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-11-pro-max/">iPhone 11 Pro Max</a></td><td><code>iPhone12,5</code></td><td>A13</td><td>none public</td><td>2019-09-19</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-se-2020/">iPhone SE (2020)</a></td><td><code>iPhone12,8</code></td><td>A13</td><td>none public</td><td>2020-04-23</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a14" data-group="a14">
+  <h2>A14 · iPhone 12 family</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-12/">iPhone 12</a></td><td><code>iPhone13,2</code></td><td>A14</td><td>none public</td><td>2020-10-20</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-12-pro/">iPhone 12 Pro</a></td><td><code>iPhone13,3</code></td><td>A14</td><td>none public</td><td>2020-10-20</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-12-pro-max/">iPhone 12 Pro Max</a></td><td><code>iPhone13,4</code></td><td>A14</td><td>none public</td><td>2020-10-20</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-12-mini/">iPhone 12 mini</a></td><td><code>iPhone13,1</code></td><td>A14</td><td>none public</td><td>2020-10-20</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a15" data-group="a15">
+  <h2>A15 · iPhone 13 / SE 3 / 14</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-13/">iPhone 13</a></td><td><code>iPhone14,5</code></td><td>A15</td><td>none public</td><td>2021-09-20</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-13-pro/">iPhone 13 Pro</a></td><td><code>iPhone14,2</code></td><td>A15</td><td>none public</td><td>2021-09-20</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-13-pro-max/">iPhone 13 Pro Max</a></td><td><code>iPhone14,3</code></td><td>A15</td><td>none public</td><td>2021-09-20</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-13-mini/">iPhone 13 mini</a></td><td><code>iPhone14,4</code></td><td>A15</td><td>none public</td><td>2021-09-20</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-se-3rd-generation/">iPhone SE (3rd generation)</a></td><td><code>iPhone14,6</code></td><td>A15</td><td>none public</td><td>2022-03-14</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-14/">iPhone 14</a></td><td><code>iPhone14,7</code></td><td>A15</td><td>none public</td><td>2022-09-12</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-14-plus/">iPhone 14 Plus</a></td><td><code>iPhone14,8</code></td><td>A15</td><td>none public</td><td>2022-09-12</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a16" data-group="a16">
+  <h2>A16 · iPhone 14 Pro / 15 / 15 Plus</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-14-pro/">iPhone 14 Pro</a></td><td><code>iPhone15,2</code></td><td>A16</td><td>none public</td><td>2022-09-12</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-14-pro-max/">iPhone 14 Pro Max</a></td><td><code>iPhone15,3</code></td><td>A16</td><td>none public</td><td>2022-09-12</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-15/">iPhone 15</a></td><td><code>iPhone15,4</code></td><td>A16</td><td>none public</td><td>2023-09-21</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-15-plus/">iPhone 15 Plus</a></td><td><code>iPhone15,5</code></td><td>A16</td><td>none public</td><td>2023-09-21</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a17" data-group="a17">
+  <h2>A17 · iPhone 15 Pro / 15 Pro Max</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-15-pro/">iPhone 15 Pro</a></td><td><code>iPhone16,1</code></td><td>A17</td><td>none public</td><td>2023-09-21</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-15-pro-max/">iPhone 15 Pro Max</a></td><td><code>iPhone16,2</code></td><td>A17</td><td>none public</td><td>2023-09-21</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a18" data-group="a18">
+  <h2>Platform t8140 · iPhone 16 family (SoC UNVERIFIED)</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-16/">iPhone 16</a></td><td><code>iPhone17,3</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2024-09-16</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-16-plus/">iPhone 16 Plus</a></td><td><code>iPhone17,4</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2024-09-16</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-16-pro/">iPhone 16 Pro</a></td><td><code>iPhone17,1</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2024-09-16</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-16-pro-max/">iPhone 16 Pro Max</a></td><td><code>iPhone17,2</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2024-09-16</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-16e/">iPhone 16e</a></td><td><code>iPhone17,5</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2025-02-19</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a19" data-group="a19">
+  <h2>Platform t8150 · iPhone 17 family (SoC UNVERIFIED)</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-17/">iPhone 17</a></td><td><code>iPhone18,3</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2025-09-15</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-17-pro/">iPhone 17 Pro</a></td><td><code>iPhone18,1</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2025-09-15</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-17-pro-max/">iPhone 17 Pro Max</a></td><td><code>iPhone18,2</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2025-09-15</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-air/">iPhone Air</a></td><td><code>iPhone18,4</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2025-09-15</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-17e/">iPhone 17e</a></td><td><code>iPhone18,5</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2026-03-04</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="ios-card ios-group" id="g-a20" data-group="a20">
+  <h2>Platform t8160 · iPhone 18 family (SoC UNVERIFIED)</h2>
+  <table class="ios-table ios-device-table">
+    <thead><tr><th scope="col"><button type="button" class="ios-sort" data-sort="0" aria-label="Sort by Device">Device</button></th><th scope="col">Identifier</th><th scope="col">SoC</th><th scope="col"><button type="button" class="ios-sort" data-sort="3" aria-label="Sort by Bootrom">Bootrom</button></th><th scope="col"><button type="button" class="ios-sort" data-sort="4" aria-label="Sort by Released">Released</button></th><th scope="col">Latest iOS</th><th scope="col"><button type="button" class="ios-sort" data-sort="6" aria-label="Sort by Jailbreak">Jailbreak</button></th></tr></thead>
+    <tbody>
+      <tr><td><a href="apple-iphone-18-pro/">iPhone 18 Pro</a></td><td><code>iPhone19,2</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2026-09-14</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-18-pro-max/">iPhone 18 Pro Max</a></td><td><code>iPhone19,7</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2026-09-14</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-18-pro-max-us/">iPhone 18 Pro Max (US)</a></td><td><code>iPhone19,3</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2026-09-14</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+      <tr><td><a href="apple-iphone-duo/">iPhone Duo</a></td><td><code>iPhone19,4</code></td><td>unknown (UNVERIFIED)</td><td>none public</td><td>2026-10-22</td><td>27.2.1</td><td class="ios-jb no">userland only</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<p class="ios-note">
+  Sorting and filtering runs in your browser from this page only — no request leaves the device.
+</p>
+
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">
+          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+        </div>
+        <div>
+          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+        </div>
+        <div class="footer-links">
+          <a href="/ios/">iOS</a>
+          <a href="/devices/">Devices</a>
+          <a href="/methods/">Rooting</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/corrections/">Corrections</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
+    <script src="/ios/devices/devices.js?v=live-20261127" defer></script>
+  </body>
+</html>

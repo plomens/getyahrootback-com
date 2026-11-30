@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html data-theme="home-app" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Unbolt Home — Unbolt Inc.</title>
+    <meta name="description" content="Unbolt Home — a One UI-style launcher with configurable grid, dock, app drawer, folders, gestures, Spaces presets, app pairs and backup/restore. Optional PolyQon sync.">
+    <meta property="og:title" content="Unbolt Home — Unbolt Inc.">
+    <meta property="og:description" content="A One UI-style Android launcher with a configurable grid, dock, app drawer, folders, gestures, Spaces layout presets, app-pair shortcuts and backup/restore. Optional PolyQon theme sync.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/tools/unbolt-home/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+  <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/tools/unbolt-home/">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Unbolt Home", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android", "description": "Android launcher", "url": "https://www.getyahrootback.com/tools/unbolt-home/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "license": "https://www.gnu.org/licenses/gpl-3.0.html"}</script>
+    <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body>
+<nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+</div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+</div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+</div>
+</header>
+    <main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/tools/">Tools</a><span>/</span><span>Unbolt Home</span></nav>
+
+      <article class="content">
+        <h1>Unbolt <span class="accent">Home</span></h1>
+        <p class="muted">
+          A One UI-style Android launcher built on AOSP Launcher3: configurable grid, dock, app drawer,
+          folders, gestures, hidden apps and notification dots, with five clear settings destinations,
+          Simple and Advanced modes, Spaces layout presets with Undo, two-app pair shortcuts and
+          backup/restore. Layout presets have a try-on preview; page transitions are Barrel-style; and
+          Auto/Full/Balanced/Reduced motion profiles scale from 120 Hz flagships to low-RAM phones. Optional PolyQon theme sync. Requires Android 8+ (min SDK 26); the current build is 0.21.51. Currently tested
+          on our Fold 6.
+</p>
+        <div class="hero-cta">
+          <a class="btn" href="/downloads/UnboltHome-0.21.51-release.apk" download>Download 0.21.51 (release)</a>
+          <a class="btn ghost" href="https://codeberg.org/getbacktoyahroots/unbolt-home" target="_blank" rel="noopener noreferrer">Source on Codeberg (main)</a>
+</div>
+
+        <h2 class="sec-title" id="vol5">what's new in Unbolt One</h2>
+        <ul>
+          <li><strong>Six family presets</strong> shared with the desktop tools, each with its own dark and light palette and corner radius.</li>
+          <li><strong>Drawer sort and layout</strong> per display, aligned columns, folder labels and app-lock rows with icon and switch.</li>
+          <li><strong>Widget stacking</strong> and Nova backup import.</li>
+          <li><strong>Settings rebuilt</strong> around the Unbolt Home wordmark on Material3 1.5, with Simple and Advanced modes.</li>
+          <li><strong>Unbolt One shell</strong>: floating top bar and dock with one sliding pill and reduced-motion support.</li>
+</ul>
+
+        <h2 class="sec-title" id="why">why it exists</h2>
+        <div class="track-grid">
+          <div class="track green">
+            <div class="track-top"><span class="track-name">One UI mode</span><span class="status proven"><span class="led"></span>default</span></div>
+            <p>4x6 grid, vertical app drawer, squircle icons, One UI folder rhythm and a clean dock. Familiar on day one.</p>
+</div>
+          <div class="track blue">
+            <div class="track-top"><span class="track-name">Launcher controls</span><span class="status in progress"><span class="led"></span>shipping</span></div>
+            <p>Gestures, dock pages, icon swipe actions, hidden apps, notification dots, Nova backup import and full ZIP backup/restore. Nested folders are not shipped yet.</p>
+</div>
+          <div class="track amber">
+            <div class="track-top"><span class="track-name">PolyQon sync</span><span class="status public"><span class="led"></span>optional</span></div>
+            <p>Change the seed in PolyQon and the launcher accent, icon shape and theme follow. No PolyQon? Nothing breaks.</p>
+</div>
+</div>
+
+        <h2 class="sec-title" id="features">what is in it</h2>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">One UI preset</span><span class="method-chip green">preset</span></div>
+            <p class="method-what">4-column drawer, 3×3 folders, One UI page dots, an always-on page indicator and a Restore One UI preset action. It is the only preset shipped so far.</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Spaces</span><span class="method-chip blue">layout</span></div>
+            <p class="method-what">Save and switch layouts made of grid, dock, page dots, search bar, labels, icon pack and wallpaper. Spaces do not save app positions, widgets or folders.</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">App pairs</span><span class="method-chip amber">shortcut</span></div>
+            <p class="method-what">Pin a shortcut that opens two apps together. Whether they open in split screen depends on the device.</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Per-display layout</span><span class="method-chip amber">fold + tablet</span></div>
+            <p class="method-what">Separate inner and outer grid, dock and drawer column counts on foldables and tablets.</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Backup and restore</span><span class="method-chip amber">backup</span></div>
+            <p class="method-what">JSON profiles save launcher settings only. A separate full ZIP backup covers layout, folders, widgets and wallpaper. Nova backup import is already shipped.</p>
+</div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Open and honest</span><span class="method-chip green">GPL-3.0</span></div>
+            <p class="method-what">GPL-3.0-or-later; upstream Launcher3 notices remain Apache-2.0. No ads, no trackers, no account.</p>
+</div>
+</div>
+
+        <h2 class="sec-title" id="screens">screenshots</h2>
+        <div class="shot-grid">
+          <figure>
+            <a class="tool-shot-link" href="/assets/shots/unbolt-home-vol5-full.webp" data-full="/assets/shots/unbolt-home-vol5-full.webp" data-cap="Unbolt Home 0.21.42 · settings">
+              <img class="tool-shot" src="/assets/shots/unbolt-home-vol5.webp" alt="Unbolt Home 0.21.42 settings: Home, Style, Apps and Gestures destinations with the Unbolt One dock" width="540" height="1325" loading="lazy">
+</a>
+            <p class="tool-shot-cap">settings · 0.21.42</p>
+</figure>
+</div>
+
+        <h2 class="sec-title" id="known-limits">known limits</h2>
+        <div class="alert-banner">
+          <strong>What these features do not cover.</strong> Spaces saves grid, dock, page dots, search bar,
+          labels, icon pack and wallpaper — not app positions, widgets or folders. JSON profiles carry the
+          same layout settings and are validated before they are applied. App-pair shortcuts save exactly two
+          apps and open both; split screen depends on the device. The full ZIP backup is a separate path for
+          layout, folders, widgets and wallpaper. Wallpaper and system colours are shared across both screens.
+</div>
+
+        <h2 class="sec-title" id="polyqon">polyqon sync</h2>
+        <p>Unbolt Home reads PolyQon's palette from a read-only provider at <code>content://com.polyqon.app.theme/theme</code>. Change the seed in PolyQon and the launcher follows. If PolyQon is not installed, the launcher keeps your manual theme and nothing breaks.</p>
+        <p>The optional PolyQon Xposed module is standalone: it keeps working with SystemUI and One UI even if you never install a launcher. If Unbolt Home is present, the module binds to its public bridge and re-applies the theme on resume — persistence without process-killer hacks.</p>
+
+        <h2 class="sec-title" id="roadmap">release notes</h2>
+        <ul>
+          <li><strong>0.21.51 — suite header rule:</strong> one 1 dp hairline under the header, the same rule PolyQon's header uses.</li>
+          <li><strong>0.21.46 — Unbolt One:</strong> six family presets, per-display drawer sort and layout, widget stacking, Nova backup import, folder labels and app-lock rows with icon and switch; rebuilt settings on Material3 1.5.</li>
+          <li><strong>0.18.0 — clarity and correctness:</strong> five settings destinations, Simple/Advanced, search, replayable tutorial, fold cover/inner screen summary, Spaces with Undo and an active-slot indicator, validated JSON profiles, exactly-two app pairs and safety backups before clearing the home screen or restoring the One UI preset.</li>
+          <li><strong>0.14.4 — branding cleanup:</strong> settings label and navy gear icon; About, legacy launcher, nightly and store icons use the Unbolt mark.</li>
+          <li><strong>0.14.2 — earlier in the 0.14 line:</strong> Spaces (grid, dock, page dots, search bar, labels, icon pack and wallpaper), app-pair shortcuts, JSON settings profiles and per-display drawer/dock columns.</li>
+          <li><strong>Also current:</strong> One UI preset, PolyQon sync, Nova backup import, release-signed APK and the optional Xposed bridge.</li>
+          <li><strong>Next:</strong> page indicator position/style, Samsung-like typography, per-ABI release splits, dock spread, widget overlap depth and a first-run preset chooser.</li>
+          <li><strong>Later:</strong> nested folders and APK export.</li>
+</ul>
+
+        <div class="wiki-banner">
+          <h2 class="sec-title">get it</h2>
+          <p class="wiki-big">Unbolt Home 0.21.51 is ready for testing.</p>
+          <p class="wiki-sub">Release-signed APK, in the Unbolt One download set. Requires Android 8+ (min SDK 26). Keep your current launcher installed as a fallback and tell us what breaks.</p>
+          <div class="dev-cta">
+            <a class="btn" href="/downloads/UnboltHome-0.21.51-release.apk" download>Download 0.21.51 APK (release)</a>
+            <a class="btn ghost" href="/downloads/">All downloads</a>
+            <a class="btn ghost" href="/community/">Report a bug</a>
+</div>
+</div>
+</article>
+</main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones</div>
+        <div><span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.</div>
+        <div class="footer-links">
+          <a href="/devices/">Devices</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/about/">About</a>
+          <a href="/corrections/">Corrections</a>
+          <a href="/donate/">Donate</a>
+          <a href="/search/">Search</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>
+                  <a href="/start/">Start here</a>
+          
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span>
+          <span class="visit-total" id="visit-total">—</span> views
+          <span class="visit-sep">·</span>
+          <span class="visit-today" id="visit-today">—</span> today
+</div>
+</div>
+</footer>
+    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
+  <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
+</html>

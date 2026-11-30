@@ -1,0 +1,413 @@
+{
+ "files": 462,
+ "findings": [
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/edl-loader-key-wall returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/oem-unlock-verdict returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/oem-unlock-gate-stack returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/uefi-config returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/kernel-root returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/temp-root returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/temp-root-persistence returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/iccc-tz returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/mink-chain returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/vb-protocol-poc returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/fus-protocol returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/breakthroughs/",
+   "detail": "→ /research/kg-prenormal returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/cves/cve-2026-21385/",
+   "detail": "→ /research/cve-tracker returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/cves/cve-2026-21385/",
+   "detail": "→ /research/cve-landscape returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/devices/fold6/",
+   "detail": "→ /research/kernel-root#verification-2026-10-28 returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F721B_prog_firehose_ROOT37.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F731N_prog_firehose_ROOT69.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F741N_prog_firehose_ROOT119.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F741U_prog_firehose_ROOT112.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F936B_prog_firehose_ROOT36_bit-C.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F936N_prog_firehose_ROOT41_bit-8.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F946B_prog_firehose_ROOT73_bit-7.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/F956B_BIT4_prog_firehose_melf.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F956B_prog_firehose_ROOT98.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/F956U_prog_firehose_melf_ROOT113.bin failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G990U2_prog_firehose_bit-L.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F711B_prog_firehose.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F711N_prog_firehose.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F926B_prog_firehose_bit-E.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F926B_prog_firehose_bit-I.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F926B_prog_firehose_bit-J.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F926N_prog_firehose_bit-A.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-F926U_prog_firehose_bit-D.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G780G_prog_firehose_bit-H.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G990B_prog_firehose_bit-G.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G990B_prog_firehose_bit-K.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G990B_prog_firehose_bit-L.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G990U_prog_firehose_bit-N.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G9910_prog_firehose_bit-G.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G991U_prog_firehose_bit-G.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G998U_prog_firehose_bit-H.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/edl/",
+   "detail": "→ /downloads/SM-G998U_prog_firehose_bit-J.elf failed: Error: page.goto: Download is starting\nCall log:\n\u001b[2m  - nav"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/bootchain-map.html",
+   "detail": "→ /research/bootchain-map#encrypted-at-rest returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/cve-24088-24090-verdict.html",
+   "detail": "→ /research/cve-24088-24090-verdict#cve-2026-24088-gbl-custom-bootloader-load-not-applicable-structurally returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/cve-landscape.html",
+   "detail": "→ /research/cve-landscape#cves-tracked returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/cve-tracker.html",
+   "detail": "→ /research/cve-tracker#rule-of-thumb returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/decompile-toolchain.html",
+   "detail": "→ /research/decompile-toolchain#android-system-jars returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/edl-loader-key-wall.html",
+   "detail": "→ /research/edl-loader-key-wall#summary returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/fus-protocol.html",
+   "detail": "→ /research/fus-protocol#endpoints-amp-flow returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/iccc-tz.html",
+   "detail": "→ /research/iccc-tz#what-iccc-is returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/",
+   "detail": "→ /research/bootchain-map returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/",
+   "detail": "→ /research/cve-24088-24090-verdict returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/",
+   "detail": "→ /research/decompile-toolchain returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/",
+   "detail": "→ /research/track-a-bl-history returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/",
+   "detail": "→ /research/track-b-root-history returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/",
+   "detail": "→ /research/track-c-orbit returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/kernel-root.html",
+   "detail": "→ /research/kernel-root#proof-straight-off-the-phone returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/kg-prenormal.html",
+   "detail": "→ /research/kg-prenormal#where-the-state-lives returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/mink-chain.html",
+   "detail": "→ /research/mink-chain#what-happened returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/oem-unlock-gate-stack.html",
+   "detail": "→ /research/oem-unlock-gate-stack#the-three-layers returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/oem-unlock-verdict.html",
+   "detail": "→ /research/oem-unlock-verdict#the-gate-stack-decompiled-from-servicesjar-build-f956bxxs4dzi1 returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/temp-root-persistence.html",
+   "detail": "→ /research/temp-root-persistence#the-handoff-daemon-pattern returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/temp-root.html",
+   "detail": "→ /research/temp-root#working-artifacts-dzi1 returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/track-a-bl-history.html",
+   "detail": "→ /research/track-a-bl-history#attempt-matrix returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/track-b-root-history.html",
+   "detail": "→ /research/track-b-root-history#milestones returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/track-c-orbit.html",
+   "detail": "→ /research/track-c-orbit#what-was-reverse-engineered returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/uefi-config.html",
+   "detail": "→ /research/uefi-config#key-values-build-f956bxxs4dzi1 returns 404"
+  },
+  {
+   "sev": "high",
+   "area": "link",
+   "page": "/research/vb-protocol-poc.html",
+   "detail": "→ /research/vb-protocol-poc#our-devicex27s-protocol-confirmed-by-re returns 404"
+  }
+ ]
+}

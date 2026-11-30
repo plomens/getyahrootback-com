@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html data-section="edl" data-theme="polyqon" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>EDL / firehose loaders — Unbolt Inc.</title>
+    <meta name="description" content="Signed Qualcomm firehose programmers for Emergency Download Mode, published free. Each file lists the OEM root it chains to, its size and its SHA-256.">
+    <meta property="og:title" content="EDL / firehose loaders — Unbolt Inc.">
+    <meta property="og:description" content="Signed Qualcomm firehose programmers for Emergency Download Mode, published free. Each file lists the OEM root it chains to, its size and its SHA-256.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/edl/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://www.getyahrootback.com/edl/">
+    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/assets/edl.css?v=live-20261127">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav class="dock" id="dock" aria-label="Primary">
+      <span class="dock-pill" aria-hidden="true"></span>
+      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
+        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
+        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
+        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
+        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
+      </div>
+      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
+        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
+        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
+        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+      </div>
+      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
+      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
+      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
+      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+    </nav>
+    <header class="topbar"><div class="topbar-in"><a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a></div></header>
+    <main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>EDL</span></nav>
+
+            <aside class="toc">
+        <div class="toc-title">On this page</div>
+        <a class="toc-lvl2" href="#loaders">loader library</a>
+        <a class="toc-lvl2" href="#match">what to match before you download</a>
+        <a class="toc-lvl2" href="#verify-fast">verify one in thirty seconds</a>
+        <a class="toc-lvl2" href="#patterns">what we have measured</a>
+        <a class="toc-lvl2" href="#request">request a loader</a>
+        <a class="toc-lvl2" href="#verify">how each loader is checked</a>
+        <a class="toc-lvl2" href="#use">using one</a>
+        <a class="toc-lvl2" href="#writeback">writing a partition back: what it actually takes</a>
+        <a class="toc-lvl2" href="#background">background</a>
+</aside>
+<article class="content">
+    <div id="danger-banner" class="danger-banner">
+      <div class="db-icon" aria-hidden="true">&#9888;&#65039;</div>
+      <div>
+        <div class="db-title">STOP — READ THIS BEFORE YOU DOWNLOAD A LOADER</div>
+        <div class="db-body">Most public loader collections are mislabelled, and <strong>a loader only repairs stock firmware — it cannot install a custom ROM, root a phone or remove FRP.</strong> The paid services sell a permission token, not a loader. <a href="#loader-warning">The details are directly below</a> · <a href="/edl/scene/">the full picture</a>.</div>
+      </div>
+    </div>
+    <h1>EDL <span class="accent">/ firehose</span></h1>
+      <aside class="ux-proof" aria-label="Lab result">
+        <span class="ux-proof-tag">Lab result · SM-F956B</span>
+        <strong>An EDL hard-bricked Samsung Galaxy Z Fold 6 was fully recovered.</strong>
+        <p>Using our own Android/Samsung cracking tool, <b>Crucible</b>, together with a verified Samsung firehose programmer, we brought a hard-bricked Fold 6 back from EDL. The handset is alive, attached and rooted today.</p>
+        <a href="/edl/">See the EDL loader library →</a>
+      </aside>
+
+    <p class="muted">The programmer a Qualcomm phone accepts in Emergency Download Mode. Free, with its SHA-256 and the OEM root it chains to.</p>
+        <div class="edl-search">
+      <input id="edl-q" class="hexbox search-wide" type="search" placeholder="Search the loader library — model, SoC, root, filename…" aria-label="Search loaders" autocomplete="off">
+      <p class="muted small" id="edl-count"></p>
+    </div>
+<div class="edl-quick" aria-label="How to use a loader">
+  <a href="#match"><b>01</b><span>Identify the phone</span><small>model · SoC · fused ROOT</small></a>
+  <a href="#verify-fast"><b>02</b><span>Verify the file</span><small>SHA-256 before USB</small></a>
+  <a href="#use"><b>03</b><span>Enter EDL (9008)</span><small>9008 · trigger varies by model</small></a>
+  <a href="#use"><b>04</b><span>Run the host client</span><small>Sahara → Firehose</small></a>
+</div>
+
+    <details class="edl-warning"><summary>What the loader scene does not tell you — read before downloading</summary>
+<div class="early-banner u-block" id="loader-warning">
+      <strong>What the loader scene does not tell you.</strong>
+      <div>
+        <ul class="warn-list">
+          <li><strong>A loader is not an unlock.</strong> It gives storage access in EDL. It does not change what the phone boots: Verified Boot still checks every image, and a locked bootloader still boots only vendor-signed software. <strong>These files repair stock firmware — they cannot install a custom ROM, a patched kernel, or remove FRP.</strong> That is the catch almost nobody states, and it decides whether the file is even the right tool for you.</li>
+          <li><strong>The paid services sell a token, not a loader.</strong> One authorised operation, priced per attempt, commonly non-refundable: Xiaomi EDL ~$3, Fastboot→EDL ~$1, FRP ~$2, OnePlus ~$25, Oppo ~$40, Pixel ~$60. That is a vendor permission, not a bypass.</li>
+          <li><strong>Alephgsm/SAMSUNG-EDL-Loaders</strong> — 13 of the first 15 files named <code>.elf</code> are not ELF. They start <code>2e 72 74 63</code>, a <code>.rtc</code> container, filed under "Generic Samsung Firehose".</li>
+          <li><strong>OneLabsTools/Programmers · bkerler/Loaders · Iqinix/Qualcomm-firehoses</strong> — hundreds of files named by build ID, bare SoC number or retail nickname. No model, no hash, nothing to tell two apart. Their own catalogue's "Root CA PK_HASH" does not reproduce from the files.</li>
+          <li><strong>The pattern is reputation, then a paywall:</strong> dump thousands of unnamed files, look like the only place that has everything, then put the files that actually work behind credits or a DM. The people who pay are the ones who cannot check.</li>
+          <li><strong>What it costs:</strong> a wrong loader is a wrong partition map. Refused (<code>0x21</code>) is the good outcome; accepted on the wrong device writes against another phone's layout.</li>
+        </ul>
+        <p class="warn-more"><a class="btn ghost u-inline-flex" href="/edl/scene/"><strong>Read more →</strong></a> <span class="muted small warn-hint">what a loader is, what the paid services sell, what each repo actually does — in depth</span></p><div class="warn-ours"><strong>Ours:</strong> every file checked individually — valid ELF, chain verified to a self-signed root, signature bound to its own bytes, SHA-256 published. Green dot = proven on a handset, yellow = everything provable without one. No model names we cannot prove.</div>
+      </div>
+    </div>
+
+    </details>
+
+<p>Emergency Download Mode is the layer under Android. A phone that cannot boot drops back to the Qualcomm boot ROM, which enumerates on USB as <code>05c6:9008</code>. It accepts one signed file, runs it from RAM, and from then on answers Firehose commands. Which file it accepts is decided by a fuse, not a name: a retail Fold 6 fuses <code>ECDSA384 ROOT 118</code>.</p>
+
+    <a class="news-banner" href="#request">
+      <span class="news-dot"></span>
+      <span><b>Missing your model?</b> Ask for it. One email, free, no conditions.</span>
+    </a>
+
+    <h2 class="sec-title" id="loaders">loader library</h2>
+        <p class="dl-group-note">Two container formats, because Samsung changed them. Newer Qualcomm boards take a five-ELF <strong>MELF</strong> signed under a fused <code>ECDSA384 ROOT</code>; older ones take a single-ELF programmer signed under Samsung's attestation root. Both are listed, each with the check that actually applies to it.</p>
+
+    <dl class="dl-meta">
+          <div><dt>ROOT n</dt><dd>The OEM root a loader's certificate chain ends at.</dd></div>
+          <div><dt>accepted</dt><dd>The phone fuses that same root. The ROM takes the upload and hands over Firehose.</dd></div>
+          <div><dt>refused</dt><dd>Any other root on that phone. The ROM answers NAK <code>0x21</code> and stops. The file is not corrupt, it is signed for a different key.</dd></div>
+        <div><dt>single-ELF</dt><dd>No Qualcomm root number exists for these. Verify the Samsung attestation chain and the SHA-256; if a tool asks for a <code>ROOT n</code>, it is not the tool for this file.</dd></div>
+        </dl>
+
+        <!-- =====================================================================
+             GENERATED. The tables below come from tools/loaders.json via
+             tools/build-loaders.py; adding a loader is:
+
+                 python3 tools/add-loader.py --bin <file> --model SM-XXXX \
+                     --device "..." --soc SMxxxx --soc-name "..." --deploy
+
+             It verifies the container and the certificate chain, names the file,
+             then re-renders this page, the downloads cards and SHA256SUMS.
+             Do not hand-edit the tables; edit the JSON.
+             ===================================================================== -->
+
+        <!-- LOADERS:START -->
+        <div class="dl-group" id="qualcomm">qualcomm root · ECDSA384 · 11 loaders</div>
+        <p class="dl-group-note">Five ELFs in one container, signed under an <code>ECDSA384 ROOT</code> certificate that the SoC itself fuses. The root below is the number to match against the phone; the SHA-384 of that root certificate is on every card, so you can compare it with the fuse rather than trusting the label.</p>
+        <div class="m-table-wrap">
+          <table class="m-table" aria-label="Samsung EDL loaders, qualcomm">
+            <thead>
+              <tr>
+                <th scope="col">model</th>
+                <th scope="col">SoC</th>
+                <th scope="col">root</th>
+                <th scope="col">size</th>
+                <th scope="col">SHA-256</th>
+                <th scope="col">status</th>
+                <th scope="col">file</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F721B</span><br><span class="m-note">Galaxy Z Flip 4</span></td>
+                <td data-label="soc">SM8475<br><span class="m-note">Snapdragon 8+ Gen 1</span></td>
+                <td data-label="root"><code>ROOT 37</code><br><span class="m-note">6514f95e…90dcdce8</span></td>
+                <td data-label="size">1.46 MB<br><span class="m-note">1,529,668 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>22785cd1…78d33e7e</code></summary>
+                    <code>22785cd14fe472825ba15eb7ed3d84fd124610abdd5bb0e02991cc4178d33e7e</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F721B_prog_firehose_ROOT37.bin" download>Download</a><br><span class="m-note">SM-F721B_prog_firehose_ROOT37.bin</span><br><span class="m-note"><span data-dl="SM-F721B_prog_firehose_ROOT37.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F731N</span><br><span class="m-note">Galaxy Z Flip 5, Korea</span></td>
+                <td data-label="soc">SM8550<br><span class="m-note">Snapdragon 8 Gen 2</span></td>
+                <td data-label="root"><code>ROOT 69</code><br><span class="m-note">49dfa28f…96b71639</span></td>
+                <td data-label="size">1.55 MB<br><span class="m-note">1,620,836 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>859aa2ba…fe76f500</code></summary>
+                    <code>859aa2badc4aab1549cc405c3bf57706b998990be459d6e12a91cfbefe76f500</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F731N_prog_firehose_ROOT69.bin" download>Download</a><br><span class="m-note">SM-F731N_prog_firehose_ROOT69.bin</span><br><span class="m-note"><span data-dl="SM-F731N_prog_firehose_ROOT69.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F741N</span><br><span class="m-note">Galaxy Z Flip 6, Korea</span></td>
+                <td data-label="soc">SM8650<br><span class="m-note">Snapdragon 8 Gen 3</span></td>
+                <td data-label="root"><code>ROOT 119</code><br><span class="m-note">14cd4890…3347d316</span></td>
+                <td data-label="size">1.49 MB<br><span class="m-note">1,558,180 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>ecb75abe…a22b35a6</code></summary>
+                    <code>ecb75abebbf5acec22501295f2f0f3e953b5a8bdf8fefc8a023bd16fa22b35a6</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F741N_prog_firehose_ROOT119.bin" download>Download</a><br><span class="m-note">SM-F741N_prog_firehose_ROOT119.bin</span><br><span class="m-note"><span data-dl="SM-F741N_prog_firehose_ROOT119.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F741U</span><br><span class="m-note">Galaxy Z Flip 6, US</span></td>
+                <td data-label="soc">SM8650<br><span class="m-note">Snapdragon 8 Gen 3</span></td>
+                <td data-label="root"><code>ROOT 112</code><br><span class="m-note">95e605a0…90fab7b3</span></td>
+                <td data-label="size">1.49 MB<br><span class="m-note">1,558,180 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>71d8a01d…834bce47</code></summary>
+                    <code>71d8a01d3fe3ef7dd4eb7fdab3cd3a51b3afbb465b38360dd4be4815834bce47</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F741U_prog_firehose_ROOT112.bin" download>Download</a><br><span class="m-note">SM-F741U_prog_firehose_ROOT112.bin</span><br><span class="m-note"><span data-dl="SM-F741U_prog_firehose_ROOT112.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F936B</span><br><span class="m-note">Galaxy Z Fold 4 · bit C</span></td>
+                <td data-label="soc">SM8475<br><span class="m-note">Snapdragon 8+ Gen 1</span></td>
+                <td data-label="root"><code>ROOT 36</code><br><span class="m-note">56291fc2…cf9ac798</span></td>
+                <td data-label="size">1.46 MB<br><span class="m-note">1,529,668 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>4f10c63e…09a5a585</code></summary>
+                    <code>4f10c63e38ca036d39b6789456f083ca93b9aed53f97f27a2df1992c09a5a585</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F936B_prog_firehose_ROOT36_bit-C.bin" download>Download</a><br><span class="m-note">SM-F936B_prog_firehose_ROOT36_bit-C.bin</span><br><span class="m-note"><span data-dl="SM-F936B_prog_firehose_ROOT36_bit-C.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F936N</span><br><span class="m-note">Galaxy Z Fold 4, Korea · bit 8</span></td>
+                <td data-label="soc">SM8475<br><span class="m-note">Snapdragon 8+ Gen 1</span></td>
+                <td data-label="root"><code>ROOT 41</code><br><span class="m-note">8a141a96…ada9b1fe</span></td>
+                <td data-label="size">1.46 MB<br><span class="m-note">1,529,668 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>e4f56fd4…20b4f042</code></summary>
+                    <code>e4f56fd4913d0920d42dc45b72461c89c3ad47be76682b010668350a20b4f042</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F936N_prog_firehose_ROOT41_bit-8.bin" download>Download</a><br><span class="m-note">SM-F936N_prog_firehose_ROOT41_bit-8.bin</span><br><span class="m-note"><span data-dl="SM-F936N_prog_firehose_ROOT41_bit-8.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F946B</span><br><span class="m-note">Galaxy Z Fold 5 · bit 7 · also SM-F946U</span></td>
+                <td data-label="soc">SM8550<br><span class="m-note">Snapdragon 8 Gen 2</span></td>
+                <td data-label="root"><code>ROOT 73</code><br><span class="m-note">096be900…817f398d</span></td>
+                <td data-label="size">1.55 MB<br><span class="m-note">1,620,836 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>951d69e5…db0f7b7b</code></summary>
+                    <code>951d69e56f4d7fad23fbb206a1b9445ddb112ea775a99cc5c0c53d90db0f7b7b</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F946B_prog_firehose_ROOT73_bit-7.bin" download>Download</a><br><span class="m-note">SM-F946B_prog_firehose_ROOT73_bit-7.bin</span><br><span class="m-note"><span data-dl="SM-F946B_prog_firehose_ROOT73_bit-7.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F956B</span><br><span class="m-note">Galaxy Z Fold 6, any build</span></td>
+                <td data-label="soc">SM8650<br><span class="m-note">Snapdragon 8 Gen 3</span></td>
+                <td data-label="root"><code>ROOT 118</code><br><span class="m-note">5a15730f…a2ae16f5</span></td>
+                <td data-label="size">1.49 MB<br><span class="m-note">1,560,576 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>afd8f2f5…4292ef41</code></summary>
+                    <code>afd8f2f5a58199aaaaeee3912fd58d26bf94e7c3681423db8422042a4292ef41</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/F956B_BIT4_prog_firehose_melf.bin" download>Download</a><br><span class="m-note">F956B_BIT4_prog_firehose_melf.bin</span><br><span class="m-note"><span data-dl="F956B_BIT4_prog_firehose_melf.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F956B</span><br><span class="m-note">Galaxy Z Fold 6, any build</span></td>
+                <td data-label="soc">SM8650<br><span class="m-note">Snapdragon 8 Gen 3</span></td>
+                <td data-label="root"><code>ROOT 98</code><br><span class="m-note">85c7d4ef…ea8f05fd</span></td>
+                <td data-label="size">1.49 MB<br><span class="m-note">1,558,180 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>b1a8a8b0…b75f7695</code></summary>
+                    <code>b1a8a8b0609d6074316b9a8f17ed8a863152b4273feca71f3f229494b75f7695</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip amber">untested</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F956B_prog_firehose_ROOT98.bin" download>Download</a><br><span class="m-note">SM-F956B_prog_firehose_ROOT98.bin</span><br><span class="m-note"><span data-dl="SM-F956B_prog_firehose_ROOT98.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F956U</span><br><span class="m-note">Galaxy Z Fold 6, US</span></td>
+                <td data-label="soc">SM8650<br><span class="m-note">Snapdragon 8 Gen 3</span></td>
+                <td data-label="root"><code>ROOT 113</code><br><span class="m-note">1c13410a…8fcdaa8a</span></td>
+                <td data-label="size">1.49 MB<br><span class="m-note">1,560,576 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>11697fb8…c9fa0bed</code></summary>
+                    <code>11697fb8b6dda7c15b97798a8de5aa39b860d7eb961470d743d010e7c9fa0bed</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip amber">untested</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/F956U_prog_firehose_melf_ROOT113.bin" download>Download</a><br><span class="m-note">F956U_prog_firehose_melf_ROOT113.bin</span><br><span class="m-note"><span data-dl="F956U_prog_firehose_melf_ROOT113.bin">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G990U2</span><br><span class="m-note">Galaxy S21 FE 5G, US (U2) · bit L</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="root"><code>ROOT 30</code><br><span class="m-note">fbbe8b4e…f20eb642</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>f9cbb24b…efadb830</code></summary>
+                    <code>f9cbb24bd3100d9aa6a7e85d145443c3c548536e2fc0212a12083c59efadb830</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G990U2_prog_firehose_bit-L.elf" download>Download</a><br><span class="m-note">SM-G990U2_prog_firehose_bit-L.elf</span><br><span class="m-note"><span data-dl="SM-G990U2_prog_firehose_bit-L.elf">—</span> downloads</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="dl-group" id="samsung">samsung attestation · 16 loaders</div>
+        <p class="dl-group-note">One ELF with its hash segment appended, which is what the older Snapdragon Samsung boards take. There is no Qualcomm root number for these at all — the certificate chain ends at Samsung's attestation root, so the thing to verify is the chain and the SHA-256, not a <code>ROOT n</code>.</p>
+        <div class="m-table-wrap">
+          <table class="m-table" aria-label="Samsung EDL loaders, samsung">
+            <thead>
+              <tr>
+                <th scope="col">model</th>
+                <th scope="col">SoC</th>
+                <th scope="col">chain</th>
+                <th scope="col">size</th>
+                <th scope="col">SHA-256</th>
+                <th scope="col">status</th>
+                <th scope="col">file</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F711B</span><br><span class="m-note">Galaxy Z Flip 3</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">e4b3954f…f91328a1</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>f50c6dce…a1d46093</code></summary>
+                    <code>f50c6dce03a5cf6df9c376505470cafc7efca30e83d051b6acadcc16a1d46093</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F711B_prog_firehose.elf" download>Download</a><br><span class="m-note">SM-F711B_prog_firehose.elf</span><br><span class="m-note"><span data-dl="SM-F711B_prog_firehose.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F711N</span><br><span class="m-note">Galaxy Z Flip 3, Korea</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">55fb884c…a8cf23cf</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>d4ac07fa…50431cb8</code></summary>
+                    <code>d4ac07fafe4cd57e298b9371324623bc4e6ed3cdac78f19e380459a450431cb8</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F711N_prog_firehose.elf" download>Download</a><br><span class="m-note">SM-F711N_prog_firehose.elf</span><br><span class="m-note"><span data-dl="SM-F711N_prog_firehose.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F926B</span><br><span class="m-note">Galaxy Z Fold 3 · bit E</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">c2337297…6dbf677a</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>bf815135…56da10f1</code></summary>
+                    <code>bf815135387dc13d882c3f53b21ebee355bb57a1b7e8bfa72191e6d956da10f1</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F926B_prog_firehose_bit-E.elf" download>Download</a><br><span class="m-note">SM-F926B_prog_firehose_bit-E.elf</span><br><span class="m-note"><span data-dl="SM-F926B_prog_firehose_bit-E.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F926B</span><br><span class="m-note">Galaxy Z Fold 3 · bit I</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">c2337297…6dbf677a</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>b79e294e…e825ae16</code></summary>
+                    <code>b79e294e67bb53c462c782c748e48061bcf41b2760fa8b654032c149e825ae16</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F926B_prog_firehose_bit-I.elf" download>Download</a><br><span class="m-note">SM-F926B_prog_firehose_bit-I.elf</span><br><span class="m-note"><span data-dl="SM-F926B_prog_firehose_bit-I.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F926B</span><br><span class="m-note">Galaxy Z Fold 3 · bit J</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">c2337297…6dbf677a</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>a36311c5…8f095d4e</code></summary>
+                    <code>a36311c507f70d1e3fe0842e5eb6327baf2365193f616bb1bf0a3ca68f095d4e</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F926B_prog_firehose_bit-J.elf" download>Download</a><br><span class="m-note">SM-F926B_prog_firehose_bit-J.elf</span><br><span class="m-note"><span data-dl="SM-F926B_prog_firehose_bit-J.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F926N</span><br><span class="m-note">Galaxy Z Fold 3, Korea · bit A</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">99eb3806…22827bb5</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>23a0a535…41bec0b1</code></summary>
+                    <code>23a0a535e78ed8be5aa9a9c5d6d1b016b92e6dde6237135c5bc0705e41bec0b1</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F926N_prog_firehose_bit-A.elf" download>Download</a><br><span class="m-note">SM-F926N_prog_firehose_bit-A.elf</span><br><span class="m-note"><span data-dl="SM-F926N_prog_firehose_bit-A.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-F926U</span><br><span class="m-note">Galaxy Z Fold 3, US · bit D</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">6bcb486b…db874471</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>2294d383…65789f72</code></summary>
+                    <code>2294d3835ae5764cd82435153d77bf1b680d9388f85ccc656f4eb20865789f72</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-F926U_prog_firehose_bit-D.elf" download>Download</a><br><span class="m-note">SM-F926U_prog_firehose_bit-D.elf</span><br><span class="m-note"><span data-dl="SM-F926U_prog_firehose_bit-D.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G780G</span><br><span class="m-note">Galaxy S20 FE 5G · bit H</span></td>
+                <td data-label="soc">SM8250<br><span class="m-note">Snapdragon 865</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">ba910468…8e975a49</span></td>
+                <td data-label="size">0.70 MB<br><span class="m-note">731,440 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>c2d478a2…011e9211</code></summary>
+                    <code>c2d478a24ceeff2cf0e920b25bb9eb7de185d29004bcade9384de869011e9211</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G780G_prog_firehose_bit-H.elf" download>Download</a><br><span class="m-note">SM-G780G_prog_firehose_bit-H.elf</span><br><span class="m-note"><span data-dl="SM-G780G_prog_firehose_bit-H.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G990B</span><br><span class="m-note">Galaxy S21 FE 5G · bit G</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">a828a44a…9b953ee8</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>0219a356…82b484d2</code></summary>
+                    <code>0219a35688f89c6ec516f2e78b64a8cd93a29ccb5847fa0b67b2990282b484d2</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G990B_prog_firehose_bit-G.elf" download>Download</a><br><span class="m-note">SM-G990B_prog_firehose_bit-G.elf</span><br><span class="m-note"><span data-dl="SM-G990B_prog_firehose_bit-G.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G990B</span><br><span class="m-note">Galaxy S21 FE 5G · bit K</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">a828a44a…9b953ee8</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>50e79cfd…82599205</code></summary>
+                    <code>50e79cfd25bc6c669976a2ca2fea4cd54eb329b8aa16c53cd2c9b63a82599205</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G990B_prog_firehose_bit-K.elf" download>Download</a><br><span class="m-note">SM-G990B_prog_firehose_bit-K.elf</span><br><span class="m-note"><span data-dl="SM-G990B_prog_firehose_bit-K.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G990B</span><br><span class="m-note">Galaxy S21 FE 5G · bit L</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">a828a44a…9b953ee8</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>9dee9885…364c2c2d</code></summary>
+                    <code>9dee9885819662890a72f5d179816fad6fdc0a3c757a34c4bef4e652364c2c2d</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G990B_prog_firehose_bit-L.elf" download>Download</a><br><span class="m-note">SM-G990B_prog_firehose_bit-L.elf</span><br><span class="m-note"><span data-dl="SM-G990B_prog_firehose_bit-L.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G990U</span><br><span class="m-note">Galaxy S21 FE 5G, US · bit N</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">614c3cb6…7afc867d</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>eeb74c8d…bf2c67e6</code></summary>
+                    <code>eeb74c8ddafbe864766136e9d7bd509a5cdcdcae8c8ccb8faa309c23bf2c67e6</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G990U_prog_firehose_bit-N.elf" download>Download</a><br><span class="m-note">SM-G990U_prog_firehose_bit-N.elf</span><br><span class="m-note"><span data-dl="SM-G990U_prog_firehose_bit-N.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G9910</span><br><span class="m-note">Galaxy S21 5G (G9910) · bit G</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">11b3da9e…f941f6d1</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>26189dd1…6e4fa330</code></summary>
+                    <code>26189dd194e0508a8b60a4d06dbb4f75c106e2432f250db7f9d9250a6e4fa330</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G9910_prog_firehose_bit-G.elf" download>Download</a><br><span class="m-note">SM-G9910_prog_firehose_bit-G.elf</span><br><span class="m-note"><span data-dl="SM-G9910_prog_firehose_bit-G.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G991U</span><br><span class="m-note">Galaxy S21 5G, US · bit G</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">adc06624…93c42d7f</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>712b9e21…25379702</code></summary>
+                    <code>712b9e210b70a4dad431e33a479a17f9a11ca88b703f37cf16b6b73d25379702</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G991U_prog_firehose_bit-G.elf" download>Download</a><br><span class="m-note">SM-G991U_prog_firehose_bit-G.elf</span><br><span class="m-note"><span data-dl="SM-G991U_prog_firehose_bit-G.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G998U</span><br><span class="m-note">Galaxy S21 Ultra 5G, US · bit H</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">57221a57…76bed972</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>7df0bb8b…1432c0c4</code></summary>
+                    <code>7df0bb8b43fd502d7d6e71f3da8019222c80bc958e216d850193494b1432c0c4</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G998U_prog_firehose_bit-H.elf" download>Download</a><br><span class="m-note">SM-G998U_prog_firehose_bit-H.elf</span><br><span class="m-note"><span data-dl="SM-G998U_prog_firehose_bit-H.elf">—</span> downloads</span></td>
+              </tr>
+              <tr>
+                <td data-label="model"><span class="m-brand">SM-G998U</span><br><span class="m-note">Galaxy S21 Ultra 5G, US · bit J · also SM-G9980</span></td>
+                <td data-label="soc">SM8350<br><span class="m-note">Snapdragon 888</span></td>
+                <td data-label="chain"><code>Samsung attestation</code><br><span class="m-note">57221a57…76bed972</span></td>
+                <td data-label="size">0.90 MB<br><span class="m-note">939,744 B</span></td>
+                <td data-label="sha-256">
+                  <details class="fhash">
+                    <summary><code>dff6f9e4…9de238db</code></summary>
+                    <code>dff6f9e408690a678e93059d8386515f9529e41651c24f2bfe09bdab9de238db</code>
+                  </details>
+                </td>
+                <td data-label="status"><span class="method-chip green">verified</span></td>
+                <td data-label="file"><a href="https://www.getyahrootback.com/downloads/SM-G998U_prog_firehose_bit-J.elf" download>Download</a><br><span class="m-note">SM-G998U_prog_firehose_bit-J.elf</span><br><span class="m-note"><span data-dl="SM-G998U_prog_firehose_bit-J.elf">—</span> downloads</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+<!-- LOADERS:END -->
+        <p class="dl-fineprint">Every file here is uploaded into RAM over Sahara and nothing is written to a phone until a client sends Firehose commands. The root or chain shown on each row is read out of that file’s own certificate chain — not from its name, and not from a list we maintain by hand.</p>
+
+        <!-- =====================================================================
+             EMPTY BRANDS ARE NOT MARKED UP.
+             A group heading with no rows reads as a promise the page cannot keep,
+             so the next brand appears here only when its first loader is ready:
+             open a <div class="dl-group" id="google">google</div> and copy the
+             whole <div class="m-table-wrap"> block above under it. The jump list
+             below stays commented out until a second brand exists.
+
+             <ul class="dl-chips" aria-label="Jump to a brand">
+               <li><a href="#samsung">Samsung</a></li>
+             </ul>
+             ===================================================================== -->
+
+        <h2 class="sec-title" id="match">what to match before you download</h2>
+        <p class="muted">A loader is refused for the wrong reason far more often than it is refused for a corrupt download. These are the four things that decide whether a file works on your phone, in the order they bite.</p>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">1. the key</span><span class="method-chip lava">decides it</span></div>
+            <p class="method-what">The boot ROM checks the certificate chain against a root fused into your SoC. If the root does not match, the upload is refused with <code>0x21</code> no matter what the filename says. Match the root or the chain shown on the row, not the model in the name.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">2. the region</span><span class="method-chip amber">often differs</span></div>
+            <p class="method-what">The same phone sold in different regions frequently fuses a different root. A <code>U</code>, <code>N</code> or <code>B</code> suffix is a different file here, not a mirror. Check the row for your exact code.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">3. the bit</span><span class="method-chip amber">firmware era</span></div>
+            <p class="method-what">One key can have several builds. The bit letter or number marks the firmware revision the build belongs to, and the files are genuinely different. Match the bit your phone is on; do not assume the newest one covers an older device.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">4. the container</span><span class="method-chip blue">your tool</span></div>
+            <p class="method-what">This one is about the program you drive it with, not the phone. <code>edl.py</code> and similar clients take either shape; some Windows tools only accept the five-ELF MELF. The chips on each row say which you are getting.</p>
+          </div>
+        </div>
+        <p class="muted">Size tells you nothing, and a valid signature only tells you the file is genuine — not that it suits your phone. The SHA-256 proves the bytes arrived intact; the root or chain proves the phone will take them. If your model or bit is missing, ask rather than trying a neighbour's file: a refusal costs you a re-plug, and the wrong write is worse.</p>
+
+        <h2 class="sec-title" id="verify-fast">verify one in thirty seconds</h2>
+        <p class="muted">Nothing here has to be taken on trust. Every download can be checked against the hash printed next to it, on the machine you already have.</p>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Linux</span><span class="method-chip blue">one line</span></div>
+            <p class="method-what"><code>sha256sum &lt;file&gt;</code> and compare with the value on the card, then <code>certutil</code> is not needed. For a MELF, parse the root certificate with any X.509 tool. The phone side is the <code>PK_HASH</code> the boot ROM reports during the Sahara handshake — note that is a different digest over different input, so compare the certificate and the chain, not the two hex strings directly.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Windows</span><span class="method-chip blue">one line</span></div>
+            <p class="method-what"><code>certutil -hashfile &lt;file&gt; SHA256</code>. Same comparison, same answer. No driver, no phone and no admin rights are involved: the hash is computed on the file you downloaded.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">What the hash proves</span><span class="method-chip amber">limits</span></div>
+            <p class="method-what">It proves the bytes are the bytes we published, so a bad mirror or a truncated download cannot slip through. It does not prove the file suits your phone — that is the root or the attestation chain, and the column tells you which one applies.</p>
+          </div>
+        </div>
+
+        <h2 class="sec-title" id="patterns">what we have measured</h2>
+        <p class="muted">Every file here was captured from a phone and its chain parsed, so the catalogue doubles as a dataset. These are the questions people keep asking, answered from what the files themselves show rather than from folklore.</p>
+
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Same chip, same loader?</span><span class="method-chip lava">no</span></div>
+            <p class="method-what">This is the big one, and the answer is a flat no. The SM8650 in the Fold 6 and the Flip 6 fuses <strong>four different roots</strong> between them (118 and 113 on the Fold, 112 and 119 on the Flip). The SM8475 gives Fold 4 <code>ROOT 36</code> and Flip 4 <code>ROOT 37</code>. The SoC tells you which family of programmer <em>might</em> run; the fuse tells you which one will.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Do regions share?</span><span class="method-chip amber">usually not</span></div>
+            <p class="method-what">Across every family captured so far, a <code>B</code>, <code>N</code> or <code>U</code> variant carried its own key: Fold 3 (three regions, three roots), Fold 4, Flip 3, Flip 6, S21 FE. The exception we found is the Fold 5, where the B and U files are byte-identical. That is one exception out of many, so treat "same model, different region" as a different file until proven otherwise.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Does a newer bit cover older?</span><span class="method-chip amber">unknown</span></div>
+            <p class="method-what">One key can have several builds: the Fold 3 has three (E, I, J) and the S21 FE has three (G, K, L), all under one root and all different code. We have not tested whether a newer bit runs on older firmware, so each build is listed separately and labelled with its bit. Do not assume forward or backward coverage.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Is the container the phone's?</span><span class="method-chip blue">no, the tool's</span></div>
+            <p class="method-what">MELF versus single-ELF is about what your uploader accepts, not what your phone wants. The two are also independent of the key family: the S21 FE <code>G990U2</code> here is a two-ELF container that still chains to Qualcomm <code>ROOT 30</code>. Read the root or chain column for compatibility, and the container line for your tool.</p>
+          </div>
+        </div>
+
+        <p class="muted">The table below is generated from the catalogue: for each SoC, every model we hold a file for and how many distinct keys that turned out to be. It grows every time a capture lands.</p>
+        <!--PATTERNS:START-->
+        <div class="m-table-wrap">
+          <table class="m-table" aria-label="Keys measured per SoC">
+            <thead>
+              <tr>
+                <th scope="col">SoC</th>
+                <th scope="col">models in the library</th>
+                <th scope="col">files</th>
+                <th scope="col">distinct keys</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="soc"><code>SM8250</code></td>
+                <td data-label="models">SM-G780G</td>
+                <td data-label="files">1</td>
+                <td data-label="keys">1 — Samsung attestation</td>
+              </tr>
+              <tr>
+                <td data-label="soc"><code>SM8350</code></td>
+                <td data-label="models">SM-F711B, SM-F711N, SM-F926B, SM-F926N, SM-F926U, SM-G990B, SM-G990U, SM-G990U2, SM-G9910, SM-G991U, SM-G9980, SM-G998U</td>
+                <td data-label="files">16</td>
+                <td data-label="keys">2 — ROOT 30, Samsung attestation</td>
+              </tr>
+              <tr>
+                <td data-label="soc"><code>SM8475</code></td>
+                <td data-label="models">SM-F721B, SM-F936B, SM-F936N</td>
+                <td data-label="files">3</td>
+                <td data-label="keys">3 — ROOT 36, ROOT 37, ROOT 41</td>
+              </tr>
+              <tr>
+                <td data-label="soc"><code>SM8550</code></td>
+                <td data-label="models">SM-F731N, SM-F946B, SM-F946U</td>
+                <td data-label="files">2</td>
+                <td data-label="keys">2 — ROOT 69, ROOT 73</td>
+              </tr>
+              <tr>
+                <td data-label="soc"><code>SM8650</code></td>
+                <td data-label="models">SM-F741N, SM-F741U, SM-F956B, SM-F956U</td>
+                <td data-label="files">5</td>
+                <td data-label="keys">5 — ROOT 112, ROOT 113, ROOT 118, ROOT 119, ROOT 98</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+<!--PATTERNS:END-->
+
+        <h2 class="sec-title" id="request">request a loader</h2>
+        <p>If your model is not in the table, ask for it. Send the model code and the build string (Settings &gt; About phone &gt; Software information) to <a href="mailto:loaders@getyahrootback.com">loaders@getyahrootback.com</a>. If the phone will not boot far enough to read the build, the model code and the region are enough to start.</p>
+        <p>Free, with nothing attached to it: no account, no credit line, no Telegram channel, no per-model pack. The file gets fetched, parsed and added to this page. If a loader does not exist for that model yet, the reply says so rather than sending something the phone will refuse.</p>
+        <div class="dl-cta"><a class="btn" href="mailto:loaders@getyahrootback.com">loaders@getyahrootback.com</a></div>
+
+        <h2 class="sec-title" id="verify">how each loader is checked</h2>
+        <p>Before a file reaches the table, its certificate chain is parsed and the root certificate is pulled out of it. We take the DER of that root, run SHA-384 over it, and compare the digest with the hash the target device's fuse reports. The digest identifier is what gets published alongside the file, so you can run the same comparison yourself. Nothing else is listed, including files that are properly Samsung-signed for a different key.</p>
+        <p>Two of those numbers you can check without trusting this page. The file's SHA-256 is in its row and in <a href="/downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>, so <code>sha256sum</code> on Linux or <code>certutil -hashfile file SHA256</code> on Windows settles the download. The root subject on the certificate reads <code>ECDSA384 ROOT 118</code>, or whichever root the target phone fuses.</p>
+
+        <h2 class="sec-title" id="use">using one</h2>
+        <p>The programmer goes into RAM over Sahara and runs from there. Nothing is read from or written to storage until a host client sends a Firehose command. Loading one does not flash, wipe or unlock a phone on its own.</p>
+        <ul class="dl-features">
+          <li>Check the SHA-256 before the phone sees the file. A loader that fails the hash is the wrong file, whatever the name says.</li>
+          <li>Run the host client with access to the USB device node. On Linux that is root or a udev rule; a permission error on the port is easy to mistake for a dead phone.</li>
+          <li>Match the ROOT number to the phone before trying anything else. A refusal is a key mismatch, not a bad cable, and the next loader will be refused the same way.</li>
+          <li>If the upload is refused or cut off, the ROM stays in Sahara and the port stops answering. Unplug, power the phone off, short D+ to ground, plug in again. That resets the ROM's USB state and costs nothing.</li>
+        </ul>
+
+        <h2 class="sec-title" id="writeback">writing a partition back: what it actually takes</h2>
+        <p class="muted">Measured on an SM-F956B (Fold 6, SM8650) while restoring the <code>uefi</code> partition from a verified 5,242,880-byte image. The programmer accepted the write and the first sector read back byte-identical. These are the four things that made the difference; three of them are host-side traps, not phone quirks.</p>
+
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">The LUN is not PIT + 1</span><span class="method-chip lava">measured</span></div>
+            <p class="method-what">On this unit <code>uefi</code> lives at Firehose <code>physical_partition_number="3"</code>, the same number the PIT reports. A write to LUN 4 is refused with <code>Failed to open the device:3 slot:0 partition:4</code>. Treat earlier advice that Firehose LUNs are PIT + 1 as unproven; read the programmer's own error before changing the number.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Short ACKs are normal</span><span class="method-chip amber">host trap</span></div>
+            <p class="method-what">Bulk-IN replies are often 28 to 250 bytes, not the 4096 a naive reader asks for. A transport that blocks until it has the full buffer never sees a bare <code>&lt;response value="ACK"/&gt;</code>. Read what arrived and parse it; do not force the device to fill a page.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Never poke mid-program</span><span class="method-chip lava">payload corruption</span></div>
+            <p class="method-what">After the <code>&lt;program&gt;</code> ACK the programmer switches its OUT pipe to raw payload mode. A <code>&lt;nop/&gt;</code> sent while waiting for a reply is stored as the first bytes of the partition image. That shifts the payload by 55 bytes, misaligns the final chunk and stalls the pipe. Send nothing between the program tag and its data.</p>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Drain before streaming</span><span class="method-chip blue">timing</span></div>
+            <p class="method-what">The programmer can emit <code>&lt;log&gt;</code> lines after the ACK. Keep reading until the line goes quiet (about 100 ms) before the first payload write, or the first bulk OUT is NAKed because the target is not armed yet. The same rule applies to every command that is followed by raw data.</p>
+          </div>
+        </div>
+
+        <p>The working shape is: upload the matched programmer, <code>configure</code> with a 16 KiB payload and <code>ZlpAwareHost=1</code>, send <code>&lt;program SECTOR_SIZE_IN_BYTES="4096" num_partition_sectors="1280" physical_partition_number="3" start_sector="13442"/&gt;</code>, wait for its ACK, drain the log tail, then stream the image in 16 KiB chunks with an explicit zero-length packet after each one. Finish with the programmer's tail ACK and read the first sector back.</p>
+        <ul class="dl-features">
+          <li><strong>Hash before you write.</strong> The restore target was verified as <code>sha256 3bc1fd5f…</code> before a byte was sent, and the same image was kept in six places.</li>
+          <li><strong>One session.</strong> Upload, configure, program, verify in a single open Firehose session. Closing and reopening the port is what turns a recoverable state into a dead one.</li>
+          <li><strong>Verify on read-back.</strong> Compare the first sector at minimum, then the whole partition if your reader can stream it. A program tail ACK without a read-back is not proof.</li>
+          <li><strong>Writes are not unlocks.</strong> A raw partition write restores bytes; it does not defeat verified boot, change the fuse, or remove an account lock. If the image is not signed for the phone's root, the phone will still refuse to boot it.</li>
+        </ul>
+
+        <h2 class="sec-title" id="background">background</h2>
+        <p>The measurements behind the key check are in <a href="/research/edl-loader-key-wall.html">the EDL loader key wall</a>: the fuse read out of the boot ROM, the protocol trace of the ROM accepting an upload and then refusing its signature, and how the chain is laid out.</p>
+      </article>
+    </main>
+<footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">
+          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+        </div>
+        <div>
+          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+        </div>
+        <div class="footer-links">
+          <a href="/devices/">Devices</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/donate/">Donate</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a></div>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span>
+          <span class="visit-total" id="visit-total">—</span> views
+          <span class="visit-sep">·</span>
+          <span class="visit-today" id="visit-today">—</span> today
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=1270e0f7" defer></script>
+  <script src="/assets/edl-search.js" defer></script>
+  <script src="/assets/downloads.js?v=483c8149" defer></script>
+</body>
+</html>

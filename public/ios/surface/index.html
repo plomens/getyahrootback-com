@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html data-theme="ios" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>Kernel attack surface — the UserClient inventory — Unbolt Inc.</title>
+    <meta name="description" content="Every UserClient class and service class counted out of the iOS 16.7.14 kernel, with the extraction method and the next filtering step.">
+    <meta property="og:title" content="Kernel attack surface — the UserClient inventory — Unbolt Inc.">
+    <meta property="og:description" content="Every UserClient class and service class counted out of the iOS 16.7.14 kernel, with the extraction method and the next filtering step.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.getyahrootback.com/ios/surface/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/style.css?v=e5c14e57">
+    <link rel="stylesheet" href="/ios/ios.css?v=1">
+    <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+    <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0b0d10">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark light">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/ios/surface/">
+    <link rel="stylesheet" href="/assets/perf.css?v=de2201c463">
+</head>
+  <body class="ios-body">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="/methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="ios" href="/ios/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M8.5 5.5h7M10.5 19h3"/></svg><span class="dock-label">iOS</span></a>
+  <a data-dock="android" href="/evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" data-submenu="dl" aria-haspopup="true" aria-controls="dock-dl-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dock-sub" id="dock-dl-sub" role="navigation" aria-label="Downloads" hidden>
+        <a data-dock="dl-home" href="/downloads/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">All downloads</span></a>
+        <a data-dock="dl-audit" href="/downloads/audit-swam/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Audit swam</span></a>
+      </div>
+  <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="wins" href="/breakthroughs/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
+  <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="ios-flag"><span class="ios-dot" aria-hidden="true"></span><b>iOS</b>&nbsp;lab notebook</span>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page ios-page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/ios/">iOS lab</a><span>/</span><span>152 UserClient classes, 182 services</span></nav>
+
+      <article class="content ios-content">
+
+<section class="ios-hero">
+  <p class="ios-kicker">Attack surface</p>
+  <h1>152 UserClient classes, 182 services — counted, not estimated.</h1>
+  <p class="ios-lede">
+    Extracted from the kernel's own strings (iOS 16.7.14 (20H370), arm64 T8015). This is the set of
+    kernel objects a userland process can try to reach. Being on this list is not a vulnerability;
+    it is a starting map.
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>How this was produced</h2>
+  <ol class="ios-steps">
+    <li>Download only the kernelcache from the IPSW, using HTTP range requests instead of the 6.17 GB image.</li>
+    <li>Unwrap IM4P, then LZFSE, to a Mach-O kernel.</li>
+    <li>Extract strings and select class-like names matching <code>[IO|Apple]…UserClient</code> and <code>…Service/Controller/Driver</code>.</li>
+    <li>Publish the raw list alongside the source kernel build so anyone can re-check it.</li>
+  </ol>
+  <p class="ios-note">
+    What this does <b>not</b> tell you: which ones a sandboxed app can open without an entitlement,
+    and which have memory-safety bugs. Those are the next two filters, and they need per-class work.
+  </p>
+</section>
+
+<section class="ios-card">
+  <h2>UserClient classes</h2>
+  <ul class="ios-listname">
+        <li><code>AppleAOPAudioPCMAssetManagerUserClient</code></li>
+        <li><code>AppleAOPAudioUserClient</code></li>
+        <li><code>AppleAOPButtonHapticsServiceUserClient</code></li>
+        <li><code>AppleAOPVoiceTriggerUserClient</code></li>
+        <li><code>AppleAPFSUserClient</code></li>
+        <li><code>AppleARMIICUserClient</code></li>
+        <li><code>AppleARMQuadSPIDeviceUserClient</code></li>
+        <li><code>AppleARMSPMIUserClient</code></li>
+        <li><code>AppleAVDUserClient</code></li>
+        <li><code>AppleAVE2UserClient</code></li>
+        <li><code>AppleActuatorDeviceUserClient</code></li>
+        <li><code>AppleAstrisGpioProbeUserClient</code></li>
+        <li><code>AppleAuthCPUserClient</code></li>
+        <li><code>AppleBCMWLANUserClient</code></li>
+        <li><code>AppleBasebandPCIControlUserClient</code></li>
+        <li><code>AppleBasebandPCITraceUserClient</code></li>
+        <li><code>AppleBasebandPCIUserClient</code></li>
+        <li><code>AppleBasebandUserClient</code></li>
+        <li><code>AppleC26ChargerUserClient</code></li>
+        <li><code>AppleCLPCUserClient</code></li>
+        <li><code>AppleCredentialManagerUserClient</code></li>
+        <li><code>AppleD5500UserClient</code></li>
+        <li><code>AppleDialogPMUUserClient</code></li>
+        <li><code>AppleDieTempControllerUserClient</code></li>
+        <li><code>AppleEffaceableStorageUserClient</code></li>
+        <li><code>AppleEmbeddedGPSControlUserClient</code></li>
+        <li><code>AppleEmbeddedPCIEUserClient</code></li>
+        <li><code>AppleFabricTraceUserClient</code></li>
+        <li><code>AppleFirmwareUpdateUserClient</code></li>
+        <li><code>AppleGasGaugeUpdateUserClient</code></li>
+        <li><code>AppleH10CamInUserClient</code></li>
+        <li><code>AppleH10PearlCamUserClient</code></li>
+        <li><code>AppleHDQGasGaugeControlUserClient</code></li>
+        <li><code>AppleHIDTransportBootloaderUserClient</code></li>
+        <li><code>AppleHIDTransportDeviceUserClient</code></li>
+        <li><code>AppleHIDTransportInterfaceUserClient</code></li>
+        <li><code>AppleHSAIDSerialUserClient</code></li>
+        <li><code>AppleHapticsSupportUserClient</code></li>
+        <li><code>AppleIDVUserClient</code></li>
+        <li><code>AppleIPAppenderUserClient</code></li>
+        <li><code>AppleIPCAudioDeviceUserClient</code></li>
+        <li><code>AppleImage4UserClient</code></li>
+        <li><code>AppleJPEGDriverUserClient</code></li>
+        <li><code>AppleKeyStoreTestUserClient</code></li>
+        <li><code>AppleKeyStoreUserClient</code></li>
+        <li><code>AppleLIFSUserClient</code></li>
+        <li><code>AppleMCCUserClient</code></li>
+        <li><code>AppleMobileApNonceUserClient</code></li>
+        <li><code>AppleMobileFileIntegrityUserClient</code></li>
+        <li><code>AppleMultitouchDeviceUserClient</code></li>
+        <li><code>AppleMultitouchSPIUserClient</code></li>
+        <li><code>AppleNVMeSMARTUserClient</code></li>
+        <li><code>AppleOrionMCUUserClient</code></li>
+        <li><code>ApplePMGRTempUserClient</code></li>
+        <li><code>ApplePMPThermalUserClient</code></li>
+        <li><code>ApplePMPUserClient</code></li>
+        <li><code>ApplePMPv2UserClient</code></li>
+        <li><code>ApplePPMUserClient</code></li>
+        <li><code>ApplePearlUserClient</code></li>
+        <li><code>AppleSEPUserClient</code></li>
+        <li><code>AppleSMCSensorDispatcherUserClient</code></li>
+        <li><code>AppleSMCWirelessChargerUserClient</code></li>
+        <li><code>AppleSPUAppDriverUserClient</code></li>
+        <li><code>AppleSPUBattChannelUserClient</code></li>
+        <li><code>AppleSPUDispADCUserClient</code></li>
+        <li><code>AppleSPUDurantDriverUserClient</code></li>
+        <li><code>AppleSPUFastpathDriverUserClient</code></li>
+        <li><code>AppleSPUGNSSDriverUserClient</code></li>
+        <li><code>AppleSPUHIDDeviceUserClient</code></li>
+        <li><code>AppleSPUHIDDriverUserClient</code></li>
+        <li><code>AppleSPUHapticsManagerUserClient</code></li>
+        <li><code>AppleSPULogDriverUserClient</code></li>
+        <li><code>AppleSPUProfileDriverUserClient</code></li>
+        <li><code>AppleSPURoseDriverUserClient</code></li>
+        <li><code>AppleSPUUserClient</code></li>
+        <li><code>AppleSSEUserClient</code></li>
+        <li><code>AppleSmartBatteryManagerUserClient</code></li>
+        <li><code>AppleSmartBatteryUserClient</code></li>
+        <li><code>AppleSmartIOUserClient</code></li>
+        <li><code>AppleStockholmControlUserClient</code></li>
+        <li><code>AppleT700XTempSensorUserClient</code></li>
+        <li><code>AppleTempSensorUserClient</code></li>
+        <li><code>AppleUSBHostDeviceUserClient</code></li>
+        <li><code>AppleUSBHostInterfaceUserClient</code></li>
+        <li><code>AppleUSBHostUserClient</code></li>
+        <li><code>AppleVXD393UserClient</code></li>
+        <li><code>IOAESAcceleratorUserClient</code></li>
+        <li><code>IOAVAudioInterfaceConcreteUserClient</code></li>
+        <li><code>IOAVAudioInterfaceUserClient</code></li>
+        <li><code>IOAVControlInterfaceConcreteUserClient</code></li>
+        <li><code>IOAVControlInterfaceUserClient</code></li>
+        <li><code>IOAVControllerConcreteUserClient</code></li>
+        <li><code>IOAVControllerUserClient</code></li>
+        <li><code>IOAVDeviceConcreteUserClient</code></li>
+        <li><code>IOAVDeviceUserClient</code></li>
+        <li><code>IOAVDisplayMemoryConcreteUserClient</code></li>
+        <li><code>IOAVDisplayMemoryUserClient</code></li>
+        <li><code>IOAVHDMIPortUserClient</code></li>
+        <li><code>IOAVServiceConcreteUserClient</code></li>
+        <li><code>IOAVServiceUserClient</code></li>
+        <li><code>IOAVVideoInterfaceConcreteUserClient</code></li>
+        <li><code>IOAVVideoInterfaceUserClient</code></li>
+        <li><code>IOAccessoryConfigStreamUserClient</code></li>
+        <li><code>IOAccessoryEAInterfaceUserClient</code></li>
+        <li><code>IOAccessoryHIDDeviceUserClient</code></li>
+        <li><code>IOAccessoryIDBusUserClient</code></li>
+        <li><code>IOAccessoryManagerUserClient</code></li>
+        <li><code>IOAccessoryOOBPairingInterfaceUserClient</code></li>
+        <li><code>IOAccessoryPortUserClient</code></li>
+        <li><code>IOAppleConvergedIPCBBUserClient</code></li>
+        <li><code>IOAudio2DeviceUserClient</code></li>
+        <li><code>IOAudioCodecsUserClient</code></li>
+        <li><code>IOBiometricUserClient</code></li>
+        <li><code>IOCECUserClient</code></li>
+        <li><code>IOGPUDeviceUserClient</code></li>
+        <li><code>IOGPUMemoryInfoUserClient</code></li>
+        <li><code>IOHDIXControllerUserClient</code></li>
+        <li><code>IOHIDEventServiceFastPathUserClient</code></li>
+        <li><code>IOHIDEventServiceUserClient</code></li>
+        <li><code>IOHIDLibUserClient</code></li>
+        <li><code>IOHIDResourceDeviceUserClient</code></li>
+        <li><code>IOImageLoaderUserClient</code></li>
+        <li><code>IOMikeyBusBulkPipeUserClient</code></li>
+        <li><code>IOMikeyBusDeviceUserClient</code></li>
+        <li><code>IOMikeyBusFunctionGroupUserClient</code></li>
+        <li><code>IOMobileFramebufferUserClient</code></li>
+        <li><code>IONetworkStackUserClient</code></li>
+        <li><code>IONetworkUserClient</code></li>
+        <li><code>IOPortTransportUserClient</code></li>
+        <li><code>IOPortUserClient</code></li>
+        <li><code>IOReportUserClient</code></li>
+        <li><code>IOStreamUserClient</code></li>
+        <li><code>IOSurfaceRootUserClient</code></li>
+        <li><code>IOTimeSyncClockManagerUserClient</code></li>
+        <li><code>IOTimeSyncClockTestUserClient</code></li>
+        <li><code>IOTimeSyncDomainUserClient</code></li>
+        <li><code>IOTimeSyncEdgeTimeCaptureUserClient</code></li>
+        <li><code>IOTimeSyncNetworkPortUserClient</code></li>
+        <li><code>IOTimeSyncReverseSyncUserClient</code></li>
+        <li><code>IOTimeSyncSyncUserClient</code></li>
+        <li><code>IOTimeSyncTimedEdgeGeneratorUserClient</code></li>
+        <li><code>IOTimeSyncUserClient</code></li>
+        <li><code>IOTimeSyncUserFilteredServiceUserClient</code></li>
+        <li><code>IOTimeSyncgPTPManagerUserClient</code></li>
+        <li><code>IOUSBDeviceInterfaceUserClient</code></li>
+        <li><code>IOUSBDeviceUserClient</code></li>
+        <li><code>IOUSBInterfaceUserClient</code></li>
+        <li><code>IOUSBMassStorageResourceUserClient</code></li>
+        <li><code>IOUSBMassStorageUserClient</code></li>
+        <li><code>IOUserEthernetResourceUserClient</code></li>
+        <li><code>IOUserUserClient</code></li>
+        <li><code>IOWatchdogUserClient</code></li>
+  </ul>
+</section>
+
+<section class="ios-card">
+  <h2>What the next filter looks like</h2>
+  <p>
+    For each class: does it have an <code>externalMethod</code> dispatch table, does it copy
+    userland structs, and is the owning service reachable from a sandboxed process. A class with no
+    external methods cannot be attacked from userland no matter how many bugs it has.
+  </p>
+</section>
+
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">
+          Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+        </div>
+        <div>
+          <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+        </div>
+        <div class="footer-links">
+          <a href="/ios/">iOS</a>
+          <a href="/devices/">Devices</a>
+          <a href="/methods/">Rooting</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/corrections/">Corrections</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=1270e0f7" defer></script>
+    <script src="/assets/lightbox.js?v=fb9fee5d" defer></script>
+  </body>
+</html>

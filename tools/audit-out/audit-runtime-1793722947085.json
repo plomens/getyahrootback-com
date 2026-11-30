@@ -1,0 +1,4548 @@
+{
+ "files": 355,
+ "findings": [
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/404.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/about/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/about/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/community/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/community/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/community/reddit-journey-progress.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/community/reddit-journey-progress.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/community/reddit-short-punchy.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/community/reddit-short-punchy.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/community/reddit-technical-root.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/community/reddit-technical-root.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/credits/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/credits/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/asus--rog-phone-6/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/asus--rog-phone-6/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/asus--rog-phone-9/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/asus--zenfone-12-ultra/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/asus--zenfone-12-ultra/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/asus--zenfone-8/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/asus--zenfone-8/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/asus--zenfone-9/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/asus--zenfone-9/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/asus/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/asus/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/fold6/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/fold6/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-10-pro-xl/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-10-pro-xl/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-10-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-10-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-10/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-10/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-10a/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-11-pro-fold/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-11-pro-fold/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-11/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-11/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-8-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-8-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-8/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-8/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-9-pro-fold/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-9-pro-fold/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-9-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-9-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-9/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google--pixel-9/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google--pixel-9a/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/google/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/google/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/honor--50/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/honor--50/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/honor--gt/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/honor--gt/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/honor--magic8-lite/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/honor--magic8-lite/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/honor--play-20/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/honor--play-20/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/honor--x7/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/honor--x7/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/honor--x8-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/honor--x8-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/honor--x8/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/honor--x8/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/honor/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/honor/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--honor-magic-6-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--honor-magic-6-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--mate-50/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--mate-50/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--mate-60/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--mate-60/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--mate-70/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--mate-70/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--mate-xt-ultimate-design/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--mate-xt-ultimate-design/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--nova-8/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--nova-8/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--nova-8i/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--nova-8i/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--nova-9/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--nova-9/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--nova-y60/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--nova-y60/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--nova-y61/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--nova-y61/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--nova-y90/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--nova-y90/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--nova-y91/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--nova-y91/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--p50/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--p50/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--pura-80/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--pura-80/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei--pura-x/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei--pura-x/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/huawei/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/huawei/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/meizu--18/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/meizu--18/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/meizu/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/meizu/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/motorola--edge-20/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/motorola--edge-20/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/motorola--edge-50-neo/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/motorola--edge-50-neo/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/motorola--edge-60-series/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/motorola--edge-60-series/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/motorola--edge-s/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/motorola--edge-s/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/motorola--moto-e12/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/motorola--moto-e12/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/motorola--moto-g-2026/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/motorola--moto-g-2026/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/motorola--moto-g54-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/motorola--moto-g54-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/motorola/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/motorola/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--1-4/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--1-4/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--2660-flip/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--2660-flip/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--2780-flip/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--2780-flip/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--3210/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--3210/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--c10/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--c10/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--c12/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--c12/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--c20/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--c20/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--c200/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--c200/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--c21/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--c21/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--c22/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--c22/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--c30/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--c30/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--c31/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--c31/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--c32/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--c32/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--g10/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--g10/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--g100/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--g100/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--g300/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--g300/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--g50/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--g50/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--g60/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--g60/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--hmd-100/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--hmd-100/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--hmd-barbie-phone/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--hmd-barbie-phone/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--hmd-pulse/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--hmd-pulse/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--hmd-touch-4g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--hmd-touch-4g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--x10/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--x10/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--x30/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--x30/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia--xr20/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia--xr20/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nokia/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nokia/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nothing--cmf-phone-2-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nothing--cmf-phone-2-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nothing--phone-1/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nothing--phone-1/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nothing--phone-2/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nothing--phone-2/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nothing--phone-2a-2a-plus/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nothing--phone-2a-2a-plus/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nothing--phone-3/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nothing--phone-3/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nothing--phone-3a-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/nothing/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/nothing/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--10-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--10-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--10t/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--10t/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--11/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--11/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--9/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--9/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--nord-2t-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--nord-2t-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--nord-3-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--nord-3-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--nord-n200-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--nord-n200-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--oneplus-12/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--oneplus-12/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--oneplus-13/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--oneplus-13/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--oneplus-14/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--open-2/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus--open/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus--open/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oneplus/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oneplus/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--a17/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--a17/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--a18/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--a18/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--a5/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--a5/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--a54/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--a54/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--a55/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--a55/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--a58/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--a58/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--a94/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--a94/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--find-n2/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--find-n2/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--find-x6/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--find-x6/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--find-x7/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--find-x7/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--find-x8/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--find-x8/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--find-x9/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--find-x9/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--oneplus-nord-ce-3-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--oneplus-nord-ce-3-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--oneplus-nord-ce4/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--oneplus-nord-ce4/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--reno5-z/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--reno5-z/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo--reno9/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo--reno9/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/oppo/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/oppo/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/plug-in/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/plug-in/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/realme--8/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/realme--8/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/realme--c21/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/realme--c21/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/realme--c30/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/realme--c30/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/realme--gt/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/realme--gt/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/realme--narzo-30-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/realme--narzo-30-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/realme/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/realme/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a02/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a02/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a03/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a03/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a03s/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a03s/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a04/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a04/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a05/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a05/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a05s/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a05s/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a06-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a06-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a06/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a06/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a07/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a07/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a13-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a13-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a14/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a14/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a15/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a15/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a16/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a16/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a17-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a17-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a17/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a17/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a22/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a22/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a23/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a23/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a24/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a24/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a25-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a25-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a26-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a26-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a32/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a32/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a33-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a33-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a34-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a34-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a35-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a35-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a36-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a36-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a36/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a37-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a37-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a52/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a52/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a53-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a53-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a54-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a54-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a55-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a55-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a56-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a56-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a56/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a57-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a57-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a72/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a72/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a73-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a73-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-a82-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-a82-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-f04/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-f04/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-f15-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-f15-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-f16/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-f23-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-f23-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-f42-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-f42-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-f52-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-f52-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-f62/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-f62/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m13/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m13/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m14-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m14-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m16/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m22/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m22/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m23-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m23-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m32/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m32/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m33-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m33-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m34-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m34-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m35-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m35-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m36-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m36-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m52-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m52-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m53-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m53-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m54-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m54-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-m55-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-m55-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s21-fe/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s21-fe/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s21-series/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s21-series/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s21-ultra/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s21-ultra/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s22-series/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s22-series/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s22-ultra/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s22-ultra/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s22/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s22/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s23-series/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s23-series/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s23/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s23/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s24-series/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s24-series/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s24-ultra/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s24-ultra/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s24/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s24/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s25-fe/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s25-fe/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s25-series/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s25-series/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s25-ultra/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s25-ultra/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s25/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s25/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s26-plus/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s26-plus/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s26-series/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s26-series/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-s26-ultra/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-s26-ultra/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-xcover-5/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-xcover-5/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-xcover-7/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-xcover-7/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-flip-3/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-flip-3/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-flip-4/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-flip-4/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-flip-5/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-flip-5/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-flip-6/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-flip-6/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-flip-7-fe/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-flip-7-fe/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-flip-7/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-flip-7/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-fold-3/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-fold-3/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-fold-4/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-fold-4/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-fold-5/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-fold-5/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-fold-6-bit2/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-fold-6-bit2/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-fold-6/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-fold-6/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-fold-7/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-fold-7/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-fold-8/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-fold-8/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung--galaxy-z-trifold/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung--galaxy-z-trifold/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/samsung/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/samsung/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-1-iii/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-1-iii/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-1-iv/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-1-iv/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-1-vii/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-1-vii/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-1-viii/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-1-viii/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-10-iii/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-10-iii/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-10-iv/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-10-iv/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-10-vi/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-10-vi/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-5-iii/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-5-iii/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-5-v/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-5-v/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-ace-ii/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-ace-ii/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony--xperia-pro-i/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony--xperia-pro-i/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/sony/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/sony/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/submit/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/submit/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/tecno--camon-17/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/tecno--camon-17/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/tecno--camon-18/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/tecno--camon-18/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/tecno--camon-20/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/tecno--camon-20/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/tecno--phantom-v-flip/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/tecno--phantom-v-flip/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/tecno--spark-10/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/tecno--spark-10/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/tecno--spark-20/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/tecno--spark-20/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/tecno--spark-8/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/tecno--spark-8/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/tecno--spark-9/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/tecno--spark-9/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/tecno/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/tecno/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/verified/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/verified/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo--v50/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo--v50/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo--x-fold/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo--x-fold/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo--x100/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo--x100/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo--x90/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo--x90/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo--y02/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo--y02/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo--y20g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo--y20g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo--y21/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo--y21/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo--y31d/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo--y31d/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo--y56/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo--y56/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/vivo/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/vivo/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--11t/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--11t/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--12-lite/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--12-lite/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--12/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--12/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--12t/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--12t/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--13-lite/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--13-lite/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--13-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--13-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--13/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--13/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--13t-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--13t-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--13t/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--13t/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--14/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--14/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--14t-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--14t-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--14t/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--14t/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--15/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--15/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--15t-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--15t-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--15t/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--15t/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--17-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--17-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--17-ultra/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--17/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--17/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--17t-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--17t-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--17t/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--17t/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--black-shark-4/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--black-shark-4/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--civi/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--civi/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--mi-11-lite/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--mi-11-lite/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--mi-11-ultra/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--mi-11-ultra/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--mi-11/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--mi-11/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--mi-11i/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--mi-11i/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--mi-mix-4/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--mi-mix-4/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--mi-mix-fold/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--mi-mix-fold/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--mix-fold-2/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--mix-fold-2/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--mix-fold-3/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--mix-fold-3/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--mix-fold-4/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--mix-fold-4/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--poco-f3/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--poco-f3/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--poco-f4/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--poco-f4/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--poco-m5/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--poco-m5/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--poco-x3-pro/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--poco-x3-pro/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-10-5g/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-10-5g/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-10/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-10/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-10a/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-10a/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-10c/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-10c/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-12/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-12/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-12c/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-12c/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-13/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-13/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-13c/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-13c/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-15/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-15/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-15c/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-15c/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-a1/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-a1/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-a2/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-a2/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-a3/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-a3/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-k40/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-k40/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-k50/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-k50/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-k60/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-k60/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-k70/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-k70/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-note-10/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-note-10/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-note-11/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-note-11/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-note-12/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-note-12/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-note-12s/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-note-12s/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-note-13/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi--redmi-note-13/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi--redmi-note-15/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/devices/xiaomi/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/devices/xiaomi/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/donate/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/donate/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/downloads/",
+   "detail": "9 control(s) with no href/handler",
+   "evidence": "button:copy | button:copy | button:copy | button:copy"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/downloads/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/evidence/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/evidence/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/methods/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/methods/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/offline/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/playground/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/playground/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/privacy/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/privacy/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/bootchain-map.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/bootchain-map.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/cve-24088-24090-verdict.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/cve-24088-24090-verdict.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/cve-landscape.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/cve-landscape.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/cve-tracker.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/cve-tracker.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/decompile-toolchain.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/decompile-toolchain.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/fus-protocol.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/fus-protocol.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/iccc-tz.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/iccc-tz.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/kernel-root.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/kernel-root.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/kg-prenormal.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/kg-prenormal.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/mink-chain.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/mink-chain.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/oem-unlock-gate-stack.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/oem-unlock-gate-stack.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/oem-unlock-verdict.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/oem-unlock-verdict.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/temp-root-persistence.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/temp-root-persistence.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/temp-root.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/temp-root.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/track-a-bl-history.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/track-a-bl-history.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/track-b-root-history.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/track-b-root-history.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/track-c-orbit.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/track-c-orbit.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/uefi-config.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/uefi-config.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/research/vb-protocol-poc.html",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/research/vb-protocol-poc.html",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/root-tips/f956b-usb-audio-qmi/",
+   "detail": "6 control(s) with no href/handler",
+   "evidence": "button:copy | button:copy | button:copy | button:copy"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/root-tips/f956b-usb-audio-qmi/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/root-tips/",
+   "detail": "12 control(s) with no href/handler",
+   "evidence": "button:copy | button:copy | button:copy | button:copy"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/root-tips/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/search/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/search/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/security/",
+   "detail": "2 control(s) with no href/handler",
+   "evidence": "button:copy | button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/security/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/status/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/status/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/terms/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/terms/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/tools/orbit/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/tools/orbit/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/tools/polyqon/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/tools/polyqon/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/tools/unbolt-home/",
+   "detail": "2 control(s) with no href/handler",
+   "evidence": "button:↑ | button:×"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/tools/unbolt-home/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "medium",
+   "area": "dead-control",
+   "page": "/vol4-preview/",
+   "detail": "1 control(s) with no href/handler",
+   "evidence": "button:↑"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/vol4-preview/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  },
+  {
+   "sev": "high",
+   "area": "runtime",
+   "page": "/vol4-preview/",
+   "detail": "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+  }
+ ]
+}

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html data-theme="manager" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <title>USB-C car audio silent — missing Samsung QMI helper — Unbolt Inc.</title>
+    <meta name="description" content="SM-F956B on Pixel GKI 6.1.124: the car USB-C DAC enumerates, but snd-usb-audio-qmi fails on two missing tracepoints. Shim fix and verification.">
+    <meta property="og:title" content="USB-C car audio silent — missing Samsung QMI helper — Unbolt Inc.">
+    <meta property="og:description" content="SM-F956B on Pixel GKI 6.1.124: the car USB-C DAC enumerates, but snd-usb-audio-qmi fails on two missing tracepoints. Shim fix and verification.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.getyahrootback.com/root-tips/f956b-usb-audio-qmi/">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="/assets/style.css?v=120">
+  <link rel="stylesheet" href="/assets/light.css?v=1" media="(prefers-color-scheme: light)" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#0d1219">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <meta name="color-scheme" content="dark">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  </head>
+  <body>
+<nav class="dock" id="dock" aria-label="Primary">
+  <span class="dock-pill" aria-hidden="true"></span>
+  <a data-dock="log" href="../../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
+  <a data-dock="wiki" href="../../devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
+  <a data-dock="root" href="../../methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
+  <a data-dock="android" href="../../evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
+  <a data-dock="dl" href="../../downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <a data-dock="community" href="../../community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="credits" href="../../credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="about" href="../../about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
+  <a data-dock="donate" href="../../donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+</nav>
+    <div class="aurora-particles"></div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+      </div>
+    </header>
+    <main class="page">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="/">home</a><span>/</span><a href="/root-tips/">root tips</a><span>/</span><span>USB-C car audio</span>
+      </nav>
+      <aside class="toc">
+        <div class="toc-title">On this page</div>
+        <a class="toc-lvl2" href="#answers">At a glance</a>
+        <a class="toc-lvl2" href="#symptom">Symptom</a>
+        <a class="toc-lvl2" href="#cause">Root cause</a>
+        <a class="toc-lvl2" href="#fix">The fix</a>
+        <a class="toc-lvl2" href="#install">Install</a>
+        <a class="toc-lvl2" href="#v4a">V4A + USB</a>
+        <a class="toc-lvl2" href="#still">Still silent?</a>
+        <a class="toc-lvl2" href="#download">Download</a>
+      </aside>
+      <article class="content">
+        <h1>
+          USB-C car audio <span class="accent">/ QMI helper</span>
+        </h1>
+        <nav class="brand-tabs eco-nav" aria-label="Rooting">
+          <a class="brand-tab" href="/methods/">Methods</a>
+          <a class="brand-tab active" href="/root-tips/">Root Tips</a>
+          <a class="brand-tab" href="/status/">Unlock status</a>
+        </nav>
+        <p class="dl-hero-sub">
+          On the Pixel GKI 6.1.124 kernel the phone <em>does</em> see the car USB-C DAC,
+          route audio to it and set volume 15 — but Samsung’s
+          <code>snd-usb-audio-qmi</code> helper never loads. That is why the car stays
+          silent. This is the shim fix, and the V4A + USB combo that works with it.
+        </p>
+        <p class="dl-note">
+          Tested on SM-F956B (q6q), F956BXXU2BYD9 / Android 15 / One UI 7, kernel
+          <code>6.1.124-android14-11-g33edfcbe5f65</code>, KernelSU-Next 12851.
+          The car DAC is a TTGK Technology USB-C Audio device.
+        </p>
+        <div class="trust-strip" aria-label="Tested stack">
+          <span class="method-chip green">SM-F956B · BYD9</span>
+          <span class="method-chip green">Android 15 / One UI 7</span>
+          <span class="method-chip blue">Pixel GKI 6.1.124</span>
+          <span class="method-chip blue">KernelSU-Next 12851</span>
+          <span class="method-chip amber">V4A + USB verified</span>
+        </div>
+
+        <div class="alert-banner">
+          <strong>If you only do one thing:</strong> check <code>lsmod | grep snd_usb_audio_qmi</code>.
+          If it is missing, the DAC can enumerate and AudioFlinger can create a USB patch while the
+          car stays silent. The fix is below.
+        </div>
+
+        <h2 class="sec-title" id="answers">at a glance</h2>
+        <div class="method-grid">
+          <a class="method-card" href="#symptom">
+            <div class="method-head"><span class="method-name">DAC seen, no sound</span><span class="method-chip amber">car silent</span></div>
+            <p class="method-what">Card 1 exists, <code>USB Headset Out</code> is routed, volume is 15 — still silent.</p>
+          </a>
+          <a class="method-card" href="#cause">
+            <div class="method-head"><span class="method-name">QMI helper missing</span><span class="method-chip lava">Unknown symbol</span></div>
+            <p class="method-what"><code>snd_usb_audio_qmi</code> fails on two xHCI vendor tracepoints the GKI kernel doesn’t export.</p>
+          </a>
+          <a class="method-card" href="#fix">
+            <div class="method-head"><span class="method-name">Shim + retry</span><span class="method-chip green">fixed</span></div>
+            <p class="method-what">15 KB shim exports the two tracepoints; post-fs-data loads the stock QMI helper.</p>
+          </a>
+          <a class="method-card" href="#v4a">
+            <div class="method-head"><span class="method-name">V4A + USB</span><span class="method-chip blue">combo</span></div>
+            <p class="method-what">V4A enabled, AML off; patch the primary and Samsung sec effects XMLs.</p>
+          </a>
+        </div>
+
+        <h2 class="sec-title" id="symptom">1. the DAC is not the problem</h2>
+        <p>
+          The car cable is a <strong>TTGK Technology USB-C Audio</strong> DAC. Before the fix, the
+          phone looked correct at every layer above the vendor QMI service:
+        </p>
+        <div class="m-table-wrap">
+          <table class="m-table">
+            <thead><tr><th>Check</th><th>Observed</th></tr></thead>
+            <tbody>
+              <tr><td>ALSA card</td><td><code>card 1: USB-Audio - USB-C Audio</code> (TTGK, full speed)</td></tr>
+              <tr><td>Audio policy</td><td><code>USB Headset Out</code>, port 423, <code>card=1;device=0</code>, 48 kHz stereo</td></tr>
+              <tr><td>Active route</td><td><code>Devices: usb_headset(4000000)</code></td></tr>
+              <tr><td>Volume</td><td><code>usb_headset: 15\150</code> — not muted</td></tr>
+              <tr><td>USB role</td><td>phone is host to the DAC (<code>host_connected=true</code>)</td></tr>
+              <tr><td>Outcome</td><td><strong>silent</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="dl-note">
+          Disabling ViPER4Android and AML and restoring stock <code>audio_effects*.xml</code> did
+          <strong>not</strong> fix the USB silence. V4A was a red herring for this symptom.
+        </p>
+
+        <h2 class="sec-title" id="cause">2. root cause — the Samsung QMI helper won’t load</h2>
+        <p>
+          <code>snd-usb-audio-qmi.ko</code> is listed in
+          <code>/vendor/lib/modules/modules.load</code>, but on the Pixel GKI kernel it fails:
+        </p>
+        <pre class="codeblock"><code>snd_usb_audio_qmi: Unknown symbol __tracepoint_android_vh_xhci_suspend (err -2)
+snd_usb_audio_qmi: Unknown symbol __tracepoint_android_vh_xhci_resume (err -2)</code></pre>
+        <p>
+          Those two vendor hooks exist in the Samsung kernel but are not exported by the Pixel GKI
+          kernel. Without the QMI helper, the vendor USB audio path never completes: the DAC is
+          enumerated, AudioFlinger creates a USB patch, then the route falls back to the speaker.
+        </p>
+        <p>
+          The earlier V4A/AML investigation did find a real, separate bug (V4A 8.0 rewrites all
+          <code>audio_effects*.xml</code> and leaves AudioFlinger partially loaded), but it was not
+          the cause of the USB-C silence.
+        </p>
+
+        <h2 class="sec-title" id="fix">3. the fix — 15 KB shim + stock helper</h2>
+        <p>
+          The module ships <code>xhci_tp_shim.ko</code>, a GPL shim that exports the two missing
+          tracepoints. Its exported CRCs match the Samsung helper’s <code>__versions</code>:
+        </p>
+        <pre class="codeblock"><code>__tracepoint_android_vh_xhci_suspend = 0xbc052dab
+__tracepoint_android_vh_xhci_resume  = 0x62ed3550</code></pre>
+        <p>
+          <code>post-fs-data.sh</code> loads the shim first, then the stock
+          <code>/vendor/lib/modules/snd-usb-audio-qmi.ko</code>, before audioserver starts. The vendor
+          <code>modules.load</code> attempt still fails early; the retry after the shim succeeds.
+        </p>
+        <p>After a reboot, the expected state is:</p>
+        <pre class="codeblock"><code>su -c 'lsmod | grep -E "xhci_tp_shim|snd_usb_audio_qmi"'
+# snd_usb_audio_qmi      53248  0
+# xhci_tp_shim           20480  1 snd_usb_audio_qmi
+
+su -c 'ls /sys/bus/platform/drivers/uaudio-qmi'
+# bind  module  soc:usb_audio_qmi_dev  uevent  unbind
+
+su -c 'dmesg | grep uaudio'
+# uaudio-qmi soc:usb_audio_qmi_dev: Adding to iommu group 51</code></pre>
+
+        <h2 class="sec-title" id="install">4. install</h2>
+        <ol>
+          <li>Download <code>f956b-usb-qmi-fix-v1.0.zip</code> below.</li>
+          <li>KernelSU Next / Magisk → <strong>Modules</strong> → <strong>Install from storage</strong>.</li>
+          <li>Select the ZIP and install it.</li>
+          <li><strong>Reboot.</strong></li>
+          <li>Verify the three commands above, then plug in the car cable.</li>
+        </ol>
+        <p class="dl-note">
+          Install through the manager — not TWRP. The module is for SM-F956B / <code>q6q</code> on
+          kernel <code>6.1.124-*</code>; the installer aborts on anything else. It does not modify
+          <code>/vendor</code> and does not replace the kernel.
+        </p>
+
+        <h2 class="sec-title" id="v4a">5. V4A + USB audio together</h2>
+        <p>
+          This is the combo that was verified after the QMI fix:
+        </p>
+        <ul>
+          <li>QMI fix active.</li>
+          <li>ViPER4Android FX (WSTxda app + WSTxda ViPERFX_RE driver module v8.0).</li>
+          <li><strong>AML off</strong> — it is not needed for V4A alone and adds extra policy patches.</li>
+          <li>V4A effect added to <strong>both</strong> <code>/vendor/etc/audio_effects.xml</code> and
+            <code>/vendor/etc/audio_effects_sec.xml</code>.</li>
+          <li><code>audio_effects_spatializer.xml</code> and <code>audio_effects_haptic.xml</code> left
+            stock; AudioFlinger stays at the stock <code>skipped 4</code>.</li>
+        </ul>
+        <p>
+          The <code>sec</code> XML is the important one on this Samsung firmware: patching only the
+          primary config leaves the effect unregistered, the app says “No driver found”, and
+          AudioFlinger logs <code>could not create effect … / 90380da3-…</code>.
+        </p>
+        <pre class="codeblock"><code>su -c 'dumpsys media.audio_flinger | grep -A8 "Library v4a_re"'
+# Library v4a_re
+#  path: /vendor/lib64/soundfx/libv4a_re.so
+#  ViPER4Android / viper.WYF, Martmists, Iscle
+#    UUID: 90380da3-8536-4744-a6a3-5731970e640f
+#    TYPE: ec7178ec-e5e1-4432-a3f4-4657e6795210</code></pre>
+        <p>
+          The app then shows the full UI with <strong>Enabled</strong> on and no “No driver found”
+          dialog. If the V4A module is updated, re-apply the two XML overlays and the narrowed
+          <code>post-fs-data.sh</code> patch.
+        </p>
+
+        <h2 class="sec-title" id="still">6. still silent?</h2>
+        <p>
+          If the QMI helper is loaded and the DAC still produces no sound, capture the state with the
+          cable connected:
+        </p>
+        <pre class="codeblock"><code>su -c 'cat /proc/asound/cards'
+su -c 'dumpsys usb' &gt; usb.txt
+su -c 'dumpsys media.audio_policy' &gt; policy.txt
+su -c 'dumpsys media.audio_flinger' &gt; flinger.txt
+su -c 'dmesg' &gt; dmesg.txt
+su -c 'logcat -d -v threadtime' &gt; logcat.txt</code></pre>
+        <p>
+          Also check the DAC is fully seated, the car is set to AUX, and the phone’s media volume is
+          up. The QMI fix only solves the missing-helper case.
+        </p>
+
+        <h2 class="sec-title" id="download">7. download</h2>
+        <p>
+          <a class="btn" href="f956b-usb-qmi-fix-v1.0.zip" download>Download QMI fix v1.0</a>
+          <a class="btn ghost" href="REPORT.pdf">Technical report (PDF)</a>
+          <a class="btn ghost" href="/root-tips/">All root tips</a>
+        </p>
+        <p class="dl-note">
+          SHA-256: <code>fd98df0cfc9f9e65462187a7ec0695ca1e154c645bb3ba753b2e4b2706a4d54f</code>
+          · 7.7 KB · SM-F956B / Pixel GKI 6.1.124 only.
+        </p>
+
+        <h2 class="sec-title" id="more">more</h2>
+        <p>
+          Related: <a href="/devices/samsung--galaxy-z-fold-6/">Fold 6 device page</a>,
+          <a href="/downloads/">Downloads</a>, and the main
+          <a href="/root-tips/">Root Tips field guide</a>.
+        </p>
+      </article>
+    </main>
+    <footer class="footer">
+      <div class="footer-in">
+        <div class="footer-company">Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones</div>
+        <div class="footer-links">
+          <a href="/devices/">Devices</a>
+          <a href="/downloads/">Downloads</a>
+          <a href="/community/">Community</a>
+          <a href="/search/">Search</a>
+          <a href="/about/">About</a>
+          <a href="/donate/">Donate</a>
+          <a href="/security/">Security</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>
+                  <a href="/start/">Start</a>
+          <a href="/tools/">Tools</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="/firmware/">Firmware</a>
+          <a href="/adb/">ADB</a>
+          <a href="/cves/">CVEs</a>
+          <a href="/troubleshoot/">Troubleshoot</a>
+          <a href="/devices/compare/">Compare</a>
+</div>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span>
+          <span class="visit-total" id="visit-total">—</span> views
+          <span class="visit-sep">·</span>
+          <span class="visit-today" id="visit-today">—</span> today
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=41" defer></script>
+    <script src="/assets/lightbox.js?v=1" defer></script>
+  <script src="/assets/achievements.js?v=8" defer></script></body>
+</html>

@@ -1,0 +1,574 @@
+{
+  "generated_at": "2026-10-27T23:39:27.468Z",
+  "inputs": {
+    "before": "/tmp/opencode/merged-baseline.json",
+    "after": "public/assets/devices-merged.json"
+  },
+  "devices": {
+    "before": 270,
+    "after": 270
+  },
+  "completeness": {
+    "before": 38.5,
+    "after": 45.6
+  },
+  "confidence": {
+    "medium": 72,
+    "low": 198
+  },
+  "fields": {
+    "released": {
+      "before": {
+        "filled": 263,
+        "total": 270,
+        "rate": 0.9741
+      },
+      "after": {
+        "filled": 266,
+        "total": 270,
+        "rate": 0.9852
+      },
+      "delta_filled": 3,
+      "delta_rate": 0.0111
+    },
+    "released_detail": {
+      "before": {
+        "filled": 0,
+        "total": 270,
+        "rate": 0
+      },
+      "after": {
+        "filled": 70,
+        "total": 270,
+        "rate": 0.2593
+      },
+      "delta_filled": 70,
+      "delta_rate": 0.2593
+    },
+    "android": {
+      "before": {
+        "filled": 116,
+        "total": 270,
+        "rate": 0.4296
+      },
+      "after": {
+        "filled": 154,
+        "total": 270,
+        "rate": 0.5704
+      },
+      "delta_filled": 38,
+      "delta_rate": 0.1408
+    },
+    "android_latest": {
+      "before": {
+        "filled": 0,
+        "total": 270,
+        "rate": 0
+      },
+      "after": {
+        "filled": 23,
+        "total": 270,
+        "rate": 0.0852
+      },
+      "delta_filled": 23,
+      "delta_rate": 0.0852
+    },
+    "one_ui": {
+      "before": {
+        "filled": 3,
+        "total": 270,
+        "rate": 0.0111
+      },
+      "after": {
+        "filled": 4,
+        "total": 270,
+        "rate": 0.0148
+      },
+      "delta_filled": 1,
+      "delta_rate": 0.0037
+    },
+    "os": {
+      "before": {
+        "filled": 0,
+        "total": 270,
+        "rate": 0
+      },
+      "after": {
+        "filled": 11,
+        "total": 270,
+        "rate": 0.0407
+      },
+      "delta_filled": 11,
+      "delta_rate": 0.0407
+    },
+    "kernel": {
+      "before": {
+        "filled": 4,
+        "total": 270,
+        "rate": 0.0148
+      },
+      "after": {
+        "filled": 4,
+        "total": 270,
+        "rate": 0.0148
+      },
+      "delta_filled": 0,
+      "delta_rate": 0
+    },
+    "soc": {
+      "before": {
+        "filled": 9,
+        "total": 270,
+        "rate": 0.0333
+      },
+      "after": {
+        "filled": 78,
+        "total": 270,
+        "rate": 0.2889
+      },
+      "delta_filled": 69,
+      "delta_rate": 0.2556
+    },
+    "ram": {
+      "before": {
+        "filled": 0,
+        "total": 270,
+        "rate": 0
+      },
+      "after": {
+        "filled": 21,
+        "total": 270,
+        "rate": 0.0778
+      },
+      "delta_filled": 21,
+      "delta_rate": 0.0778
+    },
+    "storage": {
+      "before": {
+        "filled": 0,
+        "total": 270,
+        "rate": 0
+      },
+      "after": {
+        "filled": 11,
+        "total": 270,
+        "rate": 0.0407
+      },
+      "delta_filled": 11,
+      "delta_rate": 0.0407
+    },
+    "display": {
+      "before": {
+        "filled": 0,
+        "total": 270,
+        "rate": 0
+      },
+      "after": {
+        "filled": 70,
+        "total": 270,
+        "rate": 0.2593
+      },
+      "delta_filled": 70,
+      "delta_rate": 0.2593
+    },
+    "resolution": {
+      "before": {
+        "filled": 0,
+        "total": 270,
+        "rate": 0
+      },
+      "after": {
+        "filled": 70,
+        "total": 270,
+        "rate": 0.2593
+      },
+      "delta_filled": 70,
+      "delta_rate": 0.2593
+    },
+    "battery": {
+      "before": {
+        "filled": 0,
+        "total": 270,
+        "rate": 0
+      },
+      "after": {
+        "filled": 70,
+        "total": 270,
+        "rate": 0.2593
+      },
+      "delta_filled": 70,
+      "delta_rate": 0.2593
+    },
+    "model_numbers": {
+      "before": {
+        "filled": 6,
+        "total": 270,
+        "rate": 0.0222
+      },
+      "after": {
+        "filled": 65,
+        "total": 270,
+        "rate": 0.2407
+      },
+      "delta_filled": 59,
+      "delta_rate": 0.2185
+    },
+    "sources": {
+      "before": {
+        "filled": 0,
+        "total": 270,
+        "rate": 0
+      },
+      "after": {
+        "filled": 70,
+        "total": 270,
+        "rate": 0.2593
+      },
+      "delta_filled": 70,
+      "delta_rate": 0.2593
+    }
+  },
+  "quality": {
+    "android_valid": {
+      "before": 111,
+      "after": 153
+    },
+    "battery_valid": {
+      "before": 0,
+      "after": 70
+    }
+  },
+  "enrichment": {
+    "devices_with_payload": 70,
+    "coverage_rate": 0.2593,
+    "mean_match_score": 0.994,
+    "by_brand": {
+      "Nokia": 21,
+      "Huawei": 13,
+      "Oppo": 10,
+      "Oneplus": 6,
+      "Asus": 4,
+      "Honor": 4,
+      "Nothing": 4,
+      "Google": 3,
+      "Motorola": 3,
+      "Meizu": 1,
+      "Samsung": 1
+    }
+  },
+  "top_by_completeness": [
+    {
+      "rank": 1,
+      "slug": "samsung--galaxy-z-fold-6",
+      "title": "Samsung Galaxy Z Fold 6",
+      "brand": "Samsung",
+      "completeness": 78,
+      "optional_filled": 1,
+      "confidence": "medium",
+      "enrichment_match": null,
+      "missing_fields": [
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 2,
+      "slug": "samsung--samsung-galaxy-s24-ultra",
+      "title": "Samsung Galaxy S24 Ultra",
+      "brand": "Samsung",
+      "completeness": 67,
+      "optional_filled": 8,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 3,
+      "slug": "google--pixel-8",
+      "title": "Google Pixel 8",
+      "brand": "Google",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 4,
+      "slug": "google--pixel-8-pro",
+      "title": "Google Pixel 8 Pro",
+      "brand": "Google",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 5,
+      "slug": "google--pixel-9-pro-fold",
+      "title": "Google Pixel 9 Pro Fold",
+      "brand": "Google",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 6,
+      "slug": "honor--honor-x8-5g",
+      "title": "Honor X8 5G",
+      "brand": "Honor",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 7,
+      "slug": "huawei--huawei-nova-y60",
+      "title": "Huawei Nova Y60",
+      "brand": "Huawei",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 8,
+      "slug": "nokia--nokia-c200",
+      "title": "Nokia C200",
+      "brand": "Nokia",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 9,
+      "slug": "nokia--nokia-g300",
+      "title": "Nokia G300",
+      "brand": "Nokia",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 10,
+      "slug": "oneplus--oneplus-nord-n200-5g",
+      "title": "OnePlus Nord N200 5G",
+      "brand": "Oneplus",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 11,
+      "slug": "oneplus--oneplus-open",
+      "title": "OnePlus Open",
+      "brand": "Oneplus",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 12,
+      "slug": "oppo--oppo-a18",
+      "title": "Oppo A18",
+      "brand": "Oppo",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 13,
+      "slug": "oppo--oppo-a94",
+      "title": "Oppo A94",
+      "brand": "Oppo",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 14,
+      "slug": "oppo--oppo-reno5-z",
+      "title": "Oppo Reno5 Z",
+      "brand": "Oppo",
+      "completeness": 67,
+      "optional_filled": 7,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 15,
+      "slug": "asus--rog-phone-6",
+      "title": "Asus ROG Phone 6",
+      "brand": "Asus",
+      "completeness": 67,
+      "optional_filled": 6,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 16,
+      "slug": "asus--asus-zenfone-12-ultra",
+      "title": "Asus Zenfone 12 Ultra",
+      "brand": "Asus",
+      "completeness": 67,
+      "optional_filled": 6,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 17,
+      "slug": "asus--asus-zenfone-8",
+      "title": "Asus ZenFone 8",
+      "brand": "Asus",
+      "completeness": 67,
+      "optional_filled": 6,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 18,
+      "slug": "asus--asus-zenfone-9",
+      "title": "Asus ZenFone 9",
+      "brand": "Asus",
+      "completeness": 67,
+      "optional_filled": 6,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 19,
+      "slug": "huawei--huawei-nova-8",
+      "title": "Huawei Nova 8",
+      "brand": "Huawei",
+      "completeness": 67,
+      "optional_filled": 6,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    },
+    {
+      "rank": 20,
+      "slug": "huawei--huawei-nova-8i",
+      "title": "Huawei Nova 8i",
+      "brand": "Huawei",
+      "completeness": 67,
+      "optional_filled": 6,
+      "confidence": "medium",
+      "enrichment_match": 1,
+      "missing_fields": [
+        "kernel",
+        "last_verified",
+        "verified_by"
+      ]
+    }
+  ],
+  "remaining_gaps": {
+    "codename": 270,
+    "verified_by": 270,
+    "kernel": 266,
+    "last_verified": 265,
+    "storage": 259,
+    "ram": 249,
+    "model_numbers": 205,
+    "display": 200,
+    "battery": 200,
+    "soc": 192,
+    "android": 116,
+    "released": 4
+  }
+}

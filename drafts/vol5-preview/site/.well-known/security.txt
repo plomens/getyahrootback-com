@@ -1,0 +1,8 @@
+# Security policy for GetYahRootBack / Unbolt Inc.
+Contact: mailto:security@getyahrootback.com
+Contact: https://codeberg.org/getbacktoyahroots/getyahrootback-web/issues
+Contact: https://www.getyahrootback.com/community/
+Policy: https://www.getyahrootback.com/security/
+Expires: 2027-10-30T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://www.getyahrootback.com/.well-known/security.txt
