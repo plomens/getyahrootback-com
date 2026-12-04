@@ -7,13 +7,13 @@
       "version": "0.19.1",
       "notes": "Hub 3.4.48 \u2014 desktop updates now require a signed manifest (minisign, fail closed); bundled site refreshed to the current build.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
-      "desktopVersion": "3.4.49",
+      "desktopVersion": "3.4.50",
       "apk": {
         "file": "downloads/UnboltHub-0.19.1-release.apk",
         "version": "0.19.1"
       },
       "deb": {
-        "file": "downloads/hub-qt_3.4.49_all.deb"
+        "file": "downloads/hub-qt_3.4.50_all.deb"
       },
       "exe": {
         "file": "downloads/UnboltHub-setup.exe"

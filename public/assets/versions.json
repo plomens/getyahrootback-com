@@ -5,13 +5,13 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-04T05:48:41Z",
+  "updated": "2026-12-04T05:56:24Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.1",
       "notes": "Hub 3.4.48 \u2014 desktop updates now require a signed manifest (minisign, fail closed); bundled site refreshed to the current build.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
-      "desktopVersion": "3.4.49",
+      "desktopVersion": "3.4.50",
       "whatsNew": [
         "Desktop Hub can install its own .deb updates",
         "Verified SHA-256 download before any install",
@@ -21,9 +21,9 @@
       "apkVersion": "0.19.1",
       "apkSize": 24595165,
       "apkSha256": "01b880cb5d61ae5300ceb462bc60fdb6dfa76c07c9bd37038db5fdec9bc000b4",
-      "deb": "/downloads/hub-qt_3.4.49_all.deb",
-      "debSize": 34130478,
-      "debSha256": "5443fd70ad12ca2658cd02162d771eb2c8e2aef4e8d25fb7dbe47617538309d4",
+      "deb": "/downloads/hub-qt_3.4.50_all.deb",
+      "debSize": 10687822,
+      "debSha256": "20de8d563b5ed867719bdafb8aba4ac94c5f605383524e202354628daa85f52f",
       "exe": "/downloads/UnboltHub-setup.exe",
       "exeSize": 163051732,
       "exeSha256": "f6cce1681e299f7e489bf507b877c2b1582eaa48393a18ba4559b29b39430d2c"
@@ -151,7 +151,7 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q7XMDItVKv1jC+qkHbyXPBOO4iquf0Pzb2/mSmrQFzdaJLnXlQL2dA4y8wRhaEItOqXQ3TPfeU28Fwzc3lwftgw=\ntrusted comment: timestamp:1796363323\tfile:versions.json\thashed\neh8N0Y1a9Cch7nZcXZeMpfglsaJZee0n8eIXDqvd1Jyv3W8DTEEWB5iSCk5LDyuB6cXdKPy1c/xlPOzTZN6JBA==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q4rwVLXEuLd6baWABrbjPJ1rI5fLiCsmLSK1Lpeo6rsCc1zaOJCB3oNdQOop5XKeJPoEllgAbgo3v95IIYFO5AE=\ntrusted comment: timestamp:1796363785\tfile:versions.json\thashed\nF3BE3YZIelGKMSRcd4BCPakWb+IZvzYG7JIPUZdcMBpsuKNl4TUiomrD2Q3VYZrgRQi2TE9VMX2n6CInJ2QHBA==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }

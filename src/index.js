@@ -1336,7 +1336,6 @@ var index_default = {
     // 30 MB launcher APKs are over the KV 25 MB limit: stream them from R2,
     // same-origin. Keep old versions addressable for rollback.
     const R2_DOWNLOADS = {
-      "downloads/hub-qt_3.4.49_all.deb": "hub-qt_3.4.49_all.deb",
       "downloads/UnboltHome-0.18.1-release.apk": "UnboltHome-0.18.1-release.apk",
       "downloads/UnboltHome-0.19.5-release.apk": "UnboltHome-0.19.5-release.apk",
       // Current builds are over the 25 MiB Workers asset limit, so they live in

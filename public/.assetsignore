@@ -19,5 +19,3 @@ downloads/NetHunterKeX.apk
 downloads/NetHunter.apk
 downloads/UnboltHub-setup.exe
 downloads/PolyQon-setup.exe
-# 33 MiB — over the Workers 25 MiB asset limit; served from the unbolt-downloads bucket.
-downloads/hub-qt_3.4.49_all.deb
