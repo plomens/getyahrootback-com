@@ -98,18 +98,18 @@
       "apkVersion": "0.9.400"
     },
     "unbolt-home": {
-      "version": "0.21.55",
+      "version": "0.21.56",
       "notes": "Unbolt Home 0.21.55 \u2014 Android 12+ data-extraction rules scoped (cloud backup keeps layout DB + prefs; device transfer carries full state).",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
       "apk": {
-        "file": "downloads/UnboltHome-0.21.55-release.apk",
-        "version": "0.21.55"
+        "file": "downloads/UnboltHome-0.21.56-release.apk",
+        "version": "0.21.56"
       },
       "whatsNew": [
-        "Android 12+ backup scoping: only layout data and prefs leave the device.",
-        "Device-to-device transfer still restores the full launcher."
+        "Release APK ships phone ABIs only (arm64 + armv7) \u2014 1.2 MB smaller.",
+        "Android 12+ backup scoping: only layout data and prefs leave the device."
       ],
-      "apkVersion": "0.21.55"
+      "apkVersion": "0.21.56"
     },
     "unbolt-manager": {
       "version": "1.1.93",

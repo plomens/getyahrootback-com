@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-04T06:23:46Z",
+  "updated": "2026-12-04T06:35:56Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.2",
@@ -99,17 +99,17 @@
       "exeSha256": "3ee3cfc1716153796f39658c1491f78ac57fd1a27f4be5d4e1996b8422487e99"
     },
     "unbolt-home": {
-      "version": "0.21.55",
+      "version": "0.21.56",
       "notes": "Unbolt Home 0.21.55 \u2014 Android 12+ data-extraction rules scoped (cloud backup keeps layout DB + prefs; device transfer carries full state).",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
       "whatsNew": [
-        "Android 12+ backup scoping: only layout data and prefs leave the device.",
-        "Device-to-device transfer still restores the full launcher."
+        "Release APK ships phone ABIs only (arm64 + armv7) \u2014 1.2 MB smaller.",
+        "Android 12+ backup scoping: only layout data and prefs leave the device."
       ],
-      "apk": "/downloads/UnboltHome-0.21.55-release.apk",
-      "apkVersion": "0.21.55",
-      "apkSize": 20032616,
-      "apkSha256": "df365186b9cc0795aa0b80101bfdeb2abd5ed42fb572886e7f8ec29391f69c3d"
+      "apk": "/downloads/UnboltHome-0.21.56-release.apk",
+      "apkVersion": "0.21.56",
+      "apkSize": 18762831,
+      "apkSha256": "cc78cc8adae68c31644cd03c3dc76db16573ec90ebd845d9c8eb630f9bb5d3ed"
     },
     "unbolt-manager": {
       "version": "1.1.93",
@@ -151,7 +151,7 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qzIYoCzvMwxsuHAWD8qa+Z7TnMxi04/pbEnqMn6w51RSi1InRumPkC1p0vFWmWDBKbWIGd5aDv/AhwGYZadpfwE=\ntrusted comment: timestamp:1796365428\tfile:versions.json\thashed\n0x8Bx5zTVEd0iNXvQly/W2dnsVLe53XZ3H18uDsd68vzbHUfRHxj2LlenRiVFqSOlSMBudfSIOhD8bn3SJPbCg==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q/laBeTxY5suESSPIaqDkAlvFL3Q0F3jgk5eNb69YHVonC/NgoZeG7DY1GDClLhBeW/tPe4l2sy3bPPEhwmD3A8=\ntrusted comment: timestamp:1796366174\tfile:versions.json\thashed\nqbgCpXoch4F9Ons00hUceAucbTLvwqKmkr9PzxcB6XXjIkWoCo83Eksj/TxJ3A1Ns9Mmk34V++RdJdXOfz3PDQ==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
