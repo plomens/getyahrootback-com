@@ -56,7 +56,7 @@
       "whatsNew": [
         "Anti-rollback gate blocks or warns before a lower update bit is downloaded.",
         "Firmware watcher re-checks Samsung's server and reports new builds.",
-        "Flat seamless shell with accent cards and recent activity.",
+        "Flat shell with accent cards and recent activity.",
         "Direct FUS download, decryption and per-partition extraction, no account."
       ],
       "desktopVersion": "3.3.74"

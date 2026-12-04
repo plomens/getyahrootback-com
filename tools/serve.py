@@ -63,6 +63,17 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.do_GET(head=True)
 
     def do_GET(self, head=False):
+        raw = self.path.split("?")[0]
+        if raw in ("/__counter__", "/__downloads__"):
+            body = b'{"ok":true}'
+            self.send_response(200)
+            self.send_header("content-type", "application/json")
+            self.send_header("content-length", str(len(body)))
+            self.send_header("cache-control", "no-store")
+            self.end_headers()
+            if not head:
+                self.wfile.write(body)
+            return
         kind, target = self.resolve(self.path)
         if kind == "redirect-slash":
             self.send_response(307)

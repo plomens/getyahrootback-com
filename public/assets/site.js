@@ -743,7 +743,7 @@
   var btn = document.createElement("button");
   btn.type = "button";
   btn.className = "cmd-btn";
-  btn.setAttribute("aria-label", "Open command palette");
+  btn.setAttribute("aria-label", "Open command palette ⌘K");
   btn.textContent = "⌘K";
   btn.addEventListener("click", open);
   var bar = document.querySelector(".topbar-in");

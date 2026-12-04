@@ -19,6 +19,11 @@ import time
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
 MANIFEST = PUBLIC / "assets" / "versions.json"
+
+
+def asset_token(name):
+    import hashlib
+    return hashlib.sha256((PUBLIC / "assets" / name).read_bytes()).hexdigest()[:8]
 OUT = PUBLIC / "downloads" / "index.html"
 
 R2 = "https://pub-02cbdca8b1e04b4f8c21121d88953e80.r2.dev"
@@ -126,8 +131,8 @@ COPY = {
         "chips": ["device-matched matrix", "unlock wizard", "GUI + CLI"],
         "android": "works on the phone through adb",
         "licence": "GPL-3.0",
-        "shot": "/assets/shots/rootforge-home.jpg",
-        "shot_full": "/assets/shots/rootforge-home-full.jpg",
+        "shot": "/assets/shots/rootforge-home.webp",
+        "shot_full": "/assets/shots/rootforge-home-full.webp",
         "shot_cap": "RootForge · overview",
         "desktop_shot": "/assets/shots/downloads/rootforge-desktop-release.webp",
         "desktop_cap": "RootForge desktop — root routes, modules and firmware (first beta)",
@@ -140,8 +145,8 @@ COPY = {
         "chips": ["FUS direct", "per-partition", "GUI + CLI"],
         "android": "—",
         "licence": "GPL-3.0",
-        "shot": "/assets/shots/orbit-gui.jpg",
-        "shot_full": "/assets/shots/orbit-gui-full.jpg",
+        "shot": "/assets/shots/orbit-gui.webp",
+        "shot_full": "/assets/shots/orbit-gui-full.webp",
         "shot_cap": "Orbit · desktop GUI",
         "more": [("/tools/orbit/", "Docs &amp; credits")],
     },
@@ -453,6 +458,10 @@ def main() -> None:
     print(f"hand sections preserved: tested={'yes' if HAND_BOTTOM else 'no'} "
           f"(release block pulled)")
 
+    page = page.replace("__STYLE__", asset_token("style.css"))
+    page = page.replace("__PERF__", asset_token("perf.css"))
+    page = page.replace("__SITE__", asset_token("site.js"))
+    page = page.replace("__DL__", asset_token("downloads.js"))
     OUT.write_text(page)
     print(f"wrote {OUT} ({len(page)} bytes)")
 
@@ -472,8 +481,8 @@ TEMPLATE = """<!DOCTYPE html>
     <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="/assets/style.css?v=live-20261127">
-    <link rel="stylesheet" href="/assets/perf.css?v=live-20261127">
+    <link rel="stylesheet" href="/assets/style.css?v=__STYLE__">
+    <link rel="stylesheet" href="/assets/perf.css?v=__PERF__">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <meta name="theme-color" content="#0d1219">
     <link rel="manifest" href="/manifest.webmanifest">
@@ -639,8 +648,8 @@ TEMPLATE = """<!DOCTYPE html>
         </div>
       </div>
     </footer>
-    <script src="/assets/site.js?v=live-20261127" defer></script>
-    <script src="/assets/downloads.js?v=live-20261127" defer></script>
+    <script src="/assets/site.js?v=__SITE__" defer></script>
+    <script src="/assets/downloads.js?v=__DL__" defer></script>
     <script src="/assets/lightbox.js?v=1" defer></script>
   </body>
 </html>

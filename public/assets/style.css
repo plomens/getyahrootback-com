@@ -169,8 +169,7 @@ a:hover { color: #9cc7ff; }
   text-shadow: 0 0 24px var(--page-accent-soft);
 }
 .content h1 .accent {
-  background: linear-gradient(90deg, var(--page-accent), var(--page-accent-2));
-  -webkit-background-clip: text; background-clip: text; color: transparent;
+  color: var(--page-accent);
 }
 .orbit-hero h1 .accent {
   background: linear-gradient(90deg, var(--page-accent), var(--page-accent-2));
@@ -294,8 +293,7 @@ pre.codeblock:hover .copy-btn { opacity: 1; }
   color: var(--text);
 }
 .hero-copy h1 .accent {
-  background: linear-gradient(90deg, var(--page-accent), var(--page-accent-2));
-  -webkit-background-clip: text; background-clip: text; color: transparent;
+  color: var(--page-accent);
 }
 .tagline { color: var(--dim); font-size: 16.5px; margin: 0 0 28px; }
 .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
@@ -1771,9 +1769,9 @@ h1, h2, h3 { overflow-wrap: break-word; }
   background: var(--panel); transition: border-color .2s, transform .2s;
 }
 .start-card:hover { border-color: var(--green); transform: translateY(-2px); }
-.start-n { font: 700 12px var(--mono); color: var(--green); }
+.start-n { font: 700 12px var(--mono); color: var(--text); }
 .start-t { font: 700 16px var(--sans); color: var(--text); }
-.start-d { font-size: 13.5px; color: var(--dim); line-height: 1.5; }
+.start-d { font-size: 13.5px; color: var(--text); line-height: 1.5; opacity: 0.78; }
 @media (max-width: 720px) {
   .start-grid { grid-template-columns: 1fr; }
   .start-in { padding: 22px 20px; }

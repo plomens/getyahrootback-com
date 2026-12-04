@@ -51,10 +51,13 @@ def sign(manifest: pathlib.Path, key: pathlib.Path) -> int:
         msg = pathlib.Path(tmp) / "versions.json"
         sig = pathlib.Path(tmp) / "versions.minisig"
         msg.write_bytes(payload)
-        run = subprocess.run(
-            ["minisign", "-S", "-s", str(key), "-m", str(msg), "-x", str(sig)],
-            capture_output=True, text=True,
-        )
+        import os
+        epoch = os.environ.get("SOURCE_DATE_EPOCH")
+        trusted = ("timestamp:%s\tfile:versions.json\thashed" % epoch) if epoch else None
+        cmd = ["minisign", "-S", "-s", str(key), "-m", str(msg), "-x", str(sig)]
+        if trusted:
+            cmd += ["-t", trusted]
+        run = subprocess.run(cmd, capture_output=True, text=True)
         if run.returncode != 0:
             print("minisign failed:", (run.stderr or run.stdout).strip()[:300])
             return 1

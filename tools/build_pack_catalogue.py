@@ -179,6 +179,13 @@ def render_page(doc: dict) -> None:
         '  published below; Hub checks both before it appears in your shelf.</p>\n'
         '<p class="muted">catalogue updated __UPDATED__ · __COUNT__ pack(s)</p>\n'
         '<div class="cards">' + "\n".join(cards) + "</div>\n"
+        '<p class="muted small">Repo files: <a href="/unbolt/repo/">Unbolt module repo</a>'
+        ' (Bolt covers, inner packs, module index).</p>\n'
+        '<section class="page-next" aria-label="Next">\n'
+        '  <h2>Next</h2>\n'
+        '  <p><a href="/journeys/">journeys</a> · <a href="/downloads/">downloads</a> · '
+        '<a href="/start/">start here</a></p>\n'
+        '</section>\n'
         '</article>\n'
     )
     inner = (inner.replace("__UPDATED__", esc(doc.get("updated", "unknown")))

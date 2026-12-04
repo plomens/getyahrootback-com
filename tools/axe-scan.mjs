@@ -15,7 +15,7 @@ const PAGES = [
   "/root-tips/f956b-usb-audio-qmi/", "/404.html",
 ];
 
-const browser = await chromium.launch({ args: ["--no-sandbox"] });
+const browser = await chromium.launch({ args: ["--no-sandbox"], ...(process.env.PLAYWRIGHT_CHROME ? { executablePath: process.env.PLAYWRIGHT_CHROME } : {}) });
 const results = [];
 for (const scheme of ["dark", "light"]) {
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, colorScheme: scheme });

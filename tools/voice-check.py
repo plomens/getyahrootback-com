@@ -18,7 +18,8 @@ BANNED = [
     # found in the 2026-11-04 human-voice audit
     r"\bquietly\b", r"which is exactly why", r"\bhonestly scored\b",
     r"the honest ranking", r"\bto be honest\b", r"\bthe honest (map|part|board|truth)\b",
-    r"\bin a world\b", r"unlock the (power|potential)", r"\bjourney\b",
+    r"\bin a world\b", r"unlock the (power|potential)",
+    # "journey" is not listed: /journeys/ is a real section of this site.
 ]
 ALLOW = [r"elevated privileges", r"privilege escalation"]
 hits = []
@@ -28,6 +29,14 @@ for root in ROOTS:
         if p.suffix not in {".html", ".xml", ".js"}: continue
         try: s = p.read_text(errors="ignore")
         except OSError: continue
+        if p.suffix == ".js":
+            # Comments are not published copy; only the strings are.
+            s = re.sub(r"/\*.*?\*/", "", s, flags=re.S)
+            s = re.sub(r"(?m)//.*$", "", s)
+        if p.suffix in (".html", ".xml"):
+            # CSS and HTML comments are not published copy.
+            s = re.sub(r"/\*.*?\*/", "", s, flags=re.S)
+            s = re.sub(r"<!--.*?-->", "", s, flags=re.S)
         for pat in BANNED:
             for m in re.finditer(pat, s, re.I):
                 ctx = s[max(0, m.start()-60):m.end()+60].replace("\n", " ")

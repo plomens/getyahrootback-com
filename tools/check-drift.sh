@@ -37,6 +37,7 @@ before = {p: (hashlib.sha256(Path(p).read_bytes()).hexdigest() if Path(p).is_fil
 mt = {p.as_posix(): p.stat().st_mtime_ns for p in Path("public").rglob("*") if p.is_file()}
 cmds = [
     ["python3","tools/build_versions.py"],
+    ["python3","tools/sign_versions.py"],
     ["python3","tools/build_feed.py"],
     ["python3","tools/build_search.py"],
     ["python3","tools/build_sitemap.py"],

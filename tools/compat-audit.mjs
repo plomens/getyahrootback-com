@@ -234,7 +234,7 @@ async function run() {
   walk(path.join(ROOT, "public"));
   pages.sort();
 
-  const browser = await chromium.launch({ args: ["--disable-dev-shm-usage", "--no-sandbox"] });
+  const browser = await chromium.launch({ args: ["--disable-dev-shm-usage", "--no-sandbox"], ...(process.env.PLAYWRIGHT_CHROME ? { executablePath: process.env.PLAYWRIGHT_CHROME } : {}) });
 
   // ---- deep: representative pages across every viewport
   const DEEP_PAGES = [

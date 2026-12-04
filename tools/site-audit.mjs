@@ -43,9 +43,16 @@ const OUT = path.join(ROOT, "tools", "audit-out");
 fs.mkdirSync(OUT, { recursive: true });
 
 const findings = [];
-const SITE_JS = fs.existsSync(path.join(PUB, "assets", "site.js"))
-  ? fs.readFileSync(path.join(PUB, "assets", "site.js"), "utf8")
-  : "";
+const walkJs = (dir) => {
+  let out = "";
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out += walkJs(full);
+    else if (entry.name.endsWith(".js")) out += fs.readFileSync(full, "utf8") + "\n";
+  }
+  return out;
+};
+const SITE_JS = walkJs(PUB);
 const note = (sev, area, page, detail, evidence) => findings.push({ sev, area, page, detail, evidence });
 
 /* ------------------------------------------------------------- page inventory */
@@ -153,7 +160,7 @@ if (PHASE === "links" || PHASE === "all") {
     for (const m of html.matchAll(/<(?:script|img)\b[^>]*?src="([^"]+)"/g)) add(isFile(m[1]) ? assets : targets, m[1]);
   }
   console.log("unique internal targets:", targets.size, "| file downloads:", assets.size);
-  const browser = await chromium.launch({ args: ["--no-sandbox"] });
+  const browser = await chromium.launch({ args: ["--no-sandbox"], ...(process.env.PLAYWRIGHT_CHROME ? { executablePath: process.env.PLAYWRIGHT_CHROME } : {}) });
   const ctx = await browser.newContext();
   const page = await ctx.newPage();
   const bad = [];
@@ -182,7 +189,7 @@ if (PHASE === "links" || PHASE === "all") {
 
 /* ------------------------------------------------------------------ 3. runtime */
 if (PHASE === "runtime" || PHASE === "all") {
-  const browser = await chromium.launch({ args: ["--no-sandbox"] });
+  const browser = await chromium.launch({ args: ["--no-sandbox"], ...(process.env.PLAYWRIGHT_CHROME ? { executablePath: process.env.PLAYWRIGHT_CHROME } : {}) });
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } });
   let bad = 0;
   for (const f of files) {
@@ -203,7 +210,12 @@ if (PHASE === "runtime" || PHASE === "all") {
       const js = window.__siteJs || "";
       const out = [];
       const wired = (el) => {
-        const keys = [el.id, ...[...el.classList].map((c) => "." + c)].filter(Boolean);
+        const keys = [];
+        if (el.id) keys.push(el.id);
+        for (const c of el.classList) { keys.push(c); keys.push("." + c); }
+        for (const a of el.attributes) {
+          if (a.name.startsWith("data-")) { keys.push(a.name); keys.push(a.name + "=" + a.value); }
+        }
         return keys.some((k) => js.includes(k));
       };
       for (const a of document.querySelectorAll("a")) {
@@ -225,7 +237,7 @@ if (PHASE === "runtime" || PHASE === "all") {
 
 /* --------------------------------------------------------------- 4. interact */
 if (PHASE === "interact" || PHASE === "all") {
-  const browser = await chromium.launch({ args: ["--no-sandbox"] });
+  const browser = await chromium.launch({ args: ["--no-sandbox"], ...(process.env.PLAYWRIGHT_CHROME ? { executablePath: process.env.PLAYWRIGHT_CHROME } : {}) });
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, permissions: ["clipboard-read", "clipboard-write"] });
   const page = await ctx.newPage();
   const ok = (name, cond, ev) => {

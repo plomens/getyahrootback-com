@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-04T09:42:20Z",
+  "updated": "2026-12-04T10:00:23Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.3",
@@ -54,7 +54,7 @@
       "whatsNew": [
         "Anti-rollback gate blocks or warns before a lower update bit is downloaded.",
         "Firmware watcher re-checks Samsung's server and reports new builds.",
-        "Flat seamless shell with accent cards and recent activity.",
+        "Flat shell with accent cards and recent activity.",
         "Direct FUS download, decryption and per-partition extraction, no account."
       ],
       "deb": "/downloads/orbit-qt_3.3.74_all.deb",
@@ -152,7 +152,7 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qyJQxFMNNK/vo5oAn3USQI8ZpWM6qFEoZsv6LWhOHgze92aFIXMFm5DSDYzqEsPLJj+twZSxSsQaWlz4Rak+FAA=\ntrusted comment: timestamp:1796377341\tfile:versions.json\thashed\nL5gDX5VVaBplMw4VL/My/wEJV4eOqj5L28eILfJAqJYsPWbylH0mK974VwrpLflTv8sKfdR5CUQZ6O9lJGqlCA==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qyy71Wi8hY0k3lzg58nRyWFX4mduqVjX97q4i69KfvZUo0lG9hTIhB7AAlWN7GLl51XXQySF12FsJ1ycrZpqmQc=\ntrusted comment: timestamp:1796377363\tfile:versions.json\thashed\n5Y1YY+uGT/Kuw03sX3CtmGLhFexPiBylRD/2gxmYHcusexsA7j+Uhp6D7WdySp8dsxaynXqkROnejMPrqGFpBQ==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }

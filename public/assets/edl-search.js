@@ -3,7 +3,7 @@
 (function () {
   "use strict";
   var q = document.getElementById("edl-q");
-  var out = document.getElementById("edl-count");
+  var out = document.getElementById("edl-count-search");
   if (!q) return;
   var tables = [].slice.call(document.querySelectorAll('table[aria-label^="Samsung EDL loaders"]'));
   if (!tables.length) return;
