@@ -33,15 +33,23 @@ import hashlib, json, subprocess, sys
 from pathlib import Path
 outs = sys.argv[1].split()
 def body_hash(p):
-    if p != "public/assets/versions.json" or not Path(p).is_file():
-        return hashlib.sha256(Path(p).read_bytes()).hexdigest() if Path(p).is_file() else None
-    try:
-        d = json.loads(Path(p).read_text())
-        for k in ("manifestSignature","manifestSigKeyId","manifestSignatureAlg"):
-            d.pop(k, None)
-        return hashlib.sha256(json.dumps(d, sort_keys=True, separators=(",",":")).encode()).hexdigest()
-    except Exception:
-        return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+    if not Path(p).is_file():
+        return None
+    raw = Path(p).read_bytes()
+    if p == "public/assets/versions.json":
+        try:
+            d = json.loads(raw)
+            for k in ("manifestSignature","manifestSigKeyId","manifestSignatureAlg","updated"):
+                d.pop(k, None)
+            return hashlib.sha256(json.dumps(d, sort_keys=True, separators=(",",":")).encode()).hexdigest()
+        except Exception:
+            pass
+    if p == "public/feed.xml":
+        # <updated> tracks the build time; compare the entries, not the stamp.
+        text = raw.decode("utf-8", "replace")
+        text = "\n".join(l for l in text.splitlines() if "<updated>" not in l)
+        return hashlib.sha256(text.encode()).hexdigest()
+    return hashlib.sha256(raw).hexdigest()
 before = {p: body_hash(p) for p in outs}
 # Feed ordering depends on page mtimes; snapshot and restore them so a gate run
 # cannot move entries just by touching generated outputs.
