@@ -4,13 +4,13 @@
   "channel": "stable",
   "tools": {
     "unbolt-hub": {
-      "version": "0.19.1",
+      "version": "0.19.2",
       "notes": "Hub 3.4.48 \u2014 desktop updates now require a signed manifest (minisign, fail closed); bundled site refreshed to the current build.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
       "desktopVersion": "3.4.50",
       "apk": {
-        "file": "downloads/UnboltHub-0.19.1-release.apk",
-        "version": "0.19.1"
+        "file": "downloads/UnboltHub-0.19.2-release.apk",
+        "version": "0.19.2"
       },
       "deb": {
         "file": "downloads/hub-qt_3.4.50_all.deb"
@@ -23,7 +23,7 @@
         "Verified SHA-256 download before any install",
         "Bundled manifest refreshed to the live suite versions"
       ],
-      "apkVersion": "0.17.17"
+      "apkVersion": "0.19.2"
     },
     "rootforge": {
       "version": "3.4.52",
