@@ -76,13 +76,13 @@
       "apkVersion": "0.9.77"
     },
     "polyqon": {
-      "version": "0.9.474",
-      "notes": "PolyQon desktop 4.1.2 - phone-identical dock, viewport width fix, compact APK cards.",
+      "version": "0.9.475",
+      "notes": "Boot animations download on first use \u2014 the APK is 1.2 MB instead of 23.3 MB.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
       "desktopVersion": "4.1.18",
       "apk": {
-        "file": "downloads/polyqon-app-0.9.474-webview.apk",
-        "version": "0.9.474"
+        "file": "downloads/polyqon-app-0.9.475-webview.apk",
+        "version": "0.9.475"
       },
       "deb": {
         "file": "downloads/polyqon-qt_4.1.18_all.deb"

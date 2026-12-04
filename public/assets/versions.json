@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-04T09:16:09Z",
+  "updated": "2026-12-04T09:42:20Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.3",
@@ -78,8 +78,8 @@
       "apkSha256": "7c334b951d132b90c4e6772fbaefb5fe0a48ca18987738cec0fd167c5d8905f1"
     },
     "polyqon": {
-      "version": "0.9.474",
-      "notes": "PolyQon desktop 4.1.2 - phone-identical dock, viewport width fix, compact APK cards.",
+      "version": "0.9.475",
+      "notes": "Boot animations download on first use \u2014 the APK is 1.2 MB instead of 23.3 MB.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
       "desktopVersion": "4.1.18",
       "whatsNew": [
@@ -87,10 +87,10 @@
         "An app-icon picker with four looks.",
         "Saved and Community headings centred and tidy."
       ],
-      "apk": "/downloads/polyqon-app-0.9.474-webview.apk",
-      "apkVersion": "0.9.474",
-      "apkSize": 24398468,
-      "apkSha256": "e29f4a28744eee44dfaca23e1e6eb62002c51cd8f7546cc35bd23e06d413e101",
+      "apk": "/downloads/polyqon-app-0.9.475-webview.apk",
+      "apkVersion": "0.9.475",
+      "apkSize": 1253814,
+      "apkSha256": "50451772d261f5085719dbdf1ad1aa68cee32deed37dff15f6a81df3ec269576",
       "deb": "/downloads/polyqon-qt_4.1.18_all.deb",
       "debSize": 15043546,
       "debSha256": "94f27b20c7a8d5af63c878487a89e5e7f9ce67cf47511846d7fa3330aeef354a",
@@ -152,7 +152,7 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qy9NUcM9Kcu8i4fogK3dQc1gBs81K3pRUzeBChuPO80PffkgKOx/n68tktT8w8ymJjBd8q2r/aqbi+4Zl8P9Awg=\ntrusted comment: timestamp:1796375773\tfile:versions.json\thashed\nGXJo3zcdDR+FxlQrGBZyzk0HC51tBmrK89/0Bn7i79X7Tvo2Lyw3NhAoLhPO1cp+YA4NM+4c0s9onE40PIcgAg==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qyJQxFMNNK/vo5oAn3USQI8ZpWM6qFEoZsv6LWhOHgze92aFIXMFm5DSDYzqEsPLJj+twZSxSsQaWlz4Rak+FAA=\ntrusted comment: timestamp:1796377341\tfile:versions.json\thashed\nL5gDX5VVaBplMw4VL/My/wEJV4eOqj5L28eILfJAqJYsPWbylH0mK974VwrpLflTv8sKfdR5CUQZ6O9lJGqlCA==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
