@@ -7454,6 +7454,14 @@ html[data-section="fold6"] {
   box-shadow: 0 0 0 1px var(--border), 0 0 44px var(--page-accent-soft), 0 24px 70px rgba(0, 0, 0, .24) !important;
 }
 
+/* Generic themed background — every section with a --section-hue gets a subtle
+   wash so no two pages look identical (Q1343). Specific per-project rules below
+   override this with richer motifs. */
+html[data-section] article.content {
+  background: radial-gradient(900px 420px at 92% -8%, color-mix(in srgb, var(--section-hue) 11%, transparent), transparent 62%),
+              radial-gradient(700px 360px at 6% 110%, color-mix(in srgb, var(--section-hue) 7%, transparent), transparent 62%),
+              linear-gradient(180deg, color-mix(in srgb, var(--section-hue) 3%, transparent), transparent 45%);
+}
 /* Themed page backgrounds — subtle, per-project motifs (Q1340). */
 html[data-section="rabbit-r1"] article.content {
   background: radial-gradient(900px 420px at 92% -8%, rgba(255, 138, 61, .10), transparent 60%),
