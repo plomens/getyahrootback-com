@@ -1759,7 +1759,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 
 
 /* -------------------------------------------------------- start here */
-.start-here { border-bottom: 1px solid var(--border); background: var(--bg2); }
+.start-here { contain: layout style; border-bottom: 1px solid var(--border); background: var(--bg2); }
 .start-in { max-width: var(--w); margin: 0 auto; padding: 28px 20px; }
 .start-lead { color: var(--dim); margin: 4px 0 16px; }
 .start-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
@@ -2328,7 +2328,7 @@ p, li { text-wrap: pretty; }
   to { opacity: 1; transform: translateY(0); }
 }
 
-.hero { position: relative; isolation: isolate; }
+.hero { contain: layout style; position: relative; isolation: isolate; }
 .hero::before {
   content: "";
   position: absolute;
@@ -2480,7 +2480,7 @@ p, li { text-wrap: pretty; }
   opacity: .55;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .topbar-in::after { animation: topbar-scan 11s linear infinite; }
+  .topbar-in::after { animation: topbar-scan 11s linear infinite; will-change: transform; }
 }
 @keyframes topbar-scan {
   0% { transform: translateX(-100%); }
@@ -2550,7 +2550,7 @@ body::before {
 .visit-pip { animation: pulse 2s infinite; }
 
 /* --- hero halo: static accent light, never the heading itself -------- */
-.hero { position: relative; isolation: isolate; }
+.hero { contain: layout style; position: relative; isolation: isolate; }
 .hero::before {
   content: "";
   position: absolute;

@@ -17,7 +17,7 @@ const VPS = [
   ["desktop", 1440, 900, 1],
 ];
 
-const browser = await chromium.launch({ args: ["--no-sandbox", "--enable-gpu-rasterization"] });
+const browser = await chromium.launch({ args: ["--no-sandbox", "--enable-gpu-rasterization"], ...(process.env.PLAYWRIGHT_CHROME ? { executablePath: process.env.PLAYWRIGHT_CHROME } : {}) });
 const rows = [];
 
 for (const [vpName, width, height, cpu] of VPS) {
