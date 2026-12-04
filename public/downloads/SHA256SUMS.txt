@@ -143,3 +143,6 @@ ec3650f1d3d51c5d15c8cfdbd7ee9139df8bfd3bd7376abcaa44772bedf33d4d  rootforge-qt_3
 94f27b20c7a8d5af63c878487a89e5e7f9ce67cf47511846d7fa3330aeef354a  polyqon-qt_4.1.18_all.deb
 efb6e00e53f1bd1b503bc4e9ebf9356f9ad3fb0c1395f9967904d7a91272b4e6  com.unbolt.unpaq-0.1.22.apk
 ec4fd5b50bd9889332a25bf2db7f71df22b604a73a041513acfb7bb31533960b  UnboltManager-1.1.94-release.apk
+ad603d59f83d9d380adab0f5d4e8df5ed1824a1f567c28e66154a8e2fa3af15a  UnboltDev-1.2.9-release.apk
+d2377e77b54743d02e34e1f5ae1bf9faadaeca5f4bd8c377ee543a1635dc0ed3  com.unbolt.unpaq-0.1.23.apk
+b2f5a72a34e489a988000ccbd5afe094547f423fc3da9b1374b036307e3fd313  UnboltManager-1.1.95-release.apk

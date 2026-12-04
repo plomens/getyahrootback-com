@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-04T08:16:55Z",
+  "updated": "2026-12-04T08:36:51Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.2",
@@ -113,7 +113,7 @@
       "apkSha256": "4a29bacb6224768995ed22ad6c69eea460b09178a40b905d2f706113d527f48e"
     },
     "unbolt-manager": {
-      "version": "1.1.94",
+      "version": "1.1.95",
       "notes": "Unbolt Manager 1.1.65 \u2014 fixes the automatic re-root reboot loop: boot stages are now opt-in and no soft reboot is issued when they are disabled.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
       "whatsNew": [
@@ -122,26 +122,26 @@
         "An app-icon picker with four looks, and a light theme that is properly readable.",
         "Xposed repo rows show each module's summary before you open it."
       ],
-      "apk": "/downloads/UnboltManager-1.1.94-release.apk",
-      "apkVersion": "1.1.94",
-      "apkSize": 5438760,
-      "apkSha256": "ec4fd5b50bd9889332a25bf2db7f71df22b604a73a041513acfb7bb31533960b"
+      "apk": "/downloads/UnboltManager-1.1.95-release.apk",
+      "apkVersion": "1.1.95",
+      "apkSize": 5709491,
+      "apkSha256": "b2f5a72a34e489a988000ccbd5afe094547f423fc3da9b1374b036307e3fd313"
     },
     "unbolt-dev": {
-      "version": "1.2.8",
+      "version": "1.2.9",
       "notes": "",
-      "apk": "/downloads/UnboltDev-1.2.8-release.apk",
-      "apkVersion": "1.2.8",
-      "apkSize": 2390118,
-      "apkSha256": "c097c3616e495312880cbbfe44c56db7a1d24c7f399c322f451d3fa2730de86f"
+      "apk": "/downloads/UnboltDev-1.2.9-release.apk",
+      "apkVersion": "1.2.9",
+      "apkSize": 2826914,
+      "apkSha256": "ad603d59f83d9d380adab0f5d4e8df5ed1824a1f567c28e66154a8e2fa3af15a"
     },
     "unpaq": {
-      "version": "0.1.22",
+      "version": "0.1.23",
       "notes": "",
-      "apk": "/downloads/com.unbolt.unpaq-0.1.22.apk",
-      "apkVersion": "0.1.22",
-      "apkSize": 1269762,
-      "apkSha256": "efb6e00e53f1bd1b503bc4e9ebf9356f9ad3fb0c1395f9967904d7a91272b4e6"
+      "apk": "/downloads/com.unbolt.unpaq-0.1.23.apk",
+      "apkVersion": "0.1.23",
+      "apkSize": 1544061,
+      "apkSha256": "d2377e77b54743d02e34e1f5ae1bf9faadaeca5f4bd8c377ee543a1635dc0ed3"
     },
     "stemcell": {
       "version": "0.10.1",
@@ -152,7 +152,7 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q1ErGyW4ZCFvK7S2ljlaKv/FbwYJTFKAPNwj58uyXtFu7y/JfzKjZNjnW96xykQ+Azwxbtwg2Tb9DYm0jDibwgc=\ntrusted comment: timestamp:1796372217\tfile:versions.json\thashed\nwpN7uk6ld2k+cPELsjCaXt3w+/+1ulrihjEYB3s5k5meQ2ioDSJUBXNHo+GAnlDTiSS5Z58Ya8CDipdbtjd+AA==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q+HFJ7xajgqY6wTe7qtpWfJ5IFenZGgC6VB3MTG5sqkNYSJiOfAPBrYEtC7hbCw1Z6oax+0g/fE/KMuAOyTrugo=\ntrusted comment: timestamp:1796373413\tfile:versions.json\thashed\nGqiEYqs10STLdm64ikJIocoztLi5dhXwAPeXrv4wHfLRu6AB9Sc4yfprEJqGVJCcfUudo1fcYb69QJfH+a1vAg==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
