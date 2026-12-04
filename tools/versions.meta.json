@@ -7,13 +7,13 @@
       "version": "0.19.2",
       "notes": "Hub 3.4.48 \u2014 desktop updates now require a signed manifest (minisign, fail closed); bundled site refreshed to the current build.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
-      "desktopVersion": "3.4.51",
+      "desktopVersion": "3.4.52",
       "apk": {
         "file": "downloads/UnboltHub-0.19.2-release.apk",
         "version": "0.19.2"
       },
       "deb": {
-        "file": "downloads/hub-qt_3.4.51_all.deb"
+        "file": "downloads/hub-qt_3.4.52_all.deb"
       },
       "exe": {
         "file": "downloads/UnboltHub-setup.exe"
@@ -30,7 +30,7 @@
       "notes": "RootForge 3.4.41 - single-use confirmation tokens, read-only shell guard, action allow-lists, springy dock/page motion.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge/archive/vol5.tar.gz",
       "deb": {
-        "file": "downloads/rootforge-qt_3.4.62_all.deb"
+        "file": "downloads/rootforge-qt_3.4.63_all.deb"
       },
       "exe": {
         "file": "downloads/RootForge-setup.exe"
@@ -41,14 +41,14 @@
         "Device-matched root matrix, unlock wizard and firmware flash.",
         "Verified-boot, SELinux, Zygisk and module status on the overview."
       ],
-      "desktopVersion": "3.4.62"
+      "desktopVersion": "3.4.63"
     },
     "orbit": {
       "version": "3.3.67",
       "notes": "Orbit 3.3.57 - PolyQon-style per-tab dock hues and tinted card rims, FUS re-auth, watcher, async reads.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/orbit/archive/vol5.tar.gz",
       "deb": {
-        "file": "downloads/orbit-qt_3.3.73_all.deb"
+        "file": "downloads/orbit-qt_3.3.74_all.deb"
       },
       "exe": {
         "file": "downloads/Orbit-setup.exe"
@@ -59,7 +59,7 @@
         "Flat seamless shell with accent cards and recent activity.",
         "Direct FUS download, decryption and per-partition extraction, no account."
       ],
-      "desktopVersion": "3.3.73"
+      "desktopVersion": "3.3.74"
     },
     "polyqon-xposed": {
       "version": "0.9.78",
@@ -79,13 +79,13 @@
       "version": "0.9.474",
       "notes": "PolyQon desktop 4.1.2 - phone-identical dock, viewport width fix, compact APK cards.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
-      "desktopVersion": "4.1.17",
+      "desktopVersion": "4.1.18",
       "apk": {
         "file": "downloads/polyqon-app-0.9.474-webview.apk",
         "version": "0.9.474"
       },
       "deb": {
-        "file": "downloads/polyqon-qt_4.1.17_all.deb"
+        "file": "downloads/polyqon-qt_4.1.18_all.deb"
       },
       "exe": {
         "file": "downloads/PolyQon-setup.exe"

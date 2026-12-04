@@ -5,13 +5,13 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-04T07:37:09Z",
+  "updated": "2026-12-04T07:59:11Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.2",
       "notes": "Hub 3.4.48 \u2014 desktop updates now require a signed manifest (minisign, fail closed); bundled site refreshed to the current build.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
-      "desktopVersion": "3.4.51",
+      "desktopVersion": "3.4.52",
       "whatsNew": [
         "Desktop Hub can install its own .deb updates",
         "Verified SHA-256 download before any install",
@@ -21,9 +21,9 @@
       "apkVersion": "0.19.2",
       "apkSize": 12332410,
       "apkSha256": "309ff57bfa521ce35add68033f0693cc81f5414eb99c36770b7c70aba889d925",
-      "deb": "/downloads/hub-qt_3.4.51_all.deb",
-      "debSize": 10687868,
-      "debSha256": "65b68cabe444309009a0989b4cda48ee3c1c7d79436efd73d1e879427263a4ef",
+      "deb": "/downloads/hub-qt_3.4.52_all.deb",
+      "debSize": 10688430,
+      "debSha256": "f0c5e6e1f60855148041154d78d1ddfe30c46e85fc7e5f13e8dd458d2e5ea763",
       "exe": "/downloads/UnboltHub-setup.exe",
       "exeSize": 163051732,
       "exeSha256": "f6cce1681e299f7e489bf507b877c2b1582eaa48393a18ba4559b29b39430d2c"
@@ -32,16 +32,16 @@
       "version": "3.4.52",
       "notes": "RootForge 3.4.41 - single-use confirmation tokens, read-only shell guard, action allow-lists, springy dock/page motion.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge/archive/vol5.tar.gz",
-      "desktopVersion": "3.4.62",
+      "desktopVersion": "3.4.63",
       "whatsNew": [
         "LSPosed and superuser management in the same window.",
         "Gated temp-root chain \u2014 every destructive step still asks first.",
         "Device-matched root matrix, unlock wizard and firmware flash.",
         "Verified-boot, SELinux, Zygisk and module status on the overview."
       ],
-      "deb": "/downloads/rootforge-qt_3.4.62_all.deb",
-      "debSize": 7600506,
-      "debSha256": "5fd41f2bd89217890c33f8ba2707b5160eb4002ac741956caa9a84fd7390a8d9",
+      "deb": "/downloads/rootforge-qt_3.4.63_all.deb",
+      "debSize": 7601124,
+      "debSha256": "ec3650f1d3d51c5d15c8cfdbd7ee9139df8bfd3bd7376abcaa44772bedf33d4d",
       "exe": "/downloads/RootForge-setup.exe",
       "exeSize": 155339293,
       "exeSha256": "9c8ea28fedd99795e44135a93a0ee0875f405085340aa1f92e4e82beb2b1c4f6"
@@ -50,16 +50,16 @@
       "version": "3.3.67",
       "notes": "Orbit 3.3.57 - PolyQon-style per-tab dock hues and tinted card rims, FUS re-auth, watcher, async reads.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/orbit/archive/vol5.tar.gz",
-      "desktopVersion": "3.3.73",
+      "desktopVersion": "3.3.74",
       "whatsNew": [
         "Anti-rollback gate blocks or warns before a lower update bit is downloaded.",
         "Firmware watcher re-checks Samsung's server and reports new builds.",
         "Flat seamless shell with accent cards and recent activity.",
         "Direct FUS download, decryption and per-partition extraction, no account."
       ],
-      "deb": "/downloads/orbit-qt_3.3.73_all.deb",
-      "debSize": 8804452,
-      "debSha256": "842f900f32f1795ef33860fdc18e27dc8a952876151cbd70c8b82639b6b186b2",
+      "deb": "/downloads/orbit-qt_3.3.74_all.deb",
+      "debSize": 8805006,
+      "debSha256": "d2c80444bdd3bc4f685232a2eb015318a6b7c3bb65f330e777b81d4ea2464a33",
       "exe": "/downloads/Orbit-setup.exe",
       "exeSize": 149577941,
       "exeSha256": "5d2151b42a76eed7bb8db6ab84ecac380c75922678ea2364a70b56b0e7e9d2c9"
@@ -81,7 +81,7 @@
       "version": "0.9.474",
       "notes": "PolyQon desktop 4.1.2 - phone-identical dock, viewport width fix, compact APK cards.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
-      "desktopVersion": "4.1.17",
+      "desktopVersion": "4.1.18",
       "whatsNew": [
         "A status-bar inset bridge so no header sits under the clock.",
         "An app-icon picker with four looks.",
@@ -91,9 +91,9 @@
       "apkVersion": "0.9.474",
       "apkSize": 24398468,
       "apkSha256": "e29f4a28744eee44dfaca23e1e6eb62002c51cd8f7546cc35bd23e06d413e101",
-      "deb": "/downloads/polyqon-qt_4.1.17_all.deb",
-      "debSize": 15042650,
-      "debSha256": "b2bb763146d745f3f256d4a44f19b78ec14ed5209b190d6a273e100778da3762",
+      "deb": "/downloads/polyqon-qt_4.1.18_all.deb",
+      "debSize": 15043546,
+      "debSha256": "94f27b20c7a8d5af63c878487a89e5e7f9ce67cf47511846d7fa3330aeef354a",
       "exe": "/downloads/PolyQon-setup.exe",
       "exeSize": 163652872,
       "exeSha256": "3ee3cfc1716153796f39658c1491f78ac57fd1a27f4be5d4e1996b8422487e99"
@@ -152,7 +152,7 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q4fzM62w6e4ncQMD21oAy7Ne86+mn7p+kZnp6SzzYhfzjp60yvCujwRbfEH0YfdkorxuEujit8ezxq1ZgDQstQw=\ntrusted comment: timestamp:1796369831\tfile:versions.json\thashed\nYIhhybwItSZpY9znHH+xqVHvkKSnseaWcTwd2RPT5y1blyN057LE1mPO1KF/5KTviwa2bEoBJ/DSM2cGHY36BA==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q26InGYVBpe1Lu058phd3xBN/kYh2bwBOh+/+D9jDueWnPR4t06H4BvXORaq79xDhrUE3kKMpPrdKoZ1PHL0CwE=\ntrusted comment: timestamp:1796371154\tfile:versions.json\thashed\nV43t0ISoVO81/fTPXDAfTqyo4Es5s1FC+Fzc5Cbrf3I+uyJ7uacPKSJMPb9jgbkZLurenscE0+xOWCsgnMZKAA==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
