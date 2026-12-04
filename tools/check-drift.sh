@@ -25,13 +25,24 @@ run assets          python3 tools/check_assets.py
 run counters        python3 tools/check-download-counters.py
 run content         python3 tools/check-content.py
 run pack-integrity  python3 tools/check_pack_integrity.py
+run manifest-sig    python3 tools/sign_versions.py --check
 
 OUTS=$(python3 -c 'import json;print(" ".join(json.load(open("tools/generated.json"))))')
 python3 - "$OUTS" <<'PY' || fail=1
-import hashlib, subprocess, sys
+import hashlib, json, subprocess, sys
 from pathlib import Path
 outs = sys.argv[1].split()
-before = {p: (hashlib.sha256(Path(p).read_bytes()).hexdigest() if Path(p).is_file() else None) for p in outs}
+def body_hash(p):
+    if p != "public/assets/versions.json" or not Path(p).is_file():
+        return hashlib.sha256(Path(p).read_bytes()).hexdigest() if Path(p).is_file() else None
+    try:
+        d = json.loads(Path(p).read_text())
+        for k in ("manifestSignature","manifestSigKeyId","manifestSignatureAlg"):
+            d.pop(k, None)
+        return hashlib.sha256(json.dumps(d, sort_keys=True, separators=(",",":")).encode()).hexdigest()
+    except Exception:
+        return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+before = {p: body_hash(p) for p in outs}
 # Feed ordering depends on page mtimes; snapshot and restore them so a gate run
 # cannot move entries just by touching generated outputs.
 mt = {p.as_posix(): p.stat().st_mtime_ns for p in Path("public").rglob("*") if p.is_file()}
@@ -62,7 +73,7 @@ for rel, ns in mt.items():
 # Rebuild the mtime-dependent outputs after restoring mtimes.
 for c in (["python3","tools/build_feed.py"], ["python3","tools/build_search.py"]):
     subprocess.run(c, stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT)
-after = {p: (hashlib.sha256(Path(p).read_bytes()).hexdigest() if Path(p).is_file() else None) for p in outs}
+after = {p: body_hash(p) for p in outs}
 drift = [p for p in outs if before[p] != after[p]]
 if drift:
     print("DRIFT: regeneration changed:"); [print("  "+p) for p in drift]; sys.exit(1)

@@ -152,7 +152,7 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qyy71Wi8hY0k3lzg58nRyWFX4mduqVjX97q4i69KfvZUo0lG9hTIhB7AAlWN7GLl51XXQySF12FsJ1ycrZpqmQc=\ntrusted comment: timestamp:1796423344\tfile:versions.json\thashed\nAH4KUIXD2vJJB+OjtUoSh3e5xc8Pcpi25yK+RmTaTwp4mypRERwREU/8Sc5Dd9vIemjCiIpCNq1tKJiAukf8DQ==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qyy71Wi8hY0k3lzg58nRyWFX4mduqVjX97q4i69KfvZUo0lG9hTIhB7AAlWN7GLl51XXQySF12FsJ1ycrZpqmQc=\ntrusted comment: timestamp:1796424525\tfile:versions.json\thashed\nF6PkErH+RzcsYrH0wQ+n6lFR2+JO3xBnI6PnR6pJZjhb7w5kkriG5DQbgNA2trjafqZv/tJElOPt9/avjodRAw==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
