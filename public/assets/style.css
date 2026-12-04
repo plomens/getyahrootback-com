@@ -4495,14 +4495,13 @@ input[type="checkbox"]:focus-visible { outline: 2px solid var(--page-accent); ou
 @media (min-width: 1000px) {
   :root { --rail-w: 226px; }
   body { padding-left: var(--rail-w); padding-bottom: 48px; }
-  .topbar .logo { display: inline-flex; }
+  .topbar .logo { display: none; }
   .topbar-page {
     display: block; min-width: 0;
     font-size: 14px; font-weight: 700; letter-spacing: -.01em; color: var(--text);
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
   .topbar-in { justify-content: flex-start; }
-  .topbar-in .cmd-btn { margin-left: auto; }
 
   .dock {
     position: fixed; inset: 0 auto 0 0; z-index: 60;
@@ -7675,3 +7674,7 @@ html[data-section="nethunter"] .content figure img {
 .topbar-search:focus { border-color: var(--page-accent); box-shadow: 0 0 0 3px var(--page-accent-soft); }
 @media (max-width: 720px) { .topbar-search { width: 120px; max-width: 34vw; font-size: 12px; } }
 .cmd-btn:hover { color: var(--page-accent); border-color: var(--page-accent); }
+
+/* top bar: push pallet circle + streak box to the right */
+.topbar-in .skin-btn, .topbar-in .streak-pill { margin-left: 0 !important; }
+.topbar-in .skin-btn { margin-left: auto !important; }
