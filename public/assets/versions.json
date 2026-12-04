@@ -5,10 +5,10 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-04T08:36:51Z",
+  "updated": "2026-12-04T09:16:09Z",
   "tools": {
     "unbolt-hub": {
-      "version": "0.19.2",
+      "version": "0.19.3",
       "notes": "Hub 3.4.48 \u2014 desktop updates now require a signed manifest (minisign, fail closed); bundled site refreshed to the current build.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
       "desktopVersion": "3.4.52",
@@ -17,10 +17,10 @@
         "Verified SHA-256 download before any install",
         "Bundled manifest refreshed to the live suite versions"
       ],
-      "apk": "/downloads/UnboltHub-0.19.2-release.apk",
-      "apkVersion": "0.19.2",
-      "apkSize": 12332410,
-      "apkSha256": "309ff57bfa521ce35add68033f0693cc81f5414eb99c36770b7c70aba889d925",
+      "apk": "/downloads/UnboltHub-0.19.3-release.apk",
+      "apkVersion": "0.19.3",
+      "apkSize": 12294654,
+      "apkSha256": "2df2c9adba9b37a5bef7aafa5b43eb55e90c717167054cd8dfa5128639faa7bf",
       "deb": "/downloads/hub-qt_3.4.52_all.deb",
       "debSize": 10688430,
       "debSha256": "f0c5e6e1f60855148041154d78d1ddfe30c46e85fc7e5f13e8dd458d2e5ea763",
@@ -113,7 +113,7 @@
       "apkSha256": "4a29bacb6224768995ed22ad6c69eea460b09178a40b905d2f706113d527f48e"
     },
     "unbolt-manager": {
-      "version": "1.1.95",
+      "version": "1.1.96",
       "notes": "Unbolt Manager 1.1.65 \u2014 fixes the automatic re-root reboot loop: boot stages are now opt-in and no soft reboot is issued when they are disabled.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
       "whatsNew": [
@@ -122,26 +122,26 @@
         "An app-icon picker with four looks, and a light theme that is properly readable.",
         "Xposed repo rows show each module's summary before you open it."
       ],
-      "apk": "/downloads/UnboltManager-1.1.95-release.apk",
-      "apkVersion": "1.1.95",
-      "apkSize": 5709491,
-      "apkSha256": "b2f5a72a34e489a988000ccbd5afe094547f423fc3da9b1374b036307e3fd313"
+      "apk": "/downloads/UnboltManager-1.1.96-release.apk",
+      "apkVersion": "1.1.96",
+      "apkSize": 5796811,
+      "apkSha256": "4f4125443e804f2bd8f92377a31dbd9e9caeb335746e61b73798f611968156f9"
     },
     "unbolt-dev": {
-      "version": "1.2.9",
+      "version": "1.2.10",
       "notes": "",
-      "apk": "/downloads/UnboltDev-1.2.9-release.apk",
-      "apkVersion": "1.2.9",
-      "apkSize": 2826914,
-      "apkSha256": "ad603d59f83d9d380adab0f5d4e8df5ed1824a1f567c28e66154a8e2fa3af15a"
+      "apk": "/downloads/UnboltDev-1.2.10-release.apk",
+      "apkVersion": "1.2.10",
+      "apkSize": 2906902,
+      "apkSha256": "15bec497b82c1ecae05644b0fbbfd252dc708e28d77995d2201a77b7146732e6"
     },
     "unpaq": {
-      "version": "0.1.23",
+      "version": "0.1.24",
       "notes": "",
-      "apk": "/downloads/com.unbolt.unpaq-0.1.23.apk",
-      "apkVersion": "0.1.23",
-      "apkSize": 1544061,
-      "apkSha256": "d2377e77b54743d02e34e1f5ae1bf9faadaeca5f4bd8c377ee543a1635dc0ed3"
+      "apk": "/downloads/com.unbolt.unpaq-0.1.24.apk",
+      "apkVersion": "0.1.24",
+      "apkSize": 1564577,
+      "apkSha256": "46ab4db4cbf70c74fed732922b0b12983c3b8dfed037b62263dc56e99cdd3113"
     },
     "stemcell": {
       "version": "0.10.1",
@@ -152,7 +152,7 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q+HFJ7xajgqY6wTe7qtpWfJ5IFenZGgC6VB3MTG5sqkNYSJiOfAPBrYEtC7hbCw1Z6oax+0g/fE/KMuAOyTrugo=\ntrusted comment: timestamp:1796373413\tfile:versions.json\thashed\nGqiEYqs10STLdm64ikJIocoztLi5dhXwAPeXrv4wHfLRu6AB9Sc4yfprEJqGVJCcfUudo1fcYb69QJfH+a1vAg==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qy9NUcM9Kcu8i4fogK3dQc1gBs81K3pRUzeBChuPO80PffkgKOx/n68tktT8w8ymJjBd8q2r/aqbi+4Zl8P9Awg=\ntrusted comment: timestamp:1796375773\tfile:versions.json\thashed\nGXJo3zcdDR+FxlQrGBZyzk0HC51tBmrK89/0Bn7i79X7Tvo2Lyw3NhAoLhPO1cp+YA4NM+4c0s9onE40PIcgAg==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
