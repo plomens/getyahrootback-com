@@ -740,14 +740,22 @@
     else if (e.key === "Escape" && !root.hidden) close();
   });
   root.addEventListener("click", function (e) { if (e.target === root) close(); });
-  var btn = document.createElement("button");
-  btn.type = "button";
-  btn.className = "cmd-btn";
-  btn.setAttribute("aria-label", "Open command palette ⌘K");
-  btn.textContent = "⌘K";
-  btn.addEventListener("click", open);
+  // Real search field in the top bar (the command palette stays available via Ctrl/Cmd+K).
+  var search = document.createElement("input");
+  search.type = "search";
+  search.className = "topbar-search";
+  search.placeholder = "Search the site…";
+  search.setAttribute("aria-label", "Search the site");
+  search.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      var q = (search.value || "").trim();
+      location.href = q ? "/search/?q=" + encodeURIComponent(q) : "/search/";
+    }
+  });
   var bar = document.querySelector(".topbar-in");
-  if (bar) bar.appendChild(btn);
+  if (bar) bar.appendChild(search);
+
+  // Command palette is still reachable via Ctrl/Cmd+K (handler above); no button needed now that the search bar is present.
   input.addEventListener("input", function () { render(input.value); });
   input.addEventListener("keydown", function (e) {
     if (e.key === "Enter") {

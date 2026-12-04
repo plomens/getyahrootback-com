@@ -1769,7 +1769,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
   background: var(--panel); transition: border-color .2s, transform .2s;
 }
 .start-card:hover { border-color: var(--green); transform: translateY(-2px); }
-.start-n { font: 700 12px var(--mono); color: var(--text); }
+.start-n { font: 700 12px var(--mono); color: #e9eef6; }
 .start-t { font: 700 16px var(--sans); color: var(--text); }
 .start-d { font-size: 13.5px; color: var(--text); line-height: 1.5; opacity: 0.78; }
 @media (max-width: 720px) {
@@ -3618,7 +3618,7 @@ body::after {
 .dl-grid > .dl-card:nth-child(5n+5), .doclist > .doclink:nth-child(5n+5) { --card-2-soft: var(--gold-soft); }
 
 /* the coloured card edges also tint their arrows/numbers */
-.start-card .start-n { text-shadow: 0 0 14px var(--card-hue-soft); }
+
 .doclink:hover .doclink-arrow { color: var(--card-hue); }
 .method-card .method-name { text-shadow: 0 0 18px var(--card-hue-soft); }
 
@@ -4495,13 +4495,14 @@ input[type="checkbox"]:focus-visible { outline: 2px solid var(--page-accent); ou
 @media (min-width: 1000px) {
   :root { --rail-w: 226px; }
   body { padding-left: var(--rail-w); padding-bottom: 48px; }
-  .topbar .logo { display: none; }
+  .topbar .logo { display: inline-flex; }
   .topbar-page {
     display: block; min-width: 0;
     font-size: 14px; font-weight: 700; letter-spacing: -.01em; color: var(--text);
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
-  .topbar-in { justify-content: space-between; }
+  .topbar-in { justify-content: flex-start; }
+  .topbar-in .cmd-btn { margin-left: auto; }
 
   .dock {
     position: fixed; inset: 0 auto 0 0; z-index: 60;
@@ -7665,4 +7666,12 @@ html[data-section="nethunter"] .content figure img {
   animation: none !important;
 }
 .cmd-btn { margin-left: 8px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel2); color: var(--dim); font: 600 12px var(--mono); cursor: pointer; }
+.topbar-search {
+  width: 220px; max-width: 40vw; padding: 7px 12px; border: 1px solid var(--border);
+  border-radius: 8px; background: var(--panel2); color: var(--text);
+  font: 400 13px var(--sans); outline: none; transition: border-color .15s, box-shadow .15s;
+}
+.topbar-search::placeholder { color: var(--dim); }
+.topbar-search:focus { border-color: var(--page-accent); box-shadow: 0 0 0 3px var(--page-accent-soft); }
+@media (max-width: 720px) { .topbar-search { width: 120px; max-width: 34vw; font-size: 12px; } }
 .cmd-btn:hover { color: var(--page-accent); border-color: var(--page-accent); }

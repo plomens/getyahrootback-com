@@ -64,8 +64,23 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self, head=False):
         raw = self.path.split("?")[0]
-        if raw in ("/__counter__", "/__downloads__"):
-            body = b'{"ok":true}'
+        if raw == "/__counter__":
+            body = b'{"total":45775,"today":893}'
+            self.send_response(200)
+            self.send_header("content-type", "application/json")
+            self.send_header("content-length", str(len(body)))
+            self.send_header("cache-control", "no-store")
+            self.end_headers()
+            if not head:
+                self.wfile.write(body)
+            return
+        if raw == "/__downloads__":
+            import json as _j
+            dl_path = Path("/tmp/dl.json")
+            if dl_path.is_file():
+                body = dl_path.read_bytes()
+            else:
+                body = b'{"ok":true}'
             self.send_response(200)
             self.send_header("content-type", "application/json")
             self.send_header("content-length", str(len(body)))

@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC = ROOT / "public"
-ASSETS = ("style.css", "site.js", "light.css", "downloads.js")
+ASSETS = ("style.css", "site.js", "light.css", "downloads.js", "visits.js")
 
 # style.css?v=147 -> style.css?v=<hash>
 PATTERNS = [
