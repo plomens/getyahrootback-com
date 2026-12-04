@@ -23,8 +23,16 @@
   overlay.appendChild(cap);
   document.body.appendChild(overlay);
 
+  function safeSrc(u) {
+    var s = String(u || "").trim();
+    if (s.charAt(0) === "/" && s.charAt(1) !== "/") return s;
+    if (/^https:\/\//i.test(s)) return s;
+    return "";
+  }
   function open(link) {
-    img.src = link.getAttribute("data-full") || link.getAttribute("href");
+    var src = safeSrc(link.getAttribute("data-full") || link.getAttribute("href"));
+    if (!src) return;
+    img.src = src;
     cap.textContent = link.getAttribute("data-cap") || "";
     overlay.classList.add("open");
   }

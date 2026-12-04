@@ -32,3 +32,15 @@ tools/compat-out/
 __pycache__/
 *.pyc
 tools/audit-out/
+build/
+dist/
+*.py[cod]
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+keystore.properties
+*.aab
+*.idsig
+.DS_Store

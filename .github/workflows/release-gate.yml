@@ -1,0 +1,138 @@
+# TEMPLATE: site-deploy release gate / SBOM / checksums / signing scaffolding
+# Owner-gated: signing, publish, key custody. NO real secrets/certs.
+# TODO(owner): review triggers, required checks, artifact paths, signing secrets.
+
+name: release-gate
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "tools/**"
+      - "public/assets/**"
+      - "public/downloads/**"
+      - ".github/workflows/release-gate.yml"
+  push:
+    branches: [main, master]
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+jobs:
+  release-gate:
+    name: Release gate (checks)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Python syntax check
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/release_gate.py tools/build_versions.py tools/check-version-drift.py tools/check_pack_integrity.py
+
+      - name: Version drift check
+        run: python3 tools/check-version-drift.py
+
+      - name: Pack/catalogue integrity check
+        run: python3 tools/check_pack_integrity.py
+        # TODO(owner): if catalogue/keys are not available in CI checkout, wire them or gate appropriately.
+
+      - name: Versions manifest freshness
+        run: python3 tools/build_versions.py --check
+
+      - name: Release gate (scaffold checks)
+        run: |
+          # TODO(owner): wire --sha256sums and --sbom to real release artifact paths.
+          python3 tools/release_gate.py --catalogue --version-drift
+
+  sbom:
+    name: SBOM generation (artifact)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: release-gate
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate SBOM
+        run: |
+          mkdir -p dist/release
+          # TODO(owner): if generate_sbom.py lives in unbolt-dev, vendor/call it here.
+          cat > dist/release/site-deploy.sbom.json <<'JSON'
+          {
+            "schema": "unbolt-sbom/1",
+            "name": "site-deploy",
+            "version": "",
+            "generated": "TODO-CI-TIMESTAMP",
+            "generator": "TEMPLATE: replace with tools/generate_sbom.py",
+            "components": []
+          }
+          JSON
+          echo "TODO(owner): replace placeholder SBOM with: python3 /path/to/generate_sbom.py --root . --format cyclonedx --out dist/release/site-deploy.sbom.cdx.json"
+
+      - name: Upload SBOM artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-deploy-sbom
+          path: dist/release/*.sbom*.json
+          if-no-files-found: error
+          retention-days: 30
+
+  checksums:
+    name: Checksums (artifact)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: sbom
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download SBOM artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: site-deploy-sbom
+          path: dist/release
+
+      - name: Generate SHA256SUMS
+        run: |
+          set -euo pipefail
+          cd dist/release
+          # TODO(owner): include real release artifacts (downloads, manifests, SBOM, signatures).
+          sha256sum *.json > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Upload checksum artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-deploy-checksums
+          path: dist/release/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 30
+
+  signing-placeholder:
+    name: Signing / attestation (OWNER-GATED PLACEHOLDER)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    needs: [sbom, checksums]
+    if: ${{ false }} # TODO(owner): enable after secrets/certs and signing policy are provisioned.
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sign manifest/artifacts (placeholder)
+        env:
+          SIGNING_KEY_ID: ${{ secrets.SIGNING_KEY_ID }}       # TODO(owner)
+          SIGNING_PRIVATE_KEY: ${{ secrets.SIGNING_PRIVATE_KEY }} # TODO(owner)
+        run: |
+          echo "OWNER-GATED: configure manifest/artifact signing keys; do not commit secrets."
+          echo "Expected: signed versions.json/manifest, artifact signatures, SBOM attestation."
+          exit 1

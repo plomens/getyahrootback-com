@@ -4,16 +4,16 @@
   "channel": "stable",
   "tools": {
     "unbolt-hub": {
-      "version": "0.18.3",
-      "notes": "Hub 3.4.24 - local /__counter__ endpoint (no 404s), spectrum dock, springy motion.",
+      "version": "0.19.1",
+      "notes": "Hub 3.4.48 \u2014 desktop updates now require a signed manifest (minisign, fail closed); bundled site refreshed to the current build.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
-      "desktopVersion": "3.4.36",
+      "desktopVersion": "3.4.48",
       "apk": {
-        "file": "downloads/UnboltHub-0.18.3.apk",
-        "version": "0.18.3"
+        "file": "downloads/UnboltHub-0.19.1-release.apk",
+        "version": "0.19.1"
       },
       "deb": {
-        "file": "downloads/hub-qt_3.4.36_all.deb"
+        "file": "downloads/hub-qt_3.4.48_all.deb"
       },
       "exe": {
         "file": "downloads/UnboltHub-setup.exe"
@@ -30,7 +30,7 @@
       "notes": "RootForge 3.4.41 - single-use confirmation tokens, read-only shell guard, action allow-lists, springy dock/page motion.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge/archive/vol5.tar.gz",
       "deb": {
-        "file": "downloads/rootforge-qt_3.4.52_all.deb"
+        "file": "downloads/rootforge-qt_3.4.61_all.deb"
       },
       "exe": {
         "file": "downloads/RootForge-setup.exe"
@@ -41,14 +41,14 @@
         "Device-matched root matrix, unlock wizard and firmware flash.",
         "Verified-boot, SELinux, Zygisk and module status on the overview."
       ],
-      "desktopVersion": "3.4.52"
+      "desktopVersion": "3.4.61"
     },
     "orbit": {
       "version": "3.3.67",
       "notes": "Orbit 3.3.57 - PolyQon-style per-tab dock hues and tinted card rims, FUS re-auth, watcher, async reads.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/orbit/archive/vol5.tar.gz",
       "deb": {
-        "file": "downloads/orbit-qt_3.3.67_all.deb"
+        "file": "downloads/orbit-qt_3.3.72_all.deb"
       },
       "exe": {
         "file": "downloads/Orbit-setup.exe"
@@ -59,7 +59,7 @@
         "Flat seamless shell with accent cards and recent activity.",
         "Direct FUS download, decryption and per-partition extraction, no account."
       ],
-      "desktopVersion": "3.3.67"
+      "desktopVersion": "3.3.72"
     },
     "polyqon-xposed": {
       "version": "0.9.78",
@@ -76,16 +76,16 @@
       "apkVersion": "0.9.77"
     },
     "polyqon": {
-      "version": "0.9.441",
+      "version": "0.9.474",
       "notes": "PolyQon desktop 4.1.2 - phone-identical dock, viewport width fix, compact APK cards.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
-      "desktopVersion": "4.1.11",
+      "desktopVersion": "4.1.16",
       "apk": {
-        "file": "downloads/polyqon-app-0.9.441-webview.apk",
-        "version": "0.9.441"
+        "file": "downloads/polyqon-app-0.9.474-webview.apk",
+        "version": "0.9.474"
       },
       "deb": {
-        "file": "downloads/polyqon-qt_4.1.11_all.deb"
+        "file": "downloads/polyqon-qt_4.1.16_all.deb"
       },
       "exe": {
         "file": "downloads/PolyQon-setup.exe"
@@ -98,27 +98,26 @@
       "apkVersion": "0.9.400"
     },
     "unbolt-home": {
-      "version": "0.21.52",
-      "notes": "Unbolt Home 0.21.52 \u2014 Dock settings page card spacing, family-consistent design.",
+      "version": "0.21.55",
+      "notes": "Unbolt Home 0.21.55 \u2014 Android 12+ data-extraction rules scoped (cloud backup keeps layout DB + prefs; device transfer carries full state).",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
       "apk": {
-        "file": "downloads/UnboltHome-0.21.52-release.apk",
-        "version": "0.21.52"
+        "file": "downloads/UnboltHome-0.21.55-release.apk",
+        "version": "0.21.55"
       },
       "whatsNew": [
-        "Four app-icon looks, switched live from Appearance.",
-        "A header title that names the tab you are on.",
-        "A tutorial on first launch, replayable from More."
+        "Android 12+ backup scoping: only layout data and prefs leave the device.",
+        "Device-to-device transfer still restores the full launcher."
       ],
-      "apkVersion": "0.21.51"
+      "apkVersion": "0.21.55"
     },
     "unbolt-manager": {
-      "version": "1.1.80",
+      "version": "1.1.92",
       "notes": "Unbolt Manager 1.1.65 \u2014 fixes the automatic re-root reboot loop: boot stages are now opt-in and no soft reboot is issued when they are disabled.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
       "apk": {
-        "file": "downloads/UnboltManager-1.1.80-release.apk",
-        "version": "1.1.80"
+        "file": "downloads/UnboltManager-1.1.92-release.apk",
+        "version": "1.1.92"
       },
       "whatsNew": [
         "Boot stages stay opt-in, so automatic re-root no longer triggers a soft-reboot loop.",
@@ -127,6 +126,30 @@
         "Xposed repo rows show each module's summary before you open it."
       ],
       "apkVersion": "1.1.65"
+    },
+    "unbolt-dev": {
+      "version": "1.2.8",
+      "apk": {
+        "file": "downloads/UnboltDev-1.2.8-release.apk",
+        "version": "1.2.8"
+      },
+      "notes": ""
+    },
+    "unpaq": {
+      "version": "0.1.20",
+      "apk": {
+        "file": "downloads/com.unbolt.unpaq-0.1.20.apk",
+        "version": "0.1.20"
+      },
+      "notes": ""
+    },
+    "stemcell": {
+      "version": "0.10.1",
+      "apk": {
+        "file": "downloads/stemcell-app-0.10.1-owner.apk",
+        "version": "0.10.1"
+      },
+      "notes": ""
     }
   }
 }

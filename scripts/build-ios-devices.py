@@ -2,8 +2,8 @@
 """Build the Apple/iPhone device wiki under /ios/devices/.
 
 Data sources (nothing is typed in by hand):
-  /tmp/opencode/ipsw-cache/devices.json        ipsw.me v4 device list (cache)
-  /tmp/opencode/ipsw-cache/<identifier>.json   ipsw.me v4 firmware list per device (cache)
+  /tmp/unbolt/ipsw-cache/devices.json        ipsw.me v4 device list (cache)
+  /tmp/unbolt/ipsw-cache/<identifier>.json   ipsw.me v4 firmware list per device (cache)
 
 Outputs:
   public/ios/devices/devices.json              dataset, one entry per iPhone
@@ -24,7 +24,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "ios" / "devices"
-CACHE = pathlib.Path("/tmp/opencode/ipsw-cache")
+CACHE = pathlib.Path("/tmp/unbolt/ipsw-cache")
 DEVICES = CACHE / "devices.json"
 
 # Reuse the shipped iOS page shell (head, dock, topbar, footer) verbatim.

@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html data-section="crucible" lang="en" data-theme="hub">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
+    <title>Crucible — firmware workbench | Unbolt Inc.</title>
+    <meta name="description" content="Crucible is an in-development desktop workbench for firmware reverse engineering, bug hunting, and device repair research. Evidence-first commands for EDL/Sahara/Firehose, firmware unpacking, Ghidra/capstone analysis, emulation, fuzzing, and diffing.">
+    <meta property="og:title" content="Crucible — Firmware Workbench | Unbolt Inc.">
+    <meta property="og:description" content="An in-development firmware workbench for bug hunters and developers: acquire, unpack, reverse, emulate, fuzz, and diff — with evidence attached to every result.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
+    <meta property="og:site_name" content="Unbolt Inc.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:url" content="https://www.getyahrootback.com/crucible/">
+    <link rel="stylesheet" href="/assets/style.css?v=4f44b5bd">
+  <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+  <script src="/assets/theme.js?v=4fdab31e"></script>
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <meta name="theme-color" content="#120506">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
+    <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
+    <meta name="color-scheme" content="dark light">
+    <link rel="apple-touch-icon" href="/assets/icon-192.png">
+    <link rel="canonical" href="https://www.getyahrootback.com/crucible/">
+  <link rel="stylesheet" href="/assets/perf.css?v=03442ee3f4">
+<style>
+  /* Crucible volcanic theme — scoped to this page */
+  html[data-section="crucible"] {
+    --lava: #ff5a3a;
+    --lava-soft: rgba(255, 90, 58, 0.28);
+    --page-accent: #ff6a4a;
+    --page-accent-soft: rgba(255, 90, 58, 0.22);
+    --page-accent-2: #ffb347;
+    --page-accent-2-soft: rgba(255, 179, 71, 0.2);
+  }
+  html[data-section="crucible"] body {
+    background:
+      radial-gradient(1200px 520px at 50% 115%, rgba(255, 72, 28, 0.18), transparent 68%),
+      radial-gradient(900px 420px at 20% -10%, rgba(120, 24, 12, 0.16), transparent 62%),
+      linear-gradient(180deg, #090304 0%, #120507 38%, #1a0806 72%, #120405 100%);
+    background-color: #090304;
+  }
+  html[data-section="crucible"] body::before {
+    background:
+      radial-gradient(60% 38% at 50% 108%, rgba(255, 86, 30, 0.55), rgba(255, 52, 18, 0.18) 38%, transparent 72%),
+      radial-gradient(34% 22% at 50% 98%, rgba(255, 180, 80, 0.22), transparent 70%),
+      radial-gradient(24% 18% at 28% 100%, rgba(255, 70, 24, 0.2), transparent 72%),
+      radial-gradient(22% 16% at 72% 100%, rgba(255, 70, 24, 0.18), transparent 72%),
+      radial-gradient(46% 46% at 18% 22%, rgba(120, 20, 12, 0.18), transparent 72%),
+      radial-gradient(42% 42% at 82% 18%, rgba(80, 16, 10, 0.14), transparent 72%);
+    filter: blur(18px) saturate(1.15);
+    opacity: 0.95;
+    animation: crucible-lava-pulse 14s ease-in-out infinite alternate;
+  }
+  @keyframes crucible-lava-pulse {
+    0%   { transform: translate(0, 0) scale(1); opacity: 0.88; }
+    50%  { transform: translate(-1.5%, -1%) scale(1.03); opacity: 1; }
+    100% { transform: translate(1.5%, 0.5%) scale(1.05); opacity: 0.92; }
+  }
+  html[data-section="crucible"] body::after {
+    background-image:
+      linear-gradient(rgba(255, 74, 42, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 74, 42, 0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse 85% 75% at 50% 35%, #000 30%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 35%, #000 30%, transparent 100%);
+    opacity: 0.7;
+  }
+  html[data-section="crucible"] .aurora-particles {
+    background-image:
+      radial-gradient(2px 2px at 12% 28%, rgba(255, 120, 60, 0.85), transparent),
+      radial-gradient(1.5px 1.5px at 34% 62%, rgba(255, 86, 40, 0.75), transparent),
+      radial-gradient(2.5px 2.5px at 56% 18%, rgba(255, 190, 90, 0.75), transparent),
+      radial-gradient(1.5px 1.5px at 71% 44%, rgba(255, 70, 30, 0.7), transparent),
+      radial-gradient(2px 2px at 88% 72%, rgba(255, 140, 60, 0.65), transparent),
+      radial-gradient(1.5px 1.5px at 24% 84%, rgba(255, 95, 45, 0.7), transparent),
+      radial-gradient(2px 2px at 44% 38%, rgba(255, 160, 70, 0.55), transparent),
+      radial-gradient(1.5px 1.5px at 64% 88%, rgba(255, 80, 35, 0.7), transparent),
+      radial-gradient(2px 2px at 8% 55%, rgba(255, 110, 50, 0.55), transparent),
+      radial-gradient(1.5px 1.5px at 50% 8%, rgba(255, 180, 90, 0.6), transparent),
+      radial-gradient(2px 2px at 92% 38%, rgba(255, 90, 40, 0.65), transparent),
+      radial-gradient(1.5px 1.5px at 78% 92%, rgba(255, 120, 50, 0.55), transparent);
+    animation: crucible-embers 5s ease-in-out infinite alternate;
+    opacity: 0.9;
+  }
+  @keyframes crucible-embers {
+    0%   { opacity: 0.45; transform: translateY(0); }
+    50%  { opacity: 0.85; transform: translateY(-6px); }
+    100% { opacity: 0.55; transform: translateY(-2px); }
+  }
+  .crucible-bg {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .crucible-bg svg {
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: min(52vh, 560px);
+    display: block;
+  }
+  .crucible-bg .lava-glow {
+    position: absolute;
+    left: -10%;
+    right: -10%;
+    bottom: -8%;
+    height: 42vh;
+    background:
+      radial-gradient(55% 70% at 50% 100%, rgba(255, 120, 40, 0.18), transparent 70%),
+      radial-gradient(35% 55% at 35% 100%, rgba(255, 60, 20, 0.16), transparent 72%),
+      radial-gradient(35% 55% at 65% 100%, rgba(255, 60, 20, 0.14), transparent 72%);
+    filter: blur(2px);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html[data-section="crucible"] body::before,
+    html[data-section="crucible"] .aurora-particles { animation: none; }
+  }
+  /* Keep readable if the explicit Paper skin is selected */
+  html[data-section="crucible"][data-skin="paper"] body {
+    background:
+      radial-gradient(1200px 520px at 50% 115%, rgba(255, 120, 70, 0.12), transparent 68%),
+      linear-gradient(180deg, #fff8f5 0%, #fff1eb 55%, #ffe8df 100%);
+    background-color: #fff8f5;
+  }
+  html[data-section="crucible"][data-skin="paper"] body::before { opacity: 0.35; filter: blur(20px) saturate(0.8); }
+  html[data-section="crucible"][data-skin="paper"] body::after { opacity: 0.25; }
+  html[data-section="crucible"][data-skin="paper"] .aurora-particles { opacity: 0.35; }
+  html[data-section="crucible"][data-skin="paper"] .crucible-bg { opacity: 0.45; }
+  html[data-section="crucible"][data-skin="paper"] .dl-card {
+    background: linear-gradient(180deg, rgba(255,255,255,0.82), rgba(255,244,240,0.88));
+    border-color: rgba(180, 60, 40, 0.2);
+  }
+
+  .cards { display: grid; gap: 28px; margin: 26px 0 18px; }
+  .cards .dl-card { padding: 24px 26px; }
+  .cards .dl-card .dl-lead { margin: 6px 0 12px; }
+  .cards .dl-card .dl-chips { margin: 0 0 14px; gap: 8px; }
+  .cards .features { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
+  .cards .features li { color: var(--dim); line-height: 1.6; }
+  .cards .features strong { color: var(--text); }
+  html[data-section="crucible"] .dl-card {
+    background: linear-gradient(180deg, rgba(26, 10, 10, 0.72), rgba(18, 7, 8, 0.78));
+    border-color: rgba(125, 28, 20, 0.45);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 120, 80, 0.05);
+  }
+  html[data-section="crucible"] .dl-card:hover {
+    border-color: rgba(255, 90, 58, 0.55);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.34), 0 0 28px rgba(255, 74, 42, 0.12);
+  }
+  html[data-section="crucible"] .callout {
+    background: linear-gradient(180deg, rgba(42, 14, 10, 0.55), rgba(24, 8, 8, 0.6));
+    border-color: rgba(255, 90, 58, 0.28);
+  }
+  html[data-section="crucible"] .content h1,
+  html[data-section="crucible"] .content h2 { text-shadow: 0 0 24px rgba(255, 60, 24, 0.08); }
+
+  /* Refined content layout */
+  .eyebrow {
+    margin: 0 0 8px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--page-accent, #ff6a4a);
+  }
+  .lead {
+    font-size: 1.12rem;
+    line-height: 1.7;
+    color: var(--text);
+    max-width: 62ch;
+    margin: 0 0 10px;
+  }
+  .status-line { margin: 0 0 20px; max-width: 62ch; }
+  .principle-callout { margin: 18px 0 28px; }
+  .principle-callout p { margin: 0; }
+  .cards-2 { grid-template-columns: 1fr; }
+  @media (min-width: 860px) {
+    .cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .cards .features code,
+  .content p code, .content li code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    font-size: 0.92em;
+    padding: 0.12em 0.38em;
+    border-radius: 4px;
+    background: rgba(255, 90, 58, 0.1);
+    border: 1px solid rgba(255, 90, 58, 0.16);
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .terminal-block {
+    margin: 16px 0 8px;
+    border-radius: 10px;
+    border: 1px solid rgba(125, 28, 20, 0.5);
+    background: linear-gradient(180deg, rgba(18, 8, 8, 0.92), rgba(12, 5, 6, 0.96));
+    box-shadow: inset 0 1px 0 rgba(255, 120, 80, 0.04);
+    overflow-x: auto;
+  }
+  .terminal-block pre {
+    margin: 0;
+    padding: 18px 20px;
+    background: transparent;
+    border: 0;
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+  .terminal-block code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    color: #f2e8e6;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    white-space: pre;
+  }
+  .t-dim { color: #b89a93; }
+  .t-arg { color: #ffb347; }
+  .rule-list li { margin: 10px 0; line-height: 1.6; }
+  .content h2 { margin-top: 34px; }
+  .callout strong, .content strong { color: var(--text); }
+
+  /* Paper skin readability */
+  html[data-section="crucible"][data-skin="paper"] .eyebrow { color: #b33a22; }
+  html[data-section="crucible"][data-skin="paper"] .lead { color: #241412; }
+  html[data-section="crucible"][data-skin="paper"] .cards .features code,
+  html[data-section="crucible"][data-skin="paper"] .content p code,
+  html[data-section="crucible"][data-skin="paper"] .content li code {
+    background: rgba(180, 60, 40, 0.08);
+    border-color: rgba(180, 60, 40, 0.18);
+    color: #2a1412;
+  }
+  html[data-section="crucible"][data-skin="paper"] .terminal-block {
+    background: linear-gradient(180deg, #fffaf8, #fff3ef);
+    border-color: rgba(180, 60, 40, 0.22);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  }
+  html[data-section="crucible"][data-skin="paper"] .terminal-block code { color: #2a1412; }
+  html[data-section="crucible"][data-skin="paper"] .t-dim { color: #7a5a55; }
+  html[data-section="crucible"][data-skin="paper"] .t-arg { color: #b34700; }
+  @media (prefers-reduced-motion: reduce) {
+    .terminal-block, .dl-card { transition: none; }
+  }
+</style>
+</head>
+  <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+        <div class="crucible-bg" aria-hidden="true">
+      <div class="lava-glow"></div>
+      <svg viewBox="0 0 1440 560" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="crucible-rock" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#2a100d" stop-opacity="0.92"/>
+            <stop offset="55%" stop-color="#140706" stop-opacity="0.96"/>
+            <stop offset="100%" stop-color="#090304" stop-opacity="0.98"/>
+          </linearGradient>
+          <linearGradient id="crucible-lava" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#fff0c0" stop-opacity="0.95"/>
+            <stop offset="18%" stop-color="#ffb347" stop-opacity="0.95"/>
+            <stop offset="45%" stop-color="#ff5a2a" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#ff2a12" stop-opacity="0.0"/>
+          </linearGradient>
+          <linearGradient id="crucible-lava-flow" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ffd27a" stop-opacity="0.9"/>
+            <stop offset="30%" stop-color="#ff6a2e" stop-opacity="0.85"/>
+            <stop offset="100%" stop-color="#ff3418" stop-opacity="0"/>
+          </linearGradient>
+          <filter id="crucible-glow" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="6" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+          <filter id="crucible-glow-soft" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="12" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- distant ridge -->
+        <path d="M0,560 L0,360 L80,332 L150,350 L230,286 L320,330 L410,250 L500,320 L590,270 L690,210 L760,250 L860,190 L940,240 L1040,200 L1120,260 L1220,230 L1320,300 L1440,270 L1440,560 Z" fill="rgba(34,10,10,0.42)"/>
+
+        <!-- main volcano -->
+        <path d="M0,560 L0,430 L70,418 L150,392 L250,410 L360,360 L470,388 L560,332 L640,360 L720,285 L790,318 L860,250 C885,235 905,232 930,245 C955,232 975,235 1000,250 L1070,318 L1140,360 L1220,332 L1310,388 L1440,360 L1440,560 Z" fill="url(#crucible-rock)"/>
+
+        <!-- crater rim glow -->
+        <path d="M860,250 C885,235 905,232 930,245 C955,232 975,235 1000,250 L985,258 C965,246 950,244 930,254 C910,244 895,246 875,258 Z" fill="#ffb05a" opacity="0.9" filter="url(#crucible-glow)"/>
+        <!-- crater lava pool -->
+        <path d="M875,258 C895,246 910,244 930,254 C950,244 965,246 985,258 L972,272 C958,262 944,260 930,266 C916,260 902,262 888,272 Z" fill="url(#crucible-lava)" filter="url(#crucible-glow-soft)" opacity="0.95"/>
+
+        <!-- lava flows -->
+        <path d="M923,262 C918,300 910,332 902,372 C894,410 880,442 862,486 C852,510 846,532 844,560" fill="none" stroke="url(#crucible-lava-flow)" stroke-width="10" stroke-linecap="round" filter="url(#crucible-glow-soft)" opacity="0.75"/>
+        <path d="M923,262 C918,300 910,332 902,372 C894,410 880,442 862,486 C852,510 846,532 844,560" fill="none" stroke="url(#crucible-lava)" stroke-width="3.5" stroke-linecap="round" filter="url(#crucible-glow)" opacity="0.95"/>
+        <path d="M937,262 C942,304 952,338 962,376 C972,414 992,448 1012,486 C1024,512 1032,534 1036,560" fill="none" stroke="url(#crucible-lava-flow)" stroke-width="8" stroke-linecap="round" filter="url(#crucible-glow-soft)" opacity="0.62"/>
+        <path d="M937,262 C942,304 952,338 962,376 C972,414 992,448 1012,486 C1024,512 1032,534 1036,560" fill="none" stroke="url(#crucible-lava)" stroke-width="3" stroke-linecap="round" filter="url(#crucible-glow)" opacity="0.9"/>
+
+        <!-- fissures -->
+        <g stroke="#ff6a2e" stroke-linecap="round" fill="none" filter="url(#crucible-glow)" opacity="0.75">
+          <path d="M700,398 L718,418 L712,442 L728,468" stroke-width="2.2"/>
+          <path d="M1118,392 L1102,418 L1110,444 L1094,470" stroke-width="2"/>
+          <path d="M520,448 L536,468 L530,492 L542,520" stroke-width="1.8" opacity="0.7"/>
+          <path d="M1240,442 L1226,464 L1232,490 L1220,520" stroke-width="1.8" opacity="0.65"/>
+        </g>
+
+        <!-- foreground lava base -->
+        <path d="M0,560 L0,500 C90,486 170,494 250,486 C360,474 430,492 520,484 C640,472 700,496 790,488 C840,484 860,498 900,510 C940,522 980,516 1040,500 C1120,478 1210,488 1310,478 C1360,474 1400,480 1440,488 L1440,560 Z" fill="rgba(30,8,6,0.72)"/>
+        <path d="M0,560 L0,530 C120,520 220,528 340,522 C460,514 560,534 680,526 C760,520 820,534 900,542 C980,550 1060,536 1160,528 C1260,520 1350,526 1440,532 L1440,560 Z" fill="rgba(18,5,5,0.9)"/>
+        <!-- lava seam along base -->
+        <path d="M0,542 C140,534 240,544 360,536 C500,526 620,548 760,538 C860,530 940,552 1060,542 C1180,532 1300,540 1440,536" fill="none" stroke="rgba(255,90,40,0.35)" stroke-width="2.5" filter="url(#crucible-glow-soft)"/>
+        <path d="M0,542 C140,534 240,544 360,536 C500,526 620,548 760,538 C860,530 940,552 1060,542 C1180,532 1300,540 1440,536" fill="none" stroke="rgba(255,176,80,0.22)" stroke-width="1.2"/>
+      </svg>
+    </div>
+    <header class="topbar">
+      <div class="topbar-in">
+        <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
+        <span class="live" title="active research">live<span class="led"></span></span>
+</div>
+</header>
+    <main class="page" id="main-content">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Crucible</span></nav>
+
+  <article class="content">
+    <p class="eyebrow">Firmware workbench</p>
+    <h1>Crucible</h1>
+    <p class="lead">A desktop workbench for firmware reverse engineering, bug hunting, and device repair research. One command surface, with the evidence attached to the result.</p>
+    <p class="muted small status-line"><strong>Status: in active development, not released.</strong> Commands and interfaces are moving. What’s below describes real capabilities in the tree, not a finished product pitch.</p>
+
+    <div class="callout crucible-warning" role="note">
+      <p><strong>⚠ Powerful tool — experienced users only.</strong> Crucible reads and writes firmware, touches partitions, AVB and EDL loaders, and can brick a phone. It is built for firmware and security engineers who understand those terms. If you are not sure what a partition, an AVB footer or an EDL loader is, do not run it.</p>
+    </div>
+
+    <div class="callout principle-callout" role="note">
+      <p><strong>Evidence before opinion.</strong> Crucible is built around a simple rule: a command does one provable thing and prints what it used &mdash; path, hash, raw output, or observed device state. If a step can’t be proven, it should say so.</p>
+    </div>
+
+    <h2>Built for the people doing the work</h2>
+    <p class="muted">Firmware bug hunters, developers, and testers don’t need another dashboard full of adjectives. They need a bench that keeps acquisition, inspection, reversing, and verification close together, with outputs they can rerun and cite.</p>
+    <div class="cards cards-2">
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Bug hunters</h3><span class="dl-tag">attack surface</span></div>
+        <p class="dl-lead">Map reachable surfaces, carve interesting blobs, sweep call arguments, emulate target functions, and run mutation or coverage-guided harnesses where the target allows it. Diff firmware trees across SMRs and keep CVE/PoC lookups local and explicit.</p></article>
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Firmware developers</h3><span class="dl-tag">build &amp; inspect</span></div>
+        <p class="dl-lead">Unpack Samsung/Android images, inspect AVB, GPT, PIT, UEFI volumes, boot images, sparse images, and partition layouts. Compare image sets, verify hashes, and keep notes tied to the artifact you actually touched.</p></article>
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Test &amp; validation</h3><span class="dl-tag">repeatable checks</span></div>
+        <p class="dl-lead">Turn one-off shell archaeology into named commands and chains. Capture manifests, passports, reports, and signed evidence so a test run can be repeated instead of retold from memory.</p></article>
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Reversing &amp; debugging</h3><span class="dl-tag">trace</span></div>
+        <p class="dl-lead">Move between raw bytes and code paths: strings, entropy, hex, disassembly, xrefs, call graphs, backward slices, Ghidra refs/decomp, and Unicorn emulation when you need to watch a function behave.</p></article>
+    </div>
+
+    <h2>What the workbench covers</h2>
+    <p class="muted">The command surface is broad on purpose. Firmware work rarely stays in one lane; a useful bench has to follow the artifact.</p>
+    <div class="cards">
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Acquire &amp; map</h3><span class="dl-tag">transport</span></div>
+        <p class="dl-lead">Device snapshots, passports, partition maps, GPT/PIT parsing, and transport paths for EDL/Sahara/Firehose and Odin/LOKE workflows. Reads and dumps are treated as evidence-producing operations, not opaque black boxes.</p>
+        <ul class="features">
+          <li><strong>Examples:</strong> <code>devices</code>, <code>probe</code>, <code>passport</code>, <code>partmap</code>, <code>gpt</code>, <code>pit</code>, <code>dump</code>, <code>sahara</code>, <code>fh</code>, <code>odin</code></li>
+        </ul>
+      </article>
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Unpack &amp; inspect</h3><span class="dl-tag">artifacts</span></div>
+        <p class="dl-lead">Tear down firmware containers and inspect the pieces that matter: Samsung <code>tar.md5</code>, sparse images, super/EROFS, boot images, AVB vbmeta, UEFI firmware volumes, cert chains, and carved embedded ELFs.</p>
+        <ul class="features">
+          <li><strong>Examples:</strong> <code>fw unpack</code>, <code>unpack</code>, <code>raw</code>, <code>avb</code>, <code>fv</code>, <code>carve</code>, <code>entropy</code>, <code>strings</code>, <code>scan</code>, <code>hexdump</code></li>
+        </ul>
+      </article>
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Reverse &amp; trace</h3><span class="dl-tag">analysis</span></div>
+        <p class="dl-lead">Go from bytes to control flow. Headless Ghidra refs, decompilation, and call maps sit next to capstone disassembly/xrefs, prologue harvesting, backward slices, argument sweeps, import resolution, and persistent annotations.</p>
+        <ul class="features">
+          <li><strong>Examples:</strong> <code>ghidra-refs</code>, <code>decomp</code>, <code>map</code>, <code>find</code>, <code>where</code>, <code>xref</code>, <code>adis</code>, <code>slice</code>, <code>sweep</code>, <code>annotate</code></li>
+        </ul>
+      </article>
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Emulate, fuzz, diff</h3><span class="dl-tag">behavior</span></div>
+        <p class="dl-lead">Run a function under Unicorn with crafted registers and memory. Use mutation/coverage-guided harnesses, swarm inputs across workers, and diff firmware trees or image sets when you need to know what changed between builds or SMRs.</p>
+        <ul class="features">
+          <li><strong>Examples:</strong> <code>emu</code>, <code>harness</code>, <code>fuzz</code>, <code>fuzz-cgf</code>, <code>swarm</code>, <code>smrdiff</code>, <code>imgdiff</code>, <code>bindiff</code></li>
+        </ul>
+      </article>
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Trustlets &amp; platform security</h3><span class="dl-tag">TEE / boot chain</span></div>
+        <p class="dl-lead">Inspect trustlet artifacts, RPMB frames, DMC/VaultKeeper state, verified-boot device-state installers, cert chains, and SELinux policy surfaces. The goal is to make sensitive platform components observable before anyone makes claims about them.</p>
+        <ul class="features">
+          <li><strong>Examples:</strong> <code>ta</code>, <code>tasplit</code>, <code>tainfo</code>, <code>rpmb</code>, <code>dmc</code>, <code>vbdev</code>, <code>certchain</code>, <code>selinuxlint</code></li>
+        </ul>
+      </article>
+      <article class="dl-card"><div class="dl-card-head"><h3 class="dl-name">Evidence &amp; repeatability</h3><span class="dl-tag">records</span></div>
+        <p class="dl-lead">Hash manifests, reports, signed in-toto evidence, device passports, and dated notes. The point isn’t to generate paperwork; it’s to make a finding defensible when you come back to it a week later.</p>
+        <ul class="features">
+          <li><strong>Examples:</strong> <code>manifest</code>, <code>report</code>, <code>evidence</code>, <code>passport</code>, <code>note</code>, <code>recall</code>, <code>audit</code></li>
+        </ul>
+      </article>
+    </div>
+
+    <h2>What it looks like in practice</h2>
+    <p class="muted">The interface is CLI-first. Commands are meant to be composed, scripted, and read later without guessing what happened.</p>
+    <div class="terminal-block" role="region" aria-label="Example Crucible commands">
+<pre><code><span class="t-dim">$</span> crucible identify <span class="t-arg">prog_firehose.elf</span>
+<span class="t-dim">$</span> crucible dump <span class="t-arg">-p abl_a -o abl_a.img</span>
+<span class="t-dim">$</span> crucible avb <span class="t-arg">vbmeta.img</span>
+<span class="t-dim">$</span> crucible ghidra-refs <span class="t-arg">abl.elf 0x401234</span>
+<span class="t-dim">$</span> crucible emu <span class="t-arg">target.elf --at 0x401234 --arg x0=0x41414141</span>
+<span class="t-dim">$</span> crucible smrdiff <span class="t-arg">smr-apr/ smr-may/</span></code></pre>
+    </div>
+    <p class="muted small">Examples above are illustrative command shapes; exact arguments depend on the target, image, and transport.</p>
+
+    <h2>Design rules</h2>
+    <ul class="rule-list">
+      <li><strong>One command, one question.</strong> Compose small tools instead of hiding behavior inside a monolith.</li>
+      <li><strong>Evidence before opinion.</strong> Paths, hashes, offsets, raw output, and observed state come first.</li>
+      <li><strong>No fake certainty.</strong> A missing tool, unknown format, or unproven step should be reported plainly.</li>
+      <li><strong>Writes are deliberate.</strong> Destructive or device-writing paths are gated; read-only inspection is the default posture.</li>
+    </ul>
+
+    <h2>Boundaries</h2>
+    <p class="muted">Crucible is for legitimate firmware research, development, testing, debugging, and owner-authorized repair work. It is not a bypass kit.</p>
+    <ul>
+      <li>No FRP, activation-lock, IMEI, or credential bypass work.</li>
+      <li>No paid-tool piracy or stolen material.</li>
+      <li>No “magic one-click unlock” claims for locked or protected devices.</li>
+      <li>No secrets, private keys, or account data published in docs or evidence packs.</li>
+    </ul>
+    <p class="muted small">For device-specific guidance, start with the <a href="/devices/">device wiki</a> and <a href="/methods/">rooting methods</a>. For the broader Unbolt tool stack, see <a href="/programs/">Programs</a> and <a href="/downloads/">Downloads</a>.</p>
+  
+        <section class="page-next" aria-label="Next">
+          <h2>Next</h2>
+          <p><a href="/downloads/">downloads</a> · <a href="/research/">research</a> · <a href="/start/">start here</a></p>
+        </section>
+</article>
+</main>
+
+    <nav class="dock" id="dock" aria-label="Primary">
+  <div class="rail-sec" aria-hidden="true">Start</div>
+  <a data-dock="home" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Home</span></a>
+  <a data-dock="devices" data-submenu="devices" aria-haspopup="true" aria-controls="dock-devices-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Devices</span></a>
+  <div class="dock-sub" id="dock-devices-sub" role="navigation" aria-label="Devices" hidden>
+    <a href="/devices/">Device wiki</a>
+    <a href="/devices/plug-in/">Plug in & identify</a>
+    <a href="/devices/compare/">Compare devices</a>
+    <a href="/devices/verified/">Verified only</a>
+    <a href="/devices/submit/">Submit / correct</a>
+  </div>
+  <div class="rail-sec" aria-hidden="true">Tools</div>
+  <a data-dock="guides" data-submenu="guides" aria-haspopup="true" aria-controls="dock-guides-sub" href="/methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/></svg><span class="dock-label">Guides</span></a>
+  <div class="dock-sub" id="dock-guides-sub" role="navigation" aria-label="Guides" hidden>
+    <a href="/methods/">Root methods</a>
+    <a href="/root-payloads/">Root payloads</a>
+    <a href="/root-tips/">Root tips</a>
+    <a href="/firmware/">Firmware</a>
+    <a href="/adb/">ADB reference</a>
+    <a href="/troubleshoot/">Troubleshooting</a>
+    <a href="/glossary/">Glossary</a>
+    <a href="/ios/">iOS lab</a>
+  </div>
+  <a data-dock="downloads" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Downloads" hidden>
+    <a href="/apks/">Android apps</a>
+    <a href="/programs/">Desktop programs</a>
+    <a href="/tools/">Tool pages</a>
+    <a href="/edl/">EDL / firehose loaders</a>
+    <a href="/downloads/">All downloads</a>
+    <a href="/downloads/SHA256SUMS.txt">Checksums</a>
+  </div>
+  <a data-dock="projects" data-submenu="projects" aria-haspopup="true" aria-controls="dock-projects-sub" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8M9 3v4l-4 11a2 2 0 0 0 1.9 2.6h10.2A2 2 0 0 0 19 18l-4-11V3"/></svg><span class="dock-label">Projects</span></a>
+  <div class="dock-sub" id="dock-projects-sub" role="navigation" aria-label="Projects" hidden>
+    <a href="/fold6/">Fold 6</a>
+    <a href="/rabbit-r1/">Rabbit R1</a>
+    <a href="/r1-journey/">R1 journey</a>
+    <a href="/nethunter/">NetHunter</a>
+    <a href="/stemcell/">Stemcell</a>
+    <a href="/packs/">Design packs</a>
+    <a href="/journeys/">Journeys</a>
+    <a href="/status/">Unlock status</a>
+  </div>
+  <a data-dock="crucible" href="/crucible/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7 15h10"/></svg><span class="dock-label">Crucible</span></a>
+  <div class="rail-sec" aria-hidden="true">Learn</div>
+  <a data-dock="research" data-submenu="research" aria-haspopup="true" aria-controls="dock-research-sub" href="/research/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><span class="dock-label">Research</span></a>
+  <div class="dock-sub" id="dock-research-sub" role="navigation" aria-label="Research" hidden>
+    <a href="/research/">Research library</a>
+    <a href="/evidence/">Evidence</a>
+    <a href="/breakthroughs/">Breakthroughs</a>
+    <a href="/cves/">CVEs</a>
+    <a href="/playground/">Playground</a>
+  </div>
+  <div class="rail-sec" aria-hidden="true">Connect</div>
+  <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="more" data-submenu="more" aria-haspopup="true" aria-controls="dock-more-sub" href="/start/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg><span class="dock-label">More</span></a>
+  <div class="dock-sub" id="dock-more-sub" role="navigation" aria-label="More" hidden>
+    <a href="/about/">About</a>
+    <a href="/credits/">Credits</a>
+    <a href="/donate/">Donate</a>
+    <a href="/corrections/">Corrections</a>
+    <a href="/security/">Security</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Terms</a>
+    <a href="/start/">Start here</a>
+  </div>
+</nav>
+    <footer class="footer">
+        <div class="footer-in">
+          <div class="footer-company">
+            Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+</div>
+          <div>
+            <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
+</div>
+          <div class="footer-links">
+            <a href="/devices/">Devices</a>
+            <a href="/downloads/">Downloads</a>
+            <a href="/community/">Community</a>
+            <a href="/search/">Search</a>
+            <a href="/about/">About</a>
+            <a href="/corrections/">Corrections</a>
+            <a href="/donate/">Donate</a>
+          <a href="/security/">Security</a>
+            <a href="/privacy/">Privacy</a>
+            <a href="/terms/">Terms</a>
+            <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start here</a>
+            
+            <a href="/glossary/">Glossary</a>
+            <a href="/firmware/">Firmware</a>
+            <a href="/adb/">ADB</a>
+            <a href="/cves/">CVEs</a>
+            <a href="/troubleshoot/">Troubleshoot</a>
+            <a href="/devices/compare/">Compare</a>
+</div>
+          <div class="visit-counter" id="visit-counter" title="live site traffic">
+            <span class="visit-pip"></span>
+            <span class="visit-total" id="visit-total">—</span> views
+            <span class="visit-sep">·</span>
+            <span class="visit-today" id="visit-today">—</span> today
+</div>
+</div>
+</footer>
+<script src="/assets/site.js?v=87af2f11"></script>
+  <script src="/assets/achievements.js?v=4dedf82b" defer></script>  <script src="/assets/downloads.js?v=483c8149" defer></script>
+</body>
+</html>

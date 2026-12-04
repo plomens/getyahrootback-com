@@ -37,24 +37,39 @@ def artifact(rel: str, pinned: dict | None = None) -> dict:
     Files normally live in public/downloads. A few large artifacts (the 2.4.0
     deb, the 0.5.0 Hub APK, the 0.2.13 PolyQon APK) are served from KV by the
     worker and are not committed to public/, so meta may pin their size+md5.
+    Optional signature fields (signature, sigKeyId) are carried through when
+    present in meta; they are NOT generated here (owner-gated signing).
     """
     path = PUBLIC / rel
     pinned_ok = bool(pinned and "size" in pinned and "sha256" in pinned)
+    extra: dict = {}
+    if pinned:
+        if pinned.get("signature"):
+            extra["signature"] = str(pinned["signature"])
+        if pinned.get("sigKeyId") or pinned.get("sig_key_id"):
+            extra["sigKeyId"] = str(pinned.get("sigKeyId") or pinned.get("sig_key_id"))
+
     if pinned and pinned.get("url"):
-        return {"url": pinned["url"], "size": int(pinned["size"]), "sha256": str(pinned["sha256"])}
+        out = {"url": pinned["url"], "size": int(pinned["size"]), "sha256": str(pinned["sha256"])}
+        out.update(extra)
+        return out
     # a "kv": true artifact is authoritative in KV even if a local copy exists
     if path.exists() and not (pinned_ok and pinned.get("kv")):
-        return {
+        out = {
             "url": "/" + rel.replace("\\", "/"),
             "size": path.stat().st_size,
             "sha256": sha256_of(path),
         }
+        out.update(extra)
+        return out
     if pinned_ok:
-        return {
+        out = {
             "url": "/" + rel.replace("\\", "/"),
             "size": int(pinned["size"]),
             "sha256": str(pinned["sha256"]),
         }
+        out.update(extra)
+        return out
     raise SystemExit(f"missing artifact: {rel} (not in public/ and no pinned size+md5)")
 
 
@@ -92,12 +107,20 @@ def build() -> dict:
             a = artifact(spec["apk"]["file"], spec["apk"])
             entry.update({"apk": a["url"], "apkVersion": spec["apk"]["version"],
                           "apkSize": a["size"], "apkSha256": a["sha256"]})
+            if a.get("signature"):
+                entry["apkSignature"] = a["signature"]
+            if a.get("sigKeyId"):
+                entry["apkSigKeyId"] = a["sigKeyId"]
         for key in ("deb", "exe"):
             if key in spec:
                 a = artifact(spec[key].get("file", ""), spec[key])
                 entry.update({key: a["url"], f"{key}Size": a["size"], f"{key}Sha256": a["sha256"]})
+                if a.get("signature"):
+                    entry[f"{key}Signature"] = a["signature"]
+                if a.get("sigKeyId"):
+                    entry[f"{key}SigKeyId"] = a["sigKeyId"]
         tools[name] = entry
-    return {
+    out = {
         "schema": 3,
         "ecosystemApi": meta.get("ecosystemApi", 1),
         "channel": meta.get("channel", "stable"),
@@ -108,6 +131,12 @@ def build() -> dict:
         **({"announcement": meta["announcement"]} if meta.get("announcement") else {}),
         "tools": tools,
     }
+    # Optional manifest-level signature fields (owner-gated). Consumers must fail
+    # closed when a signature is present but no trusted key is configured.
+    for k in ("manifestSignature", "manifestSigKeyId", "signature", "sigKeyId", "sig_key_id"):
+        if meta.get(k):
+            out[k] = meta[k]
+    return out
 
 
 def main(argv: list[str]) -> int:

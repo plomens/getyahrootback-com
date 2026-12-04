@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-10-27T23:39:27.468Z",
   "inputs": {
-    "before": "/tmp/opencode/merged-baseline.json",
+    "before": "/tmp/unbolt/merged-baseline.json",
     "after": "public/assets/devices-merged.json"
   },
   "devices": {

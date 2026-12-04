@@ -5,25 +5,25 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-11-30T15:31:42Z",
+  "updated": "2026-12-04T00:17:22Z",
   "tools": {
     "unbolt-hub": {
-      "version": "0.18.3",
-      "notes": "Hub 3.4.24 - local /__counter__ endpoint (no 404s), spectrum dock, springy motion.",
+      "version": "0.19.1",
+      "notes": "Hub 3.4.48 \u2014 desktop updates now require a signed manifest (minisign, fail closed); bundled site refreshed to the current build.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
-      "desktopVersion": "3.4.36",
+      "desktopVersion": "3.4.48",
       "whatsNew": [
         "Desktop Hub can install its own .deb updates",
         "Verified SHA-256 download before any install",
         "Bundled manifest refreshed to the live suite versions"
       ],
-      "apk": "/downloads/UnboltHub-0.18.3.apk",
-      "apkVersion": "0.18.3",
-      "apkSize": 24538303,
-      "apkSha256": "0cf2da20217916facd22a19c7e18a493cd1f317a851a796be4975c17edc418ee",
-      "deb": "/downloads/hub-qt_3.4.36_all.deb",
-      "debSize": 18085776,
-      "debSha256": "47f63c8f5214046cbd68a9664908860a5e740d5108d6fd735ffe6cda11f2be77",
+      "apk": "/downloads/UnboltHub-0.19.1-release.apk",
+      "apkVersion": "0.19.1",
+      "apkSize": 24595165,
+      "apkSha256": "01b880cb5d61ae5300ceb462bc60fdb6dfa76c07c9bd37038db5fdec9bc000b4",
+      "deb": "/downloads/hub-qt_3.4.48_all.deb",
+      "debSize": 41424726,
+      "debSha256": "e196e949029f2b812d136ba54f9543196105b0bf2678a3dfc30060eb528813c5",
       "exe": "/downloads/UnboltHub-setup.exe",
       "exeSize": 163051732,
       "exeSha256": "f6cce1681e299f7e489bf507b877c2b1582eaa48393a18ba4559b29b39430d2c"
@@ -32,16 +32,16 @@
       "version": "3.4.52",
       "notes": "RootForge 3.4.41 - single-use confirmation tokens, read-only shell guard, action allow-lists, springy dock/page motion.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge/archive/vol5.tar.gz",
-      "desktopVersion": "3.4.52",
+      "desktopVersion": "3.4.61",
       "whatsNew": [
         "LSPosed and superuser management in the same window.",
         "Gated temp-root chain \u2014 every destructive step still asks first.",
         "Device-matched root matrix, unlock wizard and firmware flash.",
         "Verified-boot, SELinux, Zygisk and module status on the overview."
       ],
-      "deb": "/downloads/rootforge-qt_3.4.52_all.deb",
-      "debSize": 558676,
-      "debSha256": "ca54d22e577d4d4e995faf5c7f583721014e6c6eeb022248358289e832ebc6b2",
+      "deb": "/downloads/rootforge-qt_3.4.61_all.deb",
+      "debSize": 7600644,
+      "debSha256": "c57ba07e1a87ca195e68c43f26953d1184d03232f7cf508ac63cbf75b180dae7",
       "exe": "/downloads/RootForge-setup.exe",
       "exeSize": 155339293,
       "exeSha256": "9c8ea28fedd99795e44135a93a0ee0875f405085340aa1f92e4e82beb2b1c4f6"
@@ -50,16 +50,16 @@
       "version": "3.3.67",
       "notes": "Orbit 3.3.57 - PolyQon-style per-tab dock hues and tinted card rims, FUS re-auth, watcher, async reads.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/orbit/archive/vol5.tar.gz",
-      "desktopVersion": "3.3.67",
+      "desktopVersion": "3.3.72",
       "whatsNew": [
         "Anti-rollback gate blocks or warns before a lower update bit is downloaded.",
         "Firmware watcher re-checks Samsung's server and reports new builds.",
         "Flat seamless shell with accent cards and recent activity.",
         "Direct FUS download, decryption and per-partition extraction, no account."
       ],
-      "deb": "/downloads/orbit-qt_3.3.67_all.deb",
-      "debSize": 841522,
-      "debSha256": "7de42c418a8e21cf5fbebdabbf33c366184de015aa8571490963bddd366fedb7",
+      "deb": "/downloads/orbit-qt_3.3.72_all.deb",
+      "debSize": 8804556,
+      "debSha256": "f5351085a520c8b64c95e0b442ec291e42992db2254373c11ab55c06f1adb6b9",
       "exe": "/downloads/Orbit-setup.exe",
       "exeSize": 149577941,
       "exeSha256": "5d2151b42a76eed7bb8db6ab84ecac380c75922678ea2364a70b56b0e7e9d2c9"
@@ -78,42 +78,41 @@
       "apkSha256": "7c334b951d132b90c4e6772fbaefb5fe0a48ca18987738cec0fd167c5d8905f1"
     },
     "polyqon": {
-      "version": "0.9.441",
+      "version": "0.9.474",
       "notes": "PolyQon desktop 4.1.2 - phone-identical dock, viewport width fix, compact APK cards.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
-      "desktopVersion": "4.1.11",
+      "desktopVersion": "4.1.16",
       "whatsNew": [
         "A status-bar inset bridge so no header sits under the clock.",
         "An app-icon picker with four looks.",
         "Saved and Community headings centred and tidy."
       ],
-      "apk": "/downloads/polyqon-app-0.9.441-webview.apk",
-      "apkVersion": "0.9.441",
-      "apkSize": 24382012,
-      "apkSha256": "8ae01fc579564fd0a283763f2103786422063053ffe6bc590bf6cc99d04314e0",
-      "deb": "/downloads/polyqon-qt_4.1.11_all.deb",
-      "debSize": 15002658,
-      "debSha256": "ab70b78cec074a5f7e2c0183734b0abf9f65c2c52492ade7760bf614fe27cef8",
+      "apk": "/downloads/polyqon-app-0.9.474-webview.apk",
+      "apkVersion": "0.9.474",
+      "apkSize": 24398468,
+      "apkSha256": "e29f4a28744eee44dfaca23e1e6eb62002c51cd8f7546cc35bd23e06d413e101",
+      "deb": "/downloads/polyqon-qt_4.1.16_all.deb",
+      "debSize": 15042652,
+      "debSha256": "aa41d53016cf761b9c21b3e8b97b931922674af642f50b6d09a63986e5d53f33",
       "exe": "/downloads/PolyQon-setup.exe",
       "exeSize": 163652872,
       "exeSha256": "3ee3cfc1716153796f39658c1491f78ac57fd1a27f4be5d4e1996b8422487e99"
     },
     "unbolt-home": {
-      "version": "0.21.52",
-      "notes": "Unbolt Home 0.21.52 \u2014 Dock settings page card spacing, family-consistent design.",
+      "version": "0.21.55",
+      "notes": "Unbolt Home 0.21.55 \u2014 Android 12+ data-extraction rules scoped (cloud backup keeps layout DB + prefs; device transfer carries full state).",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
       "whatsNew": [
-        "Four app-icon looks, switched live from Appearance.",
-        "A header title that names the tab you are on.",
-        "A tutorial on first launch, replayable from More."
+        "Android 12+ backup scoping: only layout data and prefs leave the device.",
+        "Device-to-device transfer still restores the full launcher."
       ],
-      "apk": "/downloads/UnboltHome-0.21.52-release.apk",
-      "apkVersion": "0.21.52",
-      "apkSize": 20028146,
-      "apkSha256": "3663092fe72d98492e98a0d01c98bfe0948d0c5bd6ed2ed2f6316468854f84b9"
+      "apk": "/downloads/UnboltHome-0.21.55-release.apk",
+      "apkVersion": "0.21.55",
+      "apkSize": 20032616,
+      "apkSha256": "df365186b9cc0795aa0b80101bfdeb2abd5ed42fb572886e7f8ec29391f69c3d"
     },
     "unbolt-manager": {
-      "version": "1.1.80",
+      "version": "1.1.92",
       "notes": "Unbolt Manager 1.1.65 \u2014 fixes the automatic re-root reboot loop: boot stages are now opt-in and no soft reboot is issued when they are disabled.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
       "whatsNew": [
@@ -122,10 +121,37 @@
         "An app-icon picker with four looks, and a light theme that is properly readable.",
         "Xposed repo rows show each module's summary before you open it."
       ],
-      "apk": "/downloads/UnboltManager-1.1.80-release.apk",
-      "apkVersion": "1.1.80",
-      "apkSize": 15205402,
-      "apkSha256": "e4608194def2b9e5aefcb184111ad52f65b641ad89da911028034843894e7674"
+      "apk": "/downloads/UnboltManager-1.1.92-release.apk",
+      "apkVersion": "1.1.92",
+      "apkSize": 15215986,
+      "apkSha256": "ac5a35dfde8d7f7bf4581019a7e35836c0c948a10ee18fd1387f002637c52351"
+    },
+    "unbolt-dev": {
+      "version": "1.2.8",
+      "notes": "",
+      "apk": "/downloads/UnboltDev-1.2.8-release.apk",
+      "apkVersion": "1.2.8",
+      "apkSize": 2390118,
+      "apkSha256": "c097c3616e495312880cbbfe44c56db7a1d24c7f399c322f451d3fa2730de86f"
+    },
+    "unpaq": {
+      "version": "0.1.20",
+      "notes": "",
+      "apk": "/downloads/com.unbolt.unpaq-0.1.20.apk",
+      "apkVersion": "0.1.20",
+      "apkSize": 10910972,
+      "apkSha256": "a0c8413f0673ffb0a46d9c180499cf81f865edc9b215092e094e733ca2bb9641"
+    },
+    "stemcell": {
+      "version": "0.10.1",
+      "notes": "",
+      "apk": "/downloads/stemcell-app-0.10.1-owner.apk",
+      "apkVersion": "0.10.1",
+      "apkSize": 1805872,
+      "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
-  }
+  },
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q/rO0GrwWIIKNsCpbyw5tw33s793QPkMY0qg1br9RvuqHOMnBOIY0NNdZdlc+efiabHyitd2E80joRXTKwU8XQw=\ntrusted comment: timestamp:1796343444\tfile:versions.json\thashed\nBPCcmiE/Fgmvq/sXCm6eGTqiR3YyoRGps3c24tAmm7sfky7qFuIRypdE54clNOSXdcfV1/TLpLeBdWUp/0pJAw==",
+  "manifestSigKeyId": "unbolt-update-2026-12-primary",
+  "manifestSignatureAlg": "minisign"
 }

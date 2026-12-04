@@ -5,9 +5,10 @@ var __name = (target, value) => __defProp(target, "name", { value, configurable:
 var CSP = [
   "default-src 'none'",
   "style-src 'self' 'unsafe-inline'",
-  "script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'",
+  "script-src 'self' https://static.cloudflareinsights.com",
   "worker-src 'self'",
   "img-src 'self' data:",
+  "font-src 'self' data:",
   "manifest-src 'self'",
   "connect-src 'self' https://cloudflareinsights.com",
   "upgrade-insecure-requests",
@@ -651,7 +652,7 @@ function injectJsonLd(html, url) {
     });
     graph.push({ "@type": "BreadcrumbList", "itemListElement": crumbs });
   }
-  const ld = JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
+  const ld = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
   return html.replace("</head>", '<script type="application/ld+json">' + ld + "</script>\n</head>");
 }
 __name(injectJsonLd, "injectJsonLd");
@@ -1455,6 +1456,7 @@ var index_default = {
         const bin = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
         return new Response(bin, {
           headers: {
+            ...SECURITY_HEADERS,
             "content-type": meta.type,
             "content-disposition": `attachment; filename="${meta.key}"`,
             "cache-control": "no-store",  // counted download: always run the Worker

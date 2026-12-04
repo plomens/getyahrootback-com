@@ -4,11 +4,13 @@
   <url><loc>https://www.getyahrootback.com/about/</loc></url>
   <url><loc>https://www.getyahrootback.com/adb/</loc></url>
   <url><loc>https://www.getyahrootback.com/apks/</loc></url>
+  <url><loc>https://www.getyahrootback.com/apks/unbolt-dev/</loc></url>
   <url><loc>https://www.getyahrootback.com/breakthroughs/</loc></url>
   <url><loc>https://www.getyahrootback.com/breakthroughs/research/</loc></url>
   <url><loc>https://www.getyahrootback.com/community/</loc></url>
   <url><loc>https://www.getyahrootback.com/corrections/</loc></url>
   <url><loc>https://www.getyahrootback.com/credits/</loc></url>
+  <url><loc>https://www.getyahrootback.com/crucible/</loc></url>
   <url><loc>https://www.getyahrootback.com/cves/</loc></url>
   <url><loc>https://www.getyahrootback.com/cves/cve-2026-21385/</loc></url>
   <url><loc>https://www.getyahrootback.com/cves/cve-2026-24088/</loc></url>
@@ -463,8 +465,10 @@
   <url><loc>https://www.getyahrootback.com/status/</loc></url>
   <url><loc>https://www.getyahrootback.com/stemcell/</loc></url>
   <url><loc>https://www.getyahrootback.com/terms/</loc></url>
+  <url><loc>https://www.getyahrootback.com/tools/</loc></url>
   <url><loc>https://www.getyahrootback.com/tools/orbit/</loc></url>
   <url><loc>https://www.getyahrootback.com/tools/polyqon/</loc></url>
   <url><loc>https://www.getyahrootback.com/tools/unbolt-home/</loc></url>
   <url><loc>https://www.getyahrootback.com/troubleshoot/</loc></url>
+  <url><loc>https://www.getyahrootback.com/unbolt/repo/</loc></url>
 </urlset>

@@ -4,18 +4,18 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
-    <title>Desktop programs — RootForge, Orbit, Hub and PolyQon | Unbolt Inc.</title>
-    <meta name="description" content="The four Unbolt desktop programs: what they do, how they work, and the reasoning behind each one.">
-    <meta property="og:title" content="Unbolt Inc.">
-    <meta property="og:description" content="Locked bit-4 Fold 6: temp root, boot chain mapped end to end, one pre-auth bootloader bug Samsung only patched in November.">
+    <title>Desktop Programs — Unbolt Inc.</title>
+    <meta name="description" content="Unbolt desktop programs for Linux and Windows: PolyQon, Unbolt Hub, RootForge, and Orbit. Direct downloads with SHA-256 checksums.">
+    <meta property="og:title" content="Desktop Programs — Unbolt Inc.">
+    <meta property="og:description" content="Unbolt desktop programs for Linux and Windows. Direct downloads with SHA-256 checksums.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta property="og:url" content="https://www.getyahrootback.com/fold6/">
-    <link rel="stylesheet" href="/assets/style.css?v=63cccba8">
-  <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
-  <script src="/assets/theme.js?v=4fdab31e"></script>
+    <meta property="og:url" content="https://www.getyahrootback.com/programs/">
+    <link rel="stylesheet" href="/assets/style.css?v=4f44b5bd">
+    <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+    <script src="/assets/theme.js?v=4fdab31e"></script>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <meta name="theme-color" content="#0d1219">
     <link rel="manifest" href="/manifest.webmanifest">
@@ -24,126 +24,183 @@
     <meta name="color-scheme" content="dark light">
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
     <link rel="canonical" href="https://www.getyahrootback.com/programs/">
-  <link rel="stylesheet" href="/assets/perf.css?v=27fd0f1502">
-
-<style>
-  .cards { display: grid; gap: 28px; margin: 26px 0 18px; }
-  .cards .dl-card { padding: 24px 26px; }
-  .cards .dl-card .dl-lead { margin: 6px 0 12px; }
-  .cards .dl-card .dl-chips { margin: 0 0 14px; gap: 8px; }
-  .cards .features { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
-  .cards .features li { color: var(--dim); line-height: 1.6; }
-  .cards .features strong { color: var(--text); }
-</style>
-</head>
+    <link rel="stylesheet" href="/assets/perf.css?v=03442ee3f4">
+  </head>
   <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
-    <div class="aurora-particles"></div>
     <header class="topbar">
       <div class="topbar-in">
         <a class="logo" href="/"><span class="logo-prompt">$</span> unbolt<span class="caret">.</span><span class="logo-sub">inc</span></a>
         <span class="live" title="active research">live<span class="led"></span></span>
-</div>
-</header>
+      </div>
+    </header>
     <main class="page" id="main-content">
-<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Desktop programs</span></nav>
+      <nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Desktop programs</span></nav>
+      <article class="content">
+        <h1>Desktop programs</h1>
+        <p class="muted">Linux and Windows tools. GPL-3.0, no accounts, no telemetry. Every file has a SHA-256 in <a href="/downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p>
 
-    <h1>Desktop programs</h1>
-    <p class="muted">Qt programs for Linux and Windows. Same presets as the phone, driven over adb.</p>
-    <h2 class="sr-only">Desktop program downloads</h2>
-    <article class="content">
-<h2 class="sec-title">desktop programs</h2>
-      <div class="cards">      <article class="dl-card dl-card--polyqon">
-        <div class="dl-card-head"><h3 class="dl-name">PolyQon desktop</h3><span class="dl-tag">boot animations from the PC</span></div>
-        <p class="dl-lead"></p>
-        <ul class="dl-chips"><li>52-animation menu</li><li>refuses the wrong format</li><li>9 themes</li><li>adb-driven</li></ul>
-        <ul class="features"><li><strong>The same animation menu as the phone</strong> — pick one, it pushes to the single PolyQon module and reboots when you say so.</li><li><strong>Format-aware</strong>: it knows One UI plays QMG and ignores zips, and refuses the wrong file first.</li><li><strong>Nine shell themes</strong> with per-theme corner radius.</li><li><strong>Drives the phone over adb</strong>, so the desktop is how you customise without typing shell commands.</li></ul>
+        <div class="dl-grid">
+          <article class="dl-card dl-card--polyqon">
+            <div class="dl-card-head"><h3 class="dl-name">PolyQon desktop</h3></div>
+            <p class="dl-kind">Linux .deb / Windows .exe · drives phone over adb</p>
+            <p class="dl-lead">Desktop companion for PolyQon theming and boot animations.</p>
+            <ul class="dl-features">
+              <li>Pick and push boot animations to the PolyQon module.</li>
+              <li>Format-aware: refuses wrong boot animation format before writing.</li>
+              <li>Connects to phone over adb.</li>
+            </ul>
+            <div class="dl-cta">
+              <a class="btn ghost dl-os" href="/downloads/polyqon-qt_4.1.16_all.deb" download><span>Linux .deb</span><b>v4.1.16</b></a>
+              <a class="btn ghost dl-os" href="/downloads/PolyQon-setup.exe"><span>Windows .exe</span></a>
+            </div>
+            <details class="dl-verify"><summary>Verify</summary><dl class="dl-meta dl-hashes"><div><dt>polyqon-qt_4.1.16_all.deb</dt><dd><code>ab70b78cec074a5f7e2c0183734b0abf9f65c2c52492ade7760bf614fe27cef8</code><span class="dl-vsize">14.3 MB</span></dd></div><div><dt>PolyQon-setup.exe</dt><dd><code>3ee3cfc1716153796f39658c1491f78ac57fd1a27f4be5d4e1996b8422487e99</code><span class="dl-vsize">156.1 MB</span></dd></div></dl></details>
+            <p class="dl-fineprint">GPL-3.0 · <a href="/tools/polyqon/">Tool details</a></p>
+          </article>
+
+          <article class="dl-card dl-card--hub">
+            <div class="dl-card-head"><h3 class="dl-name">Unbolt Hub desktop</h3></div>
+            <p class="dl-kind">Linux .deb / Windows .exe</p>
+            <p class="dl-lead">Device dashboard and Unbolt tools on desktop.</p>
+            <ul class="dl-features">
+              <li>Device status over adb: model, Android/One UI, build, root state.</li>
+              <li>Same dashboard model as the Android app.</li>
+            </ul>
+            <div class="dl-cta">
+              <a class="btn ghost dl-os" href="/downloads/hub-qt_3.4.48_all.deb" download><span>Linux .deb</span><b>v3.4.48</b></a>
+              <a class="btn ghost dl-os" href="/downloads/UnboltHub-setup.exe"><span>Windows .exe</span></a>
+            </div>
+            <details class="dl-verify"><summary>Verify</summary><dl class="dl-meta dl-hashes"><div><dt>hub-qt_3.4.48_all.deb</dt><dd><code>47f63c8f5214046cbd68a9664908860a5e740d5108d6fd735ffe6cda11f2be77</code><span class="dl-vsize">17.2 MB</span></dd></div><div><dt>UnboltHub-setup.exe</dt><dd><code>f6cce1681e299f7e489bf507b877c2b1582eaa48393a18ba4559b29b39430d2c</code><span class="dl-vsize">155.5 MB</span></dd></div></dl></details>
+            <p class="dl-fineprint">GPL-3.0</p>
+          </article>
+
+          <article class="dl-card dl-card--rootforge">
+            <div class="dl-card-head"><h3 class="dl-name">RootForge</h3></div>
+            <p class="dl-kind">Linux .deb / Windows .exe · adb</p>
+            <p class="dl-lead">Root routes, firmware fetch, and toolchain checks for connected devices.</p>
+            <ul class="dl-features">
+              <li>Reads connected phone, ranks applicable routes, fetches matching files.</li>
+              <li>20-tool toolchain check (adb, fastboot, odin4, mtk, etc.).</li>
+              <li>Samsung firmware from Samsung servers.</li>
+            </ul>
+            <div class="dl-cta">
+              <a class="btn ghost dl-os" href="/downloads/rootforge-qt_3.4.61_all.deb" download><span>Linux .deb</span><b>v3.4.61</b></a>
+              <a class="btn ghost dl-os" href="/downloads/RootForge-setup.exe"><span>Windows .exe</span></a>
+            </div>
+            <details class="dl-verify"><summary>Verify</summary><dl class="dl-meta dl-hashes"><div><dt>rootforge-qt_3.4.61_all.deb</dt><dd><code>ca54d22e577d4d4e995faf5c7f583721014e6c6eeb022248358289e832ebc6b2</code><span class="dl-vsize">545.6 KB</span></dd></div><div><dt>RootForge-setup.exe</dt><dd><code>9c8ea28fedd99795e44135a93a0ee0875f405085340aa1f92e4e82beb2b1c4f6</code><span class="dl-vsize">148.1 MB</span></dd></div></dl></details>
+            <p class="dl-fineprint">GPL-3.0 · destructive steps require confirmation</p>
+          </article>
+
+          <article class="dl-card dl-card--orbit">
+            <div class="dl-card-head"><h3 class="dl-name">Orbit</h3></div>
+            <p class="dl-kind">Linux .deb / Windows .exe</p>
+            <p class="dl-lead">Samsung FUS firmware downloader with per-partition extraction.</p>
+            <ul class="dl-features">
+              <li>Direct download from Samsung FUS servers, no account.</li>
+              <li>Single-partition extraction, resumable downloads.</li>
+              <li>SHA-256 verification on files.</li>
+            </ul>
+            <div class="dl-cta">
+              <a class="btn ghost dl-os" href="/downloads/orbit-qt_3.3.72_all.deb" download><span>Linux .deb</span><b>v3.3.72</b></a>
+              <a class="btn ghost dl-os" href="/downloads/Orbit-setup.exe"><span>Windows .exe</span></a>
+            </div>
+            <details class="dl-verify"><summary>Verify</summary><dl class="dl-meta dl-hashes"><div><dt>orbit-qt_3.3.72_all.deb</dt><dd><code>7de42c418a8e21cf5fbebdabbf33c366184de015aa8571490963bddd366fedb7</code><span class="dl-vsize">821.8 KB</span></dd></div><div><dt>Orbit-setup.exe</dt><dd><code>5d2151b42a76eed7bb8db6ab84ecac380c75922678ea2364a70b56b0e7e9d2c9</code><span class="dl-vsize">142.6 MB</span></dd></div></dl></details>
+            <p class="dl-fineprint">GPL-3.0 · <a href="/tools/orbit/">Tool details</a></p>
+          </article>
+        </div>
+
+        <p class="muted small">Install: Linux <code>sudo apt install ./file.deb</code>. Windows: run the <code>.exe</code>. Verify with <code>sha256sum</code> / <code>certutil -hashfile file SHA256</code>. Full list: <a href="/downloads/">Downloads</a>.</p>
+      
+        <section class="page-next" aria-label="Next">
+          <h2>Next</h2>
+          <p><a href="/downloads/SHA256SUMS.txt">verify checksums</a> · <a href="/troubleshoot/">install help</a> · <a href="/start/">start here</a></p>
+        </section>
 </article>
-      <article class="dl-card dl-card--hub">
-        <div class="dl-card-head"><h3 class="dl-name">Unbolt Hub for desktop</h3><span class="dl-tag">the dashboard on a big screen</span></div>
-        <p class="dl-lead">The same dashboard, on the desktop</p>
-        <ul class="dl-chips"><li>device status</li><li>9 themes</li><li>no telemetry</li></ul>
-        <ul class="features"><li><strong>Device dashboard over adb</strong>: model, Android and One UI, build, root state.</li><li><strong>Nine presets</strong> shared with the phone app, per-theme corner radius.</li><li><strong>Reads the same data</strong> the APK shows, so the two never disagree.</li></ul>
-</article>
-      <article class="dl-card dl-card--rootforge">
-        <div class="dl-card-head"><h3 class="dl-name">RootForge</h3><span class="dl-tag">routes and firmware that fit</span></div>
-        <p class="dl-lead"></p>
-        <ul class="dl-chips"><li>build-matched routes</li><li>firmware fetch</li><li>20-tool check</li><li>Manager link</li></ul>
-        <ul class="features"><li><strong>Reads the phone in front of you</strong>, ranks the routes that actually apply, and fetches the matching files.</li><li><strong>20-tool toolchain check</strong>: adb, fastboot, odin4, mtk, spd_dump, edl, magiskboot and the rest, with what is missing named.</li><li><strong>Knows the Manager APK</strong> — detects it and opens straight on the temp-root screen.</li><li><strong>Samsung firmware</strong> straight from Samsung's servers.</li></ul>
-</article>
-      <article class="dl-card dl-card--orbit">
-        <div class="dl-card-head"><h3 class="dl-name">Orbit</h3><span class="dl-tag">firmware without the browser dance</span></div>
-        <p class="dl-lead"></p>
-        <ul class="dl-chips"><li>Samsung FUS</li><li>single-partition extract</li><li>resumable</li><li>hashes</li></ul>
-        <ul class="features"><li><strong>Samsung FUS downloads</strong> from Samsung's own servers — no account.</li><li><strong>Single-partition extraction</strong>: pull <code>boot.img</code> without a 6 GB download.</li><li><strong>Resumable</strong>, with a size and SHA-256 on every file.</li></ul>
-</article>
-</div>
-    <p class="muted small">Linux .deb and Windows builds, GPL-3.0, hashes on every file.</p>
-</article>
-</main>
+    </main>
 
     <nav class="dock" id="dock" aria-label="Primary">
-      <span class="dock-pill" aria-hidden="true"></span>
-      <a data-dock="log" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
-      <a data-dock="wiki" data-submenu="wiki" aria-haspopup="true" aria-controls="dock-wiki-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
-      <div class="dock-sub" id="dock-wiki-sub" role="navigation" aria-label="Wiki sections" hidden>
-        <a data-dock="wiki-home" href="/devices/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Wiki home</span></a>
-        <a data-dock="root" href="/methods/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Rooting</span></a>
-        <a data-dock="android" href="/evidence/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">Android</span></a>
-        <a data-dock="ios" href="/ios/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">iOS</span></a>
-</div>
-      <a data-dock="dl" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span><svg class="dock-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
-      <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
-        <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
-        <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
-        <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
-</div>
-      <div class="dock-group dock-cell" aria-label="Programs"><span class="dock-label dock-label-tight">Programs</span><div class="dock-row"><a data-dock="apk" href="/apks/" title="APK downloads" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>APKs</a><a data-dock="programs" href="/programs/" title="Desktop programs" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15H17"/></svg>Programs</a><a data-dock="stemcell" href="/stemcell/" title="stemcell" class="hw-link"><svg viewBox="0 0 24 24" aria-hidden="true" class="hw-icon"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>stemcell</a></div></div>
-      <a data-dock="fold6" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="12" y="4" width="9" height="16" rx="1.5"/><path d="M7 17h.01M16.5 17h.01"/></svg><span class="dock-label">Fold6</span></a>
-      <a data-dock="rabbit" href="/rabbit-r1/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9V4.5a2 2 0 0 1 4 0V8M15.5 9V4.5a2 2 0 0 0-4 0V8"/><rect x="5.5" y="9" width="13" height="11" rx="5"/><path d="M10 14h.01M14 14h.01"/></svg><span class="dock-label">R1</span></a>
-      <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
-      <a data-dock="credits" href="/credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
-      <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
-      <a data-dock="wins" href="/breakthroughs/" aria-label="Wins — breakthroughs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5v2a3 3 0 0 0 3 3M16 5h3v2a3 3 0 0 1-3 3"/><path d="M12 13v4M9 20h6"/></svg><span class="dock-label">Wins</span></a>
-      <a data-dock="about" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
-      <a data-dock="donate" href="/donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+  <div class="rail-sec" aria-hidden="true">Start</div>
+  <a data-dock="home" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Home</span></a>
+  <a data-dock="devices" data-submenu="devices" aria-haspopup="true" aria-controls="dock-devices-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Devices</span></a>
+  <div class="dock-sub" id="dock-devices-sub" role="navigation" aria-label="Devices" hidden>
+    <a href="/devices/">Device wiki</a>
+    <a href="/devices/plug-in/">Plug in & identify</a>
+    <a href="/devices/compare/">Compare devices</a>
+    <a href="/devices/verified/">Verified only</a>
+    <a href="/devices/submit/">Submit / correct</a>
+  </div>
+  <div class="rail-sec" aria-hidden="true">Tools</div>
+  <a data-dock="guides" data-submenu="guides" aria-haspopup="true" aria-controls="dock-guides-sub" href="/methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/></svg><span class="dock-label">Guides</span></a>
+  <div class="dock-sub" id="dock-guides-sub" role="navigation" aria-label="Guides" hidden>
+    <a href="/methods/">Root methods</a>
+    <a href="/root-payloads/">Root payloads</a>
+    <a href="/root-tips/">Root tips</a>
+    <a href="/firmware/">Firmware</a>
+    <a href="/adb/">ADB reference</a>
+    <a href="/troubleshoot/">Troubleshooting</a>
+    <a href="/glossary/">Glossary</a>
+    <a href="/ios/">iOS lab</a>
+  </div>
+  <a data-dock="downloads" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Downloads" hidden>
+    <a href="/apks/">Android apps</a>
+    <a href="/programs/">Desktop programs</a>
+    <a href="/tools/">Tool pages</a>
+    <a href="/edl/">EDL / firehose loaders</a>
+    <a href="/downloads/">All downloads</a>
+    <a href="/downloads/SHA256SUMS.txt">Checksums</a>
+  </div>
+  <a data-dock="projects" data-submenu="projects" aria-haspopup="true" aria-controls="dock-projects-sub" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8M9 3v4l-4 11a2 2 0 0 0 1.9 2.6h10.2A2 2 0 0 0 19 18l-4-11V3"/></svg><span class="dock-label">Projects</span></a>
+  <div class="dock-sub" id="dock-projects-sub" role="navigation" aria-label="Projects" hidden>
+    <a href="/fold6/">Fold 6</a>
+    <a href="/rabbit-r1/">Rabbit R1</a>
+    <a href="/r1-journey/">R1 journey</a>
+    <a href="/nethunter/">NetHunter</a>
+    <a href="/stemcell/">Stemcell</a>
+    <a href="/packs/">Design packs</a>
+    <a href="/journeys/">Journeys</a>
+    <a href="/status/">Unlock status</a>
+  </div>
+  <a data-dock="crucible" href="/crucible/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7 15h10"/></svg><span class="dock-label">Crucible</span></a>
+  <div class="rail-sec" aria-hidden="true">Learn</div>
+  <a data-dock="research" data-submenu="research" aria-haspopup="true" aria-controls="dock-research-sub" href="/research/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><span class="dock-label">Research</span></a>
+  <div class="dock-sub" id="dock-research-sub" role="navigation" aria-label="Research" hidden>
+    <a href="/research/">Research library</a>
+    <a href="/evidence/">Evidence</a>
+    <a href="/breakthroughs/">Breakthroughs</a>
+    <a href="/cves/">CVEs</a>
+    <a href="/playground/">Playground</a>
+  </div>
+  <div class="rail-sec" aria-hidden="true">Connect</div>
+  <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="more" data-submenu="more" aria-haspopup="true" aria-controls="dock-more-sub" href="/start/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg><span class="dock-label">More</span></a>
+  <div class="dock-sub" id="dock-more-sub" role="navigation" aria-label="More" hidden>
+    <a href="/about/">About</a>
+    <a href="/credits/">Credits</a>
+    <a href="/donate/">Donate</a>
+    <a href="/corrections/">Corrections</a>
+    <a href="/security/">Security</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Terms</a>
+    <a href="/start/">Start here</a>
+  </div>
 </nav>
     <footer class="footer">
-        <div class="footer-in">
-          <div class="footer-company">
-            Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones
+      <div class="footer-in">
+        <div class="footer-company">Unbolt Lab (GetYahRootBack) · GPL-3.0 · built by hand, tested on real phones</div>
+        <div><span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.</div>
+        <div class="footer-links">
+          <a href="/devices/">Devices</a><a href="/downloads/">Downloads</a><a href="/community/">Community</a><a href="/search/">Search</a><a href="/about/">About</a><a href="/corrections/">Corrections</a><a href="/donate/">Donate</a><a href="/security/">Security</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a><a href="/start/">Start here</a><a href="/glossary/">Glossary</a><a href="/firmware/">Firmware</a><a href="/adb/">ADB</a><a href="/cves/">CVEs</a><a href="/troubleshoot/">Troubleshoot</a><a href="/devices/compare/">Compare</a>
+          <a href="/sitemap.xml">Sitemap</a>
 </div>
-          <div>
-            <span class="logo-prompt">$</span> All research is tested on our own hardware. We document root and bootloader workflows so you can unlock devices you own.
-</div>
-          <div class="footer-links">
-            <a href="/devices/">Devices</a>
-            <a href="/downloads/">Downloads</a>
-            <a href="/community/">Community</a>
-            <a href="/search/">Search</a>
-            <a href="/about/">About</a>
-            <a href="/corrections/">Corrections</a>
-            <a href="/donate/">Donate</a>
-          <a href="/security/">Security</a>
-            <a href="/privacy/">Privacy</a>
-            <a href="/terms/">Terms</a>
-            <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a>          <a href="/start/">Start here</a>
-            
-            <a href="/glossary/">Glossary</a>
-            <a href="/firmware/">Firmware</a>
-            <a href="/adb/">ADB</a>
-            <a href="/cves/">CVEs</a>
-            <a href="/troubleshoot/">Troubleshoot</a>
-            <a href="/devices/compare/">Compare</a>
-</div>
-          <div class="visit-counter" id="visit-counter" title="live site traffic">
-            <span class="visit-pip"></span>
-            <span class="visit-total" id="visit-total">—</span> views
-            <span class="visit-sep">·</span>
-            <span class="visit-today" id="visit-today">—</span> today
-</div>
-</div>
-</footer>
-<script src="/assets/site.js?v=b9ab729d"></script>
-  <script src="/assets/achievements.js?v=4dedf82b" defer></script></body>
+        <div class="visit-counter" id="visit-counter" title="live site traffic">
+          <span class="visit-pip"></span><span class="visit-total" id="visit-total">—</span> views <span class="visit-sep">·</span> <span class="visit-today" id="visit-today">—</span> today
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/site.js?v=87af2f11"></script>
+    <script src="/assets/achievements.js?v=4dedf82b" defer></script>
+    <script src="/assets/downloads.js?v=483c8149" defer></script>
+</body>
 </html>

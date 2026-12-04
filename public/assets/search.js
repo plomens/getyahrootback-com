@@ -37,7 +37,10 @@
   }
 
   function norm(s) {
-    return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    return String(s || "").toLowerCase()
+      .replace(/([a-z])([0-9])/g, "$1 $2")
+      .replace(/([0-9])([a-z])/g, "$1 $2")
+      .replace(/[^a-z0-9]+/g, " ").trim();
   }
 
   function terms(q) {
@@ -46,16 +49,34 @@
     });
   }
 
+  var GROUPS = {
+    devices: ["devices"],
+    guides: ["methods", "root-payloads", "root-tips", "firmware", "edl", "adb", "troubleshoot", "glossary", "ios"],
+    downloads: ["downloads", "apks", "programs", "tools"],
+    projects: ["fold6", "nethunter", "rabbit-r1", "r1-journey", "stemcell", "crucible", "packs", "journeys"],
+    research: ["research", "evidence", "breakthroughs", "cves", "playground"],
+    community: ["community", "credits", "donate", "corrections"],
+    about: ["about", "security", "privacy", "terms", "status", "search", "start", "offline", "unbolt", "home"]
+  };
+  function groupOf(c) {
+    for (var g in GROUPS) {
+      if (GROUPS[g].indexOf(c) !== -1) return g;
+    }
+    return "other";
+  }
+
   function score(page, ts) {
     var title = norm(page.t);
     var head = norm(page.h);
     var desc = norm(page.d);
     var body = norm(page.k);
+    var url = norm(page.u);
     var total = 0;
     for (var i = 0; i < ts.length; i++) {
       var t = ts[i];
       var hit = 0;
       if (title.indexOf(t) !== -1) hit += 12;
+      if (url.indexOf(t) !== -1) hit += 8;
       if (head.indexOf(t) !== -1) hit += 6;
       if (desc.indexOf(t) !== -1) hit += 4;
       if (body.indexOf(t) !== -1) hit += 1;
@@ -92,7 +113,8 @@
       var li = document.createElement("li");
       li.className = "search-result";
       var a = document.createElement("a");
-      a.href = r.u;
+      var u = String(r.u || "");
+      a.href = (u.charAt(0) === "/" && u.charAt(1) !== "/") ? u : "#";
       var t = document.createElement("span");
       t.className = "search-title";
       t.textContent = r.t.replace(/\s+—\s+Unbolt.*$/, "");
@@ -114,15 +136,22 @@
       return;
     }
     load().then(function (data) {
+      var sel = document.getElementById("search-section");
+      var group = sel ? sel.value : "";
+      var vonly = !!(document.getElementById("search-verified") && document.getElementById("search-verified").checked);
       var ranked = data
         .map(function (p) { return { p: p, s: score(p, ts) }; })
         .filter(function (x) { return x.s > 0; })
+        .filter(function (x) { return !group || groupOf(x.p.c) === group; })
+        .filter(function (x) { return !vonly || x.p.v === 1; })
         .sort(function (a, b) { return b.s - a.s || a.p.u.localeCompare(b.p.u); })
         .slice(0, 24)
         .map(function (x) { return x.p; });
       render(ranked, q);
       var url = new URL(location.href);
       url.searchParams.set("q", q);
+      if (group) url.searchParams.set("section", group); else url.searchParams.delete("section");
+      if (vonly) url.searchParams.set("verified", "1"); else url.searchParams.delete("verified");
       history.replaceState(null, "", url);
     }).catch(function () {});
   }
@@ -138,6 +167,14 @@
     clearTimeout(timer);
     timer = setTimeout(function () { run(input.value.trim()); }, 140);
   });
+  var sectionSel = document.getElementById("search-section");
+  if (sectionSel) {
+    sectionSel.addEventListener("change", function () { run(input.value.trim()); });
+  }
+  var verBox = document.getElementById("search-verified");
+  if (verBox) {
+    verBox.addEventListener("change", function () { run(input.value.trim()); });
+  }
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -160,6 +197,9 @@
   });
 
   var q = new URLSearchParams(location.search).get("q") || "";
+  var sec = new URLSearchParams(location.search).get("section") || "";
+  if (sec) { var sel = document.getElementById("search-section"); if (sel) sel.value = sec; }
+  if (new URLSearchParams(location.search).get("verified") === "1") { var vb = document.getElementById("search-verified"); if (vb) vb.checked = true; }
   if (q) {
     input.value = q;
     run(q);

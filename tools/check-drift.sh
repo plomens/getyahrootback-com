@@ -10,11 +10,11 @@ export SOURCE_DATE_EPOCH="${SOURCE_DATE_EPOCH:-$(git log -1 --format=%ct 2>/dev/
 fail=0
 run() {
   label=$1; shift
-  if "$@" >/tmp/opencode/drift-${label}.log 2>&1; then
+  if "$@" >/tmp/unbolt/drift-${label}.log 2>&1; then
     printf 'PASS %s\n' "$label"
   else
     printf 'FAIL %s\n' "$label"
-    tail -8 /tmp/opencode/drift-${label}.log | sed 's/^/    /'
+    tail -8 /tmp/unbolt/drift-${label}.log | sed 's/^/    /'
     fail=1
   fi
 }
@@ -51,7 +51,7 @@ for c in cmds:
 # downloads SHA256SUMS is rebuilt separately from the files
 r = subprocess.run(["python3","-c",
   "from pathlib import Path;import hashlib;p=Path('public/downloads');"
-  "f=[x for x in p.iterdir() if x.is_file() and x.name!='SHA256SUMS.txt'];"
+  "f=[x for x in p.iterdir() if x.is_file() and x.name!='SHA256SUMS.txt' and x.suffix.lower() not in ('.html','.htm')];"
   "(p/'SHA256SUMS.txt').write_text('\\n'.join(hashlib.sha256(x.read_bytes()).hexdigest()+'  '+x.name for x in sorted(f,key=lambda y:y.name))+'\\n')"],
   stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT)
 if r.returncode: print("FAIL regenerate SHA256SUMS"); sys.exit(1)
