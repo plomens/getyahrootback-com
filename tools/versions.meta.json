@@ -113,12 +113,12 @@
       "apkVersion": "0.21.57"
     },
     "unbolt-manager": {
-      "version": "1.1.93",
+      "version": "1.1.94",
       "notes": "Unbolt Manager 1.1.65 \u2014 fixes the automatic re-root reboot loop: boot stages are now opt-in and no soft reboot is issued when they are disabled.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
       "apk": {
-        "file": "downloads/UnboltManager-1.1.93-release.apk",
-        "version": "1.1.93"
+        "file": "downloads/UnboltManager-1.1.94-release.apk",
+        "version": "1.1.94"
       },
       "whatsNew": [
         "Boot stages stay opt-in, so automatic re-root no longer triggers a soft-reboot loop.",
@@ -126,7 +126,7 @@
         "An app-icon picker with four looks, and a light theme that is properly readable.",
         "Xposed repo rows show each module's summary before you open it."
       ],
-      "apkVersion": "1.1.93"
+      "apkVersion": "1.1.94"
     },
     "unbolt-dev": {
       "version": "1.2.8",
@@ -137,13 +137,13 @@
       "notes": ""
     },
     "unpaq": {
-      "version": "0.1.21",
+      "version": "0.1.22",
       "apk": {
-        "file": "downloads/com.unbolt.unpaq-0.1.21.apk",
-        "version": "0.1.21"
+        "file": "downloads/com.unbolt.unpaq-0.1.22.apk",
+        "version": "0.1.22"
       },
       "notes": "",
-      "apkVersion": "0.1.21"
+      "apkVersion": "0.1.22"
     },
     "stemcell": {
       "version": "0.10.1",

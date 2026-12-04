@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-04T07:59:11Z",
+  "updated": "2026-12-04T08:16:55Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.2",
@@ -113,7 +113,7 @@
       "apkSha256": "4a29bacb6224768995ed22ad6c69eea460b09178a40b905d2f706113d527f48e"
     },
     "unbolt-manager": {
-      "version": "1.1.93",
+      "version": "1.1.94",
       "notes": "Unbolt Manager 1.1.65 \u2014 fixes the automatic re-root reboot loop: boot stages are now opt-in and no soft reboot is issued when they are disabled.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
       "whatsNew": [
@@ -122,10 +122,10 @@
         "An app-icon picker with four looks, and a light theme that is properly readable.",
         "Xposed repo rows show each module's summary before you open it."
       ],
-      "apk": "/downloads/UnboltManager-1.1.93-release.apk",
-      "apkVersion": "1.1.93",
-      "apkSize": 5438764,
-      "apkSha256": "869963667cc646240cab1bc01f35b4536955f01f7fb09e1a3554a800b877e77d"
+      "apk": "/downloads/UnboltManager-1.1.94-release.apk",
+      "apkVersion": "1.1.94",
+      "apkSize": 5438760,
+      "apkSha256": "ec4fd5b50bd9889332a25bf2db7f71df22b604a73a041513acfb7bb31533960b"
     },
     "unbolt-dev": {
       "version": "1.2.8",
@@ -136,12 +136,12 @@
       "apkSha256": "c097c3616e495312880cbbfe44c56db7a1d24c7f399c322f451d3fa2730de86f"
     },
     "unpaq": {
-      "version": "0.1.21",
+      "version": "0.1.22",
       "notes": "",
-      "apk": "/downloads/com.unbolt.unpaq-0.1.21.apk",
-      "apkVersion": "0.1.21",
+      "apk": "/downloads/com.unbolt.unpaq-0.1.22.apk",
+      "apkVersion": "0.1.22",
       "apkSize": 1269762,
-      "apkSha256": "9eb5ca0cbdd0f69fce34b8e21b7b44c568adfc66f8daafb3195cd4da5e2f7b92"
+      "apkSha256": "efb6e00e53f1bd1b503bc4e9ebf9356f9ad3fb0c1395f9967904d7a91272b4e6"
     },
     "stemcell": {
       "version": "0.10.1",
@@ -152,7 +152,7 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q26InGYVBpe1Lu058phd3xBN/kYh2bwBOh+/+D9jDueWnPR4t06H4BvXORaq79xDhrUE3kKMpPrdKoZ1PHL0CwE=\ntrusted comment: timestamp:1796371154\tfile:versions.json\thashed\nV43t0ISoVO81/fTPXDAfTqyo4Es5s1FC+Fzc5Cbrf3I+uyJ7uacPKSJMPb9jgbkZLurenscE0+xOWCsgnMZKAA==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q1ErGyW4ZCFvK7S2ljlaKv/FbwYJTFKAPNwj58uyXtFu7y/JfzKjZNjnW96xykQ+Azwxbtwg2Tb9DYm0jDibwgc=\ntrusted comment: timestamp:1796372217\tfile:versions.json\thashed\nwpN7uk6ld2k+cPELsjCaXt3w+/+1ulrihjEYB3s5k5meQ2ioDSJUBXNHo+GAnlDTiSS5Z58Ya8CDipdbtjd+AA==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
