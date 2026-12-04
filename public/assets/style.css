@@ -7453,6 +7453,33 @@ html[data-section="fold6"] {
 .hero {
   box-shadow: 0 0 0 1px var(--border), 0 0 44px var(--page-accent-soft), 0 24px 70px rgba(0, 0, 0, .24) !important;
 }
+
+/* Themed page backgrounds — subtle, per-project motifs (Q1340). */
+html[data-section="rabbit-r1"] article.content {
+  background: radial-gradient(900px 420px at 92% -8%, rgba(255, 138, 61, .10), transparent 60%),
+             radial-gradient(700px 360px at 6% 110%, rgba(255, 200, 87, .07), transparent 60%),
+             linear-gradient(180deg, rgba(20, 12, 6, .4), transparent 40%);
+}
+html[data-section="crucible"] article.content {
+  background: radial-gradient(900px 420px at 92% -8%, rgba(242, 180, 92, .12), transparent 60%),
+             radial-gradient(700px 360px at 6% 110%, rgba(255, 120, 60, .08), transparent 60%),
+             linear-gradient(180deg, rgba(24, 14, 4, .4), transparent 40%);
+}
+html[data-section="stemcell"] article.content {
+  background: radial-gradient(900px 420px at 92% -8%, rgba(167, 139, 250, .12), transparent 60%),
+             radial-gradient(700px 360px at 6% 110%, rgba(93, 242, 160, .07), transparent 60%),
+             linear-gradient(180deg, rgba(16, 10, 28, .4), transparent 40%);
+}
+html[data-section="fold6"] article.content {
+  background: radial-gradient(900px 420px at 92% -8%, rgba(110, 168, 255, .12), transparent 60%),
+             radial-gradient(700px 360px at 6% 110%, rgba(156, 196, 255, .07), transparent 60%),
+             linear-gradient(180deg, rgba(10, 14, 30, .4), transparent 40%);
+}
+html[data-section="nethunter"] article.content {
+  background: radial-gradient(900px 420px at 92% -8%, rgba(255, 77, 157, .12), transparent 60%),
+             radial-gradient(700px 360px at 6% 110%, rgba(53, 224, 255, .08), transparent 60%),
+             linear-gradient(180deg, rgba(12, 8, 20, .4), transparent 40%);
+}
 /* project page headers get a slim accent rule */
 html[data-section="nethunter"] .content h1,
 html[data-section="rabbit-r1"] .content h1,
