@@ -3,217 +3,217 @@
   <title>Unbolt Inc. — updates</title>
   <link href="https://www.getyahrootback.com/feed.xml" rel="self"/>
   <link href="https://www.getyahrootback.com/"/>
-  <updated>2026-12-05T00:18:36Z</updated>
+  <updated>2026-12-05T00:27:24Z</updated>
   <id>https://www.getyahrootback.com/feed.xml</id>
   <author><name>Unbolt Inc.</name></author>
   <entry>
     <title>Downloads — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/downloads/"/>
     <id>https://www.getyahrootback.com/downloads/</id>
-    <updated>2026-12-05T00:18:36Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Free, open-source Android and desktop tools by Unbolt Inc. — Unbolt Home, PolyQon, Unbolt Hub, Unbolt Manager, RootForge and Orbit. GPL-3.0, no ads, no telemetry.</summary>
   </entry>
   <entry>
     <title>Design packs — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/packs/"/>
     <id>https://www.getyahrootback.com/packs/</id>
-    <updated>2026-12-05T00:18:36Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Signed Unbolt design packs for the suite, each with its published SHA-256 and signature key.</summary>
   </entry>
   <entry>
     <title>Unbolt module repo — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/unbolt/repo/"/>
     <id>https://www.getyahrootback.com/unbolt/repo/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Unbolt module repository: Bolt boot-animation packs and the module index.</summary>
   </entry>
   <entry>
     <title>Troubleshooting — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/troubleshoot/"/>
     <id>https://www.getyahrootback.com/troubleshoot/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Android rooting troubleshooting: bootloops, Odin and SW REV errors, lost root, Play Integrity, no signal, ADB and storage.</summary>
   </entry>
   <entry>
     <title>Unbolt Home — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/tools/unbolt-home/"/>
     <id>https://www.getyahrootback.com/tools/unbolt-home/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Unbolt Home — a One UI-style launcher with configurable grid, dock, app drawer, folders, gestures, Spaces presets, app pairs and backup/restore. Optional PolyQon sync.</summary>
   </entry>
   <entry>
     <title>PolyQon — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/tools/polyqon/"/>
     <id>https://www.getyahrootback.com/tools/polyqon/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>PolyQon — One UI theming without a custom ROM. Recolour the system UI, tune animations, pick from 52 boot animations (40 Samsung QMG), and keep the theme across reboots.</summary>
   </entry>
   <entry>
     <title>Orbit — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/tools/orbit/"/>
     <id>https://www.getyahrootback.com/tools/orbit/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Orbit — open-source Samsung FUS firmware downloader. Pulls firmware straight from Samsung servers, per partition, at full speed. Linux .deb, Windows .exe, GPL-3.0.</summary>
   </entry>
   <entry>
     <title>Tools — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/tools/"/>
     <id>https://www.getyahrootback.com/tools/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Unbolt Android apps and desktop programs: Unbolt Home, Hub, Manager, PolyQon, Orbit and RootForge. Download, verify and install.</summary>
   </entry>
   <entry>
     <title>Terms &amp; disclaimer — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/terms/"/>
     <id>https://www.getyahrootback.com/terms/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Terms, licensing and safety disclaimer for the Unbolt Lab site, research and tools.</summary>
   </entry>
   <entry>
     <title>stemcell — music search, stems and analysis | Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/stemcell/"/>
     <id>https://www.getyahrootback.com/stemcell/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>stemcell: local stem separation, note and hit analysis, duplicate detection, and search by description, clip or hum. Measured numbers, honest limits.</summary>
   </entry>
   <entry>
     <title>Unlock status — Samsung Fold 6 (SM-F956B) — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/status/"/>
     <id>https://www.getyahrootback.com/status/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Live status of the SM-F956B bootloader-unlock research: what works, what does not, and exactly where the gate is right now.</summary>
   </entry>
   <entry>
     <title>More — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/start/"/>
     <id>https://www.getyahrootback.com/start/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Start here, search, tools, reference, project info, and legal links for Unbolt Inc.</summary>
   </entry>
   <entry>
     <title>Security — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/security/"/>
     <id>https://www.getyahrootback.com/security/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>How getyahrootback.com is hardened: strict CSP, HSTS, DNSSEC, SPF/DMARC, CAA, signed artifacts with SHA-256, rate-limited forms and a disclosure policy.</summary>
   </entry>
   <entry>
     <title>Search — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/search/"/>
     <id>https://www.getyahrootback.com/search/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Search every device page, rooting method, evidence note and tool doc on the Unbolt site. Static index, no query logging, no third-party search.</summary>
   </entry>
   <entry>
     <title>Root tips — Zygisk Next + LSPosed on late-load root — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/root-tips/"/>
     <id>https://www.getyahrootback.com/root-tips/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Field fixes for Zygisk Next + LSPosed on late-load KernelSU: module activation, the android.ext.services crash, RescueParty recovery, logs and a recovery matrix.</summary>
   </entry>
   <entry>
     <title>USB-C car audio silent — missing Samsung QMI helper — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/root-tips/f956b-usb-audio-qmi/"/>
     <id>https://www.getyahrootback.com/root-tips/f956b-usb-audio-qmi/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>SM-F956B on Pixel GKI 6.1.124: the car USB-C DAC enumerates, but snd-usb-audio-qmi fails on two missing tracepoints. Shim fix and verification.</summary>
   </entry>
   <entry>
     <title>Root payload library — public late-load root payloads, any Android — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/root-payloads/"/>
     <id>https://www.getyahrootback.com/root-payloads/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Every public, source-available late-load root payload we can verify, indexed by model and build: what each covers, its licence, its verification level, and how to check it before running it. Currently Samsung-heavy, because that is where the published set is.</summary>
   </entry>
   <entry>
     <title>Vb protocol + gbl-class attack — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/vb-protocol-poc"/>
     <id>https://www.getyahrootback.com/research/vb-protocol-poc</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>The Verified Boot protocol used by the SM-F956B and the GBL-class attack pattern, with the current staging status on DZI1.</summary>
   </entry>
   <entry>
     <title>Uefi platform config — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/uefi-config"/>
     <id>https://www.getyahrootback.com/research/uefi-config</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Security-relevant values recovered from the Fold 6 UEFI platform config, including Secure Boot, shell, keymaster and logging flags.</summary>
   </entry>
   <entry>
     <title>Track c — orbit downloader — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/track-c-orbit"/>
     <id>https://www.getyahrootback.com/research/track-c-orbit</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>How Orbit reverse-engineered Samsung FUS, downloads only the partitions you need, and verifies every byte against the firmware bundle.</summary>
   </entry>
   <entry>
     <title>Track B — root history — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/track-b-root-history"/>
     <id>https://www.getyahrootback.com/research/track-b-root-history</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>The chronology of the Fold 6 temp-root work: EZIH to DZI1, the 0x400 fix, the socket guard and the persist build.</summary>
   </entry>
   <entry>
     <title>Track a — bootloader unlock — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/track-a-bl-history"/>
     <id>https://www.getyahrootback.com/research/track-a-bl-history</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Every bootloader-unlock attempt on the bit-4 SM-F956B, what failed, what was recovered, and what the anti-rollback fuses proved.</summary>
   </entry>
   <entry>
     <title>Temp root recipe — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/temp-root"/>
     <id>https://www.getyahrootback.com/research/temp-root</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>The verified CVE-2026-43499 port for F956BXXS4DZI1: working payload hashes, the one-shot recipe and the timing that makes it reliable.</summary>
   </entry>
   <entry>
     <title>Temp-root persistence patterns — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/temp-root-persistence"/>
     <id>https://www.getyahrootback.com/research/temp-root-persistence</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>How to turn a race-based kernel exploit into a usable per-boot root environment, with timing notes, socket auth and persistence trade-offs.</summary>
   </entry>
   <entry>
     <title>Oem-unlock verdict — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/oem-unlock-verdict"/>
     <id>https://www.getyahrootback.com/research/oem-unlock-verdict</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>The OEM-unlock flag experiment on the bit-4 Fold 6: what was written as uid 0, what the bootloader did, and why the path is closed.</summary>
   </entry>
   <entry>
     <title>Oem-unlock gate anatomy — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/oem-unlock-gate-stack"/>
     <id>https://www.getyahrootback.com/research/oem-unlock-gate-stack</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>The software gates between the OEM-unlock toggle and the bootloader, decompiled from services.jar on a 2026 Samsung flagship.</summary>
   </entry>
   <entry>
     <title>The mink chain - secure-world door — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/mink-chain"/>
     <id>https://www.getyahrootback.com/research/mink-chain</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Driving Samsung&#x27;s MINK secure-world transport end-to-end on a locked Fold 6, including the keymaster TA response and the remaining gate.</summary>
   </entry>
   <entry>
     <title>Knox guard behaviour — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/kg-prenormal"/>
     <id>https://www.getyahrootback.com/research/kg-prenormal</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>Where Samsung Knox Guard state lives, how the 168-hour Prenormal clock works, and why it usually does not block bootloader unlock research.</summary>
   </entry>
   <entry>
     <title>Kernel root (kernelsu) — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/kernel-root"/>
     <id>https://www.getyahrootback.com/research/kernel-root</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>How KernelSU-Next ran on a locked bit-4 SM-F956B without flashing: the late-load chain, the three failure points and the current verification status.</summary>
   </entry>
   <entry>
     <title>Research: Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/research/"/>
     <id>https://www.getyahrootback.com/research/</id>
-    <updated>2026-12-05T00:18:18Z</updated>
+    <updated>2026-12-05T00:27:24Z</updated>
     <summary>The Fold 6 technical library: boot chain, unlock gates, kernel root, CVE tracking, firmware tooling and the evidence behind each claim.</summary>
   </entry>
 </feed>
