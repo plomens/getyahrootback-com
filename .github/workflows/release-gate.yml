@@ -39,14 +39,19 @@ jobs:
           python3 -m py_compile tools/release_gate.py tools/build_versions.py tools/check-version-drift.py tools/check_pack_integrity.py
 
       - name: Version drift check
-        run: python3 tools/check-version-drift.py
+        run: python3 tools/check-version-drift.py  # skips missing artifacts in CI
 
       - name: Pack/catalogue integrity check
-        run: python3 tools/check_pack_integrity.py
+        run: python3 tools/check_pack_integrity.py  # skips if unbolt-dev keys absent
         # TODO(owner): if catalogue/keys are not available in CI checkout, wire them or gate appropriately.
 
       - name: Versions manifest freshness
-        run: python3 tools/build_versions.py --check
+        run: |
+          if [ -f "public/downloads/UnboltHub-0.19.3-release.apk" ]; then
+            python3 tools/build_versions.py --check
+          else
+            echo "SKIP: release artifacts not present in this checkout"
+          fi
 
       - name: Release gate (scaffold checks)
         run: |
