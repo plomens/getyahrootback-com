@@ -1,6 +1,6 @@
 {
   "schema": "ubpack-catalogue/1",
-  "updated": "2026-11-30T13:24:31Z",
+  "updated": "2026-12-05T02:30:17Z",
   "signers": {
     "unbolt-2026": "Unbolt Inc."
   },
@@ -24,6 +24,66 @@
         "round"
       ],
       "preview": "previews/aurora-glass.png"
+    },
+    {
+      "id": "com.unbolt.pack.cobalt-deck",
+      "name": "Cobalt Deck",
+      "version": "1.0.0",
+      "author": "Unbolt Inc.",
+      "file": "cobalt-deck-1.0.0.ubpack",
+      "sha256": "b06abcfb034ec824ea9a11f5b5698f465df3301df47fd221e7df8d9eb08a2105",
+      "bytes": 6810,
+      "signature": "valid",
+      "signatureKey": "unbolt-2026",
+      "featured": false,
+      "description": "Deep cobalt command deck: electric-blue primary, magenta secondary, 12 dp corners and tight monospace accents.",
+      "tags": [
+        "cobalt",
+        "blue",
+        "sharp",
+        "tech"
+      ],
+      "preview": "previews/cobalt-deck.png"
+    },
+    {
+      "id": "com.unbolt.pack.forge-ember",
+      "name": "Forge Ember",
+      "version": "1.0.0",
+      "author": "Unbolt Inc.",
+      "file": "forge-ember-1.0.0.ubpack",
+      "sha256": "24a9b07ca38689ee32df1fcaa818cdfcda516693ab39b0c83ff72b2e05b41e49",
+      "bytes": 6707,
+      "signature": "valid",
+      "signatureKey": "unbolt-2026",
+      "featured": false,
+      "description": "Warm forge light across every surface: copper-orange primary, ember-red secondary, 18 dp corners and a spring that lands hard.",
+      "tags": [
+        "ember",
+        "warm",
+        "forge",
+        "bold"
+      ],
+      "preview": "previews/forge-ember.png"
+    },
+    {
+      "id": "com.unbolt.pack.loft-linen",
+      "name": "Loft Linen",
+      "version": "1.0.0",
+      "author": "Unbolt Inc.",
+      "file": "loft-linen-1.0.0.ubpack",
+      "sha256": "c7590be4df902db5f083b465449377f6769b2bd1e3d20e6ca37c55d23b557d2e",
+      "bytes": 6445,
+      "signature": "valid",
+      "signatureKey": "unbolt-2026",
+      "featured": false,
+      "description": "Soft daylight linen: sand surface, sage secondary, clay tertiary, 22 dp corners and a calm 220 ms fade on every card.",
+      "tags": [
+        "linen",
+        "soft",
+        "calm",
+        "light"
+      ],
+      "preview": "previews/loft-linen.png"
     },
     {
       "id": "com.unbolt.pack.neon-wire",
