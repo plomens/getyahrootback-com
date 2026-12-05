@@ -494,22 +494,72 @@ TEMPLATE = """<!DOCTYPE html>
   <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <nav class="dock" id="dock" aria-label="Primary">
-  <span class="dock-pill" aria-hidden="true"></span>
-  <a data-dock="log" href="../"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Log</span></a>
-  <a data-dock="wiki" href="../devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Wiki</span></a>
-  <a data-dock="root" href="../methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 3 14h7.5L9 22l10.5-12H12z"/></svg><span class="dock-label">Rooting</span></a>
-  <a data-dock="android" href="../evidence/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="2"/><path d="M8 6.5 6 3M16 6.5 18 3M9.5 13.5h.01M14.5 13.5h.01M9 17.5h6"/></svg><span class="dock-label">Android</span></a>
-  <a data-dock="dl" href="../downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
-  <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Download sections" hidden>
-    <a data-dock="dl-apk" href="/downloads/#apk"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">APK downloads</span></a>
-    <a data-dock="dl-pc" href="/downloads/#pc"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">PC programs</span></a>
-    <a data-dock="dl-edl" href="/edl/"><span class="dock-sub-dot" aria-hidden="true"></span><span class="dock-label">EDL / firehose</span></a>
+  <div class="rail-sec" aria-hidden="true">Start</div>
+  <a data-dock="home" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg><span class="dock-label">Home</span></a>
+  <a data-dock="devices" data-submenu="devices" aria-haspopup="true" aria-controls="dock-devices-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Devices</span></a>
+  <div class="dock-sub" id="dock-devices-sub" role="navigation" aria-label="Devices" hidden>
+    <a href="/devices/">Device wiki</a>
+    <a href="/devices/plug-in/">Plug in & identify</a>
+    <a href="/devices/compare/">Compare devices</a>
+    <a href="/devices/verified/">Verified only</a>
+    <a href="/devices/submit/">Submit / correct</a>
   </div>
-  <a data-dock="community" href="../community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
-  <a data-dock="credits" href="../credits/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3 1.2-6.3L3 9.4l6.3-.8z"/></svg><span class="dock-label">Credits</span></a>
-  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="dock-label">Search</span></a>
-  <a data-dock="about" href="../about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10.5v5.5M12 7.5h.01"/></svg><span class="dock-label">About</span></a>
-  <a data-dock="donate" href="../donate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5S4 15 3 10.5C2.4 8 4 6 6.5 6c1.6 0 3 .9 3.9 2.1L12 9.6l1.6-1.5C14.5 6.9 15.9 6 17.5 6 20 6 21.6 8 21 10.5 20 15 12 20.5 12 20.5z"/></svg><span class="dock-label">Donate</span></a>
+  <div class="rail-sec" aria-hidden="true">Tools</div>
+  <a data-dock="guides" data-submenu="guides" aria-haspopup="true" aria-controls="dock-guides-sub" href="/methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/></svg><span class="dock-label">Guides</span></a>
+  <div class="dock-sub" id="dock-guides-sub" role="navigation" aria-label="Guides" hidden>
+    <a href="/methods/">Root methods</a>
+    <a href="/root-payloads/">Root payloads</a>
+    <a href="/root-tips/">Root tips</a>
+    <a href="/firmware/">Firmware</a>
+    <a href="/adb/">ADB reference</a>
+    <a href="/troubleshoot/">Troubleshooting</a>
+    <a href="/glossary/">Glossary</a>
+    <a href="/ios/">iOS lab</a>
+  </div>
+  <a data-dock="downloads" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
+  <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Downloads" hidden>
+    <a href="/apks/">Android apps</a>
+    <a href="/programs/">Desktop programs</a>
+    <a href="/tools/">Tool pages</a>
+    <a href="/edl/">EDL / firehose loaders</a>
+    <a href="/downloads/">All downloads</a>
+    <a href="/downloads/SHA256SUMS.txt">Checksums</a>
+  </div>
+  <a data-dock="projects" data-submenu="projects" aria-haspopup="true" aria-controls="dock-projects-sub" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8M9 3v4l-4 11a2 2 0 0 0 1.9 2.6h10.2A2 2 0 0 0 19 18l-4-11V3"/></svg><span class="dock-label">Projects</span></a>
+  <div class="dock-sub" id="dock-projects-sub" role="navigation" aria-label="Projects" hidden>
+    <a href="/fold6/">Fold 6</a>
+    <a href="/rabbit-r1/">Rabbit R1</a>
+    <a href="/r1-journey/">R1 journey</a>
+    <a href="/nethunter/">NetHunter</a>
+    <a href="/stemcell/">Stemcell</a>
+    <a href="/packs/">Design packs</a>
+    <a href="/journeys/">Journeys</a>
+    <a href="/status/">Unlock status</a>
+  </div>
+  <a data-dock="crucible" href="/crucible/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7 15h10"/></svg><span class="dock-label">Crucible</span></a>
+  <div class="rail-sec" aria-hidden="true">Learn</div>
+  <a data-dock="research" data-submenu="research" aria-haspopup="true" aria-controls="dock-research-sub" href="/research/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><span class="dock-label">Research</span></a>
+  <div class="dock-sub" id="dock-research-sub" role="navigation" aria-label="Research" hidden>
+    <a href="/research/">Research library</a>
+    <a href="/evidence/">Evidence</a>
+    <a href="/breakthroughs/">Breakthroughs</a>
+    <a href="/cves/">CVEs</a>
+    <a href="/playground/">Playground</a>
+  </div>
+  <div class="rail-sec" aria-hidden="true">Connect</div>
+  <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
+  <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><span class="dock-label">Search</span></a>
+  <a data-dock="more" data-submenu="more" aria-haspopup="true" aria-controls="dock-more-sub" href="/start/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg><span class="dock-label">About</span></a>
+  <div class="dock-sub" id="dock-more-sub" role="navigation" aria-label="About" hidden>
+    <a href="/about/">About</a>
+    <a href="/credits/">Credits</a>
+    <a href="/donate/">Donate</a>
+    <a href="/corrections/">Corrections</a>
+    <a href="/security/">Security</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Terms</a>
+    <a href="/start/">Start here</a>
+  </div>
 </nav>
     <div class="aurora-particles"></div>
     <header class="topbar">
