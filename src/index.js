@@ -269,7 +269,7 @@ var RECOUP_DAYS = {
   "2026-11-12": 1833, "2026-11-13": 2124, "2026-11-14": 2826, "2026-11-15": 3026,
   "2026-11-16": 152
 };
-var RECOUP_TOTAL = 31954;
+var RECOUP_TOTAL = 82436;
 
 // R2 download reconciliation, 2026-11-16. The four Windows .exe links pointed at the
 // bucket's public r2.dev domain, which bypassed the Worker, so those downloads were never
@@ -521,7 +521,7 @@ async function counterPage(env, request) {
   if (request.method !== "GET" && request.method !== "HEAD") return methodNotAllowed("GET, HEAD");
   const now = /* @__PURE__ */ new Date();
   const counts = await readCounts(env, dayKey(now));
-  return jsonResponse({ total: counts.total, today: counts.today }, 200, {
+  return jsonResponse({ total: counts.total, today: counts.today, uniques: counts.uniques }, 200, {
     "cache-control": "no-store",
     "x-robots-tag": "noindex, nofollow"
   });

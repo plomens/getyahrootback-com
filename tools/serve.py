@@ -65,7 +65,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_GET(self, head=False):
         raw = self.path.split("?")[0]
         if raw == "/__counter__":
-            body = b'{"total":45775,"today":893}'
+            body = b'{"total":82436,"today":893,"uniques":12000}'
             self.send_response(200)
             self.send_header("content-type", "application/json")
             self.send_header("content-length", str(len(body)))
