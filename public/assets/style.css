@@ -5857,7 +5857,7 @@ html[data-section][data-theme] {
   .dock .dock-ref-sec { margin-top: 6px; }
 
   .dock .rail-foot {
-    display: flex; align-items: center; justify-content: center; gap: 7px;
+    position: relative; display: flex; align-items: center; justify-content: center; gap: 7px;
     margin-top: auto; padding: 14px 12px 2px;
     border-top: 1px solid var(--menu-hairline);
     font: 600 10px var(--mono); letter-spacing: .08em; color: var(--faint);
@@ -5866,6 +5866,7 @@ html[data-section][data-theme] {
     width: 7px; height: 7px; border-radius: 50%; background: var(--green);
   }
   .rail-foot .rail-ver { margin-left: auto; color: var(--dim); font-variant-numeric: tabular-nums; }
+  .rail-foot .live { position: absolute; left: 50%; transform: translateX(-50%); }
 
   .ach-toasts { bottom: 18px; }
 }
