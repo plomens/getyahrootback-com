@@ -51,14 +51,7 @@
       t1.style.letterSpacing = "1.6px";
       t1.style.color = "var(--dim)";
       t1.style.whiteSpace = "nowrap";
-      t1.textContent = "total visits (all time)";
-      var t4 = document.createElement("span");
-      t4.style.fontSize = "11px";
-      t4.style.textTransform = "uppercase";
-      t4.style.letterSpacing = "1.6px";
-      t4.style.color = "var(--dim)";
-      t4.style.whiteSpace = "nowrap";
-      t4.textContent = fmt(uniques) + " community visits (unique)";
+      t1.textContent = "community visits";
 
       var t2 = document.createElement("span");
       t2.style.fontSize = "12px";
@@ -76,7 +69,6 @@
       lab.appendChild(t1);
       lab.appendChild(t2);
       lab.appendChild(t3);
-      if (uniques) lab.appendChild(t4);
       pill.appendChild(dot);
       pill.appendChild(big);
       pill.appendChild(lab);
