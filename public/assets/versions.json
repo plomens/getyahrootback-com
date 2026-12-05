@@ -159,5 +159,8 @@
       "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
-  }
+  },
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q9w/GbAPEJzHlZo8HY5nm8up/OlACbpiygWcq4wJQ91jO6XF0MvR0/wa8CuHqlz9QhHctfeQlqus0mTL4IMiVwQ=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nBqpn1UgDt+SakzXdXmQ9gXKJS3233fOXWBWq80lYD6rmG7F/BPf3yUbZiGqTNIWoViWSO2cfwRSd/mRrB6iDBw==",
+  "manifestSigKeyId": "unbolt-update-2026-12-primary",
+  "manifestSignatureAlg": "minisign"
 }
