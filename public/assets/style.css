@@ -297,6 +297,33 @@ pre.codeblock:hover .copy-btn { opacity: 1; }
 }
 .tagline { color: var(--dim); font-size: 16.5px; margin: 0 0 28px; }
 .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* Hero banner — new-app announcement strip */
+.hero-banner {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+  margin: 18px 0 6px; padding: 12px 16px;
+  border: 1px solid color-mix(in srgb, var(--page-accent) 30%, var(--border));
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--page-accent) 8%, var(--panel));
+  font-size: 13.5px; line-height: 1.5;
+}
+.hero-banner-tag {
+  font: 800 10px/1 var(--mono); letter-spacing: 1.6px; text-transform: uppercase;
+  padding: 4px 8px; border-radius: 6px;
+  background: var(--page-accent); color: #0a0c14;
+}
+.hero-banner-text { color: var(--text); }
+.hero-banner-text strong { color: var(--page-accent); }
+.hero-banner-link {
+  color: var(--page-accent); text-decoration: none; font-weight: 700;
+  border-bottom: 1px solid transparent; transition: border-color .15s;
+}
+.hero-banner-link:hover { border-color: var(--page-accent); }
+.hero-banner-sep { color: var(--dim); }
+@media (max-width: 720px) {
+  .hero-banner { gap: 6px 10px; padding: 10px 12px; font-size: 12.5px; }
+  .hero-banner-sep { display: none; }
+}
 .btn {
   display: inline-block; font: 600 14px var(--mono);
   background: var(--page-accent); color: var(--on-accent); padding: 12px 20px;
