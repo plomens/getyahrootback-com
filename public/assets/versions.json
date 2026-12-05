@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-04T10:00:23Z",
+  "updated": "2026-12-05T00:03:41Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.3",
@@ -21,6 +21,7 @@
       "apkVersion": "0.19.3",
       "apkSize": 12294654,
       "apkSha256": "2df2c9adba9b37a5bef7aafa5b43eb55e90c717167054cd8dfa5128639faa7bf",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
       "deb": "/downloads/hub-qt_3.4.52_all.deb",
       "debSize": 10688430,
       "debSha256": "f0c5e6e1f60855148041154d78d1ddfe30c46e85fc7e5f13e8dd458d2e5ea763",
@@ -75,7 +76,8 @@
       "apk": "/downloads/polyqon-xposed-0.9.78.apk",
       "apkVersion": "0.9.78",
       "apkSize": 1308145,
-      "apkSha256": "7c334b951d132b90c4e6772fbaefb5fe0a48ca18987738cec0fd167c5d8905f1"
+      "apkSha256": "7c334b951d132b90c4e6772fbaefb5fe0a48ca18987738cec0fd167c5d8905f1",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "polyqon": {
       "version": "0.9.475",
@@ -91,6 +93,7 @@
       "apkVersion": "0.9.475",
       "apkSize": 1253814,
       "apkSha256": "50451772d261f5085719dbdf1ad1aa68cee32deed37dff15f6a81df3ec269576",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
       "deb": "/downloads/polyqon-qt_4.1.18_all.deb",
       "debSize": 15043546,
       "debSha256": "94f27b20c7a8d5af63c878487a89e5e7f9ce67cf47511846d7fa3330aeef354a",
@@ -110,7 +113,8 @@
       "apk": "/downloads/UnboltHome-0.21.57-release.apk",
       "apkVersion": "0.21.57",
       "apkSize": 16864439,
-      "apkSha256": "4a29bacb6224768995ed22ad6c69eea460b09178a40b905d2f706113d527f48e"
+      "apkSha256": "4a29bacb6224768995ed22ad6c69eea460b09178a40b905d2f706113d527f48e",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "unbolt-manager": {
       "version": "1.1.96",
@@ -125,7 +129,8 @@
       "apk": "/downloads/UnboltManager-1.1.96-release.apk",
       "apkVersion": "1.1.96",
       "apkSize": 5796811,
-      "apkSha256": "4f4125443e804f2bd8f92377a31dbd9e9caeb335746e61b73798f611968156f9"
+      "apkSha256": "4f4125443e804f2bd8f92377a31dbd9e9caeb335746e61b73798f611968156f9",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "unbolt-dev": {
       "version": "1.2.10",
@@ -133,7 +138,8 @@
       "apk": "/downloads/UnboltDev-1.2.10-release.apk",
       "apkVersion": "1.2.10",
       "apkSize": 2906902,
-      "apkSha256": "15bec497b82c1ecae05644b0fbbfd252dc708e28d77995d2201a77b7146732e6"
+      "apkSha256": "15bec497b82c1ecae05644b0fbbfd252dc708e28d77995d2201a77b7146732e6",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "unpaq": {
       "version": "0.1.24",
@@ -141,7 +147,8 @@
       "apk": "/downloads/com.unbolt.unpaq-0.1.24.apk",
       "apkVersion": "0.1.24",
       "apkSize": 1564577,
-      "apkSha256": "46ab4db4cbf70c74fed732922b0b12983c3b8dfed037b62263dc56e99cdd3113"
+      "apkSha256": "46ab4db4cbf70c74fed732922b0b12983c3b8dfed037b62263dc56e99cdd3113",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "stemcell": {
       "version": "0.10.1",
@@ -149,10 +156,11 @@
       "apk": "/downloads/stemcell-app-0.10.1-owner.apk",
       "apkVersion": "0.10.1",
       "apkSize": 1805872,
-      "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c"
+      "apkSha256": "76cfdba4044066f63118de3293573f560fff968c1b99eaf4567d40aa1886fd0c",
+      "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qyy71Wi8hY0k3lzg58nRyWFX4mduqVjX97q4i69KfvZUo0lG9hTIhB7AAlWN7GLl51XXQySF12FsJ1ycrZpqmQc=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nJIyTtolKJYCwgZ8CaPshUrEhMZgU47NA0rHfBywWD5lQ1kUhHHRW5I+R/FSeU/+C9rG+LvOcYiC8kzVEUtRhCw==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qw6+Hhaj/PhE3FJgl7+LhuHPLG2izdTsrR7nq3VFrCwx+E7mtFA84h/j5Dw9u3kPyBxTB5CHALkKC3lFpyxssAo=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nN6fACorxLv+k/TqrmgtopcCeEYyFI+uDG7wuEiuXVONx2XibxcmkVvCnJkDLOJeS824p87k0NKkIFHte7808Cg==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }

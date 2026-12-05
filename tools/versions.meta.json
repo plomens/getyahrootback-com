@@ -10,7 +10,8 @@
       "desktopVersion": "3.4.52",
       "apk": {
         "file": "downloads/UnboltHub-0.19.3-release.apk",
-        "version": "0.19.3"
+        "version": "0.19.3",
+        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "deb": {
         "file": "downloads/hub-qt_3.4.52_all.deb"
@@ -67,7 +68,8 @@
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon-xposed/archive/vol5.tar.gz",
       "apk": {
         "file": "downloads/polyqon-xposed-0.9.78.apk",
-        "version": "0.9.78"
+        "version": "0.9.78",
+        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "whatsNew": [
         "A marker file (/data/local/tmp/polyqon-conf-file-only) makes the module read its conf from the file directly, so a shell can drive every gradient control.",
@@ -82,7 +84,8 @@
       "desktopVersion": "4.1.18",
       "apk": {
         "file": "downloads/polyqon-app-0.9.475-webview.apk",
-        "version": "0.9.475"
+        "version": "0.9.475",
+        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "deb": {
         "file": "downloads/polyqon-qt_4.1.18_all.deb"
@@ -103,7 +106,8 @@
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
       "apk": {
         "file": "downloads/UnboltHome-0.21.57-release.apk",
-        "version": "0.21.57"
+        "version": "0.21.57",
+        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "whatsNew": [
         "Variable font pinned to the axes the launcher actually drives \u2014 APK 1.8 MB smaller.",
@@ -118,7 +122,8 @@
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
       "apk": {
         "file": "downloads/UnboltManager-1.1.96-release.apk",
-        "version": "1.1.96"
+        "version": "1.1.96",
+        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "whatsNew": [
         "Boot stages stay opt-in, so automatic re-root no longer triggers a soft-reboot loop.",
@@ -132,7 +137,8 @@
       "version": "1.2.10",
       "apk": {
         "file": "downloads/UnboltDev-1.2.10-release.apk",
-        "version": "1.2.10"
+        "version": "1.2.10",
+        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "notes": "",
       "apkVersion": "1.2.10"
@@ -141,7 +147,8 @@
       "version": "0.1.24",
       "apk": {
         "file": "downloads/com.unbolt.unpaq-0.1.24.apk",
-        "version": "0.1.24"
+        "version": "0.1.24",
+        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "notes": "",
       "apkVersion": "0.1.24"
@@ -150,7 +157,8 @@
       "version": "0.10.1",
       "apk": {
         "file": "downloads/stemcell-app-0.10.1-owner.apk",
-        "version": "0.10.1"
+        "version": "0.10.1",
+        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "notes": ""
     }

@@ -111,6 +111,8 @@ def build() -> dict:
                 entry["apkSignature"] = a["signature"]
             if a.get("sigKeyId"):
                 entry["apkSigKeyId"] = a["sigKeyId"]
+            if spec["apk"].get("signerSha256"):
+                entry["apkSignerSha256"] = spec["apk"]["signerSha256"]
         for key in ("deb", "exe"):
             if key in spec:
                 a = artifact(spec[key].get("file", ""), spec[key])

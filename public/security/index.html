@@ -169,6 +169,15 @@
         <p>Email <a href="mailto:security@getyahrootback.com">security@getyahrootback.com</a> for sensitive reports. For non-sensitive bugs, open a <a href="https://codeberg.org/getbacktoyahroots/getyahrootback-web/issues" target="_blank" rel="noopener noreferrer">Codeberg issue</a>. Include URL, reproduction, and impact. Do not test against other people's devices or data.</p>
         <p>Machine-readable: <a href="/.well-known/security.txt"><code>/.well-known/security.txt</code></a> (RFC 9116, expires 2027-10-30).</p>
 
+        <h2 class="sec-title" id="permissions">Permissions policy (Android)</h2>
+        <p>The rooting tools (Unbolt Dev, Hub, Manager) declare two broad permissions that Google Play would not allow. They are intentional and scoped to the tool's purpose; the suite is distributed as a sideload only.</p>
+        <ul>
+          <li><strong><code>MANAGE_EXTERNAL_STORAGE</code></strong> — read/write arbitrary files on storage so a root tool can push payloads, read logs and export bug reports. Granted only after the user explicitly opts in via Android's "All files access" screen.</li>
+          <li><strong><code>QUERY_ALL_PACKAGES</code></strong> — enumerate installed packages so the suite can show which apps are present, route intents, and detect conflicting root managers. Read-only; no package data leaves the device.</li>
+          <li><strong>Vibration / network / storage</strong> — standard, least-privilege for their features.</li>
+        </ul>
+        <p>Every APK is signed with the same family key (SHA-256 <code>a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88</code>); verify with <code>apksigner verify --print-certs</code> before installing.</p>
+
         <h2 class="sec-title" id="limits">Limits</h2>
         <ul>
           <li>Static site + small Worker. No bug bounty, no 24/7 SOC.</li>
