@@ -563,7 +563,7 @@
 
     var foot = document.createElement("div");
     foot.className = "rail-foot";
-    foot.innerHTML = '<span class="live">live<span class="led"></span></span>';
+    foot.innerHTML = '<span class="live">live<span class="led led-g"></span><span class="led led-b"></span></span>';
     dock.appendChild(foot);
 
     var promo = document.createElement("a");

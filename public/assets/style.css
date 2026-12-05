@@ -121,10 +121,13 @@ a:hover { color: #9cc7ff; }
 }
 .led {
   width: 8px; height: 8px; border-radius: 50%;
-  background: var(--green); box-shadow: 0 0 8px var(--green);
-  animation: pulse 2s infinite;
+  background: transparent;
 }
 @keyframes pulse { 50% { opacity: 0.35; } }
+.led.led-g { background: var(--green); box-shadow: 0 0 8px var(--green); animation: pulse-g 1.6s ease-in-out infinite; }
+.led.led-b { background: var(--blue); box-shadow: 0 0 8px var(--blue); animation: pulse-b 1.6s ease-in-out infinite; }
+@keyframes pulse-g { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.25; transform: scale(0.8); } }
+@keyframes pulse-b { 0%,100% { opacity: 0.25; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1); } }
 .burger {
   display: none; background: none; border: 1px solid var(--border2);
   color: var(--text); font: 600 15px var(--mono);
@@ -350,8 +353,7 @@ pre.codeblock:hover .copy-btn { opacity: 1; }
 }
 .shipped-tag::before {
   content: ""; width: 6px; height: 6px; border-radius: 50%;
-  background: var(--green); box-shadow: 0 0 8px var(--green);
-  animation: pulse 2s infinite;
+  background: transparent;
 }
 .shipped-text { color: var(--dim); }
 .shipped-text strong { color: var(--text); }
@@ -573,8 +575,7 @@ pre.codeblock:hover .copy-btn { opacity: 1; }
 }
 .visit-pip {
   width: 7px; height: 7px; border-radius: 50%;
-  background: var(--green); box-shadow: 0 0 8px var(--green);
-  animation: pulse 2s infinite;
+  background: transparent;
 }
 .visit-total, .visit-today { color: var(--text); }
 .visit-sep { color: var(--faint); }
@@ -5856,7 +5857,7 @@ html[data-section][data-theme] {
   .dock .dock-ref-sec { margin-top: 6px; }
 
   .dock .rail-foot {
-    display: flex; align-items: center; gap: 7px;
+    display: flex; align-items: center; justify-content: center; gap: 7px;
     margin-top: auto; padding: 14px 12px 2px;
     border-top: 1px solid var(--menu-hairline);
     font: 600 10px var(--mono); letter-spacing: .08em; color: var(--faint);
