@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-05T00:03:41Z",
+  "updated": "2026-12-05T02:19:14Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.3",
@@ -19,8 +19,8 @@
       ],
       "apk": "/downloads/UnboltHub-0.19.3-release.apk",
       "apkVersion": "0.19.3",
-      "apkSize": 12294654,
-      "apkSha256": "2df2c9adba9b37a5bef7aafa5b43eb55e90c717167054cd8dfa5128639faa7bf",
+      "apkSize": 14965533,
+      "apkSha256": "a4c1f435ea73afe22196311cffc45cecbdeb54fd64f1d9aa11633f7f2ed1c7aa",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
       "deb": "/downloads/hub-qt_3.4.52_all.deb",
       "debSize": 10688430,
@@ -160,7 +160,7 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qw6+Hhaj/PhE3FJgl7+LhuHPLG2izdTsrR7nq3VFrCwx+E7mtFA84h/j5Dw9u3kPyBxTB5CHALkKC3lFpyxssAo=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nN6fACorxLv+k/TqrmgtopcCeEYyFI+uDG7wuEiuXVONx2XibxcmkVvCnJkDLOJeS824p87k0NKkIFHte7808Cg==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q9w/GbAPEJzHlZo8HY5nm8up/OlACbpiygWcq4wJQ91jO6XF0MvR0/wa8CuHqlz9QhHctfeQlqus0mTL4IMiVwQ=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nBqpn1UgDt+SakzXdXmQ9gXKJS3233fOXWBWq80lYD6rmG7F/BPf3yUbZiGqTNIWoViWSO2cfwRSd/mRrB6iDBw==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
