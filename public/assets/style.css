@@ -1914,6 +1914,18 @@ h1, h2, h3 { overflow-wrap: break-word; }
   transition: color .15s, border-color .15s, background .15s;
 }
 .dl-jump a:hover { color: var(--page-accent); border-color: var(--page-accent); background: var(--page-accent-soft); }
+
+/* Root-method wizard */
+.wiz-step { margin: 0 0 24px; }
+.wiz-opts { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 18px; }
+.wiz-opts button {
+  padding: 10px 16px; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--panel2); color: var(--text); font: 600 13px var(--sans);
+  cursor: pointer; transition: border-color .15s, background .15s, color .15s;
+}
+.wiz-opts button:hover { border-color: var(--page-accent); }
+.wiz-opts button.active { background: var(--page-accent-soft); border-color: var(--page-accent); color: var(--page-accent); }
+.wiz-result { margin-top: 20px; padding: 18px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); }
 @media (max-width: 720px) {
   .dl-jump { top: 54px; gap: 6px; padding: 8px 10px; }
   .dl-jump a { padding: 5px 9px; font-size: 11px; }
