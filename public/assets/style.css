@@ -1870,6 +1870,26 @@ h1, h2, h3 { overflow-wrap: break-word; }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
+
+/* Downloads page: sticky section jump nav */
+.dl-jump {
+  position: sticky; top: 60px; z-index: 5;
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  padding: 10px 12px; margin: 0 0 18px;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border2); border-radius: 12px;
+}
+.dl-jump a {
+  padding: 6px 12px; border-radius: 8px; font: 600 12px var(--mono);
+  color: var(--dim); text-decoration: none; border: 1px solid transparent;
+  transition: color .15s, border-color .15s, background .15s;
+}
+.dl-jump a:hover { color: var(--page-accent); border-color: var(--page-accent); background: var(--page-accent-soft); }
+@media (max-width: 720px) {
+  .dl-jump { top: 54px; gap: 6px; padding: 8px 10px; }
+  .dl-jump a { padding: 5px 9px; font-size: 11px; }
+}
   margin: 0 0 8px;
   align-items: stretch;
 }

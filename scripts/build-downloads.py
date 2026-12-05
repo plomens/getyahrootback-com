@@ -573,6 +573,14 @@ TEMPLATE = """<!DOCTYPE html>
           <p><strong>Windows:</strong> the <code>.exe</code> builds are standalone — no installer, no service, no bundled toolbars.</p>
         </details>
 
+        <nav class="dl-jump" aria-label="Jump to section">
+          <a href="#android">Android</a>
+          <a href="#desktop">Desktop</a>
+          <a href="#firehose">EDL / firehose</a>
+          <a href="#runs-on">What runs where</a>
+          <a href="#tested">Tested on</a>
+        </nav>
+
         <h2 class="sec-title" id="android">android<span class="anchor-alias" id="apk" aria-hidden="true"></span></h2>
         <p class="dl-group-note">Sideload with your browser or <code>adb install</code>. Root is optional unless a feature says otherwise.</p>
         <div class="ux-platform" id="dl-platform" role="group" aria-label="Filter downloads by platform">
