@@ -5,11 +5,11 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-06T10:36:26Z",
+  "updated": "2026-12-06T10:56:02Z",
   "tools": {
     "unbolt-hub": {
-      "version": "0.19.6",
-      "notes": "Appearance tab rebuilt on cards with the six suite palettes; More loses the Advanced disclosure and its inner rectangle; Tools carries the updates row.",
+      "version": "0.19.7",
+      "notes": "Home renders the site exactly as the web does, burger and drawer included. Appearance rebuilt with a live preview and palette tiles. Haptics stays in More; credits restored; the installed-suite line moved to the footer.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
       "desktopVersion": "3.4.52",
       "whatsNew": [
@@ -17,10 +17,10 @@
         "Verified SHA-256 download before any install",
         "Bundled manifest refreshed to the live suite versions"
       ],
-      "apk": "/downloads/UnboltHub-0.19.6-release.apk",
-      "apkVersion": "0.19.6",
-      "apkSize": 14957308,
-      "apkSha256": "a14148eb576a518c8f61a7c1e9ab3d86df677bfa1a3c48c90ec22353c6f70ceb",
+      "apk": "/downloads/UnboltHub-0.19.7-release.apk",
+      "apkVersion": "0.19.7",
+      "apkSize": 14962112,
+      "apkSha256": "5b8ed14f00f2c574e38551e9088a127a85eeb2db6ddc659386b357e6e9ff83da",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
       "deb": "/downloads/hub-qt_3.4.52_all.deb",
       "debSize": 10688430,
@@ -160,7 +160,7 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qyvJt9q7e98hQ7qpdGRIfjmtawqxUQdXKZudr59d++sa0wdeY0FmYR4KIvnEeUJO+T0cZNWu9N6xBMOrUCD4YAA=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\n4MzQVRno++NUwH9Q55+j6d/F6lJR5GWCWfyGU/xGuGSrW1cG41ywTYFfRoGbtFn7mLubKnYd+wpwcRk3H1uOBQ==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q0SO8u31HZwMBrJXgP+dUGq0Brj6C0DvQR3X5wt8wwuthh5si5J1ORfUeTeESxIXP9tUU0Yj776rohhJ+xcAxAs=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nS+7QsY+o3Mqe7Atut/V0iGvNt+U9VVAv2WSL6dG1ECiSdZBEZqwD/d6nlKZnL/wA5GWOP6tD0SFGpoXcBoVjAg==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
