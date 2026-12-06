@@ -17,7 +17,7 @@
     "run_worker_first": true
   },
   "build": {
-    "command": "python3 tools/check_assets.py && python3 tools/check-download-counters.py && python3 tools/build_versions.py && python3 tools/build_feed.py && python3 tools/build_search.py && python3 tools/build_sitemap.py && python3 tools/bump-asset-token.py && python3 tools/build_site_version.py"
+    "command": "python3 tools/check_assets.py && python3 tools/check-download-counters.py && python3 tools/build_versions.py && python3 tools/build_feed.py && python3 tools/build_search.py && python3 tools/build_sitemap.py && python3 tools/bump-asset-token.py && python3 tools/build_site_version.py && python3 tools/sign_versions.py"
   },
   "durable_objects": {
     "bindings": [
