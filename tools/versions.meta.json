@@ -80,13 +80,13 @@
       "apkVersion": "0.9.77"
     },
     "polyqon": {
-      "version": "0.9.476",
-      "notes": "Accent rule before the tab name, the Home search placeholder fits instead of clipping, and the idle Qonnect pill no longer floats above the hero.",
+      "version": "0.9.477",
+      "notes": "Qonnect pill back where it was, the gap under the top bar closed, accent rule before the tab name, search placeholder fits.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
       "desktopVersion": "4.1.18",
       "apk": {
-        "file": "downloads/polyqon-app-0.9.476-webview.apk",
-        "version": "0.9.476",
+        "file": "downloads/polyqon-app-0.9.477-webview.apk",
+        "version": "0.9.477",
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "deb": {
@@ -100,7 +100,7 @@
         "An app-icon picker with four looks.",
         "Saved and Community headings centred and tidy."
       ],
-      "apkVersion": "0.9.476"
+      "apkVersion": "0.9.477"
     },
     "unbolt-home": {
       "version": "0.21.57",
