@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-06T08:27:22Z",
+  "updated": "2026-12-06T08:49:06Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.3",
@@ -134,11 +134,11 @@
     },
     "unbolt-dev": {
       "version": "1.2.12",
-      "notes": "Full-feature Dev base: richer icon studio (layers, 11 presets, suite palette, 2048px), Appearance tab with the six suite skins, More hub, suite event receiver. Mesh/Tailscale removed.",
+      "notes": "Full-feature Dev base with R8 (2.4 MB): richer icon studio, Appearance tab with the six suite skins, More hub, community bug reports to the Unbolt inbox. Mesh/Tailscale removed.",
       "apk": "/downloads/UnboltDev-1.2.12-release.apk",
       "apkVersion": "1.2.12",
-      "apkSize": 19224542,
-      "apkSha256": "de7cafcd699363477eacfe7453f3e563215d0ee41f5f23c6204055bbced29637",
+      "apkSize": 2466163,
+      "apkSha256": "fa6ab6e1b56f93eeffe000f7a12d7de0eb2831da70a1b82100c1d8fa3abda94e",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "unpaq": {
@@ -160,7 +160,7 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q98F+/HZ/nzrZYa2j60Jk92WAEkW+KC5txx9a9QwiEICypxEFLW3MSq8mV3Ud/cGuybpElCO59GN2fhhumOPXgg=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\njPQW6kCKJA6lNnpZ8/fQEBfFwV0WQWLWUz9oylY17q19X0RFfM1FDUGgqiX0dANvFlbS59/1Rx5wbloKNz6mAw==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q00Z9hDysgtu+6TdHkDrlm4NUojcL+SnYt6TBpILeSss4DiDTHNYEtpn5+3XL1JjA/NCAdu0sEM9ROcbXHJWWwU=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nANahlTvWPofk/eM3aoTjpX87N0lvTdoiKfKRC2j9e0zhmlq0vk0cW+Wpg99MmCmwlbJYeosA6EYxXzCn5eA7CA==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }

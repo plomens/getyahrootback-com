@@ -231,6 +231,9 @@ var DOWNLOADS_COUNT_PATH = "/__downloads__";
 var HEALTH_PATH = "/__health__";
 var SECURITY_PATH = "/__security__";
 var FEEDBACK_PATH = "/api/feedback";
+// /api/* is served by a different route on this zone, so the app intake lives on a
+// __-prefixed path that this worker actually answers.
+var REPORT_PATH = "/__report__";
 var DEVSUB_PATH = "/api/device-submit";
 var DEVICE_LOOKUP_PATH = "/api/device";
 var POLYQON_DESIGNS_PATH = "/api/polyqon/designs";
@@ -1284,6 +1287,9 @@ var index_default = {
       });
     }
     if (url.pathname === FEEDBACK_PATH) {
+      return feedbackHandler(env, request, ip);
+    }
+    if (url.pathname === REPORT_PATH) {
       return feedbackHandler(env, request, ip);
     }
     if (url.pathname === DEVSUB_PATH) {

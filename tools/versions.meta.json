@@ -142,7 +142,7 @@
         "version": "1.2.12",
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
-      "notes": "Full-feature Dev base: richer icon studio (layers, 11 presets, suite palette, 2048px), Appearance tab with the six suite skins, More hub, suite event receiver. Mesh/Tailscale removed.",
+      "notes": "Full-feature Dev base with R8 (2.4 MB): richer icon studio, Appearance tab with the six suite skins, More hub, community bug reports to the Unbolt inbox. Mesh/Tailscale removed.",
       "apkVersion": "1.2.12"
     },
     "unpaq": {
