@@ -142,7 +142,7 @@
         "version": "1.2.12",
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
-      "notes": "Rebuilt on the full-feature Dev base: richer icon studio (Background/Rim/Symbol/Badge, 11 presets, suite palette, 2048px export), Device tab, Reports, and the suite event receiver restored. Tailscale/Mesh tab removed.",
+      "notes": "Full-feature Dev base: richer icon studio (layers, 11 presets, suite palette, 2048px), Appearance tab with the six suite skins, More hub, suite event receiver. Mesh/Tailscale removed.",
       "apkVersion": "1.2.12"
     },
     "unpaq": {

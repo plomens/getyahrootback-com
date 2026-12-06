@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-06T08:17:04Z",
+  "updated": "2026-12-06T08:27:22Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.3",
@@ -134,11 +134,11 @@
     },
     "unbolt-dev": {
       "version": "1.2.12",
-      "notes": "Rebuilt on the full-feature Dev base: richer icon studio (Background/Rim/Symbol/Badge, 11 presets, suite palette, 2048px export), Device tab, Reports, and the suite event receiver restored. Tailscale/Mesh tab removed.",
+      "notes": "Full-feature Dev base: richer icon studio (layers, 11 presets, suite palette, 2048px), Appearance tab with the six suite skins, More hub, suite event receiver. Mesh/Tailscale removed.",
       "apk": "/downloads/UnboltDev-1.2.12-release.apk",
       "apkVersion": "1.2.12",
-      "apkSize": 19191774,
-      "apkSha256": "b3611e4d3d4729f00044b19408fc6fc86ed27a962811b91f61fdc8c2f64f621f",
+      "apkSize": 19224542,
+      "apkSha256": "de7cafcd699363477eacfe7453f3e563215d0ee41f5f23c6204055bbced29637",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "unpaq": {
@@ -160,7 +160,7 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q21FWcpDI+MlrC1QJ5F1jbh9bhQzuIX4EQO+y6AOfpVQEZuw0JtRLUPVqte0lBqrBWaWX+UQGvGUoO5nc5ULpgo=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nGrrz/oFNCdxXygWscPLL1nGZqp7AsEldyQiJ5oJ0G4wr1e3NJ3H4YJRczmAqUQA8qLD8vKhQXPB6hO4MUt74Cw==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q98F+/HZ/nzrZYa2j60Jk92WAEkW+KC5txx9a9QwiEICypxEFLW3MSq8mV3Ud/cGuybpElCO59GN2fhhumOPXgg=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\njPQW6kCKJA6lNnpZ8/fQEBfFwV0WQWLWUz9oylY17q19X0RFfM1FDUGgqiX0dANvFlbS59/1Rx5wbloKNz6mAw==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
