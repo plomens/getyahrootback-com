@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-06T08:07:48Z",
+  "updated": "2026-12-06T08:17:04Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.3",
@@ -134,11 +134,11 @@
     },
     "unbolt-dev": {
       "version": "1.2.12",
-      "notes": "Rebuilt on the full-feature Dev base: richer icon studio (Background/Rim/Symbol/Badge, 11 presets, suite palette, 2048px export), Device tab, Reports. Tailscale/Mesh tab removed.",
+      "notes": "Rebuilt on the full-feature Dev base: richer icon studio (Background/Rim/Symbol/Badge, 11 presets, suite palette, 2048px export), Device tab, Reports, and the suite event receiver restored. Tailscale/Mesh tab removed.",
       "apk": "/downloads/UnboltDev-1.2.12-release.apk",
       "apkVersion": "1.2.12",
-      "apkSize": 19175186,
-      "apkSha256": "0cd4aef416666630f7bb2aaddbb307b80db643d511cc639c3ef1a4b44682e17e",
+      "apkSize": 19191774,
+      "apkSha256": "b3611e4d3d4729f00044b19408fc6fc86ed27a962811b91f61fdc8c2f64f621f",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "unpaq": {
@@ -160,7 +160,7 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qwTIhrYmZM7VWK00ofjBCrJASV8c3vdsnSmBtQ6+F0uwEhwCirznVPEhUAHlJXEgBG0sTc+ewVcPYvLI01BphQ0=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\n9AOhvVsBYQpjJwn/JhXeKCkjVmxvOUKCvHBqOkjRgjTB8IXyiPLIt5JwV3bxil1UZuA90s4AAFVogdf8NKHxDw==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q21FWcpDI+MlrC1QJ5F1jbh9bhQzuIX4EQO+y6AOfpVQEZuw0JtRLUPVqte0lBqrBWaWX+UQGvGUoO5nc5ULpgo=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nGrrz/oFNCdxXygWscPLL1nGZqp7AsEldyQiJ5oJ0G4wr1e3NJ3H4YJRczmAqUQA8qLD8vKhQXPB6hO4MUt74Cw==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }

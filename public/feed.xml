@@ -3,217 +3,217 @@
   <title>Unbolt Inc. — updates</title>
   <link href="https://www.getyahrootback.com/feed.xml" rel="self"/>
   <link href="https://www.getyahrootback.com/"/>
-  <updated>2026-12-06T08:09:11Z</updated>
+  <updated>2026-12-06T08:17:19Z</updated>
   <id>https://www.getyahrootback.com/feed.xml</id>
   <author><name>Unbolt Inc.</name></author>
   <entry>
     <title>What you are really buying — EDL loaders — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/edl/scene/"/>
     <id>https://www.getyahrootback.com/edl/scene/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>Why most loader collections are useless, what the paid services actually sell, and the catch nobody states: a firehose loader repairs stock firmware and cannot install a custom ROM.</summary>
   </entry>
   <entry>
     <title>Verified firehose loaders — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/edl/verified/"/>
     <id>https://www.getyahrootback.com/edl/verified/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>25 loaders proven on hardware and 688 more checked on their own bytes: valid ELF, certificate chain to a self-signed root, and every segment digest present. SHA-256 published for each.</summary>
   </entry>
   <entry>
     <title>Samsung LOKE download mode — verified on hardware — Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/edl/loke/"/>
     <id>https://www.getyahrootback.com/edl/loke/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>The Samsung LOKE (Odin) USB protocol as measured on a Galaxy Z Fold 6: handshake, 1024-byte request box, session negotiation, PIT and DevInfo layouts, and the DVIF device record — every fact observed on the device, not copied from a doc.</summary>
   </entry>
   <entry>
     <title>Unbolt Dev Beta — the private builder lab | Unbolt Inc.</title>
     <link href="https://www.getyahrootback.com/apks/unbolt-dev/"/>
     <id>https://www.getyahrootback.com/apks/unbolt-dev/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>Unbolt Dev Beta: a private builder lab for the Unbolt suite&#x27;s icons, widgets, workspaces and themes. Needs an authorised node.</summary>
   </entry>
   <entry>
     <title>iPhone 2G (iPhone1,1) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-2g/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-2g/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 2G: unknown (UNVERIFIED), cpid 0x8900, bootrom none public, latest iOS 3.1.3 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone SE (3rd generation) (iPhone14,6) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-se-3rd-generation/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-se-3rd-generation/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone SE (3rd generation): A15, cpid 0x8110, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 12 mini (iPhone13,1) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-12-mini/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-12-mini/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 12 mini: A14, cpid 0x8101, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone XS Max (iPhone11,6) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-xs-max/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-xs-max/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone XS Max: A12, cpid 0x8020, bootrom none public, latest iOS 18.7.12 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 13 (iPhone14,5) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-13/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-13/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 13: A15, cpid 0x8110, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 12 (iPhone13,2) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-12/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-12/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 12: A14, cpid 0x8101, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 8 (GSM) (iPhone10,4) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-8-gsm/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-8-gsm/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 8 (GSM): A11, cpid 0x8015, bootrom checkm8 (A5-A11), latest iOS 16.7.16 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 5s (Global) (iPhone6,2) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-5s-global/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-5s-global/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 5s (Global): A7, cpid 0x8960, bootrom checkm8 (A5-A11), latest iOS 12.5.8 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 4 (GSM) (iPhone3,1) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-4-gsm/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-4-gsm/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 4 (GSM): A4, cpid 0x8930, bootrom none public, latest iOS 7.1.2 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 16 Pro Max (iPhone17,2) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-16-pro-max/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-16-pro-max/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 16 Pro Max: unknown (UNVERIFIED), cpid 0x8140, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone XS (iPhone11,2) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-xs/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-xs/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone XS: A12, cpid 0x8020, bootrom none public, latest iOS 18.7.12 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone XR (iPhone11,8) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-xr/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-xr/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone XR: A12, cpid 0x8020, bootrom none public, latest iOS 18.7.12 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone Air (iPhone18,4) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-air/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-air/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone Air: unknown (UNVERIFIED), cpid 0x8150, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 14 (iPhone14,7) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-14/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-14/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 14: A15, cpid 0x8110, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 5c (GSM) (iPhone5,3) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-5c-gsm/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-5c-gsm/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 5c (GSM): A6, cpid 0x8950, bootrom checkm8 (A5-A11), latest iOS 10.3.3 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 15 (iPhone15,4) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-15/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-15/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 15: A16, cpid 0x8120, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 13 Pro Max (iPhone14,3) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-13-pro-max/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-13-pro-max/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 13 Pro Max: A15, cpid 0x8110, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 15 Pro (iPhone16,1) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-15-pro/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-15-pro/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 15 Pro: A17, cpid 0x8130, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 7 Plus (Global) (iPhone9,2) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-7-plus-global/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-7-plus-global/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 7 Plus (Global): A10, cpid 0x8010, bootrom checkm8 (A5-A11), latest iOS 15.8.8 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 11 Pro (iPhone12,3) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-11-pro/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-11-pro/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 11 Pro: A13, cpid 0x8030, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 17 Pro (iPhone18,1) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-17-pro/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-17-pro/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 17 Pro: unknown (UNVERIFIED), cpid 0x8150, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 4 (CDMA) (iPhone3,3) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-4-cdma/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-4-cdma/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 4 (CDMA): A4, cpid 0x8930, bootrom none public, latest iOS 7.1.2 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 11 Pro Max (iPhone12,5) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-11-pro-max/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-11-pro-max/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 11 Pro Max: A13, cpid 0x8030, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 6 (iPhone7,2) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-6/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-6/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 6: A8, cpid 0x7000, bootrom checkm8 (A5-A11), latest iOS 12.5.8 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 16 (iPhone17,3) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-16/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-16/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 16: unknown (UNVERIFIED), cpid 0x8140, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
   <entry>
     <title>iPhone 16 Plus (iPhone17,4) — SoC, bootrom, jailbreak</title>
     <link href="https://www.getyahrootback.com/ios/devices/apple-iphone-16-plus/"/>
     <id>https://www.getyahrootback.com/ios/devices/apple-iphone-16-plus/</id>
-    <updated>2026-12-06T08:09:11Z</updated>
+    <updated>2026-12-06T08:17:19Z</updated>
     <summary>iPhone 16 Plus: unknown (UNVERIFIED), cpid 0x8140, bootrom none public, latest iOS 27.2.1 and full firmware signing list.</summary>
   </entry>
 </feed>
