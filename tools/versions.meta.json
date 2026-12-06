@@ -4,13 +4,13 @@
   "channel": "stable",
   "tools": {
     "unbolt-hub": {
-      "version": "0.19.7",
-      "notes": "Home renders the site exactly as the web does, burger and drawer included. Appearance rebuilt with a live preview and palette tiles. Haptics stays in More; credits restored; the installed-suite line moved to the footer.",
+      "version": "0.19.8",
+      "notes": "Burger glyph centred, bundled site read without the WebView cache, Appearance on cards, updates folded into Tools.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
       "desktopVersion": "3.4.52",
       "apk": {
-        "file": "downloads/UnboltHub-0.19.7-release.apk",
-        "version": "0.19.7",
+        "file": "downloads/UnboltHub-0.19.8-release.apk",
+        "version": "0.19.8",
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
         "sha256": "a4c1f435ea73afe22196311cffc45cecbdeb54fd64f1d9aa11633f7f2ed1c7aa",
         "size": 14965533
@@ -26,7 +26,7 @@
         "Verified SHA-256 download before any install",
         "Bundled manifest refreshed to the live suite versions"
       ],
-      "apkVersion": "0.19.7"
+      "apkVersion": "0.19.8"
     },
     "rootforge": {
       "version": "3.4.52",
