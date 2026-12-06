@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-06T12:11:52Z",
+  "updated": "2026-12-06T12:31:54Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.9",
@@ -80,8 +80,8 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "polyqon": {
-      "version": "0.9.477",
-      "notes": "Qonnect pill back where it was, the gap under the top bar closed, accent rule before the tab name, search placeholder fits.",
+      "version": "0.9.478",
+      "notes": "Qonnect pill restored, gap under the top bar closed, phone dock clearance raised so content clears the bottom nav.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
       "desktopVersion": "4.1.18",
       "whatsNew": [
@@ -89,10 +89,10 @@
         "An app-icon picker with four looks.",
         "Saved and Community headings centred and tidy."
       ],
-      "apk": "/downloads/polyqon-app-0.9.477-webview.apk",
-      "apkVersion": "0.9.477",
+      "apk": "/downloads/polyqon-app-0.9.478-webview.apk",
+      "apkVersion": "0.9.478",
       "apkSize": 1253814,
-      "apkSha256": "2b1890e664ebd405045ea571fa76f4004b6953f477901c286ca5d7f94d86beeb",
+      "apkSha256": "0810664421cb852e121bad78ad54dd3ae81868fea6f86618e937ad0bc9a7ea74",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
       "deb": "/downloads/polyqon-qt_4.1.18_all.deb",
       "debSize": 15043546,
@@ -160,7 +160,7 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q1XQzqFRZUWa8mdeNrNXyru9mS3W6Mz8dWQnT39kICajOvCP8/sTJKPV+3jv6bVxtknWurXzotCpSjq5bBI68Ao=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nX4mJ8wh66dvkqM2YNlPi79poIJdrXn4W2YqJBhxZXExeJh6Kq1I0+CPwbAzoZm30DysJFJuD0xbZWSUPWENECw==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q/ssE3xha3E+36Mx++IybNA+qYmej2CFwYTAnyaRPjtBa/4Qesyj32lZSblSODFYeHoQaecuaB7op5JdvInzJwU=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\n0QkDmct4qTxoMGzBcf0caDqJwhpN0P4vx/uwQlmmPb2+znPQA0Zg1pkB53Q0v/TrRhee5GM2R3/yopSfaGQ3BA==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
