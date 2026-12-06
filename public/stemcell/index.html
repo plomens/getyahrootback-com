@@ -26,13 +26,220 @@
     <link rel="canonical" href="https://www.getyahrootback.com/stemcell/">
   <link rel="stylesheet" href="/assets/perf.css?v=15a46b9085">
 <style>
-  .cards { display: grid; gap: 28px; margin: 26px 0 18px; }
-  .cards .dl-card { padding: 24px 26px; }
-  .cards .dl-card .dl-lead { margin: 6px 0 12px; }
-  .cards .dl-card .dl-chips { margin: 0 0 14px; gap: 8px; }
-  .cards .features { margin: 0; padding-left: 20px; display: grid; gap: 10px; }
-  .cards .features li { color: var(--dim); line-height: 1.6; }
-  .cards .features strong { color: var(--text); }
+  /* stemcell — analytic audio skin (page-scoped, 2026-12-06).
+     Cool clinical palette, hairline grid, thin-stroke waveform, tabular
+     numerals. No motion. Paper skin at the bottom. */
+  html[data-section="stemcell"] {
+    color-scheme: dark;
+    --page-accent: #8ceaff !important;
+    --page-accent-soft: rgba(140, 234, 255, .2) !important;
+    --page-accent-2: #a8c2ff !important;
+    --section-hue: #8ceaff !important;
+    --text: #e6f6fb;
+    --dim: #a3c6d2;
+    --faint: #7da3b0;
+    --bg: #060b10;
+    --bg2: #081016;
+    --panel: #0a1218;
+    --panel2: #0d1a22;
+    --border: #1b3340;
+    --border2: #122530;
+    --on-accent: #04161d;
+    --sc-ice: #8ceaff;
+    --sc-blue: #a8c2ff;
+    --sc-line: #1b3340;
+    --sc-grid: rgba(140, 234, 255, .07);
+  }
+  html[data-section="stemcell"] body {
+    background:
+      radial-gradient(900px 420px at 78% -12%, rgba(140, 234, 255, .08), transparent 62%),
+      linear-gradient(180deg, #060b10 0%, #050a0e 60%, #060b10 100%);
+    background-color: #060b10;
+  }
+  /* Keep the clinical canvas under the shell's global navy ambient. */
+  html[data-section="stemcell"]:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) {
+    background: #060b10 !important;
+  }
+  html[data-section="stemcell"]:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) body {
+    background:
+      radial-gradient(900px 420px at 78% -12%, rgba(140, 234, 255, .09), transparent 62%),
+      radial-gradient(640px 380px at 4% 104%, rgba(168, 194, 255, .05), transparent 64%),
+      linear-gradient(180deg, #060b10 0%, #050a0e 60%, #060b10 100%) !important;
+    background-color: #060b10 !important;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+
+  /* Hero: measured baseline grid + two thin waveforms. */
+  .sc-hero {
+    position: relative; overflow: hidden;
+    margin: 4px 0 30px;
+    padding: 30px 28px 26px;
+    border: 1px solid var(--sc-line);
+    border-radius: 0;
+    background: linear-gradient(180deg, rgba(10, 18, 24, .9), rgba(5, 9, 13, .95));
+  }
+  .sc-hero-grid {
+    position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(var(--sc-grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--sc-grid) 1px, transparent 1px);
+    background-size: 100% 28px, 48px 100%;
+    mask-image: linear-gradient(to bottom, #000 10%, transparent 92%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 10%, transparent 92%);
+  }
+  .sc-wave {
+    position: absolute; left: 0; right: 0; bottom: 34px;
+    width: 100%; height: 96px; opacity: .5; pointer-events: none;
+  }
+  .sc-wave path { fill: none; stroke: var(--sc-ice); stroke-width: 1.1; vector-effect: non-scaling-stroke; }
+  .sc-wave .w2 { stroke: var(--sc-blue); opacity: .6; }
+  .sc-hero h1,
+  html[data-section="stemcell"] .content h1 {
+    position: relative;
+    margin: 0 0 12px;
+    font: 300 clamp(40px, 6.4vw, 68px)/1 var(--mono);
+    letter-spacing: -.03em; color: #f2fcff;
+    text-shadow: none;
+  }
+  .sc-hero h1::after {
+    content: ""; display: block; width: 64px; height: 1px; margin-top: 14px;
+    background: linear-gradient(90deg, var(--sc-ice), transparent);
+  }
+  .sc-hero p { position: relative; max-width: 74ch; }
+  .sc-hero p:first-of-type { color: #cfe8f0; }
+  .sc-spectrum {
+    position: relative; display: flex; align-items: flex-end; gap: 3px;
+    height: 26px; margin-top: 22px; pointer-events: none;
+  }
+  .sc-spectrum::before {
+    content: ""; width: 100%; height: 100%;
+    background:
+      repeating-linear-gradient(90deg, rgba(140, 234, 255, .5) 0 3px, transparent 3px 9px);
+    mask-image: repeating-linear-gradient(90deg, #000 0 3px, transparent 3px 9px);
+    -webkit-mask-image: none;
+    clip-path: polygon(0 100%, 0 72%, 4% 58%, 8% 84%, 12% 40%, 16% 66%, 20% 22%, 24% 74%, 28% 48%, 32% 88%, 36% 30%, 40% 62%, 44% 12%, 48% 70%, 52% 42%, 56% 90%, 60% 34%, 64% 58%, 68% 18%, 72% 76%, 76% 46%, 80% 86%, 84% 28%, 88% 64%, 92% 38%, 96% 78%, 100% 52%, 100% 100%);
+    opacity: .55;
+  }
+
+  /* Headings: uppercase mono labels on hairlines. */
+  html[data-section="stemcell"] .content h2 {
+    margin: 42px 0 16px;
+    padding: 0 0 10px;
+    font: 600 12.5px/1.5 var(--mono);
+    letter-spacing: .2em; text-transform: uppercase; color: var(--sc-ice);
+    border-bottom: 1px solid var(--sc-line);
+    text-shadow: none;
+  }
+  html[data-section="stemcell"] .content h2::before {
+    content: ""; display: inline-block; width: 18px; height: 1px; margin-right: 10px;
+    background: var(--sc-ice); vertical-align: 3px;
+  }
+  html[data-section="stemcell"] .content h3 { color: #dff4fa; letter-spacing: .01em; }
+  html[data-section="stemcell"] .content p { color: var(--text); }
+  html[data-section="stemcell"] .content .muted { color: var(--dim); }
+  html[data-section="stemcell"] .content code {
+    font: 12.5px/1.5 var(--mono); color: #c8f4ff;
+    background: rgba(140, 234, 255, .07); border: 1px solid rgba(140, 234, 255, .18);
+    border-radius: 2px; padding: 2px 6px;
+  }
+  html[data-section="stemcell"] .content p a,
+  html[data-section="stemcell"] .content li a {
+    color: var(--sc-ice); text-decoration: underline;
+    text-decoration-color: rgba(140, 234, 255, .4); text-underline-offset: 3px;
+  }
+  html[data-section="stemcell"] .content li::marker { color: var(--sc-blue); }
+  html[data-section="stemcell"] .content strong { color: #f2fcff; }
+
+  /* Cards: hairline cells on a shared grid, cool sheen. */
+  html[data-section="stemcell"] .content .dl-card { --acc: 140, 234, 255; }
+  html[data-section="stemcell"] .cards { display: grid; gap: 1px; margin: 26px 0 18px;
+    border: 1px solid var(--sc-line); background: var(--sc-line); }
+  html[data-section="stemcell"] .cards .dl-card {
+    border: 0; border-radius: 0; padding: 22px 22px;
+    background: linear-gradient(180deg, #0a1218, #081016);
+    box-shadow: none;
+  }
+  html[data-section="stemcell"] .cards .dl-card:hover {
+    transform: none; box-shadow: inset 0 0 0 1px rgba(140, 234, 255, .3);
+    background: linear-gradient(180deg, #0c1820, #091219);
+  }
+  html[data-section="stemcell"] .cards .dl-card-head { align-items: baseline; }
+  html[data-section="stemcell"] .dl-name { letter-spacing: .01em; color: #eefaff; }
+  html[data-section="stemcell"] .dl-tag {
+    border-radius: 0; border: 1px solid var(--sc-line);
+    background: transparent; color: var(--dim);
+    font: 600 9.5px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase;
+    padding: 5px 7px;
+  }
+  html[data-section="stemcell"] .dl-lead { color: var(--dim); }
+  html[data-section="stemcell"] .cards .features li { color: var(--dim); }
+
+  /* Measurements table: hairline grid, tabular numerals. */
+  html[data-section="stemcell"] .content table:not(.m-table) {
+    border-radius: 0; border: 1px solid var(--sc-line);
+    background: rgba(10, 18, 24, .7);
+    font-variant-numeric: tabular-nums;
+  }
+  html[data-section="stemcell"] .content table:not(.m-table) th,
+  html[data-section="stemcell"] .content table:not(.m-table) td {
+    border-color: var(--sc-line); border-radius: 0 !important;
+  }
+  html[data-section="stemcell"] .content table:not(.m-table) th {
+    font: 600 10px/1.4 var(--mono); letter-spacing: .18em; text-transform: uppercase;
+    color: #a9e8f6; background: rgba(140, 234, 255, .05);
+  }
+  html[data-section="stemcell"] .content table:not(.m-table) td { color: var(--text); }
+  html[data-section="stemcell"] .content table:not(.m-table) td:first-child { color: var(--dim); }
+
+  html[data-section="stemcell"] .page-next {
+    border-radius: 0; border-top: 1px solid var(--sc-line);
+  }
+  html[data-section="stemcell"] a:focus-visible,
+  html[data-section="stemcell"] button:focus-visible,
+  html[data-section="stemcell"] .btn:focus-visible {
+    outline: 2px solid var(--sc-ice); outline-offset: 3px;
+  }
+
+  @media (max-width: 700px) {
+    .sc-hero { padding: 22px 18px; }
+    .sc-wave { height: 68px; bottom: 26px; opacity: .38; }
+    html[data-section="stemcell"] .content h2 { letter-spacing: .14em; }
+  }
+
+  /* Paper skin: clinical white, same hairlines. */
+  html[data-section="stemcell"][data-skin="paper"] {
+    color-scheme: light;
+    --text: #0b2230;
+    --dim: #3f5a68;
+    --faint: #5b7784;
+    --bg: #f4fafc;
+    --bg2: #eaf3f7;
+    --panel: #ffffff;
+    --panel2: #eef6f9;
+    --border: #c9dde5;
+    --border2: #dbeaf0;
+    --page-accent: #066a8a !important;
+    --page-accent-soft: rgba(6, 106, 138, .16) !important;
+    --sc-ice: #066a8a;
+    --sc-blue: #2a4fa8;
+    --sc-line: #c9dde5;
+    --sc-grid: rgba(6, 106, 138, .06);
+  }
+  html[data-section="stemcell"][data-skin="paper"] body {
+    background: linear-gradient(180deg, #f4fafc, #eaf3f7 60%, #f4fafc);
+    background-color: #f4fafc;
+  }
+  html[data-section="stemcell"][data-skin="paper"] .sc-hero { background: #ffffff; }
+  html[data-section="stemcell"][data-skin="paper"] .sc-hero h1 { color: #0b2230; }
+  html[data-section="stemcell"][data-skin="paper"] .sc-hero p:first-of-type { color: #244250; }
+  html[data-section="stemcell"][data-skin="paper"] .sc-wave { opacity: .55; }
+  html[data-section="stemcell"][data-skin="paper"] .content h2 { color: #066a8a; }
+  html[data-section="stemcell"][data-skin="paper"] .content code { color: #08586e; background: #eaf4f8; }
+  html[data-section="stemcell"][data-skin="paper"] .cards { background: var(--sc-line); }
+  html[data-section="stemcell"][data-skin="paper"] .cards .dl-card { background: #ffffff; }
+  html[data-section="stemcell"][data-skin="paper"] .content table:not(.m-table) { background: #ffffff; }
+  html[data-section="stemcell"][data-skin="paper"] .content table:not(.m-table) th { color: #08586e; background: #f2f9fb; }
 </style></head>
   <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -46,9 +253,17 @@
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>stemcell</span></nav>
 
   <article class="content">
-    <h1>stemcell</h1>
-    <p class="muted">Find music by how it sounds, then take it apart. A local workbench: split a track into stems, read the notes and hits, find the loop, spot duplicates, and search by description, clip or hum.</p>
-    <p class="muted small"><strong>Status: in the lab.</strong> Qt desktop app, runs on our machines, not in the downloads list yet. Every number below was measured in this project.</p>
+    <header class="sc-hero">
+      <div class="sc-hero-grid" aria-hidden="true"></div>
+      <svg class="sc-wave" viewBox="0 0 720 120" preserveAspectRatio="none" aria-hidden="true">
+        <path class="w2" d="M0 60 L24 60 L34 44 L44 74 L56 60 L78 60 L88 30 L98 90 L110 60 L134 60 L144 50 L154 70 L166 60 L190 60 L200 20 L210 100 L222 60 L246 60 L256 46 L266 72 L278 60 L302 60 L312 36 L322 84 L334 60 L358 60 L368 52 L378 68 L390 60 L414 60 L424 26 L434 94 L446 60 L470 60 L480 48 L490 72 L502 60 L526 60 L536 40 L546 80 L558 60 L582 60 L592 56 L602 64 L614 60 L638 60 L648 34 L658 86 L670 60 L694 60 L704 52 L714 68 L720 60"/>
+        <path class="w1" d="M0 60 L30 60 L40 48 L50 72 L62 60 L92 60 L102 38 L112 82 L124 60 L154 60 L164 54 L174 66 L186 60 L216 60 L226 28 L236 92 L248 60 L278 60 L288 44 L298 76 L310 60 L340 60 L350 50 L360 70 L372 60 L402 60 L412 24 L422 96 L434 60 L464 60 L474 42 L484 78 L496 60 L526 60 L536 34 L546 86 L558 60 L588 60 L598 54 L608 66 L620 60 L650 60 L660 40 L670 80 L682 60 L712 60 L720 60"/>
+      </svg>
+      <h1>stemcell</h1>
+      <p class="muted">Find music by how it sounds, then take it apart. A local workbench: split a track into stems, read the notes and hits, find the loop, spot duplicates, and search by description, clip or hum.</p>
+      <p class="muted small"><strong>Status: in the lab.</strong> Qt desktop app, runs on our machines, not in the downloads list yet. Every number below was measured in this project.</p>
+      <div class="sc-spectrum" aria-hidden="true"></div>
+    </header>
 
     <h2>What it does</h2>
     <div class="cards">

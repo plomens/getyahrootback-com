@@ -4,13 +4,13 @@
   "channel": "stable",
   "tools": {
     "unbolt-hub": {
-      "version": "0.19.4",
-      "notes": "Tools is now a control panel: every app shows its sync state and the permissions it still needs, with a tap to open the exact system screen. Dev and Unpaq added; Stemcell removed (separate project).",
+      "version": "0.19.5",
+      "notes": "Appearance is its own tab (theme, suite palette, haptics); Updates folded into Tools; the top bar no longer clips the page name.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
       "desktopVersion": "3.4.52",
       "apk": {
-        "file": "downloads/UnboltHub-0.19.4-release.apk",
-        "version": "0.19.4",
+        "file": "downloads/UnboltHub-0.19.5-release.apk",
+        "version": "0.19.5",
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
         "sha256": "a4c1f435ea73afe22196311cffc45cecbdeb54fd64f1d9aa11633f7f2ed1c7aa",
         "size": 14965533
@@ -26,7 +26,7 @@
         "Verified SHA-256 download before any install",
         "Bundled manifest refreshed to the live suite versions"
       ],
-      "apkVersion": "0.19.4"
+      "apkVersion": "0.19.5"
     },
     "rootforge": {
       "version": "3.4.52",

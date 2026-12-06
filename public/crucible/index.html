@@ -245,6 +245,189 @@
   @media (prefers-reduced-motion: reduce) {
     .terminal-block, .dl-card { transition: none; }
   }
+
+  /* ── Forge identity pass (2026-12-06): stencil caps, notched steel, a
+     segmented heat gauge, hazard-striped notes. Scoped to this page. ── */
+  html[data-section="crucible"] {
+    --cr-ember: #ff8a4c;
+    --cr-brass: #ffcf85;
+    --cr-steel: #9fb0c0;
+    --cr-hazard: rgba(255, 138, 76, .55);
+  }
+  /* The shell forces one navy ambient background with !important on every
+     non-paper page, and hides body::before/::after; the forge keeps its own
+     furnace floor and ember layers. */
+  html[data-section="crucible"]:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) {
+    background: #090304 !important;
+  }
+  html[data-section="crucible"]:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) body {
+    background:
+      radial-gradient(1200px 520px at 50% 115%, rgba(255, 72, 28, .18), transparent 68%),
+      radial-gradient(900px 420px at 20% -10%, rgba(120, 24, 12, .16), transparent 62%),
+      linear-gradient(180deg, #090304 0%, #120507 38%, #1a0806 72%, #120405 100%) !important;
+    background-color: #090304 !important;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+  html[data-section="crucible"] body::before,
+  html[data-section="crucible"] body::after { display: block !important; }
+  .cr-hero {
+    position: relative;
+    margin: 4px 0 26px;
+    padding: 24px 26px 20px;
+    border: 1px solid rgba(255, 122, 80, .26);
+    border-left: 3px solid var(--cr-ember);
+    background:
+      linear-gradient(150deg, rgba(40, 15, 11, .78), rgba(12, 6, 6, .9));
+    box-shadow: inset 0 1px 0 rgba(255, 160, 110, .08);
+  }
+  .cr-hero::before,
+  .cr-hero::after {
+    content: ""; position: absolute; width: 20px; height: 20px;
+    border: 2px solid var(--cr-ember); pointer-events: none;
+  }
+  .cr-hero::before { top: -1px; right: -1px; border-left: 0; border-bottom: 0; }
+  .cr-hero::after { bottom: -1px; left: -1px; border-right: 0; border-top: 0; }
+  .cr-hero .eyebrow { margin-bottom: 6px; color: var(--cr-brass); }
+  .cr-hero .content h1,
+  html[data-section="crucible"] .content h1 {
+    margin: 0 0 14px;
+    font: 900 clamp(42px, 7.6vw, 84px)/.92 var(--sans);
+    letter-spacing: .01em; text-transform: uppercase; color: #fff5f0;
+    text-shadow: 0 0 46px rgba(255, 90, 40, .3);
+  }
+  .cr-hero .lead { margin-bottom: 8px; }
+  .cr-gauge {
+    display: flex; align-items: flex-end; gap: 4px;
+    height: 14px; margin: 20px 0 2px;
+  }
+  .cr-gauge i {
+    display: block; flex: 1 1 0; height: 9px;
+    background: linear-gradient(180deg, var(--cr-brass), var(--cr-ember));
+    box-shadow: 0 0 10px rgba(255, 120, 50, .35);
+  }
+  .cr-gauge i:nth-child(2n) { height: 13px; }
+  .cr-gauge i:nth-child(n+10) { opacity: .18; box-shadow: none; }
+  .cr-gauge i:nth-child(5n+1) { opacity: .55; }
+
+  html[data-section="crucible"] .content h2 {
+    margin: 44px 0 16px;
+    padding-bottom: 12px;
+    font: 800 15px/1.4 var(--mono);
+    letter-spacing: .14em; text-transform: uppercase; color: #ffd9c4;
+    border-bottom: 1px solid rgba(255, 122, 80, .22);
+    text-shadow: none;
+  }
+  html[data-section="crucible"] .content h2::after {
+    content: ""; position: absolute; left: 0; bottom: -1px;
+    width: 92px; height: 2px;
+    background: linear-gradient(90deg, var(--cr-brass), var(--cr-ember) 60%, transparent);
+    box-shadow: 0 0 12px rgba(255, 120, 50, .45);
+  }
+  html[data-section="crucible"] .content h2 { position: relative; }
+  html[data-section="crucible"] .content h3 {
+    text-transform: uppercase; letter-spacing: .07em;
+    font: 800 13.5px/1.4 var(--mono); color: var(--cr-brass);
+  }
+
+  /* Angular steel cards: cut top-right corner, no pill radii. */
+  html[data-section="crucible"] .cards .dl-card {
+    border-radius: 0;
+    clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+    padding: 22px 24px;
+    border-color: rgba(255, 122, 80, .26);
+    background:
+      linear-gradient(160deg, rgba(42, 18, 14, .88), rgba(14, 7, 7, .95));
+    box-shadow: inset 0 1px 0 rgba(255, 170, 120, .07);
+  }
+  html[data-section="crucible"] .cards .dl-card:hover {
+    transform: none;
+    border-color: rgba(255, 150, 90, .6);
+    box-shadow: 0 0 0 1px rgba(255, 122, 60, .2), 0 18px 40px rgba(0, 0, 0, .45);
+  }
+  html[data-section="crucible"] .dl-name {
+    text-transform: uppercase; letter-spacing: .06em;
+  }
+  html[data-section="crucible"] .dl-tag {
+    border-radius: 2px;
+    font: 700 9.5px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase;
+    color: var(--cr-brass);
+    border: 1px solid rgba(255, 207, 133, .35);
+    background: rgba(255, 207, 133, .08);
+    padding: 5px 7px;
+  }
+  html[data-section="crucible"] .cards .features li::marker { color: var(--cr-ember); }
+
+  /* Callouts: hazard rail on the left, angular frame. */
+  html[data-section="crucible"] .callout {
+    position: relative;
+    margin: 18px 0 24px;
+    padding: 16px 18px 16px 30px;
+    border: 1px solid rgba(255, 122, 80, .3);
+    border-radius: 0;
+    background: linear-gradient(180deg, rgba(44, 15, 11, .62), rgba(22, 8, 8, .7));
+  }
+  html[data-section="crucible"] .callout::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px;
+    background: repeating-linear-gradient(-45deg,
+      rgba(255, 160, 90, .72) 0 7px, rgba(22, 9, 7, .95) 7px 14px);
+  }
+  html[data-section="crucible"] .callout p { margin: 0; }
+  html[data-section="crucible"] .callout strong { color: #ffe2cd; }
+  html[data-section="crucible"] .principle-callout {
+    border-left: 1px solid rgba(255, 207, 133, .35);
+  }
+  html[data-section="crucible"] .principle-callout::before {
+    background: linear-gradient(180deg, var(--cr-brass), var(--cr-ember));
+  }
+
+  /* Terminal block reads as a furnace port: brass header rule. */
+  html[data-section="crucible"] .terminal-block {
+    border-radius: 0;
+    border-color: rgba(255, 122, 80, .4);
+    border-top: 2px solid rgba(255, 207, 133, .55);
+  }
+  html[data-section="crucible"] .terminal-block code { color: #ffe9dc; }
+  html[data-section="crucible"] .content code {
+    border-radius: 2px; color: #ffe4d6;
+    background: rgba(255, 138, 76, .1); border-color: rgba(255, 138, 76, .2);
+  }
+  html[data-section="crucible"] .content p a,
+  html[data-section="crucible"] .content li a {
+    color: var(--cr-brass); text-decoration: underline;
+    text-decoration-color: rgba(255, 207, 133, .4); text-underline-offset: 3px;
+  }
+  html[data-section="crucible"] .content li::marker { color: var(--cr-ember); }
+  html[data-section="crucible"] .page-next {
+    border-radius: 0; border-top: 1px solid rgba(255, 122, 80, .25);
+  }
+  html[data-section="crucible"] a:focus-visible,
+  html[data-section="crucible"] button:focus-visible,
+  html[data-section="crucible"] .btn:focus-visible {
+    outline: 2px solid var(--cr-brass); outline-offset: 3px;
+  }
+
+  html[data-section="crucible"][data-skin="paper"] .cr-hero {
+    background: linear-gradient(150deg, #fffaf7, #fff1ea);
+    border-color: rgba(180, 60, 40, .22);
+    border-left-color: #c2410c;
+  }
+  html[data-section="crucible"][data-skin="paper"] .cr-hero::before,
+  html[data-section="crucible"][data-skin="paper"] .cr-hero::after { border-color: #c2410c; }
+  html[data-section="crucible"][data-skin="paper"] .content h1 { color: #241412; text-shadow: none; }
+  html[data-section="crucible"][data-skin="paper"] .cr-hero .eyebrow { color: #a83a1c; }
+  html[data-section="crucible"][data-skin="paper"] .content h2 { color: #7a2d15; }
+  html[data-section="crucible"][data-skin="paper"] .content h3 { color: #8a3a12; }
+  html[data-section="crucible"][data-skin="paper"] .cards .dl-card {
+    background: linear-gradient(180deg, #ffffff, #fff7f3);
+    border-color: rgba(180, 60, 40, .2);
+  }
+  html[data-section="crucible"][data-skin="paper"] .dl-tag { color: #8a3a12; border-color: rgba(180, 60, 40, .3); }
+  html[data-section="crucible"][data-skin="paper"] .callout { background: #fff7f2; border-color: rgba(180, 60, 40, .24); }
+  html[data-section="crucible"][data-skin="paper"] .callout strong { color: #3d1e16; }
+  html[data-section="crucible"][data-skin="paper"] .content code { color: #7a2d15; background: rgba(180, 60, 40, .08); }
+  html[data-section="crucible"][data-skin="paper"] .content p a,
+  html[data-section="crucible"][data-skin="paper"] .content li a { color: #a03a12; }
 </style>
 </head>
   <body>
@@ -328,10 +511,13 @@
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Crucible</span></nav>
 
   <article class="content">
-    <p class="eyebrow">Firmware workbench</p>
-    <h1>Crucible</h1>
-    <p class="lead">A desktop workbench for firmware reverse engineering, bug hunting, and device repair research. One command surface, with the evidence attached to the result.</p>
-    <p class="muted small status-line"><strong>Status: in active development, not released.</strong> Commands and interfaces are moving. What’s below describes real capabilities in the tree, not a finished product pitch.</p>
+    <header class="cr-hero">
+      <p class="eyebrow">Firmware workbench</p>
+      <h1>Crucible</h1>
+      <p class="lead">A desktop workbench for firmware reverse engineering, bug hunting, and device repair research. One command surface, with the evidence attached to the result.</p>
+      <p class="muted small status-line"><strong>Status: in active development, not released.</strong> Commands and interfaces are moving. What’s below describes real capabilities in the tree, not a finished product pitch.</p>
+      <div class="cr-gauge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </header>
 
     <div class="callout crucible-warning" role="note">
       <p><strong>⚠ Powerful tool — experienced users only.</strong> Crucible reads and writes firmware, touches partitions, AVB and EDL loaders, and can brick a phone. It is built for firmware and security engineers who understand those terms. If you are not sure what a partition, an AVB footer or an EDL loader is, do not run it.</p>

@@ -33,6 +33,19 @@ html[data-section="rabbit-r1"] body {
     linear-gradient(180deg, #0c0906 0%, #0a0806 60%, #0c0906 100%);
   background-color: #0c0906;
 }
+/* Keep the warm hardware canvas under the shell's global navy ambient. */
+html[data-section="rabbit-r1"]:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) {
+  background: #0c0906 !important;
+}
+html[data-section="rabbit-r1"]:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) body {
+  background:
+    radial-gradient(760px 420px at 88% 0%, rgba(255, 160, 77, .14), transparent 62%),
+    radial-gradient(620px 400px at 4% 100%, rgba(127, 227, 245, .07), transparent 62%),
+    linear-gradient(180deg, #0c0906 0%, #0a0806 60%, #0c0906 100%) !important;
+  background-color: #0c0906 !important;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
 
 /* ---- device bezel hero ---- */
 html[data-section="rabbit-r1"] .r1-hero {

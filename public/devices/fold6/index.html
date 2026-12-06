@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html data-theme="wiki" lang="en">
+<html data-theme="wiki" data-section="fold6-wiki" lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -25,6 +25,238 @@
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
     <link rel="canonical" href="https://www.getyahrootback.com/devices/fold6/">
   <link rel="stylesheet" href="/assets/perf.css?v=15a46b9085">
+<style>
+  /* Fold 6 device wiki — dual-pane "unfolding" skin (page-scoped, 2026-12-06).
+     Two panes split by a hinge crease: hero is a spread, the timeline is a
+     two-column spread on wide screens and one column on phones. */
+  html[data-section="fold6-wiki"] {
+    color-scheme: dark;
+    --page-accent: #8fbcff !important;
+    --page-accent-soft: rgba(143, 188, 255, .2) !important;
+    --page-accent-2: #ffd08a !important;
+    --text: #eef3ff;
+    --dim: #a8b7cc;
+    --faint: #8595ab;
+    --bg: #080c12;
+    --bg2: #0b1017;
+    --panel: #0b1118;
+    --panel2: #0e1520;
+    --border: #24344a;
+    --border2: #1a2736;
+    --on-accent: #071019;
+    --f6-line: #24344a;
+    --f6-ice: #8fbcff;
+    --f6-hinge: #ffd08a;
+    --f6-pane-a: #0a1018;
+    --f6-pane-b: #0c0f15;
+  }
+  html[data-section="fold6-wiki"] body {
+    background:
+      linear-gradient(90deg, #0a1018 0 49.9%, #0c0f15 50.1% 100%),
+      #080c12;
+    background-color: #080c12;
+  }
+  /* Keep the two-leaf spread under the shell's global navy ambient. */
+  html[data-section="fold6-wiki"]:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) {
+    background: #080c12 !important;
+  }
+  html[data-section="fold6-wiki"]:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) body {
+    background:
+      radial-gradient(700px 400px at 18% -8%, rgba(143, 188, 255, .07), transparent 62%),
+      radial-gradient(600px 360px at 86% 104%, rgba(255, 208, 138, .04), transparent 64%),
+      linear-gradient(90deg, #0a1018 0 49.9%, #0c0f15 50.1% 100%) !important;
+    background-color: #080c12 !important;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+  html[data-section="fold6-wiki"] .content { position: relative; }
+  html[data-section="fold6-wiki"] .content::before {
+    content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px;
+    background: linear-gradient(180deg, transparent, rgba(143, 188, 255, .10) 6%,
+      rgba(143, 188, 255, .10) 94%, transparent);
+    pointer-events: none; z-index: -1;
+  }
+
+  /* ---- hero: one spread, two panes, a hinge between ---- */
+  html[data-section="fold6-wiki"] .fold-hero {
+    position: relative; isolation: isolate;
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px 64px; align-items: center;
+    margin: 0 0 14px; padding: 30px 32px;
+    border: 1px solid var(--f6-line);
+    background:
+      linear-gradient(90deg, rgba(14, 22, 34, .92) 0 49.8%, rgba(16, 18, 24, .92) 50.2% 100%);
+    box-shadow: inset 0 1px 0 rgba(143, 188, 255, .08);
+  }
+  html[data-section="fold6-wiki"] .fold-hero::after {
+    content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 2px;
+    transform: translateX(-1px); pointer-events: none;
+    background: linear-gradient(180deg, transparent, rgba(143, 188, 255, .28) 8%,
+      rgba(255, 208, 138, .3) 50%, rgba(143, 188, 255, .28) 92%, transparent);
+  }
+  html[data-section="fold6-wiki"] .fold-hero > * { position: relative; z-index: 2; }
+  html[data-section="fold6-wiki"] .fold-hero h1 {
+    grid-column: 1; grid-row: 1 / span 2; margin: 0;
+    font: 800 clamp(56px, 8.6vw, 104px)/.86 var(--mono);
+    letter-spacing: -.045em; color: #f4f8ff;
+  }
+  html[data-section="fold6-wiki"] .fold-hero h1 .accent {
+    background: linear-gradient(120deg, var(--f6-ice), var(--f6-hinge));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  html[data-section="fold6-wiki"] .fold-hero .tagline {
+    grid-column: 2; grid-row: 1; align-self: end;
+    max-width: 46ch; margin: 0; color: #c9d6e8;
+    font-size: clamp(14px, 1.5vw, 16.5px); line-height: 1.7;
+  }
+  html[data-section="fold6-wiki"] .fold-hero .hero-cta {
+    grid-column: 2; grid-row: 2; align-self: start;
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px;
+  }
+  html[data-section="fold6-wiki"] .fold-hero .btn {
+    border-radius: 0; font: 700 12px/1 var(--mono); letter-spacing: .04em;
+    background: var(--f6-ice); color: #071019; padding: 11px 14px;
+    border: 1px solid var(--f6-ice);
+  }
+  html[data-section="fold6-wiki"] .fold-hero .btn.ghost {
+    background: transparent; color: #c9d6e8; border-color: var(--f6-line);
+  }
+  html[data-section="fold6-wiki"] .fold-hero .btn:hover,
+  html[data-section="fold6-wiki"] .fold-hero .btn.ghost:hover {
+    box-shadow: 0 0 0 1px rgba(255, 208, 138, .5); transform: none;
+  }
+  html[data-section="fold6-wiki"] .fold-spine {
+    position: absolute; z-index: 1; top: 0; bottom: 0; left: 50%;
+    width: 48px; transform: translateX(-50%);
+    pointer-events: none; opacity: .7;
+    display: flex; align-items: center; justify-content: center;
+  }
+  html[data-section="fold6-wiki"] .fold-spine img {
+    display: block; width: 48px; height: 100%; object-fit: fill;
+  }
+
+  /* ---- tabs: a segmented spread ---- */
+  html[data-section="fold6-wiki"] .brand-tabs {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0; margin: 0 0 10px;
+    border: 1px solid var(--f6-line); border-radius: 0;
+    background: rgba(11, 17, 24, .8);
+  }
+  html[data-section="fold6-wiki"] .brand-tab {
+    border-radius: 0; border: 0; border-right: 1px solid var(--f6-line);
+    padding: 12px 10px; text-align: center;
+    font: 600 11px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase;
+    color: var(--dim);
+  }
+  html[data-section="fold6-wiki"] .brand-tab:last-child { border-right: 0; }
+  html[data-section="fold6-wiki"] .brand-tab:hover { background: rgba(143, 188, 255, .07); color: var(--f6-ice); }
+
+  /* ---- timeline: crease between two columns on wide screens ---- */
+  html[data-section="fold6-wiki"] .timeline { padding-top: 46px; }
+  html[data-section="fold6-wiki"] .timeline > .sec-title {
+    color: var(--f6-ice); border-bottom: 1px solid var(--f6-line); padding-bottom: 10px;
+  }
+  html[data-section="fold6-wiki"] .tl-item {
+    border-left-color: var(--f6-line); padding-left: 30px; margin-left: 6px;
+  }
+  html[data-section="fold6-wiki"] .tl-item::before {
+    left: -5px; top: 4px; width: 9px; height: 9px; border-radius: 1px;
+    transform: rotate(45deg); background: var(--f6-hinge);
+    box-shadow: 0 0 10px rgba(255, 208, 138, .45);
+  }
+  html[data-section="fold6-wiki"] .tl-item .tl-item { padding-left: 20px; margin-left: 2px; }
+  html[data-section="fold6-wiki"] .tl-item .tl-item::before { width: 7px; height: 7px; left: -4px; }
+  html[data-section="fold6-wiki"] .tl-date {
+    font: 600 11.5px/1.4 var(--mono); letter-spacing: .1em; text-transform: uppercase;
+    color: var(--f6-hinge);
+  }
+  html[data-section="fold6-wiki"] .tl-body h2 {
+    font: 700 18px/1.35 var(--sans); letter-spacing: -.01em; color: #f4f8ff;
+  }
+  html[data-section="fold6-wiki"] .tl-body h2::before {
+    content: ""; display: inline-block; width: 6px; height: 6px;
+    margin-right: 9px; vertical-align: 2px; transform: rotate(45deg);
+    background: var(--f6-ice);
+  }
+  html[data-section="fold6-wiki"] .timeline p,
+  html[data-section="fold6-wiki"] .timeline li { color: #d7e2f2; }
+  html[data-section="fold6-wiki"] .timeline .muted { color: var(--dim); }
+  html[data-section="fold6-wiki"] .timeline code {
+    font: 12px/1.5 var(--mono); color: #d8ecff;
+    background: rgba(143, 188, 255, .09); border: 1px solid rgba(143, 188, 255, .18);
+    border-radius: 2px; padding: 1px 5px;
+  }
+  html[data-section="fold6-wiki"] .timeline a {
+    color: var(--f6-ice); text-decoration: underline;
+    text-decoration-color: rgba(143, 188, 255, .4); text-underline-offset: 3px;
+  }
+  html[data-section="fold6-wiki"] .timeline hr { border-top-color: var(--f6-line); }
+  html[data-section="fold6-wiki"] .page-next { border-top: 1px solid var(--f6-line); }
+  html[data-section="fold6-wiki"] a:focus-visible,
+  html[data-section="fold6-wiki"] button:focus-visible,
+  html[data-section="fold6-wiki"] .btn:focus-visible {
+    outline: 2px solid var(--f6-hinge); outline-offset: 3px;
+  }
+
+  @media (min-width: 1240px) {
+    html[data-section="fold6-wiki"] .timeline {
+      columns: 2; column-gap: 62px;
+      column-rule: 1px solid rgba(143, 188, 255, .16);
+    }
+    html[data-section="fold6-wiki"] .timeline > .sec-title { column-span: all; }
+  }
+  @media (max-width: 899px) {
+    html[data-section="fold6-wiki"] .fold-hero {
+      grid-template-columns: 1fr; gap: 12px; padding: 22px 20px;
+    }
+    html[data-section="fold6-wiki"] .fold-hero h1 { grid-column: 1; grid-row: auto; }
+    html[data-section="fold6-wiki"] .fold-hero .tagline { grid-column: 1; grid-row: auto; align-self: auto; }
+    html[data-section="fold6-wiki"] .fold-hero .hero-cta { grid-column: 1; grid-row: auto; margin-top: 4px; }
+    html[data-section="fold6-wiki"] .fold-hero::after,
+    html[data-section="fold6-wiki"] .fold-spine { display: none; }
+    html[data-section="fold6-wiki"] .content::before { display: none; }
+    html[data-section="fold6-wiki"] .brand-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    html[data-section="fold6-wiki"] .brand-tab:nth-child(2n) { border-right: 0; }
+    html[data-section="fold6-wiki"] .brand-tab:nth-child(-n+2) { border-bottom: 1px solid var(--f6-line); }
+  }
+
+  /* Paper skin: two tinted paper leaves, same crease. */
+  html[data-section="fold6-wiki"][data-skin="paper"] {
+    color-scheme: light;
+    --text: #101828;
+    --dim: #475467;
+    --faint: #667085;
+    --bg: #f6f8fc;
+    --bg2: #eef2f8;
+    --panel: #ffffff;
+    --panel2: #eef2f8;
+    --border: #d3dce8;
+    --border2: #e2e8f2;
+    --page-accent: #1d4ed8 !important;
+    --page-accent-soft: rgba(29, 78, 216, .16) !important;
+    --page-accent-2: #a85f00 !important;
+    --f6-line: #d3dce8;
+    --f6-ice: #1d4ed8;
+    --f6-hinge: #a85f00;
+  }
+  html[data-section="fold6-wiki"][data-skin="paper"] body {
+    background: linear-gradient(90deg, #f7f9fd 0 49.9%, #f3f5fa 50.1% 100%);
+    background-color: #f6f8fc;
+  }
+  html[data-section="fold6-wiki"][data-skin="paper"] .fold-hero {
+    background: linear-gradient(90deg, #ffffff 0 49.8%, #fbfcff 50.2% 100%);
+    box-shadow: 0 14px 34px rgba(16, 24, 40, .07);
+  }
+  html[data-section="fold6-wiki"][data-skin="paper"] .fold-hero h1 { color: #101828; }
+  html[data-section="fold6-wiki"][data-skin="paper"] .fold-hero .tagline { color: #344054; }
+  html[data-section="fold6-wiki"][data-skin="paper"] .fold-hero .btn { color: #ffffff; background: #1d4ed8; border-color: #1d4ed8; }
+  html[data-section="fold6-wiki"][data-skin="paper"] .fold-hero .btn.ghost { background: #ffffff; color: #1d4ed8; }
+  html[data-section="fold6-wiki"][data-skin="paper"] .brand-tabs { background: #ffffff; }
+  html[data-section="fold6-wiki"][data-skin="paper"] .timeline p,
+  html[data-section="fold6-wiki"][data-skin="paper"] .timeline li { color: #1d2939; }
+  html[data-section="fold6-wiki"][data-skin="paper"] .tl-body h2 { color: #101828; }
+  html[data-section="fold6-wiki"][data-skin="paper"] .timeline code { color: #1e3a8a; background: #eef2ff; border-color: #c7d2fe; }
+</style>
 </head>
   <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -106,7 +338,7 @@
             <a href="/">home</a><span>/</span><a href="/devices/">devices</a><span>/</span><span>Fold 6</span>
 </nav>
       <article class="content">
-        <section class="orbit-hero">
+        <section class="orbit-hero fold-hero">
           <h1>
             Fold<span class="accent">6</span>
 </h1>
@@ -116,6 +348,7 @@
           <div class="hero-cta">
             <a class="btn" href="../../research/">research library</a><a class="btn ghost" href="../../research/edl-loader-key-wall.html">why public EDL loaders fail</a><a class="btn ghost" href="./#log">breakthroughs</a>
 </div>
+          <div class="fold-spine" aria-hidden="true"><img src="/assets/fold6-hinge.svg" alt="" width="48" height="320" loading="lazy"></div>
 </section>
         <div class="brand-tabs eco-nav" aria-label="On this page">
           <a class="brand-tab" href="#log">Breakthroughs</a>
