@@ -119,12 +119,12 @@
       "apkVersion": "0.21.57"
     },
     "unbolt-manager": {
-      "version": "1.1.97",
-      "notes": "Audit pass: version labels no longer double the \"v\", 34 strings that lost their trailing space on concatenation are fixed, placeholders say \"4 modules\" not \"4 module(s)\", Super shows \"Loading apps…\" instead of \"0 app(s)\", the Modules chips are one unclipped row, and light mode meets WCAG AA (5.0:1).",
+      "version": "1.1.98",
+      "notes": "One title per screen: the header names the page, the body states its purpose instead of repeating the name.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
       "apk": {
-        "file": "downloads/UnboltManager-1.1.97-release.apk",
-        "version": "1.1.97",
+        "file": "downloads/UnboltManager-1.1.98-release.apk",
+        "version": "1.1.98",
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "whatsNew": [
@@ -133,7 +133,7 @@
         "An app-icon picker with four looks, and a light theme that is properly readable.",
         "Xposed repo rows show each module's summary before you open it."
       ],
-      "apkVersion": "1.1.97"
+      "apkVersion": "1.1.98"
     },
     "unbolt-dev": {
       "version": "1.2.12",
