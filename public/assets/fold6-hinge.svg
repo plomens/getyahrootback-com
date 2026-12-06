@@ -1,13 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 640" role="presentation" focusable="false">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 640" role="presentation" focusable="false">
   <g fill="none" stroke="#c98a3f" stroke-width="1.4" opacity="0.85">
-    <path d="M14 0v640M34 0v640"/>
-    <path d="M24 0v640" stroke-dasharray="3 7"/>
+    <path d="M20 0v640M44 0v640"/>
+    <path d="M32 0v640" stroke-dasharray="4 8"/>
   </g>
   <g fill="#141b24" stroke="#c98a3f" stroke-width="1.4">
-    <rect x="15" y="52" width="18" height="14" rx="3"/>
-    <rect x="15" y="172" width="18" height="14" rx="3"/>
-    <rect x="15" y="292" width="18" height="14" rx="3"/>
-    <rect x="15" y="412" width="18" height="14" rx="3"/>
-    <rect x="15" y="532" width="18" height="14" rx="3"/>
+    <rect x="17" y="50" width="30" height="16" rx="4"/>
+    <rect x="17" y="170" width="30" height="16" rx="4"/>
+    <rect x="17" y="290" width="30" height="16" rx="4"/>
+    <rect x="17" y="410" width="30" height="16" rx="4"/>
+    <rect x="17" y="530" width="30" height="16" rx="4"/>
+  </g>
+  <g fill="#ffd08a">
+    <circle cx="32" cy="58" r="2.2"/>
+    <circle cx="32" cy="178" r="2.2"/>
+    <circle cx="32" cy="298" r="2.2"/>
+    <circle cx="32" cy="418" r="2.2"/>
+    <circle cx="32" cy="538" r="2.2"/>
   </g>
 </svg>

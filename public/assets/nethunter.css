@@ -268,6 +268,12 @@ html[data-section="nethunter"][data-skin="paper"] body {
   background: linear-gradient(180deg, #f3faf5, #eaf5ee 60%, #f3faf5);
   background-color: #f3faf5;
 }
+html[data-section="nethunter"][data-skin="paper"] article.content {
+  background:
+    radial-gradient(900px 420px at 92% -8%, rgba(11, 107, 58, .06), transparent 60%),
+    radial-gradient(700px 360px at 6% 110%, rgba(6, 106, 122, .05), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, .55), transparent 40%);
+}
 html[data-section="nethunter"][data-skin="paper"] body::before { opacity: .05; }
 html[data-section="nethunter"][data-skin="paper"] .nh-hero {
   background: #ffffff; box-shadow: 0 18px 46px rgba(15, 36, 24, .10);
@@ -286,12 +292,18 @@ html[data-section="nethunter"][data-skin="paper"] .nh-stat b { color: #0b6b3a; t
 html[data-section="nethunter"][data-skin="paper"] .nh-stat span { color: #3d5c4a; }
 html[data-section="nethunter"][data-skin="paper"] .content h2 { color: #0b6b3a; }
 html[data-section="nethunter"][data-skin="paper"] .content code {
-  background: #e6f3ea; border-color: #bcd8c6; color: #085f6b;
+  background: #e6f3ea !important; border-color: #bcd8c6; color: #085f6b;
+}
+/* the shell pins pre/code to a dark translucent well with !important */
+html[data-section="nethunter"][data-skin="paper"] .content pre,
+html[data-section="nethunter"][data-skin="paper"] .content pre code {
+  background: #f2faf5 !important;
+  color: #0f2418;
 }
 html[data-section="nethunter"][data-skin="paper"] .content p a,
 html[data-section="nethunter"][data-skin="paper"] .content li a { color: #066a7a; }
 html[data-section="nethunter"][data-skin="paper"] .nh-shots figure { background: #ffffff; }
 html[data-section="nethunter"][data-skin="paper"] .nh-shots figcaption { color: #3d5c4a; }
-html[data-section="nethunter"][data-skin="paper"] .m-table-wrap { background: #ffffff; }
+html[data-section="nethunter"][data-skin="paper"] .m-table-wrap { background: #ffffff !important; border-color: #c3dbcd; }
 html[data-section="nethunter"][data-skin="paper"] .m-table th { color: #2f5a43; }
 html[data-section="nethunter"][data-skin="paper"] .nh-limits { background: #fff9e8; }

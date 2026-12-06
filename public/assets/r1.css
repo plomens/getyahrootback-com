@@ -205,6 +205,7 @@ html[data-section="rabbit-r1"] .r1-photos a:focus-visible { outline: 2px solid v
 
 /* ---- tables & callouts ---- */
 html[data-section="rabbit-r1"] .m-table-wrap { border-radius: 20px; overflow: hidden; border: 1px solid var(--r1-line); }
+html[data-section="rabbit-r1"][data-skin="paper"] .m-table-wrap { background: #ffffff !important; border-color: #e0cdb9; }
 html[data-section="rabbit-r1"] .m-table { border-color: var(--r1-line); }
 html[data-section="rabbit-r1"] .m-table th { color: var(--r1-gold); font: 700 10.5px/1.4 var(--mono); letter-spacing: 1.2px; text-transform: uppercase; }
 html[data-section="rabbit-r1"] .m-table td { border-color: var(--r1-line); }
@@ -267,6 +268,12 @@ html[data-section="rabbit-r1"][data-skin="paper"] body {
     linear-gradient(180deg, #fbf6f0, #f6ede2 60%, #fbf6f0);
   background-color: #fbf6f0;
 }
+html[data-section="rabbit-r1"][data-skin="paper"] article.content {
+  background:
+    radial-gradient(900px 420px at 92% -8%, rgba(255, 138, 61, .08), transparent 60%),
+    radial-gradient(700px 360px at 6% 110%, rgba(255, 200, 87, .05), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, .55), transparent 40%);
+}
 html[data-section="rabbit-r1"][data-skin="paper"] .r1-hero {
   background: linear-gradient(160deg, #f3e3d2, #e8d5c0);
   box-shadow: 0 0 0 1px rgba(120, 70, 30, .18), 0 24px 50px rgba(90, 55, 20, .16);
@@ -282,7 +289,15 @@ html[data-section="rabbit-r1"][data-skin="paper"] .r1-lede { color: #4a3524; }
 html[data-section="rabbit-r1"][data-skin="paper"] .r1-cta .btn { color: #ffffff; background: #a8480c; }
 html[data-section="rabbit-r1"][data-skin="paper"] .r1-cta .btn.ghost { background: #ffffff; color: #98430c; }
 html[data-section="rabbit-r1"][data-skin="paper"] .content h2.sec-title { color: #8a4b00; background: #fdf2e4; }
-html[data-section="rabbit-r1"][data-skin="paper"] .content code { color: #8a4b00; background: #fdf2e4; }
+html[data-section="rabbit-r1"][data-skin="paper"] .content code {
+  color: #8a4b00; background: #fdf2e4 !important;
+}
+html[data-section="rabbit-r1"][data-skin="paper"] .content pre {
+  background: #fffaf4 !important; color: #2a1c10;
+}
+html[data-section="rabbit-r1"][data-skin="paper"] .content pre code {
+  background: #fdf2e4 !important; color: #8a4b00;
+}
 html[data-section="rabbit-r1"][data-skin="paper"] .content p a,
 html[data-section="rabbit-r1"][data-skin="paper"] .content li a { color: #0b6b7a; }
 html[data-section="rabbit-r1"][data-skin="paper"] .r1-status article { background: #fffdf9; }

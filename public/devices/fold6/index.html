@@ -101,8 +101,8 @@
     letter-spacing: -.045em; color: #f4f8ff;
   }
   html[data-section="fold6-wiki"] .fold-hero h1 .accent {
-    background: linear-gradient(120deg, var(--f6-ice), var(--f6-hinge));
-    -webkit-background-clip: text; background-clip: text; color: transparent;
+    /* the shell pins .accent to background:none !important; use ink, not a clip */
+    background: none; color: var(--f6-hinge); -webkit-text-fill-color: var(--f6-hinge);
   }
   html[data-section="fold6-wiki"] .fold-hero .tagline {
     grid-column: 2; grid-row: 1; align-self: end;
@@ -127,12 +127,12 @@
   }
   html[data-section="fold6-wiki"] .fold-spine {
     position: absolute; z-index: 1; top: 0; bottom: 0; left: 50%;
-    width: 48px; transform: translateX(-50%);
-    pointer-events: none; opacity: .7;
+    width: 64px; transform: translateX(-50%);
+    pointer-events: none; opacity: .8;
     display: flex; align-items: center; justify-content: center;
   }
   html[data-section="fold6-wiki"] .fold-spine img {
-    display: block; width: 48px; height: 100%; object-fit: fill;
+    display: block; width: 64px; height: 100%; object-fit: fill;
   }
 
   /* ---- tabs: a segmented spread ---- */
@@ -208,6 +208,7 @@
   @media (max-width: 899px) {
     html[data-section="fold6-wiki"] .fold-hero {
       grid-template-columns: 1fr; gap: 12px; padding: 22px 20px;
+      background: rgba(14, 18, 26, .94);
     }
     html[data-section="fold6-wiki"] .fold-hero h1 { grid-column: 1; grid-row: auto; }
     html[data-section="fold6-wiki"] .fold-hero .tagline { grid-column: 1; grid-row: auto; align-self: auto; }
@@ -243,6 +244,12 @@
     background: linear-gradient(90deg, #f7f9fd 0 49.9%, #f3f5fa 50.1% 100%);
     background-color: #f6f8fc;
   }
+  html[data-section="fold6-wiki"][data-skin="paper"] article.content {
+    background:
+      radial-gradient(900px 420px at 92% -8%, rgba(29, 78, 216, .05), transparent 60%),
+      radial-gradient(700px 360px at 6% 110%, rgba(168, 95, 0, .04), transparent 60%),
+      linear-gradient(180deg, rgba(255, 255, 255, .5), transparent 40%);
+  }
   html[data-section="fold6-wiki"][data-skin="paper"] .fold-hero {
     background: linear-gradient(90deg, #ffffff 0 49.8%, #fbfcff 50.2% 100%);
     box-shadow: 0 14px 34px rgba(16, 24, 40, .07);
@@ -255,7 +262,11 @@
   html[data-section="fold6-wiki"][data-skin="paper"] .timeline p,
   html[data-section="fold6-wiki"][data-skin="paper"] .timeline li { color: #1d2939; }
   html[data-section="fold6-wiki"][data-skin="paper"] .tl-body h2 { color: #101828; }
-  html[data-section="fold6-wiki"][data-skin="paper"] .timeline code { color: #1e3a8a; background: #eef2ff; border-color: #c7d2fe; }
+  html[data-section="fold6-wiki"][data-skin="paper"] .timeline code { color: #1e3a8a; background: #eef2ff !important; border-color: #c7d2fe; }
+  html[data-section="fold6-wiki"][data-skin="paper"] .content pre,
+  html[data-section="fold6-wiki"][data-skin="paper"] .content pre code {
+    background: #f5f8ff !important; color: #101828;
+  }
 </style>
 </head>
   <body>
@@ -348,7 +359,7 @@
           <div class="hero-cta">
             <a class="btn" href="../../research/">research library</a><a class="btn ghost" href="../../research/edl-loader-key-wall.html">why public EDL loaders fail</a><a class="btn ghost" href="./#log">breakthroughs</a>
 </div>
-          <div class="fold-spine" aria-hidden="true"><img src="/assets/fold6-hinge.svg" alt="" width="48" height="320" loading="lazy"></div>
+          <div class="fold-spine" aria-hidden="true"><img src="/assets/fold6-hinge.svg" alt="" width="64" height="360" loading="lazy"></div>
 </section>
         <div class="brand-tabs eco-nav" aria-label="On this page">
           <a class="brand-tab" href="#log">Breakthroughs</a>

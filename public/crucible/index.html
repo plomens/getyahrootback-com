@@ -253,6 +253,9 @@
     --cr-brass: #ffcf85;
     --cr-steel: #9fb0c0;
     --cr-hazard: rgba(255, 138, 76, .55);
+    --page-accent: #ff8a4c !important;
+    --page-accent-soft: rgba(255, 138, 76, .22) !important;
+    --page-accent-2: #ffcf85 !important;
   }
   /* The shell forces one navy ambient background with !important on every
      non-paper page, and hides body::before/::after; the forge keeps its own
@@ -407,6 +410,12 @@
     outline: 2px solid var(--cr-brass); outline-offset: 3px;
   }
 
+  html[data-section="crucible"][data-skin="paper"] article.content {
+    background:
+      radial-gradient(900px 420px at 92% -8%, rgba(255, 138, 76, .07), transparent 60%),
+      radial-gradient(700px 360px at 6% 110%, rgba(255, 120, 60, .05), transparent 60%),
+      linear-gradient(180deg, rgba(255, 255, 255, .55), transparent 40%);
+  }
   html[data-section="crucible"][data-skin="paper"] .cr-hero {
     background: linear-gradient(150deg, #fffaf7, #fff1ea);
     border-color: rgba(180, 60, 40, .22);
@@ -425,7 +434,11 @@
   html[data-section="crucible"][data-skin="paper"] .dl-tag { color: #8a3a12; border-color: rgba(180, 60, 40, .3); }
   html[data-section="crucible"][data-skin="paper"] .callout { background: #fff7f2; border-color: rgba(180, 60, 40, .24); }
   html[data-section="crucible"][data-skin="paper"] .callout strong { color: #3d1e16; }
-  html[data-section="crucible"][data-skin="paper"] .content code { color: #7a2d15; background: rgba(180, 60, 40, .08); }
+  html[data-section="crucible"][data-skin="paper"] .content code { color: #7a2d15; background: #fff3ee !important; }
+  html[data-section="crucible"][data-skin="paper"] .terminal-block pre,
+  html[data-section="crucible"][data-skin="paper"] .terminal-block code {
+    background: #fffaf8 !important; color: #2a1412;
+  }
   html[data-section="crucible"][data-skin="paper"] .content p a,
   html[data-section="crucible"][data-skin="paper"] .content li a { color: #a03a12; }
 </style>
