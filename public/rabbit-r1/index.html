@@ -25,7 +25,7 @@
     <meta name="color-scheme" content="dark light">
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
     <link rel="canonical" href="https://www.getyahrootback.com/rabbit-r1/">
-  <link rel="stylesheet" href="/assets/perf.css?v=2b708ea586">
+  <link rel="stylesheet" href="/assets/perf.css?v=15a46b9085">
 </head>
   <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -105,20 +105,29 @@
 </header>
     <main class="page" id="main-content">
       <article class="content">
-        <svg class="r1-glyph" viewBox="0 0 200 200" aria-hidden="true">
-          <rect x="18" y="18" width="164" height="164" rx="34"/>
-          <rect class="screen" x="38" y="30" width="124" height="140" rx="26"/>
-          <circle cx="150" cy="62" r="12"/>
-          <rect x="62" y="168" width="76" height="6" rx="3"/>
-        </svg>
         <nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Rabbit R1</span></nav>
-        <h1>Rabbit R1</h1>
-        <p class="muted">Bench notes for our own Rabbit R1: device facts, TWRP build, root route, NetHunter status, and hard limits. Unverified steps are marked.</p>
-
-        <div class="dev-cta" style="margin-bottom:18px">
-          <a class="btn" href="#twrp">TWRP build</a>
-          <a class="btn ghost" href="#warnings">Warnings</a>
-        </div>
+        <section class="r1-hero" aria-labelledby="r1-title">
+          <div class="r1-device">
+            <span class="r1-notch" aria-hidden="true"></span>
+            <svg class="r1-glyph" viewBox="0 0 200 200" aria-hidden="true">
+              <rect x="18" y="18" width="164" height="164" rx="34"/>
+              <rect class="screen" x="38" y="30" width="124" height="140" rx="26"/>
+              <circle cx="150" cy="62" r="12"/>
+              <rect x="62" y="168" width="76" height="6" rx="3"/>
+            </svg>
+            <div class="r1-screen">
+              <div class="r1-home" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <div class="r1-screen-copy">
+                <h1 id="r1-title">Rabbit R1</h1>
+                <p class="muted r1-lede">Bench notes for our own Rabbit R1: device facts, TWRP build, root route, NetHunter status, and hard limits. Unverified steps are marked.</p>
+                <div class="dev-cta r1-cta">
+                  <a class="btn" href="#twrp">TWRP build</a>
+                  <a class="btn ghost" href="#warnings">Warnings</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
         <section class="r1-status" aria-label="Project status">
           <article><b>Hardware · confirmed</b><p>rabbit_r1 on <code>alps r1 (k65v1_64_bsp)</code>, MediaTek MT6765 arm64, A/B slots. CipherOS 7 / Android 16, kernel <code>4.19.191-g6d50255ed13e</code>. Bootloader unlocked on our unit; no volume buttons.</p></article>

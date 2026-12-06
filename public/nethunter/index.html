@@ -15,9 +15,9 @@
 <link rel="canonical" href="https://www.getyahrootback.com/nethunter/">
 <link rel="stylesheet" href="/assets/style.css?v=f3b4ff1a">
 <link rel="stylesheet" href="/assets/light.css?v=1f88f539" media="not all" data-unbolt-light="1">
-<link rel="stylesheet" href="/assets/perf.css?v=2b708ea586">
+<link rel="stylesheet" href="/assets/perf.css?v=15a46b9085">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="stylesheet" href="/assets/nethunter.css?v=4fcf9269">
+<link rel="stylesheet" href="/assets/nethunter.css?v=650b16dc">
 <script src="/assets/theme.js?v=4fdab31e"></script>
   </head>
 <body>
@@ -98,14 +98,22 @@
 <main class="page" id="main-content">
       <article class="content">
         <nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>Fold 6</span><span>/</span><span>NetHunter</span></nav>
-        <h1>Unbolt NetHunter</h1>
-        <p class="muted">Kali NetHunter 2026.3 on a bootloader-locked Galaxy Z Fold 6 with KernelSU-Next late-load root. No kernel flash, no OEM unlock, no <code>/system</code> writes. Built and verified on our own handset.</p>
-
-        <div class="dev-cta" style="margin-bottom:18px">
-          <a class="btn" href="#downloads">Downloads</a>
-          <a class="btn ghost" href="#verify">Proof</a>
-          <a class="btn ghost" href="#limits">Limits</a>
-        </div>
+        <section class="nh-hero" aria-labelledby="nh-title">
+          <div class="nh-bar" aria-hidden="true">
+            <span class="nh-dots"><i></i><i></i><i></i></span>
+            <span class="nh-bar-title">root@fold6:~/nethunter</span>
+            <span class="nh-bar-badge">ksu-next</span>
+          </div>
+          <div class="nh-hero-body">
+            <h1 id="nh-title">Unbolt NetHunter</h1>
+            <p class="muted nh-lede">Kali NetHunter 2026.3 on a bootloader-locked Galaxy Z Fold 6 with KernelSU-Next late-load root. No kernel flash, no OEM unlock, no <code>/system</code> writes. Built and verified on our own handset.</p>
+            <div class="dev-cta nh-cta">
+              <a class="btn" href="#downloads">Downloads</a>
+              <a class="btn ghost" href="#verify">Proof</a>
+              <a class="btn ghost" href="#limits">Limits</a>
+            </div>
+          </div>
+        </section>
 
         <section class="nh-stats" aria-label="At a glance">
           <div class="nh-stat"><b>2026.3</b><span>Kali full ARM64 rootfs</span></div>
@@ -116,8 +124,10 @@
 
         <h2 class="sec-title" id="verify">Proof on hardware</h2>
         <p>NetHunter home screen reports <code>Root Status 3.4.2:KernelSU</code> and the Fold 6 kernel string. Kali terminal opens as <code>root@kali:/#</code> inside the chroot.</p>
-        <figure><img width="968" height="2376" src="assets/nh-home.jpg" alt="NetHunter home screen showing kernel version and KernelSU root status" loading="lazy"><figcaption>NetHunter system information — KernelSU root and F956BXXS4DZI1 kernel.</figcaption></figure>
-        <figure><img width="968" height="2376" src="assets/nh-terminal.jpg" alt="Kali root shell inside the NetHunter terminal" loading="lazy"><figcaption>NetHunter Terminal — root shell inside Kali chroot.</figcaption></figure>
+        <div class="nh-shots">
+          <figure><img width="968" height="2376" src="assets/nh-home.jpg" alt="NetHunter home screen showing kernel version and KernelSU root status" loading="lazy"><figcaption>NetHunter system information — KernelSU root and F956BXXS4DZI1 kernel.</figcaption></figure>
+          <figure><img width="968" height="2376" src="assets/nh-terminal.jpg" alt="Kali root shell inside the NetHunter terminal" loading="lazy"><figcaption>NetHunter Terminal — root shell inside Kali chroot.</figcaption></figure>
+        </div>
 
         <h2 class="sec-title" id="build">What we built</h2>
         <ul>
@@ -138,7 +148,7 @@
         </tbody></table></div>
 
         <h2 class="sec-title" id="limits">Honest limits</h2>
-        <p>No internal Wi-Fi injection, no hardware-verified HID/BadUSB or CAN, no KSU metamodule. Root is per boot: re-root and tap START after reboot. x86_64 emulator cannot execute ARM64 chroot or emulate Samsung kernel features.</p>
+        <div class="nh-limits"><p>No internal Wi-Fi injection, no hardware-verified HID/BadUSB or CAN, no KSU metamodule. Root is per boot: re-root and tap START after reboot. x86_64 emulator cannot execute ARM64 chroot or emulate Samsung kernel features.</p></div>
 
         <h2 class="sec-title" id="downloads">Downloads (staged)</h2>
         <ul>
