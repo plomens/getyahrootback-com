@@ -7859,3 +7859,94 @@ html.unbolt-hub .topbar-search {
   padding-left: 34px;
   background-position: 12px center;
 }
+
+/* ---------------------------------------------------------------------------
+   Owner pass 2026-12-06: drawer icon colour, blue disclosure arrows, and the
+   Crucible rail advert.
+
+   1. The per-section --rail colours were declared only inside the desktop
+      media query, so the phone drawer painted every icon from the single
+      pale --menu-accent. The same mapping now applies in the drawer.
+   2. Native <select> arrows and the ::before/::after triangles inherit text
+      colour; both are pinned to --blue and drawn explicitly.
+   3. .rail-promo is an <a> inside .dock, so the dock's link rules
+      (display:flex, padding:8px 0) were laying its three lines out in a row.
+      The card layout is pinned back to block/inline rhythm.
+   --------------------------------------------------------------------------- */
+.dock a[data-dock="crucible"] { --rail: var(--violet); }
+.dock a[data-dock="search"]   { --rail: var(--ice); }
+@media (max-width: 999px) {
+  .dock a[data-dock="home"]      { --rail: var(--ice); }
+  .dock a[data-dock="devices"]   { --rail: var(--blue); }
+  .dock a[data-dock="guides"]    { --rail: var(--purple); }
+  .dock a[data-dock="downloads"] { --rail: var(--cyan); }
+  .dock a[data-dock="projects"]  { --rail: var(--amber); }
+  .dock a[data-dock="research"]  { --rail: var(--green); }
+  .dock a[data-dock="community"] { --rail: var(--lava); }
+  .dock a[data-dock="more"]      { --rail: var(--dim); }
+  .dock a[data-dock] svg { color: var(--rail, var(--page-accent)); }
+  .dock a[data-dock].active svg { color: var(--rail, var(--page-accent)); }
+  .dock a[data-dock]:hover svg { color: var(--rail, var(--page-accent)); }
+}
+
+/* dropdown chevrons next to submenu parents (drawer + desktop rail) */
+.dock a[data-submenu] .dock-label::after { color: var(--blue); opacity: 1; }
+
+/* Native select arrows: explicit blue chevron, same on desktop and mobile. */
+select,
+.dev-filter--selects select,
+.compare-controls select,
+.verify-form select,
+.feedback-form select {
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%235b8cff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 11px 7px;
+  padding-right: 32px;
+}
+.dev-filter--selects select, .compare-controls select,
+.verify-form select, .feedback-form select { padding-right: 32px; }
+
+/* <details> disclosure arrows: UA markers cannot be recoloured, so draw one. */
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+details > summary::before {
+  content: "▸";
+  display: inline-block; margin-right: .45em;
+  color: var(--blue); font-size: .9em; line-height: 1;
+  transition: transform .15s ease;
+}
+details[open] > summary::before { content: "▾"; }
+.dl-verify > summary::before,
+details.notes-fold summary::before { color: var(--blue); }
+details.gloss summary::after { color: var(--blue); }
+
+/* Crucible rail advert as a card, not a dock row. */
+.dock a.rail-promo {
+  display: block; width: auto; flex-direction: column;
+  align-items: stretch; justify-content: flex-start; gap: 0;
+  margin: 14px 0 10px; padding: 12px;
+  border: 1px solid color-mix(in srgb, var(--page-accent) 30%, var(--border));
+  border-radius: 10px; color: var(--text);
+  background: color-mix(in srgb, var(--page-accent) 7%, var(--panel));
+  transform: none;
+}
+.dock a.rail-promo:hover {
+  transform: none; color: var(--text);
+  border-color: var(--page-accent);
+  background: color-mix(in srgb, var(--page-accent) 10%, var(--panel));
+}
+.dock a.rail-promo .rail-promo-tag { display: block; margin: 0 0 2px; }
+.dock a.rail-promo strong {
+  display: block; margin: 0;
+  font-size: 14px; line-height: 1.35; color: var(--page-accent);
+}
+.dock a.rail-promo span:last-child {
+  display: block; margin: 4px 0 0;
+  font-size: 12px; line-height: 1.5; color: var(--dim);
+}
+@media (min-width: 1000px) {
+  .dock a.rail-promo { margin-top: auto; }
+}
