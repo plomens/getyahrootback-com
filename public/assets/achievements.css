@@ -7,7 +7,7 @@
 .streak-pill {
   position: relative;
   display: inline-flex; align-items: center; gap: 8px;
-  margin-left: 12px; padding: 4px 12px 4px 6px;
+  margin-left: 12px; padding: 4px 14px 4px 6px;
   border: 1px solid var(--border, #36415c); border-radius: 999px;
   background: color-mix(in srgb, var(--panel, #131a2c) 55%, transparent);
   color: inherit; cursor: pointer; font: inherit; line-height: 1;
@@ -36,11 +36,12 @@
 .streak-n { font-size: 12px; font-weight: 800; color: var(--text, #f2f5ff); }
 .streak-w { font-size: 11px; font-weight: 500; color: var(--dim, #9aa6c3); }
 
-/* unseen-unlock dot */
+/* unseen-unlock dot — seated inside the pill's 10 px corner (top 6 / right 6
+   keeps the 8 px dot inside the radius; padding-right leaves it a clear lane) */
 .streak-pill .streak-new {
-  position: absolute; top: -2px; right: -2px; width: 8px; height: 8px; border-radius: 50%;
+  position: absolute; top: 6px; right: 6px; width: 8px; height: 8px; border-radius: 50%;
   background: var(--page-accent, #6f8cff);
-  box-shadow: 0 0 0 2px var(--bg, #0b1120), 0 0 10px var(--page-accent, #6f8cff);
+  box-shadow: 0 0 0 2px var(--panel, #131a2c), 0 0 8px var(--page-accent, #6f8cff);
   animation: ach-dot 2.4s ease-in-out infinite;
 }
 @keyframes ach-dot { 0%,100% { transform: scale(1); } 50% { transform: scale(1.35); } }
@@ -330,7 +331,7 @@
   .streak-w { display: none; }
 }
 @media (max-width: 560px) {
-  .streak-pill { margin-left: 6px; padding: 3px 9px 3px 4px; gap: 6px; }
+  .streak-pill { margin-left: 6px; padding: 3px 14px 3px 4px; gap: 6px; }
   .streak-ring, .streak-ring svg { width: 24px; height: 24px; }
 }
 @media (prefers-reduced-motion: reduce) {
