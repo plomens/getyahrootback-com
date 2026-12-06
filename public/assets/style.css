@@ -5618,8 +5618,6 @@ html[data-section][data-theme] {
     left: auto; right: 10px; width: min(300px, calc(100vw - 20px));
     bottom: calc(14px + env(safe-area-inset-bottom, 0px));
   }
-  /* the wordmark collided with the status pills on a 390 px screen */
-  .logo { min-width: 0; max-width: 38vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .logo-sub { display: none; }
 }
 
@@ -5627,10 +5625,7 @@ html[data-section][data-theme] {
    wordmark was pushed off the left edge. Drop the non-essential badges and
    give the row breathing space. */
 @media (max-width: 520px) {
-  .topbar-in { gap: 8px; padding: 0 10px; overflow: hidden; }
-  /* the rail collapses to a burger that is absolutely positioned over the
-     left edge, which drew on top of the wordmark */
-  .logo { flex: 1 1 auto; min-width: 0; margin-left: 50px; overflow: hidden; text-overflow: ellipsis; }
+  .topbar-in { gap: 8px; padding: 0 10px; }
   .vol5-flag, .topbar-in .live { display: none; }
 }
 
@@ -7801,3 +7796,66 @@ html[data-section="nethunter"] .content figure img {
 /* top bar: push pallet circle + streak box to the right */
 .topbar-in .skin-btn, .topbar-in .streak-pill { margin-left: 0 !important; }
 .topbar-in .skin-btn { margin-left: auto !important; }
+
+/* ---------------------------------------------------------------------------
+   2026-12-06 — phone top bar: two rows, so the search is never squeezed.
+
+   One row could not fit the brand, the search, the theme chip and the streak
+   chip: at 369 px (the owner's phone, 968 px / 2.625) the search collapsed to
+   65 px and the wordmark clipped to 51 of 69 px. Row 1 is brand + theme +
+   streak; row 2 is the search across the full width. The fixed burger sits on
+   row 1 only, so its 64 px offset moves from the bar to the wordmark.
+   --------------------------------------------------------------------------- */
+@media (max-width: 700px) {
+  .topbar-in {
+    flex-wrap: wrap;
+    height: auto;
+    row-gap: 8px;
+    padding: 0 4px 0 0 !important;
+  }
+  .topbar .logo {
+    flex: 0 0 auto;
+    min-width: max-content;
+    max-width: none;
+    overflow: visible;
+    margin-left: 64px !important;
+  }
+  .topbar-in .skin-btn { margin-left: auto !important; }
+  .topbar-search {
+    order: 10;
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+  /* this bar is ~107 px tall at <= 700 px; keep every in-page target clear of it */
+  h2[id], h3[id], .content h2[id], .content h3[id], .content [id], main [id] { scroll-margin-top: 122px; }
+}
+
+/* ---------------------------------------------------------------------------
+   Inside the Hub WebView the native toolbar is the app bar, so the page keeps
+   only the search field: no second wordmark, no second theme chip, no second
+   streak chip, no drawer burger (Hub has its own bottom dock). Hub adds
+   `unbolt-hub` to <html> after every page load; inert on the public site.
+   --------------------------------------------------------------------------- */
+html.unbolt-hub .topbar { background: #05070D !important; border-bottom: 1px solid rgba(255,255,255,.08) !important; }
+html.unbolt-hub .topbar .logo,
+html.unbolt-hub .topbar .skin-btn,
+html.unbolt-hub .topbar .streak-pill,
+html.unbolt-hub .dock-burger { display: none !important; }
+html.unbolt-hub .topbar-in {
+  flex-wrap: nowrap;
+  height: auto;
+  gap: 0;
+  padding: 8px 12px !important;
+}
+html.unbolt-hub .topbar-search {
+  order: 0;
+  flex: 1 1 auto;
+  width: auto;
+  max-width: none;
+  min-height: 40px;
+  font-size: 14px;
+  padding-left: 34px;
+  background-position: 12px center;
+}
