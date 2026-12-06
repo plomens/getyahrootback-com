@@ -80,13 +80,13 @@
       "apkVersion": "0.9.77"
     },
     "polyqon": {
-      "version": "0.9.478",
-      "notes": "Qonnect pill restored, gap under the top bar closed, phone dock clearance raised so content clears the bottom nav.",
+      "version": "0.9.481",
+      "notes": "Accordion cards contain their open body, summary values render in full (Vivid, not V...), Qonnect pill back, header rule, dock clearance.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
       "desktopVersion": "4.1.18",
       "apk": {
-        "file": "downloads/polyqon-app-0.9.478-webview.apk",
-        "version": "0.9.478",
+        "file": "downloads/polyqon-app-0.9.481-webview.apk",
+        "version": "0.9.481",
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "deb": {
@@ -100,7 +100,7 @@
         "An app-icon picker with four looks.",
         "Saved and Community headings centred and tidy."
       ],
-      "apkVersion": "0.9.478"
+      "apkVersion": "0.9.481"
     },
     "unbolt-home": {
       "version": "0.21.57",
