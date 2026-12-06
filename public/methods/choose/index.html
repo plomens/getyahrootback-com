@@ -3,13 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
-    <title>Rooting: Unbolt Inc.</title>
+    <title>Choose a root method — Unbolt Inc.</title>
     <meta name="description" content="Every rooting method with its trade-offs: Magisk, KernelSU, APatch, temp root — the ups, the downs, and which phone each is for.">
     <meta property="og:title" content="Choose a root method — Unbolt Inc.">
     <meta property="og:description" content="Every rooting method with its trade-offs: Magisk, KernelSU, APatch, temp root — the ups, the downs, and which phone each is for.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.getyahrootback.com/methods/">
+    <meta property="og:url" content="https://www.getyahrootback.com/methods/choose/">
     <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +22,7 @@
     <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
       <meta name="color-scheme" content="dark">
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
-    <link rel="canonical" href="https://www.getyahrootback.com/methods/">
+    <link rel="canonical" href="https://www.getyahrootback.com/methods/choose/">
   <link rel="stylesheet" href="/assets/perf.css?v=2b708ea586">
 </head>
   <body>
@@ -106,7 +105,6 @@
         <a href="/">home</a><span>/</span><a href="./">methods</a><span>/</span><span>Rooting</span>
 </nav>
         <article class="content readable">
-        <nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><a href="/methods/">methods</a><span>/</span><span>choose a root method</span></nav>
         <h1>Which root method should I use?</h1>
         <p class="muted">Answer three questions and get a recommendation. Every answer links to the method page with the real steps. Nothing here flashes or modifies your device.</p>
 
@@ -141,50 +139,7 @@
             <p class="muted small" style="margin-top:14px"><a href="/methods/">All root methods →</a> · <a href="/devices/">Device wiki →</a> · <a href="/root-payloads/">Root payloads →</a></p>
           </div>
         </div>
-
-        <script>
-        (function () {
-          var state = {};
-          var steps = document.querySelectorAll(".wiz-step");
-          var result = document.getElementById("wiz-result");
-          var out = document.getElementById("wiz-out");
-          function show(n) { steps.forEach(function (s) { s.hidden = (s.dataset.step !== String(n)); }); }
-          function recommend() {
-            var u = state.q1 === "unlocked";
-            var pc = state.q2 === "pc";
-            var a13 = state.q3 === "a13";
-            var a12 = state.q3 === "a12";
-            var html = "";
-            if (state.q1 === "unsure") {
-              html = '<p class="muted">Start with <a href="/devices/plug-in/">Plug in &amp; identify</a> to confirm your bootloader state, then come back.</p>';
-            } else if (!u) {
-              html = '<p class="muted"><strong>No permanent root without an unlock.</strong> Options: (1) a <a href="/root-payloads/">per-boot root</a> that lasts until reboot, (2) <a href="/methods/temp-root/">temporary root</a>, or (3) accept no root. Read <a href="/methods/">the methods page</a> and your <a href="/devices/">device page</a>.</p>';
-            } else if (!pc) {
-              html = '<p class="muted"><strong>Phone-only root is limited.</strong> Most methods need a PC. If you can borrow one: <a href="/methods/magisk/">Magisk</a> (Android 11+) or <a href="/methods/kernelsu/">KernelSU</a> (Android 12+). Otherwise <a href="/methods/temp-root/">temporary root</a>.</p>';
-            } else if (a13 || a12) {
-              html = '<p class="muted"><strong>Recommended: KernelSU or APatch</strong> (Android 12+). KernelSU needs a GKI kernel; APatch works on non-GKI. <a href="/methods/kernelsu/">KernelSU →</a> · <a href="/methods/apatch/">APatch →</a>. <strong>Magisk</strong> is the safe fallback: <a href="/methods/magisk/">Magisk →</a>.</p>';
-            } else {
-              html = '<p class="muted"><strong>Recommended: Magisk.</strong> Works on Android 11 and older, most documented. <a href="/methods/magisk/">Magisk →</a>. Also consider <a href="/root-payloads/">per-boot payloads</a>.</p>';
-            }
-            out.innerHTML = html;
-            result.hidden = false;
-            window.scrollTo({ top: result.offsetTop - 20, behavior: "smooth" });
-          }
-          document.querySelectorAll(".wiz-opts button").forEach(function (btn) {
-            btn.addEventListener("click", function () {
-              var step = btn.closest(".wiz-step");
-              var n = parseInt(step.dataset.step, 10);
-              if (n === 1) state.q1 = btn.dataset.answer;
-              if (n === 2) state.q2 = btn.dataset.answer;
-              if (n === 3) state.q3 = btn.dataset.answer;
-              step.querySelectorAll("button").forEach(function (b) { b.classList.remove("active"); });
-              btn.classList.add("active");
-              if (n < 3) show(n + 1); else recommend();
-            });
-          });
-          show(1);
-        })();
-        </script>
+        <script src="/assets/root-method-wizard.js?v=03800c97" defer></script>
       </article>
 </main>
                 <footer class="footer">

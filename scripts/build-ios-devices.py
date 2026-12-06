@@ -553,7 +553,7 @@ def device_page(r, siblings=None) -> str:
 """
     return finish(page(
         f'devices/{r["slug"]}',
-        f'{r["title"]} ({r["identifier"]}) — SoC, bootrom and jailbreak status',
+        f'{r["title"]} ({r["identifier"]}) — SoC, bootrom, jailbreak',
         f'{r["title"]}: {r["soc"]}, cpid {r["cpid"]}, bootrom {r["bootrom"]}, latest iOS {r["latest_ios"] or "unknown"} and full firmware signing list.',
         body,
         f'/ios/devices/{r["slug"]}/',

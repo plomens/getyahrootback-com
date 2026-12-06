@@ -55,13 +55,17 @@ def dock(active: str) -> str:
 
 
 def page(slug: str, title: str, desc: str, body: str, canon: str) -> str:
+    # SERP titles get cut around 60-70 chars; drop the brand tail before that happens.
+    doc_title = f"{title} — Unbolt Inc."
+    if len(doc_title) > 70:
+        doc_title = title
     return f"""<!DOCTYPE html>
 <html data-theme="ios" lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
-    <title>{html.escape(title)} — Unbolt Inc.</title>
+    <title>{html.escape(doc_title)}</title>
     <meta name="description" content="{html.escape(desc)}">
     <meta property="og:title" content="{html.escape(title)} — Unbolt Inc.">
     <meta property="og:description" content="{html.escape(desc)}">
@@ -573,7 +577,7 @@ add("method", "How we hunt — method before claims", """How this lab looks for 
 </section>
 """)
 
-add("research", "Our findings — rootful on 16.7.14/A11, and what signing actually enforces", """A measured rootful result on an A11 device running iOS 16.7.14, the kernel panic that explains earlier failures, and a negative result on AMFI boot-arg bypasses.""", """
+add("research", "Our findings — rootful on 16.7.14/A11 and signing", """A measured rootful result on an A11 device running iOS 16.7.14, the kernel panic that explains earlier failures, and a negative result on AMFI boot-arg bypasses.""", """
 <section class="ios-hero">
   <p class="ios-kicker">Our findings</p>
   <h1>Rootful on iOS 16.7.14 / A11 — measured, with the panic that explains it.</h1>
