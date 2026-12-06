@@ -1,2367 +1,2362 @@
 {
-"/404.html": {
-"headings": 1,
-"title": "404 \u2014 Unbolt Inc.",
-"words": 186
-},
-"/about/index.html": {
-"headings": 7,
-"title": "About \u2014 Unbolt Inc.",
-"words": 417
-},
-"/adb/index.html": {
-"headings": 9,
-"title": "ADB reference \u2014 Unbolt Inc.",
-"words": 599
-},
-"/apks/index.html": {
-"headings": 10,
-"title": "Android Apps \u2014 Unbolt Inc.",
-"words": 518
-},
-"/apks/unbolt-dev/index.html": {
-"headings": 7,
-"title": "Unbolt Dev \u2014 the private builder lab | Unbolt Inc.",
-"words": 437
-},
-"/breakthroughs/index.html": {
-"headings": 8,
-"title": "Breakthroughs \u2014 Unbolt Inc.",
-"words": 550
-},
-"/breakthroughs/research/index.html": {
-"headings": 6,
-"title": "Research \u2014 Android, rooting and what we have proven | Unbolt Inc.",
-"words": 470
-},
-"/community/index.html": {
-"headings": 4,
-"title": "Community \u2014 Unbolt Inc.",
-"words": 315
-},
-"/corrections/index.html": {
-"headings": 4,
-"title": "Corrections \u2014 Unbolt Inc.",
-"words": 414
-},
-"/credits/index.html": {
-"headings": 4,
-"title": "Credits: Unbolt Inc.",
-"words": 386
-},
-"/crucible/index.html": {
-"headings": 17,
-"title": "Crucible \u2014 firmware workbench | Unbolt Inc.",
-"words": 1046
-},
-"/cves/cve-2026-21385/index.html": {
-"headings": 4,
-"title": "cve-2026-21385 \u2014 Unbolt Inc.",
-"words": 365
-},
-"/cves/cve-2026-24088/index.html": {
-"headings": 4,
-"title": "cve-2026-24088 \u2014 Unbolt Inc.",
-"words": 378
-},
-"/cves/cve-2026-24090/index.html": {
-"headings": 4,
-"title": "cve-2026-24090 \u2014 Unbolt Inc.",
-"words": 429
-},
-"/cves/cve-2026-24091/index.html": {
-"headings": 3,
-"title": "cve-2026-24091 \u2014 Unbolt Inc.",
-"words": 335
-},
-"/cves/cve-2026-43499/index.html": {
-"headings": 5,
-"title": "cve-2026-43499 \u2014 Unbolt Inc.",
-"words": 492
-},
-"/cves/index.html": {
-"headings": 3,
-"title": "CVEs \u2014 Unbolt Inc.",
-"words": 456
-},
-"/cves/klcert-25-012/index.html": {
-"headings": 4,
-"title": "klcert-25-012 \u2014 Unbolt Inc.",
-"words": 396
-},
-"/devices/asus--rog-phone-6/index.html": {
-"headings": 8,
-"title": "Asus ROG Phone 6 \u2014 Unbolt Inc.",
-"words": 316
-},
-"/devices/asus--rog-phone-9/index.html": {
-"headings": 9,
-"title": "Asus ROG Phone 9 \u2014 Unbolt Inc.",
-"words": 342
-},
-"/devices/asus--zenfone-12-ultra/index.html": {
-"headings": 9,
-"title": "Asus Zenfone 12 Ultra \u2014 Unbolt Inc.",
-"words": 355
-},
-"/devices/asus--zenfone-8/index.html": {
-"headings": 8,
-"title": "Asus ZenFone 8 \u2014 Unbolt Inc.",
-"words": 311
-},
-"/devices/asus--zenfone-9/index.html": {
-"headings": 8,
-"title": "Asus ZenFone 9 \u2014 Unbolt Inc.",
-"words": 312
-},
-"/devices/asus/index.html": {
-"headings": 2,
-"title": "Asus devices \u2014 Unbolt Inc.",
-"words": 275
-},
-"/devices/compare/index.html": {
-"headings": 2,
-"title": "Compare devices \u2014 Unbolt Inc.",
-"words": 243
-},
-"/devices/fold6/index.html": {
-"headings": 28,
-"title": "Fold 6 \u2014 Unbolt Inc.",
-"words": 2483
-},
-"/devices/google--pixel-10-pro-xl/index.html": {
-"headings": 9,
-"title": "Google Pixel 10 Pro XL \u2014 Unbolt Inc.",
-"words": 347
-},
-"/devices/google--pixel-10-pro/index.html": {
-"headings": 9,
-"title": "Google Pixel 10 Pro \u2014 Unbolt Inc.",
-"words": 397
-},
-"/devices/google--pixel-10/index.html": {
-"headings": 9,
-"title": "Google Pixel 10 \u2014 Unbolt Inc.",
-"words": 337
-},
-"/devices/google--pixel-10a/index.html": {
-"headings": 9,
-"title": "Google Pixel 10a \u2014 Unbolt Inc.",
-"words": 343
-},
-"/devices/google--pixel-11-pro-fold/index.html": {
-"headings": 8,
-"title": "Google Pixel 11 Pro Fold \u2014 Unbolt Inc.",
-"words": 315
-},
-"/devices/google--pixel-11/index.html": {
-"headings": 8,
-"title": "Google Pixel 11 \u2014 Unbolt Inc.",
-"words": 306
-},
-"/devices/google--pixel-8-pro/index.html": {
-"headings": 9,
-"title": "Google Pixel 8 Pro \u2014 Unbolt Inc.",
-"words": 394
-},
-"/devices/google--pixel-8/index.html": {
-"headings": 9,
-"title": "Google Pixel 8 \u2014 Unbolt Inc.",
-"words": 406
-},
-"/devices/google--pixel-9-pro-fold/index.html": {
-"headings": 9,
-"title": "Google Pixel 9 Pro Fold \u2014 Unbolt Inc.",
-"words": 356
-},
-"/devices/google--pixel-9-pro/index.html": {
-"headings": 9,
-"title": "Google Pixel 9 Pro \u2014 Unbolt Inc.",
-"words": 377
-},
-"/devices/google--pixel-9/index.html": {
-"headings": 9,
-"title": "Google Pixel 9 \u2014 Unbolt Inc.",
-"words": 371
-},
-"/devices/google--pixel-9a/index.html": {
-"headings": 9,
-"title": "Google Pixel 9a \u2014 Unbolt Inc.",
-"words": 346
-},
-"/devices/google/index.html": {
-"headings": 2,
-"title": "Google devices \u2014 Unbolt Inc.",
-"words": 406
-},
-"/devices/honor--50/index.html": {
-"headings": 8,
-"title": "Honor 50 \u2014 Unbolt Inc.",
-"words": 300
-},
-"/devices/honor--gt/index.html": {
-"headings": 8,
-"title": "Honor GT \u2014 Unbolt Inc.",
-"words": 312
-},
-"/devices/honor--magic8-lite/index.html": {
-"headings": 8,
-"title": "Honor Magic8 Lite \u2014 Unbolt Inc.",
-"words": 295
-},
-"/devices/honor--magic8/index.html": {
-"headings": 9,
-"title": "Honor Magic8 \u2014 Unbolt Inc.",
-"words": 528
-},
-"/devices/honor--play-20/index.html": {
-"headings": 8,
-"title": "Honor Play 20 \u2014 Unbolt Inc.",
-"words": 301
-},
-"/devices/honor--x7/index.html": {
-"headings": 8,
-"title": "Honor X7 \u2014 Unbolt Inc.",
-"words": 294
-},
-"/devices/honor--x8-5g/index.html": {
-"headings": 8,
-"title": "Honor X8 5G \u2014 Unbolt Inc.",
-"words": 306
-},
-"/devices/honor--x8/index.html": {
-"headings": 8,
-"title": "Honor X8 \u2014 Unbolt Inc.",
-"words": 294
-},
-"/devices/honor/index.html": {
-"headings": 2,
-"title": "Honor devices \u2014 Unbolt Inc.",
-"words": 317
-},
-"/devices/huawei--honor-magic-6-pro/index.html": {
-"headings": 8,
-"title": "Huawei Honor Magic 6 Pro \u2014 Unbolt Inc.",
-"words": 321
-},
-"/devices/huawei--mate-50/index.html": {
-"headings": 8,
-"title": "Huawei Mate 50 \u2014 Unbolt Inc.",
-"words": 314
-},
-"/devices/huawei--mate-60/index.html": {
-"headings": 8,
-"title": "Huawei Mate 60 \u2014 Unbolt Inc.",
-"words": 319
-},
-"/devices/huawei--mate-70/index.html": {
-"headings": 8,
-"title": "Huawei Mate 70 \u2014 Unbolt Inc.",
-"words": 321
-},
-"/devices/huawei--mate-xt-ultimate-design/index.html": {
-"headings": 8,
-"title": "Huawei Mate XT Ultimate Design \u2014 Unbolt Inc.",
-"words": 339
-},
-"/devices/huawei--nova-8/index.html": {
-"headings": 8,
-"title": "Huawei Nova 8 \u2014 Unbolt Inc.",
-"words": 312
-},
-"/devices/huawei--nova-8i/index.html": {
-"headings": 8,
-"title": "Huawei Nova 8i \u2014 Unbolt Inc.",
-"words": 312
-},
-"/devices/huawei--nova-9/index.html": {
-"headings": 8,
-"title": "Huawei Nova 9 \u2014 Unbolt Inc.",
-"words": 310
-},
-"/devices/huawei--nova-y60/index.html": {
-"headings": 8,
-"title": "Huawei Nova Y60 \u2014 Unbolt Inc.",
-"words": 312
-},
-"/devices/huawei--nova-y61/index.html": {
-"headings": 8,
-"title": "Huawei Nova Y61 \u2014 Unbolt Inc.",
-"words": 316
-},
-"/devices/huawei--nova-y90/index.html": {
-"headings": 8,
-"title": "Huawei Nova Y90 \u2014 Unbolt Inc.",
-"words": 310
-},
-"/devices/huawei--nova-y91/index.html": {
-"headings": 8,
-"title": "Huawei Nova Y91 \u2014 Unbolt Inc.",
-"words": 308
-},
-"/devices/huawei--p50/index.html": {
-"headings": 8,
-"title": "Huawei P50 \u2014 Unbolt Inc.",
-"words": 306
-},
-"/devices/huawei--pura-80/index.html": {
-"headings": 8,
-"title": "Huawei Pura 80 \u2014 Unbolt Inc.",
-"words": 303
-},
-"/devices/huawei--pura-x/index.html": {
-"headings": 8,
-"title": "Huawei Pura X \u2014 Unbolt Inc.",
-"words": 306
-},
-"/devices/huawei/index.html": {
-"headings": 2,
-"title": "Huawei devices \u2014 Unbolt Inc.",
-"words": 435
-},
-"/devices/index.html": {
-"headings": 2,
-"title": "Devices \u2014 Unbolt Inc.",
-"words": 5315
-},
-"/devices/meizu--18/index.html": {
-"headings": 8,
-"title": "Meizu 18 \u2014 Unbolt Inc.",
-"words": 308
-},
-"/devices/meizu/index.html": {
-"headings": 2,
-"title": "Meizu devices \u2014 Unbolt Inc.",
-"words": 202
-},
-"/devices/motorola--edge-20/index.html": {
-"headings": 8,
-"title": "Motorola Edge 20 \u2014 Unbolt Inc.",
-"words": 316
-},
-"/devices/motorola--edge-50-neo/index.html": {
-"headings": 9,
-"title": "Motorola Edge 50 Neo \u2014 Unbolt Inc.",
-"words": 346
-},
-"/devices/motorola--edge-60-series/index.html": {
-"headings": 8,
-"title": "Motorola edge 60 series \u2014 Unbolt Inc.",
-"words": 311
-},
-"/devices/motorola--edge-s/index.html": {
-"headings": 8,
-"title": "Motorola Edge S \u2014 Unbolt Inc.",
-"words": 317
-},
-"/devices/motorola--moto-e12/index.html": {
-"headings": 8,
-"title": "Motorola Moto E12 \u2014 Unbolt Inc.",
-"words": 307
-},
-"/devices/motorola--moto-g-2026/index.html": {
-"headings": 8,
-"title": "Motorola Moto G (2026) \u2014 Unbolt Inc.",
-"words": 311
-},
-"/devices/motorola--moto-g54-5g/index.html": {
-"headings": 8,
-"title": "Motorola Moto G54 5G \u2014 Unbolt Inc.",
-"words": 329
-},
-"/devices/motorola/index.html": {
-"headings": 2,
-"title": "Motorola devices \u2014 Unbolt Inc.",
-"words": 293
-},
-"/devices/nokia--1-4/index.html": {
-"headings": 8,
-"title": "Nokia 1.4 \u2014 Unbolt Inc.",
-"words": 302
-},
-"/devices/nokia--2660-flip/index.html": {
-"headings": 8,
-"title": "Nokia 2660 Flip \u2014 Unbolt Inc.",
-"words": 299
-},
-"/devices/nokia--2780-flip/index.html": {
-"headings": 8,
-"title": "Nokia 2780 Flip \u2014 Unbolt Inc.",
-"words": 301
-},
-"/devices/nokia--3210/index.html": {
-"headings": 8,
-"title": "Nokia 3210 \u2014 Unbolt Inc.",
-"words": 295
-},
-"/devices/nokia--c10/index.html": {
-"headings": 8,
-"title": "Nokia C10 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/nokia--c12/index.html": {
-"headings": 8,
-"title": "Nokia C12 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/nokia--c20/index.html": {
-"headings": 8,
-"title": "Nokia C20 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/nokia--c200/index.html": {
-"headings": 8,
-"title": "Nokia C200 \u2014 Unbolt Inc.",
-"words": 299
-},
-"/devices/nokia--c21/index.html": {
-"headings": 8,
-"title": "Nokia C21 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/nokia--c22/index.html": {
-"headings": 8,
-"title": "Nokia C22 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/nokia--c30/index.html": {
-"headings": 8,
-"title": "Nokia C30 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/nokia--c31/index.html": {
-"headings": 8,
-"title": "Nokia C31 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/nokia--c32/index.html": {
-"headings": 8,
-"title": "Nokia C32 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/nokia--g10/index.html": {
-"headings": 8,
-"title": "Nokia G10 \u2014 Unbolt Inc.",
-"words": 299
-},
-"/devices/nokia--g100/index.html": {
-"headings": 8,
-"title": "Nokia G100 \u2014 Unbolt Inc.",
-"words": 299
-},
-"/devices/nokia--g300/index.html": {
-"headings": 8,
-"title": "Nokia G300 \u2014 Unbolt Inc.",
-"words": 300
-},
-"/devices/nokia--g50/index.html": {
-"headings": 8,
-"title": "Nokia G50 \u2014 Unbolt Inc.",
-"words": 300
-},
-"/devices/nokia--g60/index.html": {
-"headings": 8,
-"title": "Nokia G60 \u2014 Unbolt Inc.",
-"words": 301
-},
-"/devices/nokia--hmd-100/index.html": {
-"headings": 8,
-"title": "Nokia HMD 100 \u2014 Unbolt Inc.",
-"words": 296
-},
-"/devices/nokia--hmd-barbie-phone/index.html": {
-"headings": 8,
-"title": "Nokia HMD Barbie Phone \u2014 Unbolt Inc.",
-"words": 300
-},
-"/devices/nokia--hmd-pulse/index.html": {
-"headings": 8,
-"title": "Nokia HMD Pulse \u2014 Unbolt Inc.",
-"words": 304
-},
-"/devices/nokia--hmd-touch-4g/index.html": {
-"headings": 8,
-"title": "Nokia HMD Touch 4G \u2014 Unbolt Inc.",
-"words": 299
-},
-"/devices/nokia--x10/index.html": {
-"headings": 8,
-"title": "Nokia X10 \u2014 Unbolt Inc.",
-"words": 302
-},
-"/devices/nokia--x30/index.html": {
-"headings": 8,
-"title": "Nokia X30 \u2014 Unbolt Inc.",
-"words": 300
-},
-"/devices/nokia--xr20/index.html": {
-"headings": 8,
-"title": "Nokia XR20 \u2014 Unbolt Inc.",
-"words": 315
-},
-"/devices/nokia/index.html": {
-"headings": 2,
-"title": "Nokia devices \u2014 Unbolt Inc.",
-"words": 550
-},
-"/devices/nothing--cmf-phone-2-pro/index.html": {
-"headings": 8,
-"title": "Nothing CMF Phone 2 Pro \u2014 Unbolt Inc.",
-"words": 316
-},
-"/devices/nothing--phone-1/index.html": {
-"headings": 8,
-"title": "Nothing Phone 1 \u2014 Unbolt Inc.",
-"words": 313
-},
-"/devices/nothing--phone-2/index.html": {
-"headings": 8,
-"title": "Nothing Phone 2 \u2014 Unbolt Inc.",
-"words": 313
-},
-"/devices/nothing--phone-2a-2a-plus/index.html": {
-"headings": 9,
-"title": "Nothing Phone 2a/2a Plus \u2014 Unbolt Inc.",
-"words": 343
-},
-"/devices/nothing--phone-3/index.html": {
-"headings": 9,
-"title": "Nothing Phone 3 \u2014 Unbolt Inc.",
-"words": 341
-},
-"/devices/nothing--phone-3a-pro/index.html": {
-"headings": 9,
-"title": "Nothing Phone 3a Pro \u2014 Unbolt Inc.",
-"words": 324
-},
-"/devices/nothing/index.html": {
-"headings": 2,
-"title": "Nothing devices \u2014 Unbolt Inc.",
-"words": 295
-},
-"/devices/oneplus--10-pro/index.html": {
-"headings": 8,
-"title": "OnePlus 10 Pro \u2014 Unbolt Inc.",
-"words": 309
-},
-"/devices/oneplus--10t/index.html": {
-"headings": 8,
-"title": "OnePlus 10T \u2014 Unbolt Inc.",
-"words": 304
-},
-"/devices/oneplus--11/index.html": {
-"headings": 8,
-"title": "OnePlus 11 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/oneplus--9/index.html": {
-"headings": 8,
-"title": "OnePlus 9 \u2014 Unbolt Inc.",
-"words": 304
-},
-"/devices/oneplus--nord-2t-5g/index.html": {
-"headings": 8,
-"title": "OnePlus Nord 2T 5G \u2014 Unbolt Inc.",
-"words": 306
-},
-"/devices/oneplus--nord-3-5g/index.html": {
-"headings": 8,
-"title": "OnePlus Nord 3 5G \u2014 Unbolt Inc.",
-"words": 308
-},
-"/devices/oneplus--nord-n200-5g/index.html": {
-"headings": 8,
-"title": "OnePlus Nord N200 5G \u2014 Unbolt Inc.",
-"words": 306
-},
-"/devices/oneplus--oneplus-12/index.html": {
-"headings": 9,
-"title": "OnePlus 12 \u2014 Unbolt Inc.",
-"words": 365
-},
-"/devices/oneplus--oneplus-13/index.html": {
-"headings": 9,
-"title": "OnePlus 13 \u2014 Unbolt Inc.",
-"words": 382
-},
-"/devices/oneplus--oneplus-14/index.html": {
-"headings": 9,
-"title": "OnePlus 14 \u2014 Unbolt Inc.",
-"words": 322
-},
-"/devices/oneplus--open-2/index.html": {
-"headings": 9,
-"title": "OnePlus Open 2 \u2014 Unbolt Inc.",
-"words": 324
-},
-"/devices/oneplus--open/index.html": {
-"headings": 8,
-"title": "OnePlus Open \u2014 Unbolt Inc.",
-"words": 320
-},
-"/devices/oneplus/index.html": {
-"headings": 2,
-"title": "OnePlus devices \u2014 Unbolt Inc.",
-"words": 402
-},
-"/devices/oppo--a17/index.html": {
-"headings": 8,
-"title": "Oppo A17 \u2014 Unbolt Inc.",
-"words": 319
-},
-"/devices/oppo--a18/index.html": {
-"headings": 8,
-"title": "Oppo A18 \u2014 Unbolt Inc.",
-"words": 318
-},
-"/devices/oppo--a5/index.html": {
-"headings": 8,
-"title": "Oppo A5 \u2014 Unbolt Inc.",
-"words": 320
-},
-"/devices/oppo--a54/index.html": {
-"headings": 8,
-"title": "Oppo A54 \u2014 Unbolt Inc.",
-"words": 318
-},
-"/devices/oppo--a55/index.html": {
-"headings": 8,
-"title": "Oppo A55 \u2014 Unbolt Inc.",
-"words": 318
-},
-"/devices/oppo--a58/index.html": {
-"headings": 8,
-"title": "Oppo A58 \u2014 Unbolt Inc.",
-"words": 310
-},
-"/devices/oppo--a94/index.html": {
-"headings": 8,
-"title": "Oppo A94 \u2014 Unbolt Inc.",
-"words": 319
-},
-"/devices/oppo--find-n2/index.html": {
-"headings": 8,
-"title": "Oppo Find N2 \u2014 Unbolt Inc.",
-"words": 325
-},
-"/devices/oppo--find-x6/index.html": {
-"headings": 8,
-"title": "Oppo Find X6 \u2014 Unbolt Inc.",
-"words": 323
-},
-"/devices/oppo--find-x7/index.html": {
-"headings": 8,
-"title": "Oppo Find X7 \u2014 Unbolt Inc.",
-"words": 323
-},
-"/devices/oppo--find-x8/index.html": {
-"headings": 8,
-"title": "Oppo Find X8 \u2014 Unbolt Inc.",
-"words": 335
-},
-"/devices/oppo--find-x9/index.html": {
-"headings": 8,
-"title": "Oppo Find X9 \u2014 Unbolt Inc.",
-"words": 334
-},
-"/devices/oppo--oneplus-nord-ce-3-5g/index.html": {
-"headings": 8,
-"title": "Oppo OnePlus Nord CE 3 5G \u2014 Unbolt Inc.",
-"words": 328
-},
-"/devices/oppo--oneplus-nord-ce4/index.html": {
-"headings": 8,
-"title": "Oppo OnePlus Nord CE4 \u2014 Unbolt Inc.",
-"words": 335
-},
-"/devices/oppo--reno5-z/index.html": {
-"headings": 8,
-"title": "Oppo Reno5 Z \u2014 Unbolt Inc.",
-"words": 323
-},
-"/devices/oppo--reno9/index.html": {
-"headings": 8,
-"title": "Oppo Reno9 \u2014 Unbolt Inc.",
-"words": 314
-},
-"/devices/oppo/index.html": {
-"headings": 2,
-"title": "Oppo devices \u2014 Unbolt Inc.",
-"words": 499
-},
-"/devices/plug-in/index.html": {
-"headings": 5,
-"title": "Plug in \u2014 Unbolt Inc.",
-"words": 326
-},
-"/devices/realme--8/index.html": {
-"headings": 8,
-"title": "Realme 8 \u2014 Unbolt Inc.",
-"words": 318
-},
-"/devices/realme--c21/index.html": {
-"headings": 8,
-"title": "Realme C21 \u2014 Unbolt Inc.",
-"words": 318
-},
-"/devices/realme--c30/index.html": {
-"headings": 8,
-"title": "Realme C30 \u2014 Unbolt Inc.",
-"words": 319
-},
-"/devices/realme--gt/index.html": {
-"headings": 8,
-"title": "Realme GT \u2014 Unbolt Inc.",
-"words": 328
-},
-"/devices/realme--narzo-30-pro/index.html": {
-"headings": 8,
-"title": "Realme Narzo 30 Pro \u2014 Unbolt Inc.",
-"words": 327
-},
-"/devices/realme/index.html": {
-"headings": 2,
-"title": "Realme devices \u2014 Unbolt Inc.",
-"words": 273
-},
-"/devices/samsung--galaxy-a02/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A02 \u2014 Unbolt Inc.",
-"words": 323
-},
-"/devices/samsung--galaxy-a03/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A03 \u2014 Unbolt Inc.",
-"words": 331
-},
-"/devices/samsung--galaxy-a03s/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A03s \u2014 Unbolt Inc.",
-"words": 331
-},
-"/devices/samsung--galaxy-a04/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A04 \u2014 Unbolt Inc.",
-"words": 328
-},
-"/devices/samsung--galaxy-a05/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A05 \u2014 Unbolt Inc.",
-"words": 331
-},
-"/devices/samsung--galaxy-a05s/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A05s \u2014 Unbolt Inc.",
-"words": 346
-},
-"/devices/samsung--galaxy-a06-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A06 5G \u2014 Unbolt Inc.",
-"words": 339
-},
-"/devices/samsung--galaxy-a06/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A06 \u2014 Unbolt Inc.",
-"words": 336
-},
-"/devices/samsung--galaxy-a07/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy A07 (SM-A075) \u2014 Unbolt Inc.",
-"words": 512
-},
-"/devices/samsung--galaxy-a13-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A13 5G \u2014 Unbolt Inc.",
-"words": 335
-},
-"/devices/samsung--galaxy-a14/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A14 \u2014 Unbolt Inc.",
-"words": 329
-},
-"/devices/samsung--galaxy-a15/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A15 \u2014 Unbolt Inc.",
-"words": 328
-},
-"/devices/samsung--galaxy-a16/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A16 \u2014 Unbolt Inc.",
-"words": 335
-},
-"/devices/samsung--galaxy-a17-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A17 5G \u2014 Unbolt Inc.",
-"words": 332
-},
-"/devices/samsung--galaxy-a17/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A17 \u2014 Unbolt Inc.",
-"words": 329
-},
-"/devices/samsung--galaxy-a22/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A22 \u2014 Unbolt Inc.",
-"words": 332
-},
-"/devices/samsung--galaxy-a23/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A23 \u2014 Unbolt Inc.",
-"words": 340
-},
-"/devices/samsung--galaxy-a24/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A24 \u2014 Unbolt Inc.",
-"words": 332
-},
-"/devices/samsung--galaxy-a25-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A25 5G \u2014 Unbolt Inc.",
-"words": 348
-},
-"/devices/samsung--galaxy-a26-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A26 5G \u2014 Unbolt Inc.",
-"words": 348
-},
-"/devices/samsung--galaxy-a32/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A32 \u2014 Unbolt Inc.",
-"words": 343
-},
-"/devices/samsung--galaxy-a33-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A33 5G \u2014 Unbolt Inc.",
-"words": 348
-},
-"/devices/samsung--galaxy-a34-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A34 5G \u2014 Unbolt Inc.",
-"words": 337
-},
-"/devices/samsung--galaxy-a35-5g/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy A35 5G \u2014 Unbolt Inc.",
-"words": 405
-},
-"/devices/samsung--galaxy-a36-5g/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy A36 5G \u2014 Unbolt Inc.",
-"words": 404
-},
-"/devices/samsung--galaxy-a36/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy A36 \u2014 Unbolt Inc.",
-"words": 340
-},
-"/devices/samsung--galaxy-a37-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A37 5G \u2014 Unbolt Inc.",
-"words": 345
-},
-"/devices/samsung--galaxy-a52/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A52 \u2014 Unbolt Inc.",
-"words": 342
-},
-"/devices/samsung--galaxy-a53-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A53 5G \u2014 Unbolt Inc.",
-"words": 336
-},
-"/devices/samsung--galaxy-a54-5g/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy A54 5G \u2014 Unbolt Inc.",
-"words": 395
-},
-"/devices/samsung--galaxy-a55-5g/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy A55 5G \u2014 Unbolt Inc.",
-"words": 404
-},
-"/devices/samsung--galaxy-a56-5g/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy A56 5G \u2014 Unbolt Inc.",
-"words": 390
-},
-"/devices/samsung--galaxy-a56/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy A56 \u2014 Unbolt Inc.",
-"words": 343
-},
-"/devices/samsung--galaxy-a57-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A57 5G \u2014 Unbolt Inc.",
-"words": 345
-},
-"/devices/samsung--galaxy-a72/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A72 \u2014 Unbolt Inc.",
-"words": 330
-},
-"/devices/samsung--galaxy-a73-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A73 5G \u2014 Unbolt Inc.",
-"words": 348
-},
-"/devices/samsung--galaxy-a82-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy A82 5G \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/samsung--galaxy-f04/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy F04 \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/samsung--galaxy-f15-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy F15 5G \u2014 Unbolt Inc.",
-"words": 335
-},
-"/devices/samsung--galaxy-f16/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy F16 \u2014 Unbolt Inc.",
-"words": 330
-},
-"/devices/samsung--galaxy-f23-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy F23 5G \u2014 Unbolt Inc.",
-"words": 336
-},
-"/devices/samsung--galaxy-f42-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy F42 5G \u2014 Unbolt Inc.",
-"words": 334
-},
-"/devices/samsung--galaxy-f52-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy F52 5G \u2014 Unbolt Inc.",
-"words": 336
-},
-"/devices/samsung--galaxy-f62/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy F62 \u2014 Unbolt Inc.",
-"words": 329
-},
-"/devices/samsung--galaxy-m13/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M13 \u2014 Unbolt Inc.",
-"words": 329
-},
-"/devices/samsung--galaxy-m14-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M14 5G \u2014 Unbolt Inc.",
-"words": 348
-},
-"/devices/samsung--galaxy-m16/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy M16 \u2014 Unbolt Inc.",
-"words": 337
-},
-"/devices/samsung--galaxy-m22/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M22 \u2014 Unbolt Inc.",
-"words": 332
-},
-"/devices/samsung--galaxy-m23-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M23 5G \u2014 Unbolt Inc.",
-"words": 335
-},
-"/devices/samsung--galaxy-m32/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M32 \u2014 Unbolt Inc.",
-"words": 347
-},
-"/devices/samsung--galaxy-m33-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M33 5G \u2014 Unbolt Inc.",
-"words": 336
-},
-"/devices/samsung--galaxy-m34-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M34 5G \u2014 Unbolt Inc.",
-"words": 337
-},
-"/devices/samsung--galaxy-m35-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M35 5G \u2014 Unbolt Inc.",
-"words": 337
-},
-"/devices/samsung--galaxy-m36-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M36 5G \u2014 Unbolt Inc.",
-"words": 334
-},
-"/devices/samsung--galaxy-m52-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M52 5G \u2014 Unbolt Inc.",
-"words": 337
-},
-"/devices/samsung--galaxy-m53-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M53 5G \u2014 Unbolt Inc.",
-"words": 346
-},
-"/devices/samsung--galaxy-m54-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M54 5G \u2014 Unbolt Inc.",
-"words": 337
-},
-"/devices/samsung--galaxy-m55-5g/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy M55 5G \u2014 Unbolt Inc.",
-"words": 337
-},
-"/devices/samsung--galaxy-s21-fe/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S21 FE \u2014 Unbolt Inc.",
-"words": 334
-},
-"/devices/samsung--galaxy-s21-series/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S21 series \u2014 Unbolt Inc.",
-"words": 334
-},
-"/devices/samsung--galaxy-s21-ultra/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S21 Ultra \u2014 Unbolt Inc.",
-"words": 331
-},
-"/devices/samsung--galaxy-s22-series/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S22 series \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/samsung--galaxy-s22-ultra/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S22 Ultra \u2014 Unbolt Inc.",
-"words": 355
-},
-"/devices/samsung--galaxy-s22/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S22+ \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/samsung--galaxy-s23-plus/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S23+ \u2014 Unbolt Inc.",
-"words": 340
-},
-"/devices/samsung--galaxy-s23-series/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S23 series \u2014 Unbolt Inc.",
-"words": 347
-},
-"/devices/samsung--galaxy-s23-ultra/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy S23 Ultra \u2014 Unbolt Inc.",
-"words": 414
-},
-"/devices/samsung--galaxy-s24-series/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S24 series \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/samsung--galaxy-s24-ultra/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy S24 Ultra \u2014 Unbolt Inc.",
-"words": 390
-},
-"/devices/samsung--galaxy-s24/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S24+ \u2014 Unbolt Inc.",
-"words": 342
-},
-"/devices/samsung--galaxy-s25-fe/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S25 FE \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/samsung--galaxy-s25-series/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S25 series \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/samsung--galaxy-s25-ultra/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy S25 Ultra \u2014 Unbolt Inc.",
-"words": 414
-},
-"/devices/samsung--galaxy-s25/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy S25+ \u2014 Unbolt Inc.",
-"words": 395
-},
-"/devices/samsung--galaxy-s26-plus/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S26+ \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/samsung--galaxy-s26-series/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S26 series \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/samsung--galaxy-s26-ultra/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy S26 Ultra \u2014 Unbolt Inc.",
-"words": 383
-},
-"/devices/samsung--galaxy-xcover-5/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Xcover 5 \u2014 Unbolt Inc.",
-"words": 345
-},
-"/devices/samsung--galaxy-xcover-7/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Xcover 7 \u2014 Unbolt Inc.",
-"words": 353
-},
-"/devices/samsung--galaxy-z-flip-3/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Flip 3 \u2014 Unbolt Inc.",
-"words": 342
-},
-"/devices/samsung--galaxy-z-flip-4/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Flip 4 \u2014 Unbolt Inc.",
-"words": 352
-},
-"/devices/samsung--galaxy-z-flip-5/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Flip 5 \u2014 Unbolt Inc.",
-"words": 352
-},
-"/devices/samsung--galaxy-z-flip-6/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy Z Flip 6 \u2014 Unbolt Inc.",
-"words": 410
-},
-"/devices/samsung--galaxy-z-flip-7-fe/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Flip 7 FE \u2014 Unbolt Inc.",
-"words": 347
-},
-"/devices/samsung--galaxy-z-flip-7/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Flip 7 \u2014 Unbolt Inc.",
-"words": 360
-},
-"/devices/samsung--galaxy-z-fold-3/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Fold 3 \u2014 Unbolt Inc.",
-"words": 341
-},
-"/devices/samsung--galaxy-z-fold-4/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Fold 4 \u2014 Unbolt Inc.",
-"words": 352
-},
-"/devices/samsung--galaxy-z-fold-5/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Fold 5 \u2014 Unbolt Inc.",
-"words": 341
-},
-"/devices/samsung--galaxy-z-fold-6-bit2/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Fold 6 (SM-F956B, bit 2) \u2014 Unbolt Inc.",
-"words": 413
-},
-"/devices/samsung--galaxy-z-fold-6/index.html": {
-"headings": 10,
-"title": "Samsung Galaxy Z Fold 6 (SM-F956B) \u2014 Unbolt Inc.",
-"words": 2074
-},
-"/devices/samsung--galaxy-z-fold-7/index.html": {
-"headings": 9,
-"title": "Samsung Galaxy Z Fold 7 (SM-F966U) \u2014 Unbolt Inc.",
-"words": 717
-},
-"/devices/samsung--galaxy-z-fold-8/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z Fold 8 \u2014 Unbolt Inc.",
-"words": 339
-},
-"/devices/samsung--galaxy-z-trifold/index.html": {
-"headings": 8,
-"title": "Samsung Galaxy Z TriFold \u2014 Unbolt Inc.",
-"words": 335
-},
-"/devices/samsung/index.html": {
-"headings": 2,
-"title": "Samsung devices \u2014 Unbolt Inc.",
-"words": 1900
-},
-"/devices/sony--xperia-1-iii/index.html": {
-"headings": 8,
-"title": "Sony Xperia 1 III \u2014 Unbolt Inc.",
-"words": 317
-},
-"/devices/sony--xperia-1-iv/index.html": {
-"headings": 8,
-"title": "Sony Xperia 1 IV \u2014 Unbolt Inc.",
-"words": 320
-},
-"/devices/sony--xperia-1-vii/index.html": {
-"headings": 9,
-"title": "Sony Xperia 1 VII \u2014 Unbolt Inc.",
-"words": 383
-},
-"/devices/sony--xperia-1-viii/index.html": {
-"headings": 8,
-"title": "Sony Xperia 1 VIII \u2014 Unbolt Inc.",
-"words": 305
-},
-"/devices/sony--xperia-10-iii/index.html": {
-"headings": 8,
-"title": "Sony Xperia 10 III \u2014 Unbolt Inc.",
-"words": 305
-},
-"/devices/sony--xperia-10-iv/index.html": {
-"headings": 8,
-"title": "Sony Xperia 10 IV \u2014 Unbolt Inc.",
-"words": 308
-},
-"/devices/sony--xperia-10-vi/index.html": {
-"headings": 8,
-"title": "Sony Xperia 10 VI \u2014 Unbolt Inc.",
-"words": 318
-},
-"/devices/sony--xperia-5-iii/index.html": {
-"headings": 8,
-"title": "Sony Xperia 5 III \u2014 Unbolt Inc.",
-"words": 324
-},
-"/devices/sony--xperia-5-v/index.html": {
-"headings": 8,
-"title": "Sony Xperia 5 V \u2014 Unbolt Inc.",
-"words": 305
-},
-"/devices/sony--xperia-ace-ii/index.html": {
-"headings": 8,
-"title": "Sony Xperia Ace II \u2014 Unbolt Inc.",
-"words": 304
-},
-"/devices/sony--xperia-pro-i/index.html": {
-"headings": 8,
-"title": "Sony Xperia PRO-I \u2014 Unbolt Inc.",
-"words": 303
-},
-"/devices/sony/index.html": {
-"headings": 2,
-"title": "Sony devices \u2014 Unbolt Inc.",
-"words": 357
-},
-"/devices/submit/index.html": {
-"headings": 2,
-"title": "Submit a device \u2014 Unbolt Inc.",
-"words": 338
-},
-"/devices/tecno--camon-17/index.html": {
-"headings": 8,
-"title": "Tecno Camon 17 \u2014 Unbolt Inc.",
-"words": 296
-},
-"/devices/tecno--camon-18/index.html": {
-"headings": 8,
-"title": "Tecno Camon 18 \u2014 Unbolt Inc.",
-"words": 296
-},
-"/devices/tecno--camon-20/index.html": {
-"headings": 8,
-"title": "Tecno Camon 20 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/tecno--phantom-v-flip/index.html": {
-"headings": 8,
-"title": "Tecno Phantom V Flip \u2014 Unbolt Inc.",
-"words": 312
-},
-"/devices/tecno--spark-10/index.html": {
-"headings": 8,
-"title": "Tecno Spark 10 \u2014 Unbolt Inc.",
-"words": 297
-},
-"/devices/tecno--spark-20/index.html": {
-"headings": 8,
-"title": "Tecno Spark 20 \u2014 Unbolt Inc.",
-"words": 308
-},
-"/devices/tecno--spark-8/index.html": {
-"headings": 8,
-"title": "Tecno Spark 8 \u2014 Unbolt Inc.",
-"words": 309
-},
-"/devices/tecno--spark-9/index.html": {
-"headings": 8,
-"title": "Tecno Spark 9 \u2014 Unbolt Inc.",
-"words": 296
-},
-"/devices/tecno/index.html": {
-"headings": 2,
-"title": "Tecno devices \u2014 Unbolt Inc.",
-"words": 291
-},
-"/devices/verified/index.html": {
-"headings": 2,
-"title": "Verified devices \u2014 Unbolt Wiki",
-"words": 962
-},
-"/devices/vivo--v50/index.html": {
-"headings": 8,
-"title": "Vivo V50 \u2014 Unbolt Inc.",
-"words": 300
-},
-"/devices/vivo--x-fold/index.html": {
-"headings": 8,
-"title": "Vivo X Fold \u2014 Unbolt Inc.",
-"words": 295
-},
-"/devices/vivo--x100/index.html": {
-"headings": 8,
-"title": "Vivo X100 \u2014 Unbolt Inc.",
-"words": 291
-},
-"/devices/vivo--x300/index.html": {
-"headings": 9,
-"title": "Vivo X300 \u2014 Unbolt Inc.",
-"words": 560
-},
-"/devices/vivo--x90/index.html": {
-"headings": 8,
-"title": "Vivo X90 \u2014 Unbolt Inc.",
-"words": 290
-},
-"/devices/vivo--y02/index.html": {
-"headings": 8,
-"title": "Vivo Y02 \u2014 Unbolt Inc.",
-"words": 290
-},
-"/devices/vivo--y20g/index.html": {
-"headings": 8,
-"title": "Vivo Y20g \u2014 Unbolt Inc.",
-"words": 290
-},
-"/devices/vivo--y21/index.html": {
-"headings": 8,
-"title": "Vivo Y21 \u2014 Unbolt Inc.",
-"words": 290
-},
-"/devices/vivo--y31d/index.html": {
-"headings": 8,
-"title": "Vivo Y31d \u2014 Unbolt Inc.",
-"words": 300
-},
-"/devices/vivo--y56/index.html": {
-"headings": 8,
-"title": "Vivo Y56 \u2014 Unbolt Inc.",
-"words": 293
-},
-"/devices/vivo/index.html": {
-"headings": 2,
-"title": "Vivo devices \u2014 Unbolt Inc.",
-"words": 326
-},
-"/devices/xiaomi--11t/index.html": {
-"headings": 8,
-"title": "Xiaomi 11T \u2014 Unbolt Inc.",
-"words": 320
-},
-"/devices/xiaomi--12-lite/index.html": {
-"headings": 8,
-"title": "Xiaomi 12 Lite \u2014 Unbolt Inc.",
-"words": 336
-},
-"/devices/xiaomi--12/index.html": {
-"headings": 8,
-"title": "Xiaomi 12 \u2014 Unbolt Inc.",
-"words": 333
-},
-"/devices/xiaomi--12t/index.html": {
-"headings": 8,
-"title": "Xiaomi 12T \u2014 Unbolt Inc.",
-"words": 321
-},
-"/devices/xiaomi--13-lite/index.html": {
-"headings": 8,
-"title": "Xiaomi 13 Lite \u2014 Unbolt Inc.",
-"words": 337
-},
-"/devices/xiaomi--13-pro/index.html": {
-"headings": 8,
-"title": "Xiaomi 13 Pro \u2014 Unbolt Inc.",
-"words": 325
-},
-"/devices/xiaomi--13/index.html": {
-"headings": 8,
-"title": "Xiaomi 13 \u2014 Unbolt Inc.",
-"words": 335
-},
-"/devices/xiaomi--13t-pro/index.html": {
-"headings": 8,
-"title": "Xiaomi 13T Pro \u2014 Unbolt Inc.",
-"words": 321
-},
-"/devices/xiaomi--13t/index.html": {
-"headings": 8,
-"title": "Xiaomi 13T \u2014 Unbolt Inc.",
-"words": 322
-},
-"/devices/xiaomi--14/index.html": {
-"headings": 8,
-"title": "Xiaomi 14 \u2014 Unbolt Inc.",
-"words": 321
-},
-"/devices/xiaomi--14t-pro/index.html": {
-"headings": 8,
-"title": "Xiaomi 14T Pro \u2014 Unbolt Inc.",
-"words": 343
-},
-"/devices/xiaomi--14t/index.html": {
-"headings": 8,
-"title": "Xiaomi 14T \u2014 Unbolt Inc.",
-"words": 326
-},
-"/devices/xiaomi--15/index.html": {
-"headings": 9,
-"title": "Xiaomi 15 \u2014 Unbolt Inc.",
-"words": 349
-},
-"/devices/xiaomi--15t-pro/index.html": {
-"headings": 9,
-"title": "Xiaomi 15T Pro \u2014 Unbolt Inc.",
-"words": 369
-},
-"/devices/xiaomi--15t/index.html": {
-"headings": 8,
-"title": "Xiaomi 15T \u2014 Unbolt Inc.",
-"words": 318
-},
-"/devices/xiaomi--17-pro/index.html": {
-"headings": 8,
-"title": "Xiaomi 17 Pro \u2014 Unbolt Inc.",
-"words": 322
-},
-"/devices/xiaomi--17-ultra/index.html": {
-"headings": 9,
-"title": "Xiaomi 17 Ultra \u2014 Unbolt Inc.",
-"words": 326
-},
-"/devices/xiaomi--17/index.html": {
-"headings": 8,
-"title": "Xiaomi 17 \u2014 Unbolt Inc.",
-"words": 373
-},
-"/devices/xiaomi--17t-pro/index.html": {
-"headings": 8,
-"title": "Xiaomi 17T Pro \u2014 Unbolt Inc.",
-"words": 323
-},
-"/devices/xiaomi--17t/index.html": {
-"headings": 8,
-"title": "Xiaomi 17T \u2014 Unbolt Inc.",
-"words": 319
-},
-"/devices/xiaomi--black-shark-4/index.html": {
-"headings": 8,
-"title": "Xiaomi Black Shark 4 \u2014 Unbolt Inc.",
-"words": 325
-},
-"/devices/xiaomi--civi/index.html": {
-"headings": 8,
-"title": "Xiaomi Civi \u2014 Unbolt Inc.",
-"words": 324
-},
-"/devices/xiaomi--mi-11-lite/index.html": {
-"headings": 8,
-"title": "Xiaomi Mi 11 Lite \u2014 Unbolt Inc.",
-"words": 331
-},
-"/devices/xiaomi--mi-11-ultra/index.html": {
-"headings": 8,
-"title": "Xiaomi Mi 11 Ultra \u2014 Unbolt Inc.",
-"words": 331
-},
-"/devices/xiaomi--mi-11/index.html": {
-"headings": 8,
-"title": "Xiaomi Mi 11 \u2014 Unbolt Inc.",
-"words": 343
-},
-"/devices/xiaomi--mi-11i/index.html": {
-"headings": 8,
-"title": "Xiaomi Mi 11i \u2014 Unbolt Inc.",
-"words": 328
-},
-"/devices/xiaomi--mi-mix-4/index.html": {
-"headings": 8,
-"title": "Xiaomi Mi MIX 4 \u2014 Unbolt Inc.",
-"words": 328
-},
-"/devices/xiaomi--mi-mix-fold/index.html": {
-"headings": 8,
-"title": "Xiaomi Mi MIX Fold \u2014 Unbolt Inc.",
-"words": 341
-},
-"/devices/xiaomi--mix-fold-2/index.html": {
-"headings": 8,
-"title": "Xiaomi MIX Fold 2 \u2014 Unbolt Inc.",
-"words": 342
-},
-"/devices/xiaomi--mix-fold-3/index.html": {
-"headings": 8,
-"title": "Xiaomi MIX Fold 3 \u2014 Unbolt Inc.",
-"words": 331
-},
-"/devices/xiaomi--mix-fold-4/index.html": {
-"headings": 8,
-"title": "Xiaomi Mix Fold 4 \u2014 Unbolt Inc.",
-"words": 339
-},
-"/devices/xiaomi--poco-f3/index.html": {
-"headings": 8,
-"title": "Xiaomi Poco F3 \u2014 Unbolt Inc.",
-"words": 326
-},
-"/devices/xiaomi--poco-f4/index.html": {
-"headings": 8,
-"title": "Xiaomi Poco F4 \u2014 Unbolt Inc.",
-"words": 325
-},
-"/devices/xiaomi--poco-m5/index.html": {
-"headings": 8,
-"title": "Xiaomi Poco M5 \u2014 Unbolt Inc.",
-"words": 325
-},
-"/devices/xiaomi--poco-x3-pro/index.html": {
-"headings": 8,
-"title": "Xiaomi POCO X3 Pro \u2014 Unbolt Inc.",
-"words": 344
-},
-"/devices/xiaomi--redmi-10-5g/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 10 5G \u2014 Unbolt Inc.",
-"words": 329
-},
-"/devices/xiaomi--redmi-10/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 10 \u2014 Unbolt Inc.",
-"words": 326
-},
-"/devices/xiaomi--redmi-10a/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 10A \u2014 Unbolt Inc.",
-"words": 326
-},
-"/devices/xiaomi--redmi-10c/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 10C \u2014 Unbolt Inc.",
-"words": 325
-},
-"/devices/xiaomi--redmi-12/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 12 \u2014 Unbolt Inc.",
-"words": 339
-},
-"/devices/xiaomi--redmi-12c/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 12C \u2014 Unbolt Inc.",
-"words": 336
-},
-"/devices/xiaomi--redmi-13/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 13 \u2014 Unbolt Inc.",
-"words": 330
-},
-"/devices/xiaomi--redmi-13c/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 13C \u2014 Unbolt Inc.",
-"words": 325
-},
-"/devices/xiaomi--redmi-15/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 15 \u2014 Unbolt Inc.",
-"words": 331
-},
-"/devices/xiaomi--redmi-15c/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi 15C \u2014 Unbolt Inc.",
-"words": 325
-},
-"/devices/xiaomi--redmi-a1/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi A1 \u2014 Unbolt Inc.",
-"words": 336
-},
-"/devices/xiaomi--redmi-a2/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi A2 \u2014 Unbolt Inc.",
-"words": 322
-},
-"/devices/xiaomi--redmi-a3/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi A3 \u2014 Unbolt Inc.",
-"words": 332
-},
-"/devices/xiaomi--redmi-k40/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi K40 \u2014 Unbolt Inc.",
-"words": 322
-},
-"/devices/xiaomi--redmi-k50/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi K50 \u2014 Unbolt Inc.",
-"words": 338
-},
-"/devices/xiaomi--redmi-k60/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi K60 \u2014 Unbolt Inc.",
-"words": 325
-},
-"/devices/xiaomi--redmi-k70/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi K70 \u2014 Unbolt Inc.",
-"words": 326
-},
-"/devices/xiaomi--redmi-note-10/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi Note 10 \u2014 Unbolt Inc.",
-"words": 330
-},
-"/devices/xiaomi--redmi-note-11/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi Note 11 \u2014 Unbolt Inc.",
-"words": 343
-},
-"/devices/xiaomi--redmi-note-12/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi Note 12 \u2014 Unbolt Inc.",
-"words": 346
-},
-"/devices/xiaomi--redmi-note-12s/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi Note 12S \u2014 Unbolt Inc.",
-"words": 328
-},
-"/devices/xiaomi--redmi-note-13/index.html": {
-"headings": 8,
-"title": "Xiaomi Redmi Note 13 \u2014 Unbolt Inc.",
-"words": 335
-},
-"/devices/xiaomi--redmi-note-15/index.html": {
-"headings": 9,
-"title": "Xiaomi Redmi Note 15 \u2014 Unbolt Inc.",
-"words": 332
-},
-"/devices/xiaomi/index.html": {
-"headings": 2,
-"title": "Xiaomi devices \u2014 Unbolt Inc.",
-"words": 1158
-},
-"/donate/index.html": {
-"headings": 3,
-"title": "Donate: Unbolt Inc.",
-"words": 258
-},
-"/downloads/audit-swam/index.html": {
-"headings": 9,
-"title": "The Engine \u2014 C2 firmware auditing architecture \u2014 Unbolt Inc.",
-"words": 599
-},
-"/downloads/index.html": {
-"headings": 14,
-"title": "Downloads \u2014 Unbolt Inc.",
-"words": 1623
-},
-"/edl/index.html": {
-"headings": 11,
-"title": "EDL / firehose loaders \u2014 Unbolt Inc.",
-"words": 3703
-},
-"/edl/loke/index.html": {
-"headings": 11,
-"title": "Samsung LOKE download mode \u2014 verified on hardware \u2014 Unbolt Inc.",
-"words": 685
-},
-"/edl/scene/index.html": {
-"headings": 9,
-"title": "What you are really buying \u2014 EDL loaders \u2014 Unbolt Inc.",
-"words": 1670
-},
-"/edl/verified/index.html": {
-"headings": 2,
-"title": "Verified firehose loaders \u2014 Unbolt Inc.",
-"words": 398
-},
-"/evidence/index.html": {
-"headings": 20,
-"title": "Android: Unbolt Inc.",
-"words": 2270
-},
-"/firmware/index.html": {
-"headings": 8,
-"title": "Firmware \u2014 Unbolt Inc.",
-"words": 771
-},
-"/fold6/index.html": {
-"headings": 17,
-"title": "Galaxy Z Fold 6 \u2014 locked bootloader, working root, mapped boot chain | Unbolt Inc.",
-"words": 2506
-},
-"/glossary/index.html": {
-"headings": 2,
-"title": "Glossary \u2014 Unbolt Inc.",
-"words": 1026
-},
-"/index.html": {
-"headings": 10,
-"title": "Unbolt Inc. \u2014 an Android rooting lab, Samsung speciality",
-"words": 704
-},
-"/ios/bootchain/index.html": {
-"headings": 5,
-"title": "The Apple boot chain, and what each stage blocks \u2014 Unbolt Inc.",
-"words": 623
-},
-"/ios/devices/apple-iphone-11-pro-max/index.html": {
-"headings": 9,
-"title": "iPhone 11 Pro Max (iPhone12,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1114
-},
-"/ios/devices/apple-iphone-11-pro/index.html": {
-"headings": 9,
-"title": "iPhone 11 Pro (iPhone12,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1111
-},
-"/ios/devices/apple-iphone-11/index.html": {
-"headings": 9,
-"title": "iPhone 11 (iPhone12,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1108
-},
-"/ios/devices/apple-iphone-12-mini/index.html": {
-"headings": 9,
-"title": "iPhone 12 mini (iPhone13,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1043
-},
-"/ios/devices/apple-iphone-12-pro-max/index.html": {
-"headings": 9,
-"title": "iPhone 12 Pro Max (iPhone13,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1046
-},
-"/ios/devices/apple-iphone-12-pro/index.html": {
-"headings": 9,
-"title": "iPhone 12 Pro (iPhone13,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1043
-},
-"/ios/devices/apple-iphone-12/index.html": {
-"headings": 9,
-"title": "iPhone 12 (iPhone13,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1040
-},
-"/ios/devices/apple-iphone-13-mini/index.html": {
-"headings": 9,
-"title": "iPhone 13 mini (iPhone14,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 990
-},
-"/ios/devices/apple-iphone-13-pro-max/index.html": {
-"headings": 9,
-"title": "iPhone 13 Pro Max (iPhone14,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 993
-},
-"/ios/devices/apple-iphone-13-pro/index.html": {
-"headings": 9,
-"title": "iPhone 13 Pro (iPhone14,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 990
-},
-"/ios/devices/apple-iphone-13/index.html": {
-"headings": 9,
-"title": "iPhone 13 (iPhone14,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 987
-},
-"/ios/devices/apple-iphone-14-plus/index.html": {
-"headings": 9,
-"title": "iPhone 14 Plus (iPhone14,8) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 938
-},
-"/ios/devices/apple-iphone-14-pro-max/index.html": {
-"headings": 9,
-"title": "iPhone 14 Pro Max (iPhone15,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 938
-},
-"/ios/devices/apple-iphone-14-pro/index.html": {
-"headings": 9,
-"title": "iPhone 14 Pro (iPhone15,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 935
-},
-"/ios/devices/apple-iphone-14/index.html": {
-"headings": 9,
-"title": "iPhone 14 (iPhone14,7) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 935
-},
-"/ios/devices/apple-iphone-15-plus/index.html": {
-"headings": 9,
-"title": "iPhone 15 Plus (iPhone15,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 862
-},
-"/ios/devices/apple-iphone-15-pro-max/index.html": {
-"headings": 9,
-"title": "iPhone 15 Pro Max (iPhone16,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 863
-},
-"/ios/devices/apple-iphone-15-pro/index.html": {
-"headings": 9,
-"title": "iPhone 15 Pro (iPhone16,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 860
-},
-"/ios/devices/apple-iphone-15/index.html": {
-"headings": 9,
-"title": "iPhone 15 (iPhone15,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 859
-},
-"/ios/devices/apple-iphone-16-plus/index.html": {
-"headings": 9,
-"title": "iPhone 16 Plus (iPhone17,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 776
-},
-"/ios/devices/apple-iphone-16-pro-max/index.html": {
-"headings": 9,
-"title": "iPhone 16 Pro Max (iPhone17,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 779
-},
-"/ios/devices/apple-iphone-16-pro/index.html": {
-"headings": 9,
-"title": "iPhone 16 Pro (iPhone17,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 776
-},
-"/ios/devices/apple-iphone-16/index.html": {
-"headings": 9,
-"title": "iPhone 16 (iPhone17,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 773
-},
-"/ios/devices/apple-iphone-16e/index.html": {
-"headings": 9,
-"title": "iPhone 16e (iPhone17,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 745
-},
-"/ios/devices/apple-iphone-17-pro-max/index.html": {
-"headings": 9,
-"title": "iPhone 17 Pro Max (iPhone18,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 727
-},
-"/ios/devices/apple-iphone-17-pro/index.html": {
-"headings": 9,
-"title": "iPhone 17 Pro (iPhone18,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 724
-},
-"/ios/devices/apple-iphone-17/index.html": {
-"headings": 9,
-"title": "iPhone 17 (iPhone18,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 717
-},
-"/ios/devices/apple-iphone-17e/index.html": {
-"headings": 9,
-"title": "iPhone 17e (iPhone18,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 693
-},
-"/ios/devices/apple-iphone-18-pro-max-us/index.html": {
-"headings": 9,
-"title": "iPhone 18 Pro Max (US) (iPhone19,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 662
-},
-"/ios/devices/apple-iphone-18-pro-max/index.html": {
-"headings": 9,
-"title": "iPhone 18 Pro Max (iPhone19,7) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 659
-},
-"/ios/devices/apple-iphone-18-pro/index.html": {
-"headings": 9,
-"title": "iPhone 18 Pro (iPhone19,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 656
-},
-"/ios/devices/apple-iphone-2g/index.html": {
-"headings": 9,
-"title": "iPhone 2G (iPhone1,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 716
-},
-"/ios/devices/apple-iphone-3g/index.html": {
-"headings": 9,
-"title": "iPhone 3G (iPhone1,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 690
-},
-"/ios/devices/apple-iphone-3gs/index.html": {
-"headings": 9,
-"title": "iPhone 3GS (iPhone2,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 730
-},
-"/ios/devices/apple-iphone-4-cdma/index.html": {
-"headings": 9,
-"title": "iPhone 4 (CDMA) (iPhone3,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 711
-},
-"/ios/devices/apple-iphone-4-gsm-2012/index.html": {
-"headings": 9,
-"title": "iPhone 4 (GSM / 2012) (iPhone3,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 679
-},
-"/ios/devices/apple-iphone-4-gsm/index.html": {
-"headings": 9,
-"title": "iPhone 4 (GSM) (iPhone3,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 739
-},
-"/ios/devices/apple-iphone-4s/index.html": {
-"headings": 9,
-"title": "iPhone 4s (iPhone4,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 830
-},
-"/ios/devices/apple-iphone-5-global/index.html": {
-"headings": 9,
-"title": "iPhone 5 (Global) (iPhone5,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 869
-},
-"/ios/devices/apple-iphone-5-gsm/index.html": {
-"headings": 9,
-"title": "iPhone 5 (GSM) (iPhone5,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 869
-},
-"/ios/devices/apple-iphone-5c-global/index.html": {
-"headings": 9,
-"title": "iPhone 5c (Global) (iPhone5,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 847
-},
-"/ios/devices/apple-iphone-5c-gsm/index.html": {
-"headings": 9,
-"title": "iPhone 5c (GSM) (iPhone5,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 843
-},
-"/ios/devices/apple-iphone-5s-global/index.html": {
-"headings": 9,
-"title": "iPhone 5s (Global) (iPhone6,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1030
-},
-"/ios/devices/apple-iphone-5s-gsm/index.html": {
-"headings": 9,
-"title": "iPhone 5s (GSM) (iPhone6,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1026
-},
-"/ios/devices/apple-iphone-6-plus/index.html": {
-"headings": 9,
-"title": "iPhone 6+ (iPhone7,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 993
-},
-"/ios/devices/apple-iphone-6/index.html": {
-"headings": 9,
-"title": "iPhone 6 (iPhone7,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 993
-},
-"/ios/devices/apple-iphone-6s-plus/index.html": {
-"headings": 9,
-"title": "iPhone 6s+ (iPhone8,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1125
-},
-"/ios/devices/apple-iphone-6s/index.html": {
-"headings": 9,
-"title": "iPhone 6s (iPhone8,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1125
-},
-"/ios/devices/apple-iphone-7-global/index.html": {
-"headings": 9,
-"title": "iPhone 7 (Global) (iPhone9,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1081
-},
-"/ios/devices/apple-iphone-7-gsm/index.html": {
-"headings": 9,
-"title": "iPhone 7 (GSM) (iPhone9,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1081
-},
-"/ios/devices/apple-iphone-7-plus-global/index.html": {
-"headings": 9,
-"title": "iPhone 7 Plus (Global) (iPhone9,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1084
-},
-"/ios/devices/apple-iphone-7-plus-gsm/index.html": {
-"headings": 9,
-"title": "iPhone 7 Plus (GSM) (iPhone9,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1084
-},
-"/ios/devices/apple-iphone-8-global/index.html": {
-"headings": 9,
-"title": "iPhone 8 (Global) (iPhone10,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1088
-},
-"/ios/devices/apple-iphone-8-gsm/index.html": {
-"headings": 9,
-"title": "iPhone 8 (GSM) (iPhone10,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1088
-},
-"/ios/devices/apple-iphone-8-plus-global/index.html": {
-"headings": 9,
-"title": "iPhone 8 Plus (Global) (iPhone10,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1095
-},
-"/ios/devices/apple-iphone-8-plus-gsm/index.html": {
-"headings": 9,
-"title": "iPhone 8 Plus (GSM) (iPhone10,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1095
-},
-"/ios/devices/apple-iphone-air/index.html": {
-"headings": 9,
-"title": "iPhone Air (iPhone18,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 717
-},
-"/ios/devices/apple-iphone-duo/index.html": {
-"headings": 9,
-"title": "iPhone Duo (iPhone19,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 649
-},
-"/ios/devices/apple-iphone-se-2020/index.html": {
-"headings": 9,
-"title": "iPhone SE (2020) (iPhone12,8) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1063
-},
-"/ios/devices/apple-iphone-se-3rd-generation/index.html": {
-"headings": 9,
-"title": "iPhone SE (3rd generation) (iPhone14,6) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 957
-},
-"/ios/devices/apple-iphone-se/index.html": {
-"headings": 9,
-"title": "iPhone SE (iPhone8,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1097
-},
-"/ios/devices/apple-iphone-x-global/index.html": {
-"headings": 9,
-"title": "iPhone X (Global) (iPhone10,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1072
-},
-"/ios/devices/apple-iphone-x-gsm/index.html": {
-"headings": 9,
-"title": "iPhone X (GSM) (iPhone10,6) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1072
-},
-"/ios/devices/apple-iphone-xr/index.html": {
-"headings": 9,
-"title": "iPhone XR (iPhone11,8) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1140
-},
-"/ios/devices/apple-iphone-xs-max-china/index.html": {
-"headings": 9,
-"title": "iPhone XS Max (China) (iPhone11,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1138
-},
-"/ios/devices/apple-iphone-xs-max/index.html": {
-"headings": 9,
-"title": "iPhone XS Max (iPhone11,6) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1139
-},
-"/ios/devices/apple-iphone-xs/index.html": {
-"headings": 9,
-"title": "iPhone XS (iPhone11,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1136
-},
-"/ios/devices/index.html": {
-"headings": 21,
-"title": "iPhone device wiki \u2014 every model, SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
-"words": 1348
-},
-"/ios/firmware/index.html": {
-"headings": 5,
-"title": "Firmware matrix \u2014 the versions that changed the rules \u2014 Unbolt Inc.",
-"words": 438
-},
-"/ios/identify/index.html": {
-"headings": 7,
-"title": "Identify your iPhone and read its page \u2014 Unbolt Inc.",
-"words": 1057
-},
-"/ios/index.html": {
-"headings": 11,
-"title": "iOS lab \u2014 boot chain, firmware and jailbreak status \u2014 Unbolt Inc.",
-"words": 1684
-},
-"/ios/jailbreaks/index.html": {
-"headings": 6,
-"title": "Jailbreak methods by era \u2014 what works, and what is dead \u2014 Unbolt Inc.",
-"words": 491
-},
-"/ios/method/index.html": {
-"headings": 7,
-"title": "How we hunt \u2014 method before claims \u2014 Unbolt Inc.",
-"words": 803
-},
-"/ios/research/index.html": {
-"headings": 7,
-"title": "Our findings \u2014 rootful on 16.7.14/A11, and what signing actually enforces \u2014 Unbolt Inc.",
-"words": 571
-},
-"/ios/signing/index.html": {
-"headings": 8,
-"title": "Signed, unsigned and blobs \u2014 what the Signing column means \u2014 Unbolt Inc.",
-"words": 856
-},
-"/ios/surface/index.html": {
-"headings": 5,
-"title": "Kernel attack surface \u2014 the UserClient inventory \u2014 Unbolt Inc.",
-"words": 510
-},
-"/journeys/design-packs/index.html": {
-"headings": 12,
-"title": "Design Packs \u2014 a studio for the Unbolt suite",
-"words": 678
-},
-"/journeys/index.html": {
-"headings": 5,
-"title": "Journeys \u2014 Unbolt Inc.",
-"words": 239
-},
-"/methods/apatch/index.html": {
-"headings": 5,
-"title": "APatch \u2014 Unbolt Inc.",
-"words": 362
-},
-"/methods/index.html": {
-"headings": 5,
-"title": "Rooting: Unbolt Inc.",
-"words": 954
-},
-"/methods/kernelsu/index.html": {
-"headings": 5,
-"title": "KernelSU \u2014 Unbolt Inc.",
-"words": 423
-},
-"/methods/magisk/index.html": {
-"headings": 5,
-"title": "Magisk \u2014 Unbolt Inc.",
-"words": 438
-},
-"/methods/temp-root/index.html": {
-"headings": 5,
-"title": "Per-boot root \u2014 Unbolt Inc.",
-"words": 421
-},
-"/nethunter/index.html": {
-"headings": 8,
-"title": "Unbolt NetHunter \u2014 Fold 6 field console | Unbolt Inc.",
-"words": 492
-},
-"/offline/index.html": {
-"headings": 2,
-"title": "Offline \u2014 Unbolt Inc.",
-"words": 203
-},
-"/packs/index.html": {
-"headings": 7,
-"title": "Design packs \u2014 Unbolt Inc.",
-"words": 400
-},
-"/playground/index.html": {
-"headings": 5,
-"title": "Playground \u2014 Unbolt Hub",
-"words": 335
-},
-"/privacy/index.html": {
-"headings": 7,
-"title": "Privacy \u2014 Unbolt Inc.",
-"words": 380
-},
-"/programs/index.html": {
-"headings": 6,
-"title": "Desktop Programs \u2014 Unbolt Inc.",
-"words": 425
-},
-"/r1-journey/index.html": {
-"headings": 4,
-"title": "Rabbit R1 \u2014 the build journey | Unbolt Inc.",
-"words": 464
-},
-"/rabbit-r1/index.html": {
-"headings": 9,
-"title": "Rabbit R1 \u2014 TWRP, root and what it runs | Unbolt Inc.",
-"words": 699
-},
-"/research/bootchain-map.html": {
-"headings": 7,
-"title": "Boot chain map \u2014 Unbolt Inc.",
-"words": 742
-},
-"/research/cve-2026-21155.html": {
-"headings": 7,
-"title": "CVE-2026-21155 \u2014 Samsung bootloader OOB write \u2014 Unbolt Inc.",
-"words": 479
-},
-"/research/cve-24088-24090-verdict.html": {
-"headings": 6,
-"title": "Cve 24088 24090 verdict \u2014 Unbolt Inc.",
-"words": 1078
-},
-"/research/cve-landscape.html": {
-"headings": 13,
-"title": "Cve landscape \u2014 Unbolt Inc.",
-"words": 892
-},
-"/research/cve-tracker.html": {
-"headings": 4,
-"title": "Cve watchlist \u2014 Unbolt Inc.",
-"words": 629
-},
-"/research/decompile-toolchain.html": {
-"headings": 7,
-"title": "Decompile toolchain notes \u2014 Unbolt Inc.",
-"words": 489
-},
-"/research/edl-loader-key-wall.html": {
-"headings": 11,
-"title": "EDL loader key wall \u2014 why public firehose files are refused \u2014 Unbolt Inc.",
-"words": 1240
-},
-"/research/fus-protocol.html": {
-"headings": 5,
-"title": "Fus firmware protocol \u2014 Unbolt Inc.",
-"words": 416
-},
-"/research/iccc-tz.html": {
-"headings": 17,
-"title": "Iccc / tz_iccc tz write primitive \u2014 Unbolt Inc.",
-"words": 1236
-},
-"/research/index.html": {
-"headings": 7,
-"title": "Research: Unbolt Inc.",
-"words": 390
-},
-"/research/kernel-root.html": {
-"headings": 8,
-"title": "Kernel root (kernelsu) \u2014 Unbolt Inc.",
-"words": 1436
-},
-"/research/kg-prenormal.html": {
-"headings": 6,
-"title": "Knox guard behaviour \u2014 Unbolt Inc.",
-"words": 505
-},
-"/research/mink-chain.html": {
-"headings": 8,
-"title": "The mink chain - secure-world door \u2014 Unbolt Inc.",
-"words": 641
-},
-"/research/oem-unlock-gate-stack.html": {
-"headings": 13,
-"title": "Oem-unlock gate anatomy \u2014 Unbolt Inc.",
-"words": 2049
-},
-"/research/oem-unlock-verdict.html": {
-"headings": 9,
-"title": "Oem-unlock verdict \u2014 Unbolt Inc.",
-"words": 1468
-},
-"/research/temp-root-persistence.html": {
-"headings": 6,
-"title": "Temp-root persistence patterns \u2014 Unbolt Inc.",
-"words": 619
-},
-"/research/temp-root.html": {
-"headings": 7,
-"title": "Temp root recipe \u2014 Unbolt Inc.",
-"words": 664
-},
-"/research/track-a-bl-history.html": {
-"headings": 4,
-"title": "Track a \u2014 bootloader unlock \u2014 Unbolt Inc.",
-"words": 510
-},
-"/research/track-b-root-history.html": {
-"headings": 5,
-"title": "Track B \u2014 root history \u2014 Unbolt Inc.",
-"words": 582
-},
-"/research/track-c-orbit.html": {
-"headings": 5,
-"title": "Track c \u2014 orbit downloader \u2014 Unbolt Inc.",
-"words": 405
-},
-"/research/uefi-config.html": {
-"headings": 5,
-"title": "Uefi platform config \u2014 Unbolt Inc.",
-"words": 639
-},
-"/research/vb-protocol-poc.html": {
-"headings": 7,
-"title": "Vb protocol + gbl-class attack \u2014 Unbolt Inc.",
-"words": 629
-},
-"/root-payloads/index.html": {
-"headings": 10,
-"title": "Root payload library \u2014 public late-load root payloads, any Android \u2014 Unbolt Inc.",
-"words": 2138
-},
-"/root-tips/f956b-usb-audio-qmi/index.html": {
-"headings": 11,
-"title": "USB-C car audio silent \u2014 missing Samsung QMI helper \u2014 Unbolt Inc.",
-"words": 1054
-},
-"/root-tips/index.html": {
-"headings": 18,
-"title": "Root tips \u2014 Zygisk Next + LSPosed on late-load root \u2014 Unbolt Inc.",
-"words": 1674
-},
-"/search/index.html": {
-"headings": 2,
-"title": "Search \u2014 Unbolt Inc.",
-"words": 238
-},
-"/security/index.html": {
-"headings": 9,
-"title": "Security \u2014 Unbolt Inc.",
-"words": 540
-},
-"/start/index.html": {
-"headings": 6,
-"title": "More \u2014 Unbolt Inc.",
-"words": 341
-},
-"/status/index.html": {
-"headings": 5,
-"title": "Unlock status \u2014 Samsung Fold 6 (SM-F956B) \u2014 Unbolt Inc.",
-"words": 506
-},
-"/stemcell/index.html": {
-"headings": 13,
-"title": "stemcell \u2014 music search, stems and analysis | Unbolt Inc.",
-"words": 616
-},
-"/terms/index.html": {
-"headings": 7,
-"title": "Terms &amp; disclaimer \u2014 Unbolt Inc.",
-"words": 344
-},
-"/tools/index.html": {
-"headings": 4,
-"title": "Tools \u2014 Unbolt Inc.",
-"words": 218
-},
-"/tools/orbit/index.html": {
-"headings": 15,
-"title": "Orbit \u2014 Unbolt Inc.",
-"words": 749
-},
-"/tools/polyqon/index.html": {
-"headings": 15,
-"title": "PolyQon \u2014 Unbolt Inc.",
-"words": 1443
-},
-"/tools/unbolt-home/index.html": {
-"headings": 10,
-"title": "Unbolt Home \u2014 Unbolt Inc.",
-"words": 990
-},
-"/troubleshoot/index.html": {
-"headings": 2,
-"title": "Troubleshooting \u2014 Unbolt Inc.",
-"words": 679
-},
-"/unbolt/repo/index.html": {
-"headings": 2,
-"title": "Unbolt module repo \u2014 Unbolt Inc.",
-"words": 182
-}
+  "/404.html": {
+    "headings": 1,
+    "title": "404 \u2014 Unbolt Inc.",
+    "words": 186
+  },
+  "/about/index.html": {
+    "headings": 7,
+    "title": "About \u2014 Unbolt Inc.",
+    "words": 417
+  },
+  "/adb/index.html": {
+    "headings": 9,
+    "title": "ADB reference \u2014 Unbolt Inc.",
+    "words": 599
+  },
+  "/apks/index.html": {
+    "headings": 10,
+    "title": "Android Apps \u2014 Unbolt Inc.",
+    "words": 518
+  },
+  "/apks/unbolt-dev/index.html": {
+    "headings": 7,
+    "title": "Unbolt Dev \u2014 the private builder lab | Unbolt Inc.",
+    "words": 437
+  },
+  "/breakthroughs/index.html": {
+    "headings": 8,
+    "title": "Breakthroughs \u2014 Unbolt Inc.",
+    "words": 550
+  },
+  "/breakthroughs/research/index.html": {
+    "headings": 6,
+    "title": "Research \u2014 Android, rooting and what we have proven | Unbolt Inc.",
+    "words": 470
+  },
+  "/community/index.html": {
+    "headings": 4,
+    "title": "Community \u2014 Unbolt Inc.",
+    "words": 315
+  },
+  "/corrections/index.html": {
+    "headings": 4,
+    "title": "Corrections \u2014 Unbolt Inc.",
+    "words": 414
+  },
+  "/credits/index.html": {
+    "headings": 4,
+    "title": "Credits: Unbolt Inc.",
+    "words": 386
+  },
+  "/crucible/index.html": {
+    "headings": 17,
+    "title": "Crucible \u2014 firmware workbench | Unbolt Inc.",
+    "words": 1046
+  },
+  "/cves/cve-2026-21385/index.html": {
+    "headings": 4,
+    "title": "cve-2026-21385 \u2014 Unbolt Inc.",
+    "words": 365
+  },
+  "/cves/cve-2026-24088/index.html": {
+    "headings": 4,
+    "title": "cve-2026-24088 \u2014 Unbolt Inc.",
+    "words": 378
+  },
+  "/cves/cve-2026-24090/index.html": {
+    "headings": 4,
+    "title": "cve-2026-24090 \u2014 Unbolt Inc.",
+    "words": 429
+  },
+  "/cves/cve-2026-24091/index.html": {
+    "headings": 3,
+    "title": "cve-2026-24091 \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/cves/cve-2026-43499/index.html": {
+    "headings": 5,
+    "title": "cve-2026-43499 \u2014 Unbolt Inc.",
+    "words": 492
+  },
+  "/cves/index.html": {
+    "headings": 3,
+    "title": "CVEs \u2014 Unbolt Inc.",
+    "words": 456
+  },
+  "/cves/klcert-25-012/index.html": {
+    "headings": 4,
+    "title": "klcert-25-012 \u2014 Unbolt Inc.",
+    "words": 396
+  },
+  "/devices/asus--rog-phone-6/index.html": {
+    "headings": 8,
+    "title": "Asus ROG Phone 6 \u2014 Unbolt Inc.",
+    "words": 316
+  },
+  "/devices/asus--rog-phone-9/index.html": {
+    "headings": 9,
+    "title": "Asus ROG Phone 9 \u2014 Unbolt Inc.",
+    "words": 342
+  },
+  "/devices/asus--zenfone-12-ultra/index.html": {
+    "headings": 9,
+    "title": "Asus Zenfone 12 Ultra \u2014 Unbolt Inc.",
+    "words": 355
+  },
+  "/devices/asus--zenfone-8/index.html": {
+    "headings": 8,
+    "title": "Asus ZenFone 8 \u2014 Unbolt Inc.",
+    "words": 311
+  },
+  "/devices/asus--zenfone-9/index.html": {
+    "headings": 8,
+    "title": "Asus ZenFone 9 \u2014 Unbolt Inc.",
+    "words": 312
+  },
+  "/devices/asus/index.html": {
+    "headings": 2,
+    "title": "Asus devices \u2014 Unbolt Inc.",
+    "words": 275
+  },
+  "/devices/compare/index.html": {
+    "headings": 2,
+    "title": "Compare devices \u2014 Unbolt Inc.",
+    "words": 243
+  },
+  "/devices/fold6/index.html": {
+    "headings": 28,
+    "title": "Fold 6 \u2014 Unbolt Inc.",
+    "words": 2483
+  },
+  "/devices/google--pixel-10-pro-xl/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 10 Pro XL \u2014 Unbolt Inc.",
+    "words": 347
+  },
+  "/devices/google--pixel-10-pro/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 10 Pro \u2014 Unbolt Inc.",
+    "words": 397
+  },
+  "/devices/google--pixel-10/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 10 \u2014 Unbolt Inc.",
+    "words": 337
+  },
+  "/devices/google--pixel-10a/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 10a \u2014 Unbolt Inc.",
+    "words": 343
+  },
+  "/devices/google--pixel-11-pro-fold/index.html": {
+    "headings": 8,
+    "title": "Google Pixel 11 Pro Fold \u2014 Unbolt Inc.",
+    "words": 315
+  },
+  "/devices/google--pixel-11/index.html": {
+    "headings": 8,
+    "title": "Google Pixel 11 \u2014 Unbolt Inc.",
+    "words": 306
+  },
+  "/devices/google--pixel-8-pro/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 8 Pro \u2014 Unbolt Inc.",
+    "words": 394
+  },
+  "/devices/google--pixel-8/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 8 \u2014 Unbolt Inc.",
+    "words": 406
+  },
+  "/devices/google--pixel-9-pro-fold/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 9 Pro Fold \u2014 Unbolt Inc.",
+    "words": 356
+  },
+  "/devices/google--pixel-9-pro/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 9 Pro \u2014 Unbolt Inc.",
+    "words": 377
+  },
+  "/devices/google--pixel-9/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 9 \u2014 Unbolt Inc.",
+    "words": 371
+  },
+  "/devices/google--pixel-9a/index.html": {
+    "headings": 9,
+    "title": "Google Pixel 9a \u2014 Unbolt Inc.",
+    "words": 346
+  },
+  "/devices/google/index.html": {
+    "headings": 2,
+    "title": "Google devices \u2014 Unbolt Inc.",
+    "words": 406
+  },
+  "/devices/honor--50/index.html": {
+    "headings": 8,
+    "title": "Honor 50 \u2014 Unbolt Inc.",
+    "words": 300
+  },
+  "/devices/honor--gt/index.html": {
+    "headings": 8,
+    "title": "Honor GT \u2014 Unbolt Inc.",
+    "words": 312
+  },
+  "/devices/honor--magic8-lite/index.html": {
+    "headings": 8,
+    "title": "Honor Magic8 Lite \u2014 Unbolt Inc.",
+    "words": 295
+  },
+  "/devices/honor--magic8/index.html": {
+    "headings": 9,
+    "title": "Honor Magic8 \u2014 Unbolt Inc.",
+    "words": 528
+  },
+  "/devices/honor--play-20/index.html": {
+    "headings": 8,
+    "title": "Honor Play 20 \u2014 Unbolt Inc.",
+    "words": 301
+  },
+  "/devices/honor--x7/index.html": {
+    "headings": 8,
+    "title": "Honor X7 \u2014 Unbolt Inc.",
+    "words": 294
+  },
+  "/devices/honor--x8-5g/index.html": {
+    "headings": 8,
+    "title": "Honor X8 5G \u2014 Unbolt Inc.",
+    "words": 306
+  },
+  "/devices/honor--x8/index.html": {
+    "headings": 8,
+    "title": "Honor X8 \u2014 Unbolt Inc.",
+    "words": 294
+  },
+  "/devices/honor/index.html": {
+    "headings": 2,
+    "title": "Honor devices \u2014 Unbolt Inc.",
+    "words": 317
+  },
+  "/devices/huawei--honor-magic-6-pro/index.html": {
+    "headings": 8,
+    "title": "Huawei Honor Magic 6 Pro \u2014 Unbolt Inc.",
+    "words": 321
+  },
+  "/devices/huawei--mate-50/index.html": {
+    "headings": 8,
+    "title": "Huawei Mate 50 \u2014 Unbolt Inc.",
+    "words": 314
+  },
+  "/devices/huawei--mate-60/index.html": {
+    "headings": 8,
+    "title": "Huawei Mate 60 \u2014 Unbolt Inc.",
+    "words": 319
+  },
+  "/devices/huawei--mate-70/index.html": {
+    "headings": 8,
+    "title": "Huawei Mate 70 \u2014 Unbolt Inc.",
+    "words": 321
+  },
+  "/devices/huawei--mate-xt-ultimate-design/index.html": {
+    "headings": 8,
+    "title": "Huawei Mate XT Ultimate Design \u2014 Unbolt Inc.",
+    "words": 339
+  },
+  "/devices/huawei--nova-8/index.html": {
+    "headings": 8,
+    "title": "Huawei Nova 8 \u2014 Unbolt Inc.",
+    "words": 312
+  },
+  "/devices/huawei--nova-8i/index.html": {
+    "headings": 8,
+    "title": "Huawei Nova 8i \u2014 Unbolt Inc.",
+    "words": 312
+  },
+  "/devices/huawei--nova-9/index.html": {
+    "headings": 8,
+    "title": "Huawei Nova 9 \u2014 Unbolt Inc.",
+    "words": 310
+  },
+  "/devices/huawei--nova-y60/index.html": {
+    "headings": 8,
+    "title": "Huawei Nova Y60 \u2014 Unbolt Inc.",
+    "words": 312
+  },
+  "/devices/huawei--nova-y61/index.html": {
+    "headings": 8,
+    "title": "Huawei Nova Y61 \u2014 Unbolt Inc.",
+    "words": 316
+  },
+  "/devices/huawei--nova-y90/index.html": {
+    "headings": 8,
+    "title": "Huawei Nova Y90 \u2014 Unbolt Inc.",
+    "words": 310
+  },
+  "/devices/huawei--nova-y91/index.html": {
+    "headings": 8,
+    "title": "Huawei Nova Y91 \u2014 Unbolt Inc.",
+    "words": 308
+  },
+  "/devices/huawei--p50/index.html": {
+    "headings": 8,
+    "title": "Huawei P50 \u2014 Unbolt Inc.",
+    "words": 306
+  },
+  "/devices/huawei--pura-80/index.html": {
+    "headings": 8,
+    "title": "Huawei Pura 80 \u2014 Unbolt Inc.",
+    "words": 303
+  },
+  "/devices/huawei--pura-x/index.html": {
+    "headings": 8,
+    "title": "Huawei Pura X \u2014 Unbolt Inc.",
+    "words": 306
+  },
+  "/devices/huawei/index.html": {
+    "headings": 2,
+    "title": "Huawei devices \u2014 Unbolt Inc.",
+    "words": 435
+  },
+  "/devices/index.html": {
+    "headings": 2,
+    "title": "Devices \u2014 Unbolt Inc.",
+    "words": 5315
+  },
+  "/devices/meizu--18/index.html": {
+    "headings": 8,
+    "title": "Meizu 18 \u2014 Unbolt Inc.",
+    "words": 308
+  },
+  "/devices/meizu/index.html": {
+    "headings": 2,
+    "title": "Meizu devices \u2014 Unbolt Inc.",
+    "words": 202
+  },
+  "/devices/motorola--edge-20/index.html": {
+    "headings": 8,
+    "title": "Motorola Edge 20 \u2014 Unbolt Inc.",
+    "words": 316
+  },
+  "/devices/motorola--edge-50-neo/index.html": {
+    "headings": 9,
+    "title": "Motorola Edge 50 Neo \u2014 Unbolt Inc.",
+    "words": 346
+  },
+  "/devices/motorola--edge-60-series/index.html": {
+    "headings": 8,
+    "title": "Motorola edge 60 series \u2014 Unbolt Inc.",
+    "words": 311
+  },
+  "/devices/motorola--edge-s/index.html": {
+    "headings": 8,
+    "title": "Motorola Edge S \u2014 Unbolt Inc.",
+    "words": 317
+  },
+  "/devices/motorola--moto-e12/index.html": {
+    "headings": 8,
+    "title": "Motorola Moto E12 \u2014 Unbolt Inc.",
+    "words": 307
+  },
+  "/devices/motorola--moto-g-2026/index.html": {
+    "headings": 8,
+    "title": "Motorola Moto G (2026) \u2014 Unbolt Inc.",
+    "words": 311
+  },
+  "/devices/motorola--moto-g54-5g/index.html": {
+    "headings": 8,
+    "title": "Motorola Moto G54 5G \u2014 Unbolt Inc.",
+    "words": 329
+  },
+  "/devices/motorola/index.html": {
+    "headings": 2,
+    "title": "Motorola devices \u2014 Unbolt Inc.",
+    "words": 293
+  },
+  "/devices/nokia--1-4/index.html": {
+    "headings": 8,
+    "title": "Nokia 1.4 \u2014 Unbolt Inc.",
+    "words": 302
+  },
+  "/devices/nokia--2660-flip/index.html": {
+    "headings": 8,
+    "title": "Nokia 2660 Flip \u2014 Unbolt Inc.",
+    "words": 299
+  },
+  "/devices/nokia--2780-flip/index.html": {
+    "headings": 8,
+    "title": "Nokia 2780 Flip \u2014 Unbolt Inc.",
+    "words": 301
+  },
+  "/devices/nokia--3210/index.html": {
+    "headings": 8,
+    "title": "Nokia 3210 \u2014 Unbolt Inc.",
+    "words": 295
+  },
+  "/devices/nokia--c10/index.html": {
+    "headings": 8,
+    "title": "Nokia C10 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/nokia--c12/index.html": {
+    "headings": 8,
+    "title": "Nokia C12 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/nokia--c20/index.html": {
+    "headings": 8,
+    "title": "Nokia C20 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/nokia--c200/index.html": {
+    "headings": 8,
+    "title": "Nokia C200 \u2014 Unbolt Inc.",
+    "words": 299
+  },
+  "/devices/nokia--c21/index.html": {
+    "headings": 8,
+    "title": "Nokia C21 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/nokia--c22/index.html": {
+    "headings": 8,
+    "title": "Nokia C22 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/nokia--c30/index.html": {
+    "headings": 8,
+    "title": "Nokia C30 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/nokia--c31/index.html": {
+    "headings": 8,
+    "title": "Nokia C31 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/nokia--c32/index.html": {
+    "headings": 8,
+    "title": "Nokia C32 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/nokia--g10/index.html": {
+    "headings": 8,
+    "title": "Nokia G10 \u2014 Unbolt Inc.",
+    "words": 299
+  },
+  "/devices/nokia--g100/index.html": {
+    "headings": 8,
+    "title": "Nokia G100 \u2014 Unbolt Inc.",
+    "words": 299
+  },
+  "/devices/nokia--g300/index.html": {
+    "headings": 8,
+    "title": "Nokia G300 \u2014 Unbolt Inc.",
+    "words": 300
+  },
+  "/devices/nokia--g50/index.html": {
+    "headings": 8,
+    "title": "Nokia G50 \u2014 Unbolt Inc.",
+    "words": 300
+  },
+  "/devices/nokia--g60/index.html": {
+    "headings": 8,
+    "title": "Nokia G60 \u2014 Unbolt Inc.",
+    "words": 301
+  },
+  "/devices/nokia--hmd-100/index.html": {
+    "headings": 8,
+    "title": "Nokia HMD 100 \u2014 Unbolt Inc.",
+    "words": 296
+  },
+  "/devices/nokia--hmd-barbie-phone/index.html": {
+    "headings": 8,
+    "title": "Nokia HMD Barbie Phone \u2014 Unbolt Inc.",
+    "words": 300
+  },
+  "/devices/nokia--hmd-pulse/index.html": {
+    "headings": 8,
+    "title": "Nokia HMD Pulse \u2014 Unbolt Inc.",
+    "words": 304
+  },
+  "/devices/nokia--hmd-touch-4g/index.html": {
+    "headings": 8,
+    "title": "Nokia HMD Touch 4G \u2014 Unbolt Inc.",
+    "words": 299
+  },
+  "/devices/nokia--x10/index.html": {
+    "headings": 8,
+    "title": "Nokia X10 \u2014 Unbolt Inc.",
+    "words": 302
+  },
+  "/devices/nokia--x30/index.html": {
+    "headings": 8,
+    "title": "Nokia X30 \u2014 Unbolt Inc.",
+    "words": 300
+  },
+  "/devices/nokia--xr20/index.html": {
+    "headings": 8,
+    "title": "Nokia XR20 \u2014 Unbolt Inc.",
+    "words": 315
+  },
+  "/devices/nokia/index.html": {
+    "headings": 2,
+    "title": "Nokia devices \u2014 Unbolt Inc.",
+    "words": 550
+  },
+  "/devices/nothing--cmf-phone-2-pro/index.html": {
+    "headings": 8,
+    "title": "Nothing CMF Phone 2 Pro \u2014 Unbolt Inc.",
+    "words": 316
+  },
+  "/devices/nothing--phone-1/index.html": {
+    "headings": 8,
+    "title": "Nothing Phone 1 \u2014 Unbolt Inc.",
+    "words": 313
+  },
+  "/devices/nothing--phone-2/index.html": {
+    "headings": 8,
+    "title": "Nothing Phone 2 \u2014 Unbolt Inc.",
+    "words": 313
+  },
+  "/devices/nothing--phone-2a-2a-plus/index.html": {
+    "headings": 9,
+    "title": "Nothing Phone 2a/2a Plus \u2014 Unbolt Inc.",
+    "words": 343
+  },
+  "/devices/nothing--phone-3/index.html": {
+    "headings": 9,
+    "title": "Nothing Phone 3 \u2014 Unbolt Inc.",
+    "words": 341
+  },
+  "/devices/nothing--phone-3a-pro/index.html": {
+    "headings": 9,
+    "title": "Nothing Phone 3a Pro \u2014 Unbolt Inc.",
+    "words": 324
+  },
+  "/devices/nothing/index.html": {
+    "headings": 2,
+    "title": "Nothing devices \u2014 Unbolt Inc.",
+    "words": 295
+  },
+  "/devices/oneplus--10-pro/index.html": {
+    "headings": 8,
+    "title": "OnePlus 10 Pro \u2014 Unbolt Inc.",
+    "words": 309
+  },
+  "/devices/oneplus--10t/index.html": {
+    "headings": 8,
+    "title": "OnePlus 10T \u2014 Unbolt Inc.",
+    "words": 304
+  },
+  "/devices/oneplus--11/index.html": {
+    "headings": 8,
+    "title": "OnePlus 11 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/oneplus--9/index.html": {
+    "headings": 8,
+    "title": "OnePlus 9 \u2014 Unbolt Inc.",
+    "words": 304
+  },
+  "/devices/oneplus--nord-2t-5g/index.html": {
+    "headings": 8,
+    "title": "OnePlus Nord 2T 5G \u2014 Unbolt Inc.",
+    "words": 306
+  },
+  "/devices/oneplus--nord-3-5g/index.html": {
+    "headings": 8,
+    "title": "OnePlus Nord 3 5G \u2014 Unbolt Inc.",
+    "words": 308
+  },
+  "/devices/oneplus--nord-n200-5g/index.html": {
+    "headings": 8,
+    "title": "OnePlus Nord N200 5G \u2014 Unbolt Inc.",
+    "words": 306
+  },
+  "/devices/oneplus--oneplus-12/index.html": {
+    "headings": 9,
+    "title": "OnePlus 12 \u2014 Unbolt Inc.",
+    "words": 365
+  },
+  "/devices/oneplus--oneplus-13/index.html": {
+    "headings": 9,
+    "title": "OnePlus 13 \u2014 Unbolt Inc.",
+    "words": 382
+  },
+  "/devices/oneplus--oneplus-14/index.html": {
+    "headings": 9,
+    "title": "OnePlus 14 \u2014 Unbolt Inc.",
+    "words": 322
+  },
+  "/devices/oneplus--open-2/index.html": {
+    "headings": 9,
+    "title": "OnePlus Open 2 \u2014 Unbolt Inc.",
+    "words": 324
+  },
+  "/devices/oneplus--open/index.html": {
+    "headings": 8,
+    "title": "OnePlus Open \u2014 Unbolt Inc.",
+    "words": 320
+  },
+  "/devices/oneplus/index.html": {
+    "headings": 2,
+    "title": "OnePlus devices \u2014 Unbolt Inc.",
+    "words": 402
+  },
+  "/devices/oppo--a17/index.html": {
+    "headings": 8,
+    "title": "Oppo A17 \u2014 Unbolt Inc.",
+    "words": 319
+  },
+  "/devices/oppo--a18/index.html": {
+    "headings": 8,
+    "title": "Oppo A18 \u2014 Unbolt Inc.",
+    "words": 318
+  },
+  "/devices/oppo--a5/index.html": {
+    "headings": 8,
+    "title": "Oppo A5 \u2014 Unbolt Inc.",
+    "words": 320
+  },
+  "/devices/oppo--a54/index.html": {
+    "headings": 8,
+    "title": "Oppo A54 \u2014 Unbolt Inc.",
+    "words": 318
+  },
+  "/devices/oppo--a55/index.html": {
+    "headings": 8,
+    "title": "Oppo A55 \u2014 Unbolt Inc.",
+    "words": 318
+  },
+  "/devices/oppo--a58/index.html": {
+    "headings": 8,
+    "title": "Oppo A58 \u2014 Unbolt Inc.",
+    "words": 310
+  },
+  "/devices/oppo--a94/index.html": {
+    "headings": 8,
+    "title": "Oppo A94 \u2014 Unbolt Inc.",
+    "words": 319
+  },
+  "/devices/oppo--find-n2/index.html": {
+    "headings": 8,
+    "title": "Oppo Find N2 \u2014 Unbolt Inc.",
+    "words": 325
+  },
+  "/devices/oppo--find-x6/index.html": {
+    "headings": 8,
+    "title": "Oppo Find X6 \u2014 Unbolt Inc.",
+    "words": 323
+  },
+  "/devices/oppo--find-x7/index.html": {
+    "headings": 8,
+    "title": "Oppo Find X7 \u2014 Unbolt Inc.",
+    "words": 323
+  },
+  "/devices/oppo--find-x8/index.html": {
+    "headings": 8,
+    "title": "Oppo Find X8 \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/devices/oppo--find-x9/index.html": {
+    "headings": 8,
+    "title": "Oppo Find X9 \u2014 Unbolt Inc.",
+    "words": 334
+  },
+  "/devices/oppo--oneplus-nord-ce-3-5g/index.html": {
+    "headings": 8,
+    "title": "Oppo OnePlus Nord CE 3 5G \u2014 Unbolt Inc.",
+    "words": 328
+  },
+  "/devices/oppo--oneplus-nord-ce4/index.html": {
+    "headings": 8,
+    "title": "Oppo OnePlus Nord CE4 \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/devices/oppo--reno5-z/index.html": {
+    "headings": 8,
+    "title": "Oppo Reno5 Z \u2014 Unbolt Inc.",
+    "words": 323
+  },
+  "/devices/oppo--reno9/index.html": {
+    "headings": 8,
+    "title": "Oppo Reno9 \u2014 Unbolt Inc.",
+    "words": 314
+  },
+  "/devices/oppo/index.html": {
+    "headings": 2,
+    "title": "Oppo devices \u2014 Unbolt Inc.",
+    "words": 499
+  },
+  "/devices/plug-in/index.html": {
+    "headings": 5,
+    "title": "Plug in \u2014 Unbolt Inc.",
+    "words": 326
+  },
+  "/devices/realme--8/index.html": {
+    "headings": 8,
+    "title": "Realme 8 \u2014 Unbolt Inc.",
+    "words": 318
+  },
+  "/devices/realme--c21/index.html": {
+    "headings": 8,
+    "title": "Realme C21 \u2014 Unbolt Inc.",
+    "words": 318
+  },
+  "/devices/realme--c30/index.html": {
+    "headings": 8,
+    "title": "Realme C30 \u2014 Unbolt Inc.",
+    "words": 319
+  },
+  "/devices/realme--gt/index.html": {
+    "headings": 8,
+    "title": "Realme GT \u2014 Unbolt Inc.",
+    "words": 328
+  },
+  "/devices/realme--narzo-30-pro/index.html": {
+    "headings": 8,
+    "title": "Realme Narzo 30 Pro \u2014 Unbolt Inc.",
+    "words": 327
+  },
+  "/devices/realme/index.html": {
+    "headings": 2,
+    "title": "Realme devices \u2014 Unbolt Inc.",
+    "words": 273
+  },
+  "/devices/samsung--galaxy-a02/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A02 \u2014 Unbolt Inc.",
+    "words": 323
+  },
+  "/devices/samsung--galaxy-a03/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A03 \u2014 Unbolt Inc.",
+    "words": 331
+  },
+  "/devices/samsung--galaxy-a03s/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A03s \u2014 Unbolt Inc.",
+    "words": 331
+  },
+  "/devices/samsung--galaxy-a04/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A04 \u2014 Unbolt Inc.",
+    "words": 328
+  },
+  "/devices/samsung--galaxy-a05/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A05 \u2014 Unbolt Inc.",
+    "words": 331
+  },
+  "/devices/samsung--galaxy-a05s/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A05s \u2014 Unbolt Inc.",
+    "words": 346
+  },
+  "/devices/samsung--galaxy-a06-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A06 5G \u2014 Unbolt Inc.",
+    "words": 339
+  },
+  "/devices/samsung--galaxy-a06/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A06 \u2014 Unbolt Inc.",
+    "words": 336
+  },
+  "/devices/samsung--galaxy-a07/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy A07 (SM-A075) \u2014 Unbolt Inc.",
+    "words": 512
+  },
+  "/devices/samsung--galaxy-a13-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A13 5G \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/devices/samsung--galaxy-a14/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A14 \u2014 Unbolt Inc.",
+    "words": 329
+  },
+  "/devices/samsung--galaxy-a15/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A15 \u2014 Unbolt Inc.",
+    "words": 328
+  },
+  "/devices/samsung--galaxy-a16/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A16 \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/devices/samsung--galaxy-a17-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A17 5G \u2014 Unbolt Inc.",
+    "words": 332
+  },
+  "/devices/samsung--galaxy-a17/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A17 \u2014 Unbolt Inc.",
+    "words": 329
+  },
+  "/devices/samsung--galaxy-a22/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A22 \u2014 Unbolt Inc.",
+    "words": 332
+  },
+  "/devices/samsung--galaxy-a23/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A23 \u2014 Unbolt Inc.",
+    "words": 340
+  },
+  "/devices/samsung--galaxy-a24/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A24 \u2014 Unbolt Inc.",
+    "words": 332
+  },
+  "/devices/samsung--galaxy-a25-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A25 5G \u2014 Unbolt Inc.",
+    "words": 348
+  },
+  "/devices/samsung--galaxy-a26-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A26 5G \u2014 Unbolt Inc.",
+    "words": 348
+  },
+  "/devices/samsung--galaxy-a32/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A32 \u2014 Unbolt Inc.",
+    "words": 343
+  },
+  "/devices/samsung--galaxy-a33-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A33 5G \u2014 Unbolt Inc.",
+    "words": 348
+  },
+  "/devices/samsung--galaxy-a34-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A34 5G \u2014 Unbolt Inc.",
+    "words": 337
+  },
+  "/devices/samsung--galaxy-a35-5g/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy A35 5G \u2014 Unbolt Inc.",
+    "words": 405
+  },
+  "/devices/samsung--galaxy-a36-5g/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy A36 5G \u2014 Unbolt Inc.",
+    "words": 404
+  },
+  "/devices/samsung--galaxy-a36/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy A36 \u2014 Unbolt Inc.",
+    "words": 340
+  },
+  "/devices/samsung--galaxy-a37-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A37 5G \u2014 Unbolt Inc.",
+    "words": 345
+  },
+  "/devices/samsung--galaxy-a52/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A52 \u2014 Unbolt Inc.",
+    "words": 342
+  },
+  "/devices/samsung--galaxy-a53-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A53 5G \u2014 Unbolt Inc.",
+    "words": 336
+  },
+  "/devices/samsung--galaxy-a54-5g/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy A54 5G \u2014 Unbolt Inc.",
+    "words": 395
+  },
+  "/devices/samsung--galaxy-a55-5g/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy A55 5G \u2014 Unbolt Inc.",
+    "words": 404
+  },
+  "/devices/samsung--galaxy-a56-5g/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy A56 5G \u2014 Unbolt Inc.",
+    "words": 390
+  },
+  "/devices/samsung--galaxy-a56/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy A56 \u2014 Unbolt Inc.",
+    "words": 343
+  },
+  "/devices/samsung--galaxy-a57-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A57 5G \u2014 Unbolt Inc.",
+    "words": 345
+  },
+  "/devices/samsung--galaxy-a72/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A72 \u2014 Unbolt Inc.",
+    "words": 330
+  },
+  "/devices/samsung--galaxy-a73-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A73 5G \u2014 Unbolt Inc.",
+    "words": 348
+  },
+  "/devices/samsung--galaxy-a82-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy A82 5G \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/samsung--galaxy-f04/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy F04 \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/samsung--galaxy-f15-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy F15 5G \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/devices/samsung--galaxy-f16/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy F16 \u2014 Unbolt Inc.",
+    "words": 330
+  },
+  "/devices/samsung--galaxy-f23-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy F23 5G \u2014 Unbolt Inc.",
+    "words": 336
+  },
+  "/devices/samsung--galaxy-f42-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy F42 5G \u2014 Unbolt Inc.",
+    "words": 334
+  },
+  "/devices/samsung--galaxy-f52-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy F52 5G \u2014 Unbolt Inc.",
+    "words": 336
+  },
+  "/devices/samsung--galaxy-f62/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy F62 \u2014 Unbolt Inc.",
+    "words": 329
+  },
+  "/devices/samsung--galaxy-m13/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M13 \u2014 Unbolt Inc.",
+    "words": 329
+  },
+  "/devices/samsung--galaxy-m14-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M14 5G \u2014 Unbolt Inc.",
+    "words": 348
+  },
+  "/devices/samsung--galaxy-m16/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy M16 \u2014 Unbolt Inc.",
+    "words": 337
+  },
+  "/devices/samsung--galaxy-m22/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M22 \u2014 Unbolt Inc.",
+    "words": 332
+  },
+  "/devices/samsung--galaxy-m23-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M23 5G \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/devices/samsung--galaxy-m32/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M32 \u2014 Unbolt Inc.",
+    "words": 347
+  },
+  "/devices/samsung--galaxy-m33-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M33 5G \u2014 Unbolt Inc.",
+    "words": 336
+  },
+  "/devices/samsung--galaxy-m34-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M34 5G \u2014 Unbolt Inc.",
+    "words": 337
+  },
+  "/devices/samsung--galaxy-m35-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M35 5G \u2014 Unbolt Inc.",
+    "words": 337
+  },
+  "/devices/samsung--galaxy-m36-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M36 5G \u2014 Unbolt Inc.",
+    "words": 334
+  },
+  "/devices/samsung--galaxy-m52-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M52 5G \u2014 Unbolt Inc.",
+    "words": 337
+  },
+  "/devices/samsung--galaxy-m53-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M53 5G \u2014 Unbolt Inc.",
+    "words": 346
+  },
+  "/devices/samsung--galaxy-m54-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M54 5G \u2014 Unbolt Inc.",
+    "words": 337
+  },
+  "/devices/samsung--galaxy-m55-5g/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy M55 5G \u2014 Unbolt Inc.",
+    "words": 337
+  },
+  "/devices/samsung--galaxy-s21-fe/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S21 FE \u2014 Unbolt Inc.",
+    "words": 334
+  },
+  "/devices/samsung--galaxy-s21-series/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S21 series \u2014 Unbolt Inc.",
+    "words": 334
+  },
+  "/devices/samsung--galaxy-s21-ultra/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S21 Ultra \u2014 Unbolt Inc.",
+    "words": 331
+  },
+  "/devices/samsung--galaxy-s22-series/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S22 series \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/samsung--galaxy-s22-ultra/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S22 Ultra \u2014 Unbolt Inc.",
+    "words": 355
+  },
+  "/devices/samsung--galaxy-s22/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S22+ \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/samsung--galaxy-s23-plus/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S23+ \u2014 Unbolt Inc.",
+    "words": 340
+  },
+  "/devices/samsung--galaxy-s23-series/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S23 series \u2014 Unbolt Inc.",
+    "words": 347
+  },
+  "/devices/samsung--galaxy-s23-ultra/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy S23 Ultra \u2014 Unbolt Inc.",
+    "words": 414
+  },
+  "/devices/samsung--galaxy-s24-series/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S24 series \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/samsung--galaxy-s24-ultra/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy S24 Ultra \u2014 Unbolt Inc.",
+    "words": 390
+  },
+  "/devices/samsung--galaxy-s24/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S24+ \u2014 Unbolt Inc.",
+    "words": 342
+  },
+  "/devices/samsung--galaxy-s25-fe/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S25 FE \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/samsung--galaxy-s25-series/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S25 series \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/samsung--galaxy-s25-ultra/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy S25 Ultra \u2014 Unbolt Inc.",
+    "words": 414
+  },
+  "/devices/samsung--galaxy-s25/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy S25+ \u2014 Unbolt Inc.",
+    "words": 395
+  },
+  "/devices/samsung--galaxy-s26-plus/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S26+ \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/samsung--galaxy-s26-series/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S26 series \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/samsung--galaxy-s26-ultra/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy S26 Ultra \u2014 Unbolt Inc.",
+    "words": 383
+  },
+  "/devices/samsung--galaxy-xcover-5/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Xcover 5 \u2014 Unbolt Inc.",
+    "words": 345
+  },
+  "/devices/samsung--galaxy-xcover-7/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Xcover 7 \u2014 Unbolt Inc.",
+    "words": 353
+  },
+  "/devices/samsung--galaxy-z-flip-3/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Flip 3 \u2014 Unbolt Inc.",
+    "words": 342
+  },
+  "/devices/samsung--galaxy-z-flip-4/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Flip 4 \u2014 Unbolt Inc.",
+    "words": 352
+  },
+  "/devices/samsung--galaxy-z-flip-5/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Flip 5 \u2014 Unbolt Inc.",
+    "words": 352
+  },
+  "/devices/samsung--galaxy-z-flip-6/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy Z Flip 6 \u2014 Unbolt Inc.",
+    "words": 410
+  },
+  "/devices/samsung--galaxy-z-flip-7-fe/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Flip 7 FE \u2014 Unbolt Inc.",
+    "words": 347
+  },
+  "/devices/samsung--galaxy-z-flip-7/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Flip 7 \u2014 Unbolt Inc.",
+    "words": 360
+  },
+  "/devices/samsung--galaxy-z-fold-3/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Fold 3 \u2014 Unbolt Inc.",
+    "words": 341
+  },
+  "/devices/samsung--galaxy-z-fold-4/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Fold 4 \u2014 Unbolt Inc.",
+    "words": 352
+  },
+  "/devices/samsung--galaxy-z-fold-5/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Fold 5 \u2014 Unbolt Inc.",
+    "words": 341
+  },
+  "/devices/samsung--galaxy-z-fold-6-bit2/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Fold 6 (SM-F956B, bit 2) \u2014 Unbolt Inc.",
+    "words": 413
+  },
+  "/devices/samsung--galaxy-z-fold-6/index.html": {
+    "headings": 10,
+    "title": "Samsung Galaxy Z Fold 6 (SM-F956B) \u2014 Unbolt Inc.",
+    "words": 2074
+  },
+  "/devices/samsung--galaxy-z-fold-7/index.html": {
+    "headings": 9,
+    "title": "Samsung Galaxy Z Fold 7 (SM-F966U) \u2014 Unbolt Inc.",
+    "words": 717
+  },
+  "/devices/samsung--galaxy-z-fold-8/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z Fold 8 \u2014 Unbolt Inc.",
+    "words": 339
+  },
+  "/devices/samsung--galaxy-z-trifold/index.html": {
+    "headings": 8,
+    "title": "Samsung Galaxy Z TriFold \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/devices/samsung/index.html": {
+    "headings": 2,
+    "title": "Samsung devices \u2014 Unbolt Inc.",
+    "words": 1900
+  },
+  "/devices/sony--xperia-1-iii/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia 1 III \u2014 Unbolt Inc.",
+    "words": 317
+  },
+  "/devices/sony--xperia-1-iv/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia 1 IV \u2014 Unbolt Inc.",
+    "words": 320
+  },
+  "/devices/sony--xperia-1-vii/index.html": {
+    "headings": 9,
+    "title": "Sony Xperia 1 VII \u2014 Unbolt Inc.",
+    "words": 383
+  },
+  "/devices/sony--xperia-1-viii/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia 1 VIII \u2014 Unbolt Inc.",
+    "words": 305
+  },
+  "/devices/sony--xperia-10-iii/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia 10 III \u2014 Unbolt Inc.",
+    "words": 305
+  },
+  "/devices/sony--xperia-10-iv/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia 10 IV \u2014 Unbolt Inc.",
+    "words": 308
+  },
+  "/devices/sony--xperia-10-vi/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia 10 VI \u2014 Unbolt Inc.",
+    "words": 318
+  },
+  "/devices/sony--xperia-5-iii/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia 5 III \u2014 Unbolt Inc.",
+    "words": 324
+  },
+  "/devices/sony--xperia-5-v/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia 5 V \u2014 Unbolt Inc.",
+    "words": 305
+  },
+  "/devices/sony--xperia-ace-ii/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia Ace II \u2014 Unbolt Inc.",
+    "words": 304
+  },
+  "/devices/sony--xperia-pro-i/index.html": {
+    "headings": 8,
+    "title": "Sony Xperia PRO-I \u2014 Unbolt Inc.",
+    "words": 303
+  },
+  "/devices/sony/index.html": {
+    "headings": 2,
+    "title": "Sony devices \u2014 Unbolt Inc.",
+    "words": 357
+  },
+  "/devices/submit/index.html": {
+    "headings": 2,
+    "title": "Submit a device \u2014 Unbolt Inc.",
+    "words": 338
+  },
+  "/devices/tecno--camon-17/index.html": {
+    "headings": 8,
+    "title": "Tecno Camon 17 \u2014 Unbolt Inc.",
+    "words": 296
+  },
+  "/devices/tecno--camon-18/index.html": {
+    "headings": 8,
+    "title": "Tecno Camon 18 \u2014 Unbolt Inc.",
+    "words": 296
+  },
+  "/devices/tecno--camon-20/index.html": {
+    "headings": 8,
+    "title": "Tecno Camon 20 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/tecno--phantom-v-flip/index.html": {
+    "headings": 8,
+    "title": "Tecno Phantom V Flip \u2014 Unbolt Inc.",
+    "words": 312
+  },
+  "/devices/tecno--spark-10/index.html": {
+    "headings": 8,
+    "title": "Tecno Spark 10 \u2014 Unbolt Inc.",
+    "words": 297
+  },
+  "/devices/tecno--spark-20/index.html": {
+    "headings": 8,
+    "title": "Tecno Spark 20 \u2014 Unbolt Inc.",
+    "words": 308
+  },
+  "/devices/tecno--spark-8/index.html": {
+    "headings": 8,
+    "title": "Tecno Spark 8 \u2014 Unbolt Inc.",
+    "words": 309
+  },
+  "/devices/tecno--spark-9/index.html": {
+    "headings": 8,
+    "title": "Tecno Spark 9 \u2014 Unbolt Inc.",
+    "words": 296
+  },
+  "/devices/tecno/index.html": {
+    "headings": 2,
+    "title": "Tecno devices \u2014 Unbolt Inc.",
+    "words": 291
+  },
+  "/devices/verified/index.html": {
+    "headings": 2,
+    "title": "Verified devices \u2014 Unbolt Wiki",
+    "words": 962
+  },
+  "/devices/vivo--v50/index.html": {
+    "headings": 8,
+    "title": "Vivo V50 \u2014 Unbolt Inc.",
+    "words": 300
+  },
+  "/devices/vivo--x-fold/index.html": {
+    "headings": 8,
+    "title": "Vivo X Fold \u2014 Unbolt Inc.",
+    "words": 295
+  },
+  "/devices/vivo--x100/index.html": {
+    "headings": 8,
+    "title": "Vivo X100 \u2014 Unbolt Inc.",
+    "words": 291
+  },
+  "/devices/vivo--x300/index.html": {
+    "headings": 9,
+    "title": "Vivo X300 \u2014 Unbolt Inc.",
+    "words": 560
+  },
+  "/devices/vivo--x90/index.html": {
+    "headings": 8,
+    "title": "Vivo X90 \u2014 Unbolt Inc.",
+    "words": 290
+  },
+  "/devices/vivo--y02/index.html": {
+    "headings": 8,
+    "title": "Vivo Y02 \u2014 Unbolt Inc.",
+    "words": 290
+  },
+  "/devices/vivo--y20g/index.html": {
+    "headings": 8,
+    "title": "Vivo Y20g \u2014 Unbolt Inc.",
+    "words": 290
+  },
+  "/devices/vivo--y21/index.html": {
+    "headings": 8,
+    "title": "Vivo Y21 \u2014 Unbolt Inc.",
+    "words": 290
+  },
+  "/devices/vivo--y31d/index.html": {
+    "headings": 8,
+    "title": "Vivo Y31d \u2014 Unbolt Inc.",
+    "words": 300
+  },
+  "/devices/vivo--y56/index.html": {
+    "headings": 8,
+    "title": "Vivo Y56 \u2014 Unbolt Inc.",
+    "words": 293
+  },
+  "/devices/vivo/index.html": {
+    "headings": 2,
+    "title": "Vivo devices \u2014 Unbolt Inc.",
+    "words": 326
+  },
+  "/devices/xiaomi--11t/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 11T \u2014 Unbolt Inc.",
+    "words": 320
+  },
+  "/devices/xiaomi--12-lite/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 12 Lite \u2014 Unbolt Inc.",
+    "words": 336
+  },
+  "/devices/xiaomi--12/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 12 \u2014 Unbolt Inc.",
+    "words": 333
+  },
+  "/devices/xiaomi--12t/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 12T \u2014 Unbolt Inc.",
+    "words": 321
+  },
+  "/devices/xiaomi--13-lite/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 13 Lite \u2014 Unbolt Inc.",
+    "words": 337
+  },
+  "/devices/xiaomi--13-pro/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 13 Pro \u2014 Unbolt Inc.",
+    "words": 325
+  },
+  "/devices/xiaomi--13/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 13 \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/devices/xiaomi--13t-pro/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 13T Pro \u2014 Unbolt Inc.",
+    "words": 321
+  },
+  "/devices/xiaomi--13t/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 13T \u2014 Unbolt Inc.",
+    "words": 322
+  },
+  "/devices/xiaomi--14/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 14 \u2014 Unbolt Inc.",
+    "words": 321
+  },
+  "/devices/xiaomi--14t-pro/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 14T Pro \u2014 Unbolt Inc.",
+    "words": 343
+  },
+  "/devices/xiaomi--14t/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 14T \u2014 Unbolt Inc.",
+    "words": 326
+  },
+  "/devices/xiaomi--15/index.html": {
+    "headings": 9,
+    "title": "Xiaomi 15 \u2014 Unbolt Inc.",
+    "words": 349
+  },
+  "/devices/xiaomi--15t-pro/index.html": {
+    "headings": 9,
+    "title": "Xiaomi 15T Pro \u2014 Unbolt Inc.",
+    "words": 369
+  },
+  "/devices/xiaomi--15t/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 15T \u2014 Unbolt Inc.",
+    "words": 318
+  },
+  "/devices/xiaomi--17-pro/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 17 Pro \u2014 Unbolt Inc.",
+    "words": 322
+  },
+  "/devices/xiaomi--17-ultra/index.html": {
+    "headings": 9,
+    "title": "Xiaomi 17 Ultra \u2014 Unbolt Inc.",
+    "words": 326
+  },
+  "/devices/xiaomi--17/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 17 \u2014 Unbolt Inc.",
+    "words": 373
+  },
+  "/devices/xiaomi--17t-pro/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 17T Pro \u2014 Unbolt Inc.",
+    "words": 323
+  },
+  "/devices/xiaomi--17t/index.html": {
+    "headings": 8,
+    "title": "Xiaomi 17T \u2014 Unbolt Inc.",
+    "words": 319
+  },
+  "/devices/xiaomi--black-shark-4/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Black Shark 4 \u2014 Unbolt Inc.",
+    "words": 325
+  },
+  "/devices/xiaomi--civi/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Civi \u2014 Unbolt Inc.",
+    "words": 324
+  },
+  "/devices/xiaomi--mi-11-lite/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Mi 11 Lite \u2014 Unbolt Inc.",
+    "words": 331
+  },
+  "/devices/xiaomi--mi-11-ultra/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Mi 11 Ultra \u2014 Unbolt Inc.",
+    "words": 331
+  },
+  "/devices/xiaomi--mi-11/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Mi 11 \u2014 Unbolt Inc.",
+    "words": 343
+  },
+  "/devices/xiaomi--mi-11i/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Mi 11i \u2014 Unbolt Inc.",
+    "words": 328
+  },
+  "/devices/xiaomi--mi-mix-4/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Mi MIX 4 \u2014 Unbolt Inc.",
+    "words": 328
+  },
+  "/devices/xiaomi--mi-mix-fold/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Mi MIX Fold \u2014 Unbolt Inc.",
+    "words": 341
+  },
+  "/devices/xiaomi--mix-fold-2/index.html": {
+    "headings": 8,
+    "title": "Xiaomi MIX Fold 2 \u2014 Unbolt Inc.",
+    "words": 342
+  },
+  "/devices/xiaomi--mix-fold-3/index.html": {
+    "headings": 8,
+    "title": "Xiaomi MIX Fold 3 \u2014 Unbolt Inc.",
+    "words": 331
+  },
+  "/devices/xiaomi--mix-fold-4/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Mix Fold 4 \u2014 Unbolt Inc.",
+    "words": 339
+  },
+  "/devices/xiaomi--poco-f3/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Poco F3 \u2014 Unbolt Inc.",
+    "words": 326
+  },
+  "/devices/xiaomi--poco-f4/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Poco F4 \u2014 Unbolt Inc.",
+    "words": 325
+  },
+  "/devices/xiaomi--poco-m5/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Poco M5 \u2014 Unbolt Inc.",
+    "words": 325
+  },
+  "/devices/xiaomi--poco-x3-pro/index.html": {
+    "headings": 8,
+    "title": "Xiaomi POCO X3 Pro \u2014 Unbolt Inc.",
+    "words": 344
+  },
+  "/devices/xiaomi--redmi-10-5g/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 10 5G \u2014 Unbolt Inc.",
+    "words": 329
+  },
+  "/devices/xiaomi--redmi-10/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 10 \u2014 Unbolt Inc.",
+    "words": 326
+  },
+  "/devices/xiaomi--redmi-10a/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 10A \u2014 Unbolt Inc.",
+    "words": 326
+  },
+  "/devices/xiaomi--redmi-10c/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 10C \u2014 Unbolt Inc.",
+    "words": 325
+  },
+  "/devices/xiaomi--redmi-12/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 12 \u2014 Unbolt Inc.",
+    "words": 339
+  },
+  "/devices/xiaomi--redmi-12c/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 12C \u2014 Unbolt Inc.",
+    "words": 336
+  },
+  "/devices/xiaomi--redmi-13/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 13 \u2014 Unbolt Inc.",
+    "words": 330
+  },
+  "/devices/xiaomi--redmi-13c/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 13C \u2014 Unbolt Inc.",
+    "words": 325
+  },
+  "/devices/xiaomi--redmi-15/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 15 \u2014 Unbolt Inc.",
+    "words": 331
+  },
+  "/devices/xiaomi--redmi-15c/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi 15C \u2014 Unbolt Inc.",
+    "words": 325
+  },
+  "/devices/xiaomi--redmi-a1/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi A1 \u2014 Unbolt Inc.",
+    "words": 336
+  },
+  "/devices/xiaomi--redmi-a2/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi A2 \u2014 Unbolt Inc.",
+    "words": 322
+  },
+  "/devices/xiaomi--redmi-a3/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi A3 \u2014 Unbolt Inc.",
+    "words": 332
+  },
+  "/devices/xiaomi--redmi-k40/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi K40 \u2014 Unbolt Inc.",
+    "words": 322
+  },
+  "/devices/xiaomi--redmi-k50/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi K50 \u2014 Unbolt Inc.",
+    "words": 338
+  },
+  "/devices/xiaomi--redmi-k60/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi K60 \u2014 Unbolt Inc.",
+    "words": 325
+  },
+  "/devices/xiaomi--redmi-k70/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi K70 \u2014 Unbolt Inc.",
+    "words": 326
+  },
+  "/devices/xiaomi--redmi-note-10/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi Note 10 \u2014 Unbolt Inc.",
+    "words": 330
+  },
+  "/devices/xiaomi--redmi-note-11/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi Note 11 \u2014 Unbolt Inc.",
+    "words": 343
+  },
+  "/devices/xiaomi--redmi-note-12/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi Note 12 \u2014 Unbolt Inc.",
+    "words": 346
+  },
+  "/devices/xiaomi--redmi-note-12s/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi Note 12S \u2014 Unbolt Inc.",
+    "words": 328
+  },
+  "/devices/xiaomi--redmi-note-13/index.html": {
+    "headings": 8,
+    "title": "Xiaomi Redmi Note 13 \u2014 Unbolt Inc.",
+    "words": 335
+  },
+  "/devices/xiaomi--redmi-note-15/index.html": {
+    "headings": 9,
+    "title": "Xiaomi Redmi Note 15 \u2014 Unbolt Inc.",
+    "words": 332
+  },
+  "/devices/xiaomi/index.html": {
+    "headings": 2,
+    "title": "Xiaomi devices \u2014 Unbolt Inc.",
+    "words": 1158
+  },
+  "/donate/index.html": {
+    "headings": 3,
+    "title": "Donate: Unbolt Inc.",
+    "words": 258
+  },
+  "/downloads/audit-swam/index.html": {
+    "headings": 9,
+    "title": "The Engine \u2014 C2 firmware auditing architecture \u2014 Unbolt Inc.",
+    "words": 599
+  },
+  "/downloads/index.html": {
+    "headings": 14,
+    "title": "Downloads \u2014 Unbolt Inc.",
+    "words": 1623
+  },
+  "/edl/index.html": {
+    "headings": 11,
+    "title": "EDL / firehose loaders \u2014 Unbolt Inc.",
+    "words": 3703
+  },
+  "/edl/loke/index.html": {
+    "headings": 11,
+    "title": "Samsung LOKE download mode \u2014 verified on hardware \u2014 Unbolt Inc.",
+    "words": 685
+  },
+  "/edl/scene/index.html": {
+    "headings": 9,
+    "title": "What you are really buying \u2014 EDL loaders \u2014 Unbolt Inc.",
+    "words": 1670
+  },
+  "/edl/verified/index.html": {
+    "headings": 2,
+    "title": "Verified firehose loaders \u2014 Unbolt Inc.",
+    "words": 398
+  },
+  "/evidence/index.html": {
+    "headings": 20,
+    "title": "Android: Unbolt Inc.",
+    "words": 2270
+  },
+  "/firmware/index.html": {
+    "headings": 8,
+    "title": "Firmware \u2014 Unbolt Inc.",
+    "words": 771
+  },
+  "/fold6/index.html": {
+    "headings": 17,
+    "title": "Galaxy Z Fold 6 \u2014 locked bootloader, working root, mapped boot chain | Unbolt Inc.",
+    "words": 2506
+  },
+  "/glossary/index.html": {
+    "headings": 2,
+    "title": "Glossary \u2014 Unbolt Inc.",
+    "words": 1026
+  },
+  "/index.html": {
+    "headings": 10,
+    "title": "Unbolt Inc. \u2014 an Android rooting lab, Samsung speciality",
+    "words": 704
+  },
+  "/ios/bootchain/index.html": {
+    "headings": 5,
+    "title": "The Apple boot chain, and what each stage blocks \u2014 Unbolt Inc.",
+    "words": 623
+  },
+  "/ios/devices/apple-iphone-11-pro-max/index.html": {
+    "headings": 9,
+    "title": "iPhone 11 Pro Max (iPhone12,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1114
+  },
+  "/ios/devices/apple-iphone-11-pro/index.html": {
+    "headings": 9,
+    "title": "iPhone 11 Pro (iPhone12,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1111
+  },
+  "/ios/devices/apple-iphone-11/index.html": {
+    "headings": 9,
+    "title": "iPhone 11 (iPhone12,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1108
+  },
+  "/ios/devices/apple-iphone-12-mini/index.html": {
+    "headings": 9,
+    "title": "iPhone 12 mini (iPhone13,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1043
+  },
+  "/ios/devices/apple-iphone-12-pro-max/index.html": {
+    "headings": 9,
+    "title": "iPhone 12 Pro Max (iPhone13,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1046
+  },
+  "/ios/devices/apple-iphone-12-pro/index.html": {
+    "headings": 9,
+    "title": "iPhone 12 Pro (iPhone13,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1043
+  },
+  "/ios/devices/apple-iphone-12/index.html": {
+    "headings": 9,
+    "title": "iPhone 12 (iPhone13,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1040
+  },
+  "/ios/devices/apple-iphone-13-mini/index.html": {
+    "headings": 9,
+    "title": "iPhone 13 mini (iPhone14,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 990
+  },
+  "/ios/devices/apple-iphone-13-pro-max/index.html": {
+    "headings": 9,
+    "title": "iPhone 13 Pro Max (iPhone14,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 993
+  },
+  "/ios/devices/apple-iphone-13-pro/index.html": {
+    "headings": 9,
+    "title": "iPhone 13 Pro (iPhone14,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 990
+  },
+  "/ios/devices/apple-iphone-13/index.html": {
+    "headings": 9,
+    "title": "iPhone 13 (iPhone14,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 987
+  },
+  "/ios/devices/apple-iphone-14-plus/index.html": {
+    "headings": 9,
+    "title": "iPhone 14 Plus (iPhone14,8) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 938
+  },
+  "/ios/devices/apple-iphone-14-pro-max/index.html": {
+    "headings": 9,
+    "title": "iPhone 14 Pro Max (iPhone15,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 938
+  },
+  "/ios/devices/apple-iphone-14-pro/index.html": {
+    "headings": 9,
+    "title": "iPhone 14 Pro (iPhone15,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 935
+  },
+  "/ios/devices/apple-iphone-14/index.html": {
+    "headings": 9,
+    "title": "iPhone 14 (iPhone14,7) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 935
+  },
+  "/ios/devices/apple-iphone-15-plus/index.html": {
+    "headings": 9,
+    "title": "iPhone 15 Plus (iPhone15,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 862
+  },
+  "/ios/devices/apple-iphone-15-pro-max/index.html": {
+    "headings": 9,
+    "title": "iPhone 15 Pro Max (iPhone16,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 863
+  },
+  "/ios/devices/apple-iphone-15-pro/index.html": {
+    "headings": 9,
+    "title": "iPhone 15 Pro (iPhone16,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 860
+  },
+  "/ios/devices/apple-iphone-15/index.html": {
+    "headings": 9,
+    "title": "iPhone 15 (iPhone15,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 859
+  },
+  "/ios/devices/apple-iphone-16-plus/index.html": {
+    "headings": 9,
+    "title": "iPhone 16 Plus (iPhone17,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 776
+  },
+  "/ios/devices/apple-iphone-16-pro-max/index.html": {
+    "headings": 9,
+    "title": "iPhone 16 Pro Max (iPhone17,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 779
+  },
+  "/ios/devices/apple-iphone-16-pro/index.html": {
+    "headings": 9,
+    "title": "iPhone 16 Pro (iPhone17,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 776
+  },
+  "/ios/devices/apple-iphone-16/index.html": {
+    "headings": 9,
+    "title": "iPhone 16 (iPhone17,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 773
+  },
+  "/ios/devices/apple-iphone-16e/index.html": {
+    "headings": 9,
+    "title": "iPhone 16e (iPhone17,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 745
+  },
+  "/ios/devices/apple-iphone-17-pro-max/index.html": {
+    "headings": 9,
+    "title": "iPhone 17 Pro Max (iPhone18,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 727
+  },
+  "/ios/devices/apple-iphone-17-pro/index.html": {
+    "headings": 9,
+    "title": "iPhone 17 Pro (iPhone18,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 724
+  },
+  "/ios/devices/apple-iphone-17/index.html": {
+    "headings": 9,
+    "title": "iPhone 17 (iPhone18,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 717
+  },
+  "/ios/devices/apple-iphone-17e/index.html": {
+    "headings": 9,
+    "title": "iPhone 17e (iPhone18,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 693
+  },
+  "/ios/devices/apple-iphone-18-pro-max-us/index.html": {
+    "headings": 9,
+    "title": "iPhone 18 Pro Max (US) (iPhone19,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 662
+  },
+  "/ios/devices/apple-iphone-18-pro-max/index.html": {
+    "headings": 9,
+    "title": "iPhone 18 Pro Max (iPhone19,7) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 659
+  },
+  "/ios/devices/apple-iphone-18-pro/index.html": {
+    "headings": 9,
+    "title": "iPhone 18 Pro (iPhone19,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 656
+  },
+  "/ios/devices/apple-iphone-2g/index.html": {
+    "headings": 9,
+    "title": "iPhone 2G (iPhone1,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 716
+  },
+  "/ios/devices/apple-iphone-3g/index.html": {
+    "headings": 9,
+    "title": "iPhone 3G (iPhone1,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 690
+  },
+  "/ios/devices/apple-iphone-3gs/index.html": {
+    "headings": 9,
+    "title": "iPhone 3GS (iPhone2,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 730
+  },
+  "/ios/devices/apple-iphone-4-cdma/index.html": {
+    "headings": 9,
+    "title": "iPhone 4 (CDMA) (iPhone3,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 711
+  },
+  "/ios/devices/apple-iphone-4-gsm-2012/index.html": {
+    "headings": 9,
+    "title": "iPhone 4 (GSM / 2012) (iPhone3,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 679
+  },
+  "/ios/devices/apple-iphone-4-gsm/index.html": {
+    "headings": 9,
+    "title": "iPhone 4 (GSM) (iPhone3,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 739
+  },
+  "/ios/devices/apple-iphone-4s/index.html": {
+    "headings": 9,
+    "title": "iPhone 4s (iPhone4,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 830
+  },
+  "/ios/devices/apple-iphone-5-global/index.html": {
+    "headings": 9,
+    "title": "iPhone 5 (Global) (iPhone5,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 869
+  },
+  "/ios/devices/apple-iphone-5-gsm/index.html": {
+    "headings": 9,
+    "title": "iPhone 5 (GSM) (iPhone5,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 869
+  },
+  "/ios/devices/apple-iphone-5c-global/index.html": {
+    "headings": 9,
+    "title": "iPhone 5c (Global) (iPhone5,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 847
+  },
+  "/ios/devices/apple-iphone-5c-gsm/index.html": {
+    "headings": 9,
+    "title": "iPhone 5c (GSM) (iPhone5,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 843
+  },
+  "/ios/devices/apple-iphone-5s-global/index.html": {
+    "headings": 9,
+    "title": "iPhone 5s (Global) (iPhone6,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1030
+  },
+  "/ios/devices/apple-iphone-5s-gsm/index.html": {
+    "headings": 9,
+    "title": "iPhone 5s (GSM) (iPhone6,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1026
+  },
+  "/ios/devices/apple-iphone-6-plus/index.html": {
+    "headings": 9,
+    "title": "iPhone 6+ (iPhone7,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 993
+  },
+  "/ios/devices/apple-iphone-6/index.html": {
+    "headings": 9,
+    "title": "iPhone 6 (iPhone7,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 993
+  },
+  "/ios/devices/apple-iphone-6s-plus/index.html": {
+    "headings": 9,
+    "title": "iPhone 6s+ (iPhone8,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1125
+  },
+  "/ios/devices/apple-iphone-6s/index.html": {
+    "headings": 9,
+    "title": "iPhone 6s (iPhone8,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1125
+  },
+  "/ios/devices/apple-iphone-7-global/index.html": {
+    "headings": 9,
+    "title": "iPhone 7 (Global) (iPhone9,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1081
+  },
+  "/ios/devices/apple-iphone-7-gsm/index.html": {
+    "headings": 9,
+    "title": "iPhone 7 (GSM) (iPhone9,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1081
+  },
+  "/ios/devices/apple-iphone-7-plus-global/index.html": {
+    "headings": 9,
+    "title": "iPhone 7 Plus (Global) (iPhone9,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1084
+  },
+  "/ios/devices/apple-iphone-7-plus-gsm/index.html": {
+    "headings": 9,
+    "title": "iPhone 7 Plus (GSM) (iPhone9,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1084
+  },
+  "/ios/devices/apple-iphone-8-global/index.html": {
+    "headings": 9,
+    "title": "iPhone 8 (Global) (iPhone10,1) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1088
+  },
+  "/ios/devices/apple-iphone-8-gsm/index.html": {
+    "headings": 9,
+    "title": "iPhone 8 (GSM) (iPhone10,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1088
+  },
+  "/ios/devices/apple-iphone-8-plus-global/index.html": {
+    "headings": 9,
+    "title": "iPhone 8 Plus (Global) (iPhone10,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1095
+  },
+  "/ios/devices/apple-iphone-8-plus-gsm/index.html": {
+    "headings": 9,
+    "title": "iPhone 8 Plus (GSM) (iPhone10,5) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1095
+  },
+  "/ios/devices/apple-iphone-air/index.html": {
+    "headings": 9,
+    "title": "iPhone Air (iPhone18,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 717
+  },
+  "/ios/devices/apple-iphone-duo/index.html": {
+    "headings": 9,
+    "title": "iPhone Duo (iPhone19,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 649
+  },
+  "/ios/devices/apple-iphone-se-2020/index.html": {
+    "headings": 9,
+    "title": "iPhone SE (2020) (iPhone12,8) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1063
+  },
+  "/ios/devices/apple-iphone-se-3rd-generation/index.html": {
+    "headings": 9,
+    "title": "iPhone SE (3rd generation) (iPhone14,6) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 957
+  },
+  "/ios/devices/apple-iphone-se/index.html": {
+    "headings": 9,
+    "title": "iPhone SE (iPhone8,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1097
+  },
+  "/ios/devices/apple-iphone-x-global/index.html": {
+    "headings": 9,
+    "title": "iPhone X (Global) (iPhone10,3) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1072
+  },
+  "/ios/devices/apple-iphone-x-gsm/index.html": {
+    "headings": 9,
+    "title": "iPhone X (GSM) (iPhone10,6) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1072
+  },
+  "/ios/devices/apple-iphone-xr/index.html": {
+    "headings": 9,
+    "title": "iPhone XR (iPhone11,8) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1140
+  },
+  "/ios/devices/apple-iphone-xs-max-china/index.html": {
+    "headings": 9,
+    "title": "iPhone XS Max (China) (iPhone11,4) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1138
+  },
+  "/ios/devices/apple-iphone-xs-max/index.html": {
+    "headings": 9,
+    "title": "iPhone XS Max (iPhone11,6) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1139
+  },
+  "/ios/devices/apple-iphone-xs/index.html": {
+    "headings": 9,
+    "title": "iPhone XS (iPhone11,2) \u2014 SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1136
+  },
+  "/ios/devices/index.html": {
+    "headings": 21,
+    "title": "iPhone device wiki \u2014 every model, SoC, bootrom and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1348
+  },
+  "/ios/firmware/index.html": {
+    "headings": 5,
+    "title": "Firmware matrix \u2014 the versions that changed the rules \u2014 Unbolt Inc.",
+    "words": 438
+  },
+  "/ios/identify/index.html": {
+    "headings": 7,
+    "title": "Identify your iPhone and read its page \u2014 Unbolt Inc.",
+    "words": 1057
+  },
+  "/ios/index.html": {
+    "headings": 11,
+    "title": "iOS lab \u2014 boot chain, firmware and jailbreak status \u2014 Unbolt Inc.",
+    "words": 1684
+  },
+  "/ios/jailbreaks/index.html": {
+    "headings": 6,
+    "title": "Jailbreak methods by era \u2014 what works, and what is dead \u2014 Unbolt Inc.",
+    "words": 491
+  },
+  "/ios/method/index.html": {
+    "headings": 7,
+    "title": "How we hunt \u2014 method before claims \u2014 Unbolt Inc.",
+    "words": 803
+  },
+  "/ios/research/index.html": {
+    "headings": 7,
+    "title": "Our findings \u2014 rootful on 16.7.14/A11, and what signing actually enforces \u2014 Unbolt Inc.",
+    "words": 571
+  },
+  "/ios/signing/index.html": {
+    "headings": 8,
+    "title": "Signed, unsigned and blobs \u2014 what the Signing column means \u2014 Unbolt Inc.",
+    "words": 856
+  },
+  "/ios/surface/index.html": {
+    "headings": 5,
+    "title": "Kernel attack surface \u2014 the UserClient inventory \u2014 Unbolt Inc.",
+    "words": 510
+  },
+  "/journeys/design-packs/index.html": {
+    "headings": 12,
+    "title": "Design Packs \u2014 a studio for the Unbolt suite",
+    "words": 678
+  },
+  "/journeys/index.html": {
+    "headings": 5,
+    "title": "Journeys \u2014 Unbolt Inc.",
+    "words": 239
+  },
+  "/methods/apatch/index.html": {
+    "headings": 5,
+    "title": "APatch \u2014 Unbolt Inc.",
+    "words": 362
+  },
+  "/methods/index.html": {
+    "headings": 5,
+    "title": "Rooting: Unbolt Inc.",
+    "words": 954
+  },
+  "/methods/kernelsu/index.html": {
+    "headings": 5,
+    "title": "KernelSU \u2014 Unbolt Inc.",
+    "words": 423
+  },
+  "/methods/magisk/index.html": {
+    "headings": 5,
+    "title": "Magisk \u2014 Unbolt Inc.",
+    "words": 438
+  },
+  "/methods/temp-root/index.html": {
+    "headings": 5,
+    "title": "Per-boot root \u2014 Unbolt Inc.",
+    "words": 421
+  },
+  "/nethunter/index.html": {
+    "headings": 8,
+    "title": "Unbolt NetHunter \u2014 Fold 6 field console | Unbolt Inc.",
+    "words": 492
+  },
+  "/offline/index.html": {
+    "headings": 2,
+    "title": "Offline \u2014 Unbolt Inc.",
+    "words": 203
+  },
+  "/packs/index.html": {
+    "headings": 7,
+    "title": "Design packs \u2014 Unbolt Inc.",
+    "words": 400
+  },
+  "/playground/index.html": {
+    "headings": 5,
+    "title": "Playground \u2014 Unbolt Hub",
+    "words": 335
+  },
+  "/privacy/index.html": {
+    "headings": 7,
+    "title": "Privacy \u2014 Unbolt Inc.",
+    "words": 380
+  },
+  "/programs/index.html": {
+    "headings": 6,
+    "title": "Desktop Programs \u2014 Unbolt Inc.",
+    "words": 425
+  },
+  "/rabbit-r1/index.html": {
+    "headings": 9,
+    "title": "Rabbit R1 \u2014 TWRP, root and what it runs | Unbolt Inc.",
+    "words": 699
+  },
+  "/research/bootchain-map.html": {
+    "headings": 7,
+    "title": "Boot chain map \u2014 Unbolt Inc.",
+    "words": 742
+  },
+  "/research/cve-2026-21155.html": {
+    "headings": 7,
+    "title": "CVE-2026-21155 \u2014 Samsung bootloader OOB write \u2014 Unbolt Inc.",
+    "words": 479
+  },
+  "/research/cve-24088-24090-verdict.html": {
+    "headings": 6,
+    "title": "Cve 24088 24090 verdict \u2014 Unbolt Inc.",
+    "words": 1078
+  },
+  "/research/cve-landscape.html": {
+    "headings": 13,
+    "title": "Cve landscape \u2014 Unbolt Inc.",
+    "words": 892
+  },
+  "/research/cve-tracker.html": {
+    "headings": 4,
+    "title": "Cve watchlist \u2014 Unbolt Inc.",
+    "words": 629
+  },
+  "/research/decompile-toolchain.html": {
+    "headings": 7,
+    "title": "Decompile toolchain notes \u2014 Unbolt Inc.",
+    "words": 489
+  },
+  "/research/edl-loader-key-wall.html": {
+    "headings": 11,
+    "title": "EDL loader key wall \u2014 why public firehose files are refused \u2014 Unbolt Inc.",
+    "words": 1240
+  },
+  "/research/fus-protocol.html": {
+    "headings": 5,
+    "title": "Fus firmware protocol \u2014 Unbolt Inc.",
+    "words": 416
+  },
+  "/research/iccc-tz.html": {
+    "headings": 17,
+    "title": "Iccc / tz_iccc tz write primitive \u2014 Unbolt Inc.",
+    "words": 1236
+  },
+  "/research/index.html": {
+    "headings": 7,
+    "title": "Research: Unbolt Inc.",
+    "words": 390
+  },
+  "/research/kernel-root.html": {
+    "headings": 8,
+    "title": "Kernel root (kernelsu) \u2014 Unbolt Inc.",
+    "words": 1436
+  },
+  "/research/kg-prenormal.html": {
+    "headings": 6,
+    "title": "Knox guard behaviour \u2014 Unbolt Inc.",
+    "words": 505
+  },
+  "/research/mink-chain.html": {
+    "headings": 8,
+    "title": "The mink chain - secure-world door \u2014 Unbolt Inc.",
+    "words": 641
+  },
+  "/research/oem-unlock-gate-stack.html": {
+    "headings": 13,
+    "title": "Oem-unlock gate anatomy \u2014 Unbolt Inc.",
+    "words": 2049
+  },
+  "/research/oem-unlock-verdict.html": {
+    "headings": 9,
+    "title": "Oem-unlock verdict \u2014 Unbolt Inc.",
+    "words": 1468
+  },
+  "/research/temp-root-persistence.html": {
+    "headings": 6,
+    "title": "Temp-root persistence patterns \u2014 Unbolt Inc.",
+    "words": 619
+  },
+  "/research/temp-root.html": {
+    "headings": 7,
+    "title": "Temp root recipe \u2014 Unbolt Inc.",
+    "words": 664
+  },
+  "/research/track-a-bl-history.html": {
+    "headings": 4,
+    "title": "Track a \u2014 bootloader unlock \u2014 Unbolt Inc.",
+    "words": 510
+  },
+  "/research/track-b-root-history.html": {
+    "headings": 5,
+    "title": "Track B \u2014 root history \u2014 Unbolt Inc.",
+    "words": 582
+  },
+  "/research/track-c-orbit.html": {
+    "headings": 5,
+    "title": "Track c \u2014 orbit downloader \u2014 Unbolt Inc.",
+    "words": 405
+  },
+  "/research/uefi-config.html": {
+    "headings": 5,
+    "title": "Uefi platform config \u2014 Unbolt Inc.",
+    "words": 639
+  },
+  "/research/vb-protocol-poc.html": {
+    "headings": 7,
+    "title": "Vb protocol + gbl-class attack \u2014 Unbolt Inc.",
+    "words": 629
+  },
+  "/root-payloads/index.html": {
+    "headings": 10,
+    "title": "Root payload library \u2014 public late-load root payloads, any Android \u2014 Unbolt Inc.",
+    "words": 2138
+  },
+  "/root-tips/f956b-usb-audio-qmi/index.html": {
+    "headings": 11,
+    "title": "USB-C car audio silent \u2014 missing Samsung QMI helper \u2014 Unbolt Inc.",
+    "words": 1054
+  },
+  "/root-tips/index.html": {
+    "headings": 18,
+    "title": "Root tips \u2014 Zygisk Next + LSPosed on late-load root \u2014 Unbolt Inc.",
+    "words": 1674
+  },
+  "/search/index.html": {
+    "headings": 2,
+    "title": "Search \u2014 Unbolt Inc.",
+    "words": 238
+  },
+  "/security/index.html": {
+    "headings": 9,
+    "title": "Security \u2014 Unbolt Inc.",
+    "words": 540
+  },
+  "/start/index.html": {
+    "headings": 6,
+    "title": "More \u2014 Unbolt Inc.",
+    "words": 341
+  },
+  "/status/index.html": {
+    "headings": 5,
+    "title": "Unlock status \u2014 Samsung Fold 6 (SM-F956B) \u2014 Unbolt Inc.",
+    "words": 506
+  },
+  "/stemcell/index.html": {
+    "headings": 13,
+    "title": "stemcell \u2014 music search, stems and analysis | Unbolt Inc.",
+    "words": 616
+  },
+  "/terms/index.html": {
+    "headings": 7,
+    "title": "Terms &amp; disclaimer \u2014 Unbolt Inc.",
+    "words": 344
+  },
+  "/tools/index.html": {
+    "headings": 4,
+    "title": "Tools \u2014 Unbolt Inc.",
+    "words": 218
+  },
+  "/tools/orbit/index.html": {
+    "headings": 15,
+    "title": "Orbit \u2014 Unbolt Inc.",
+    "words": 749
+  },
+  "/tools/polyqon/index.html": {
+    "headings": 15,
+    "title": "PolyQon \u2014 Unbolt Inc.",
+    "words": 1443
+  },
+  "/tools/unbolt-home/index.html": {
+    "headings": 10,
+    "title": "Unbolt Home \u2014 Unbolt Inc.",
+    "words": 990
+  },
+  "/troubleshoot/index.html": {
+    "headings": 2,
+    "title": "Troubleshooting \u2014 Unbolt Inc.",
+    "words": 679
+  },
+  "/unbolt/repo/index.html": {
+    "headings": 2,
+    "title": "Unbolt module repo \u2014 Unbolt Inc.",
+    "words": 182
+  }
 }

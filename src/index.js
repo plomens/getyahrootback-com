@@ -383,6 +383,8 @@ var DL_FAMILIES = [
   ["unbolt-home", /^unbolt[-_]?home/i],
   ["unbolt-hub", /^(?:unbolt[-_]?hub|hub-qt_|hub_)/i],
   ["unbolt-manager", /^unbolt[-_]?manager/i],
+  ["unbolt-dev", /^unbolt[-_]?dev/i],
+  ["unpaq", /^com\.unbolt\.unpaq/i],
   ["rootforge", /^rootforge/i],
   ["orbit", /^orbit/i]
 ];

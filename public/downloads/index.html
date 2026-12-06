@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html data-theme="polyqon" lang="en">
+<html data-section="downloads" data-theme="polyqon" lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
     <title>Downloads — Unbolt Inc.</title>
     <meta name="description" content="Free, open-source Android and desktop tools by Unbolt Inc. — Unbolt Home, PolyQon, Unbolt Hub, Unbolt Manager, RootForge and Orbit. GPL-3.0, no ads, no telemetry.">
     <meta property="og:title" content="Downloads — Unbolt Inc.">
@@ -13,14 +13,16 @@
     <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="/assets/style.css?v=96c47212">
+    <link rel="stylesheet" href="/assets/style.css?v=3b1296b5">
+    <link rel="stylesheet" href="/assets/light.css?v=368a7e3d" media="not all" data-unbolt-light="1">
+    <script src="/assets/theme.js?v=4fdab31e"></script>
     <link rel="stylesheet" href="/assets/perf.css?v=412aa4ec">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <meta name="theme-color" content="#0d1219">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="canonical" href="https://www.getyahrootback.com/downloads/">
     <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
   </head>
   <body>
@@ -61,7 +63,6 @@
   <div class="dock-sub" id="dock-projects-sub" role="navigation" aria-label="Projects" hidden>
     <a href="/fold6/">Fold 6</a>
     <a href="/rabbit-r1/">Rabbit R1</a>
-    <a href="/r1-journey/">R1 journey</a>
     <a href="/nethunter/">NetHunter</a>
     <a href="/stemcell/">Stemcell</a>
     <a href="/packs/">Design packs</a>
@@ -237,6 +238,38 @@
             <details class="dl-verify"><summary>Verify this download</summary><p class="muted small">Compare with the file you got. Nothing is uploaded.</p><dl class="dl-meta dl-hashes"><div><dt>UnboltManager-1.1.96-release.apk</dt><dd><code>4f4125443e804f2bd8f92377a31dbd9e9caeb335746e61b73798f611968156f9</code><span class="dl-vsize">5.5 MB</span></dd></div></dl><p class="muted small">Linux <code>sha256sum file</code> · Windows <code>certutil -hashfile file SHA256</code> · macOS <code>shasum -a 256 file</code>. All hashes: <a href="/downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p></details>
             <p class="dl-fineprint">Android 8+ (min SDK 26) · phone · GPL-3.0</p>
           </article>
+          <article class="dl-card dl-card--dev" data-platforms="android">
+            
+            <div class="dl-card-head">
+              <h3 class="dl-name">Unbolt Dev</h3>
+            </div>
+            <p class="dl-kind">Android dev toolkit</p>
+            
+            
+            <p class="dl-lead">Builder lab for suite icons, widgets, workspaces and themes. Beta.</p>
+            <ul class="dl-chips"><li>icons</li><li>widgets</li><li>themes</li></ul>
+            <ul class="dl-features"><li>Build and preview suite icons, widgets, workspaces and themes.</li><li>Author and export theme packs for PolyQon and Unbolt Home.</li><li>Beta: internal builder lab, published for authorised nodes.</li></ul>
+            
+            <div class="dl-cta"><a class="btn dl-os" href="/downloads/UnboltDev-1.2.10-release.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10a5 5 0 0 1 10 0v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M9 6 7.7 3.4M15 6l1.3-2.6M10 13.5h.01M14 13.5h.01"/></svg><span>Android</span><b>v1.2.10</b></a></div>
+            <details class="dl-verify"><summary>Verify this download</summary><p class="muted small">Compare with the file you got. Nothing is uploaded.</p><dl class="dl-meta dl-hashes"><div><dt>UnboltDev-1.2.10-release.apk</dt><dd><code>15bec497b82c1ecae05644b0fbbfd252dc708e28d77995d2201a77b7146732e6</code><span class="dl-vsize">2.8 MB</span></dd></div></dl><p class="muted small">Linux <code>sha256sum file</code> · Windows <code>certutil -hashfile file SHA256</code> · macOS <code>shasum -a 256 file</code>. All hashes: <a href="/downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p></details>
+            <p class="dl-fineprint">Android 11+ (min SDK 31) · GPL-3.0-or-later</p>
+          </article>
+          <article class="dl-card dl-card--unpaq" data-platforms="android">
+            
+            <div class="dl-card-head">
+              <h3 class="dl-name">Unpaq</h3>
+            </div>
+            <p class="dl-kind">Android unpacker</p>
+            
+            
+            <p class="dl-lead">Unpack and patch One UI packages without a full decompile.</p>
+            <ul class="dl-chips"><li>unpack</li><li>patch</li><li>one ui</li></ul>
+            <ul class="dl-features"><li>Unpack One UI APKs and resources for inspection.</li><li>Patch and repack with signature verification.</li><li>Ships with the family certificate; verify with apksigner.</li></ul>
+            
+            <div class="dl-cta"><a class="btn dl-os" href="/downloads/com.unbolt.unpaq-0.1.24.apk" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10a5 5 0 0 1 10 0v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M9 6 7.7 3.4M15 6l1.3-2.6M10 13.5h.01M14 13.5h.01"/></svg><span>Android</span><b>v0.1.24</b></a></div>
+            <details class="dl-verify"><summary>Verify this download</summary><p class="muted small">Compare with the file you got. Nothing is uploaded.</p><dl class="dl-meta dl-hashes"><div><dt>com.unbolt.unpaq-0.1.24.apk</dt><dd><code>46ab4db4cbf70c74fed732922b0b12983c3b8dfed037b62263dc56e99cdd3113</code><span class="dl-vsize">1.5 MB</span></dd></div></dl><p class="muted small">Linux <code>sha256sum file</code> · Windows <code>certutil -hashfile file SHA256</code> · macOS <code>shasum -a 256 file</code>. All hashes: <a href="/downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>.</p></details>
+            <p class="dl-fineprint">Android 8+ (min SDK 26) · GPL-3.0-or-later</p>
+          </article>
 </div>
 
         <h2 class="sec-title" id="desktop">desktop<span class="anchor-alias" id="pc" aria-hidden="true"></span></h2>
@@ -305,11 +338,12 @@
         </div>
         <p class="muted small">Tested on Ubuntu 26.04 and Windows 11. Cloud-tested on TestingBot (Android 13–17). macOS: run the desktop tools from source or via Wine — there is no native macOS build yet.</p>
 
-        <p class="muted small">This page is generated from <a href="/assets/versions.json"><code>/assets/versions.json</code></a> on 05 Dec 2026; versions appear only on the download buttons so they can never disagree with the files.</p>
+        <p class="muted small">This page is generated from <a href="/assets/versions.json"><code>/assets/versions.json</code></a> on 06 Dec 2026; versions appear only on the download buttons so they can never disagree with the files.</p>
       </article>
       <section class="content dl-tested" id="tested" aria-labelledby="tested-title">
         <h2 id="tested-title">Tested on</h2>
         <p class="muted small">Builds are installed and launched before being offered here. Only listed platforms are claimed.</p>
+        <div class="m-table-wrap">
         <table class="dl-table">
           <thead><tr><th>Platform</th><th>Version</th><th>Where</th><th>Result</th></tr></thead>
           <tbody>
@@ -321,6 +355,7 @@
             <tr><td>Android</td><td>API 37 target</td><td>Compiled and installed (Hub, PolyQon)</td><td>Target set; platform 37 lint model not yet published</td></tr>
           </tbody>
         </table>
+        </div>
         <p class="muted small">Known limits at very narrow widths (291 dp): nav labels truncate in Hub and Manager, and PolyQon’s bottom action row can sit under the navigation bar. The Xposed module needs LSPosed or Vector and root; tested on One UI 8.5 with Vector, scopes SystemUI and the launcher.</p>
       </section>
     </main>
@@ -350,7 +385,7 @@
         </div>
       </div>
     </footer>
-    <script src="/assets/site.js?v=b86e1ab3" defer></script>
+    <script src="/assets/site.js?v=0e8dfb65" defer></script>
     <script src="/assets/downloads.js?v=483c8149" defer></script>
     <script src="/assets/lightbox.js?v=1" defer></script>
   </body>

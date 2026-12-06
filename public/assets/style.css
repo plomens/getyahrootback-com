@@ -78,6 +78,8 @@ a:hover { color: #9cc7ff; }
 .logo {
   font: 600 15px var(--mono); color: var(--text); letter-spacing: 0.2px;
   white-space: nowrap;
+  flex: 0 0 auto;
+  min-width: max-content;
 }
 .logo:hover { color: var(--page-accent); }
 .logo-prompt { color: var(--page-accent); }
@@ -1453,8 +1455,11 @@ a.method-card { display: block; color: inherit; text-decoration: none; }
 .m-ups li::marker { color: var(--green); content: "✓ "; }
 .m-downs li::marker { color: var(--lava, #ff4500); content: "✗ "; }
 .m-for { font-size: 12.8px; color: var(--text); margin: 0; line-height: 1.6; }
-.m-table-wrap { overflow-x: auto; margin: 16px 0 24px; }
+.m-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 16px 0 24px; max-width: 100%; }
 .m-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+@media (max-width: 720px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+}
 .m-table th {
   font: 700 11px var(--mono);
   text-transform: uppercase;
@@ -3224,8 +3229,9 @@ body { padding-bottom: 88px; }
 .reveal { filter: blur(5px); }
 .is-revealed { filter: none; }
 
-/* topbar: keep live chip close to brand, not pushed to far edge */
-.live { margin-left: 10px; }
+/* topbar chip spacing only — the rail foot centres its pill, so it must not
+   inherit this margin (that was the 4px off-centre bug). */
+.topbar .live { margin-left: 10px; }
 
 @media (prefers-reduced-motion: reduce) {
   .hero-orb, .term-glow::before, .aurora-particles::before,
@@ -4628,7 +4634,7 @@ input[type="checkbox"]:focus-visible { outline: 2px solid var(--page-accent); ou
 
   .dock .rail-foot {
     display: flex;
-    margin-top: auto; display: flex; align-items: center; gap: 7px;
+    margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 7px;
     padding: 14px 12px 2px; border-top: 1px solid var(--border);
     font: 600 10px var(--mono); letter-spacing: .08em; color: var(--faint);
   }
@@ -5878,7 +5884,6 @@ html[data-section][data-theme] {
     width: 7px; height: 7px; border-radius: 50%; background: var(--green);
   }
   .rail-foot .rail-ver { margin-left: auto; color: var(--dim); font-variant-numeric: tabular-nums; }
-  .rail-foot .live { position: absolute; left: 50%; transform: translateX(-50%); }
 
   .ach-toasts { bottom: 18px; }
 }
@@ -7458,8 +7463,11 @@ body::after {
   body::after { animation: none !important; }
 }
 
-/* paint the ambient gradient on the body itself (guaranteed above the canvas) */
-body {
+/* paint the ambient gradient on the body itself (guaranteed above the canvas).
+   The !important dark canvas must not reach the light skins: Paper (and the
+   paper/light themes) declare dark text, so an unconditional dark background
+   here rendered them dark-on-dark. Scoped to non-light skins. */
+html:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) body {
   background:
     radial-gradient(62% 46% at 8% -8%, rgba(91, 140, 255, .22), transparent 64%),
     radial-gradient(48% 40% at 96% 2%, rgba(167, 139, 250, .16), transparent 66%),
@@ -7469,7 +7477,9 @@ body {
   background-attachment: fixed;
   background-repeat: no-repeat;
 }
-html { background: #0b0f14 !important; }
+html:not([data-skin="paper"]):not([data-theme="paper"]):not([data-theme="light"]) {
+  background: #0b0f14 !important;
+}
 body::before, body::after { display: none !important; }
 
 /* Q1277: floating side rail — a little wider, about half the viewport tall */
@@ -7785,7 +7795,7 @@ html[data-section="nethunter"] .content figure img {
 }
 .topbar-search::placeholder { color: var(--dim); }
 .topbar-search:focus { border-color: var(--page-accent); box-shadow: 0 0 0 3px var(--page-accent-soft); }
-@media (max-width: 720px) { .topbar-search { width: 120px; max-width: 34vw; font-size: 12px; padding-left: 30px; background-position: 8px center; } }
+@media (max-width: 720px) { .topbar-search { width: auto; min-width: 0; flex: 1 1 72px; max-width: 34vw; font-size: 12px; padding-left: 30px; background-position: 8px center; } }
 .cmd-btn:hover { color: var(--page-accent); border-color: var(--page-accent); }
 
 /* top bar: push pallet circle + streak box to the right */

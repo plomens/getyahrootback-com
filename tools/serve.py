@@ -75,7 +75,6 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 self.wfile.write(body)
             return
         if raw == "/__downloads__":
-            import json as _j
             dl_path = Path("/tmp/dl.json")
             if dl_path.is_file():
                 body = dl_path.read_bytes()

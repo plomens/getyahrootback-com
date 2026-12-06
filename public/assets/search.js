@@ -53,7 +53,7 @@
     devices: ["devices"],
     guides: ["methods", "root-payloads", "root-tips", "firmware", "edl", "adb", "troubleshoot", "glossary", "ios"],
     downloads: ["downloads", "apks", "programs", "tools"],
-    projects: ["fold6", "nethunter", "rabbit-r1", "r1-journey", "stemcell", "crucible", "packs", "journeys"],
+    projects: ["fold6", "nethunter", "rabbit-r1", "stemcell", "crucible", "packs", "journeys"],
     research: ["research", "evidence", "breakthroughs", "cves", "playground"],
     community: ["community", "credits", "donate", "corrections"],
     about: ["about", "security", "privacy", "terms", "status", "search", "start", "offline", "unbolt", "home"]

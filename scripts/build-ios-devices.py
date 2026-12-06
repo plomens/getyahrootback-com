@@ -20,7 +20,6 @@ import importlib.util
 import json
 import pathlib
 import re
-import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "ios" / "devices"

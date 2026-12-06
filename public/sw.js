@@ -1,7 +1,7 @@
 // Offline-first service worker: network-first for pages and assets, cache
 // fallback when the network is unavailable. No third-party requests, no
 // background sync, no push.
-const CACHE = "unbolt-v32";
+const CACHE = "unbolt-v34";
 const CORE = ["/offline/", "/assets/style.css", "/assets/site.js", "/assets/achievements.js?v=8",
                "/assets/achievements.css?v=8", "/assets/icon-192.png", "/manifest.webmanifest"];
 

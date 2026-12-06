@@ -563,7 +563,7 @@
 
     var foot = document.createElement("div");
     foot.className = "rail-foot";
-    foot.innerHTML = '<span class="live">live<span class="led led-g"></span><span class="led led-b"></span></span>';
+    foot.innerHTML = '<span class="live">live<span class="led led-g"></span></span>';
     dock.appendChild(foot);
 
     var promo = document.createElement("a");
@@ -612,7 +612,7 @@
       devices: /^\/devices(\/|$)/,
       guides: /^\/(methods|root-payloads|root-tips|firmware|adb|troubleshoot|glossary|ios)(\/|$)/,
       downloads: /^\/(downloads|apks|programs|tools|edl)(\/|$)/,
-      projects: /^\/(fold6|nethunter|rabbit-r1|r1-journey|stemcell|packs|journeys|status)(\/|$)/,
+      projects: /^\/(fold6|nethunter|rabbit-r1|stemcell|packs|journeys|status)(\/|$)/,
       crucible: /^\/crucible(\/|$)/,
       search: /^\/search(\/|$)/,
       research: /^\/(research|evidence|breakthroughs|cves|playground)(\/|$)/,
@@ -673,10 +673,14 @@
     if (railMQ.matches) openDrawer(false);
   });
 
-  // close drawer on route change (link click)
+  // close drawer on route change (link click). Submenu parents must not close the
+  // drawer: they toggle their panel in place, otherwise their children (Android
+  // apps, Desktop programs, Devices wiki, Root methods, ...) are unreachable on
+  // phones — the parent tap closed the drawer before the submenu could open.
   dock.addEventListener("click", function (e) {
     var link = e.target.closest ? e.target.closest("a") : null;
     if (!link) return;
+    if (link.hasAttribute("data-submenu")) return;
     if (!railMQ.matches) openDrawer(false);
   });
 })();

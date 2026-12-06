@@ -22,7 +22,6 @@ MANIFEST = PUBLIC / "assets" / "versions.json"
 
 
 def asset_token(name):
-    import hashlib
     return hashlib.sha256((PUBLIC / "assets" / name).read_bytes()).hexdigest()[:8]
 OUT = PUBLIC / "downloads" / "index.html"
 
@@ -124,6 +123,32 @@ COPY = {
         "App Control, a WebUI sandbox and a full activity log."
     ],
     },
+    "unbolt-dev": {
+        "name": "Unbolt Dev",
+        "kind": "Android dev toolkit",
+        "pitch": "Builder lab for suite icons, widgets, workspaces and themes. Beta.",
+        "chips": ["icons", "widgets", "themes"],
+        "android": "Android 11+ (min SDK 31)",
+        "licence": "GPL-3.0-or-later",
+        "features": [
+        "Build and preview suite icons, widgets, workspaces and themes.",
+        "Author and export theme packs for PolyQon and Unbolt Home.",
+        "Beta: internal builder lab, published for authorised nodes."
+    ],
+    },
+    "unpaq": {
+        "name": "Unpaq",
+        "kind": "Android unpacker",
+        "pitch": "Unpack and patch One UI packages without a full decompile.",
+        "chips": ["unpack", "patch", "one ui"],
+        "android": "Android 8+ (min SDK 26)",
+        "licence": "GPL-3.0-or-later",
+        "features": [
+        "Unpack One UI APKs and resources for inspection.",
+        "Patch and repack with signature verification.",
+        "Ships with the family certificate; verify with apksigner."
+    ],
+    },
     "rootforge": {
         "name": "RootForge",
         "kind": "Desktop · Linux and Windows",
@@ -152,7 +177,7 @@ COPY = {
     },
 }
 
-ORDER_ANDROID = ["unbolt-home", "polyqon", "unbolt-hub", "unbolt-manager"]
+ORDER_ANDROID = ["unbolt-home", "polyqon", "unbolt-hub", "unbolt-manager", "unbolt-dev", "unpaq"]
 ORDER_DESKTOP = ["rootforge", "orbit"]
 
 ICON = {
@@ -340,7 +365,7 @@ def card(key: str, featured: bool = False) -> str:
                      + "".join(frame(src, cap) for src, cap in copy["shots"])
                      + "</div>")
     elif copy.get("shot") and copy.get("shot2"):
-        shot_html = (f'<div class="dl-shots">'
+        shot_html = ('<div class="dl-shots">'
                      + frame(copy["shot"], copy["name"] + " screenshot 1")
                      + frame(copy["shot2"], copy["name"] + " screenshot 2")
                      + "</div>")
@@ -459,6 +484,8 @@ def main() -> None:
           f"(release block pulled)")
 
     page = page.replace("__STYLE__", asset_token("style.css"))
+    page = page.replace("__LIGHT__", asset_token("light.css"))
+    page = page.replace("__THEME__", asset_token("theme.js"))
     page = page.replace("__PERF__", asset_token("perf.css"))
     page = page.replace("__SITE__", asset_token("site.js"))
     page = page.replace("__DL__", asset_token("downloads.js"))
@@ -467,11 +494,11 @@ def main() -> None:
 
 
 TEMPLATE = """<!DOCTYPE html>
-<html data-theme="polyqon" lang="en">
+<html data-section="downloads" data-theme="polyqon" lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self' https://static.cloudflareinsights.com; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; worker-src 'self'; img-src 'self' data:; manifest-src 'self'; connect-src 'self' https://cloudflareinsights.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; form-action 'self'">
     <title>Downloads — Unbolt Inc.</title>
     <meta name="description" content="Free, open-source Android and desktop tools by Unbolt Inc. — Unbolt Home, PolyQon, Unbolt Hub, Unbolt Manager, RootForge and Orbit. GPL-3.0, no ads, no telemetry.">
     <meta property="og:title" content="Downloads — Unbolt Inc.">
@@ -482,13 +509,15 @@ TEMPLATE = """<!DOCTYPE html>
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="/assets/style.css?v=__STYLE__">
+    <link rel="stylesheet" href="/assets/light.css?v=__LIGHT__" media="not all" data-unbolt-light="1">
+    <script src="/assets/theme.js?v=__THEME__"></script>
     <link rel="stylesheet" href="/assets/perf.css?v=__PERF__">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <meta name="theme-color" content="#0d1219">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="canonical" href="https://www.getyahrootback.com/downloads/">
     <link rel="alternate" type="application/atom+xml" title="Unbolt — updates" href="/feed.xml">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
   </head>
   <body>
@@ -529,7 +558,6 @@ TEMPLATE = """<!DOCTYPE html>
   <div class="dock-sub" id="dock-projects-sub" role="navigation" aria-label="Projects" hidden>
     <a href="/fold6/">Fold 6</a>
     <a href="/rabbit-r1/">Rabbit R1</a>
-    <a href="/r1-journey/">R1 journey</a>
     <a href="/nethunter/">NetHunter</a>
     <a href="/stemcell/">Stemcell</a>
     <a href="/packs/">Design packs</a>

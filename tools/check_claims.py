@@ -23,10 +23,10 @@ expected = {
 }
 # phrases the copy uses, with the number they must carry
 CLAIMS = [
-    (rf"(\d+) device pages", "device pages"),
-    (rf"(\d+) official-verified", "official-verified"),
-    (rf"(\d+) devices are officially verified", "official-verified"),
-    (rf"(\d+) stubs", "stubs"),
+    (r"(\d+) device pages", "device pages"),
+    (r"(\d+) official-verified", "official-verified"),
+    (r"(\d+) devices are officially verified", "official-verified"),
+    (r"(\d+) stubs", "stubs"),
 ]
 bad = []
 for p in PUBLIC.rglob("*.html"):

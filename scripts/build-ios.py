@@ -55,7 +55,6 @@ def dock(active: str) -> str:
 
 
 def page(slug: str, title: str, desc: str, body: str, canon: str) -> str:
-    depth = "../" if slug else ""
     return f"""<!DOCTYPE html>
 <html data-theme="ios" lang="en">
   <head>
