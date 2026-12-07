@@ -14,7 +14,7 @@
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://www.getyahrootback.com/social/">
-    <link rel="stylesheet" href="../assets/style.css?v=a037e480">
+    <link rel="stylesheet" href="../assets/style.css?v=3c07e687">
   <link rel="stylesheet" href="/assets/light.css?v=1f88f539" media="not all" data-unbolt-light="1">
   <script src="/assets/theme.js?v=4fdab31e"></script>
     <link rel="icon" type="image/png" href="../assets/favicon.png">
@@ -24,7 +24,7 @@
     <link rel="alternate" type="application/atom+xml" title="Unbolt — releases" href="/releases.xml">
       <meta name="color-scheme" content="dark">
     <link rel="apple-touch-icon" href="/assets/icon-192.png">
-    <link rel="stylesheet" href="/assets/perf.css?v=7fd8da1582">
+    <link rel="stylesheet" href="/assets/perf.css?v=1addabeaa2">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -78,7 +78,6 @@
 <a href="/playground/">Playground</a>
 </div>
 <div class="rail-sec" aria-hidden="true">Connect</div>
-<a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
 <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><span class="dock-label">Search</span></a>
 <a data-dock="more" data-submenu="more" aria-haspopup="true" aria-controls="dock-more-sub" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg><span class="dock-label">About</span></a>
 <div class="dock-sub" id="dock-more-sub" role="navigation" aria-label="About" hidden>
@@ -97,18 +96,51 @@
       <article class="content">
         <nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span><span>social</span></nav>
         <h1>Social</h1>
-        <p class="muted">One page, four places. Bug reports, device reports and build talk all land in one of these.</p>
+        <p class="muted">Every Unbolt account on one page. Need an answer rather than a thread? Use <a href="/support/">Support</a>.</p>
 
-        <h2 class="sec-title" id="where">Where we are</h2>
+        <div class="method-grid">
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Reddit</span><span class="method-chip blue">discussion</span></div>
+            <p class="method-what">Short posts, quick questions and screenshots. Fastest place to be told "that build is the wrong one".</p>
+            <a class="method-chip blue" href="https://www.reddit.com/user/getbacktoyahroots/" rel="me">u/getbacktoyahroots →</a>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">XDA</span><span class="method-chip blue">forum</span></div>
+            <p class="method-what">Long-form threads: Fold 6 boot chain, bit-4 <code>abl</code> findings, teardown notes.</p>
+            <a class="method-chip blue" href="https://xdaforums.com/m/getbacktoyahroots.13486237/" rel="me">XDA profile →</a>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">GitHub</span><span class="method-chip green">site</span></div>
+            <p class="method-what">This site's source, release mirrors and tooling.</p>
+            <a class="method-chip blue" href="https://github.com/plomens" rel="me">github.com/plomens →</a>
+          </div>
+          <div class="method-card">
+            <div class="method-head"><span class="method-name">Codeberg</span><span class="method-chip green">primary</span></div>
+            <p class="method-what">The canonical repo for every app: Home, Hub, Manager, PolyQon, Dev, Unpaq. Bug reports go here.</p>
+            <a class="method-chip blue" href="https://codeberg.org/getbacktoyahroots" rel="me">codeberg.org/getbacktoyahroots →</a>
+          </div>
+        </div>
+
+        <h2 class="sec-title" id="before">Before you post</h2>
         <ul>
-          <li><strong><a href="https://www.reddit.com/user/getbacktoyahroots/" rel="me">Reddit</a></strong> — u/getbacktoyahroots. Quick questions, screenshots and "does this work on my phone" threads.</li>
-          <li><strong><a href="https://xdaforums.com/m/getbacktoyahroots.13486237/" rel="me">XDA</a></strong> — the long-form side: boot-chain findings, bit-4 <code>abl</code> work, device-specific write-ups.</li>
-          <li><strong><a href="https://github.com/plomens" rel="me">GitHub</a></strong> — site source, issue tracker and the release mirrors.</li>
-          <li><strong><a href="https://codeberg.org/getbacktoyahroots" rel="me">Codeberg</a></strong> — the canonical source for every app in the suite (Home, Hub, Manager, PolyQon, Dev, Unpaq).</li>
+          <li><strong>Own device only.</strong> No help with a device that is not yours, and no bypass of someone else's lock.</li>
+          <li><strong>Bring the details.</strong> Model, build number, region, what you tried, the exact error or log.</li>
+          <li><strong>Credit sources.</strong> Link the original thread, commit or write-up you used.</li>
         </ul>
 
-        <h2 class="sec-title" id="direct">Direct</h2>
-        <p>Nothing to post publicly? <a href="/support/">Support</a> takes a message and attaches the device details for you. Bugs with an APK, a log or a screenshot are best on <a href="https://codeberg.org/getbacktoyahroots" rel="me">Codeberg</a>, where they can be tracked.</p>
+        <div class="wiki-banner" id="direct">
+          <h2 class="sec-title">Direct</h2>
+          <p class="wiki-sub">Nothing worth posting publicly? Support takes a message and the device details with it.</p>
+          <div class="dev-cta">
+            <a class="btn" href="/support/">Support</a>
+            <a class="btn ghost" href="mailto:support@getyahrootback.com">support@getyahrootback.com</a>
+          </div>
+        </div>
+
+        <section class="page-next" aria-label="Next">
+          <h2>Next</h2>
+          <p><a href="/support/">support</a> · <a href="/credits/">credits</a> · <a href="/donate/">donate</a></p>
+        </section>
       </article>
     </main>
 <footer class="footer">
