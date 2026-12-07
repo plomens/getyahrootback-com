@@ -3367,8 +3367,6 @@ hr { border: none; height: 1px; background: linear-gradient(90deg, transparent, 
 
 /* family tiles: corner sweep + sheen */
 .family-tile { position: relative; overflow: hidden; }
-/* real app icons in the Tools grid (owner, 2026-12-08) */
-.ft-icon { width: 44px; height: 44px; border-radius: 12px; object-fit: contain; display: block; }
 .family-tile::before {
   content: ""; position: absolute; top: -1px; right: -1px;
   width: 34px; height: 34px; pointer-events: none; opacity: .45;
