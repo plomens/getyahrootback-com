@@ -1306,9 +1306,6 @@ var index_default = {
       var to = DEVICE_SLUG_REDIRECTS[seg];
       if (to) return redirectResponse(new URL("/devices/" + to + "/", url.origin).href);
     }
-    if (url.pathname === "/tools/" || url.pathname === "/tools") {
-      return redirectResponse(new URL("/downloads/", url.origin).href);
-    }
     if (url.pathname === "/showcase" || url.pathname === "/showcase/") {
       return redirectResponse(new URL("/downloads/", url.origin).href);
     }

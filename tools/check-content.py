@@ -45,6 +45,11 @@ def main() -> int:
     bad = 0
     for rel, old in base.items():
         cur = now.get(rel)
+        # A page that exists only to redirect (folded into another page) has no
+        # content of its own; compare it on existence, not on word count.
+        page = PUB / rel.lstrip("/")
+        if page.exists() and 'http-equiv="refresh"' in page.read_text(errors="ignore"):
+            continue
         if cur is None:
             print(f"MISSING {rel}")
             bad += 1
