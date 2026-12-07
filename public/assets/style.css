@@ -7977,3 +7977,145 @@ details.gloss summary::after { color: var(--blue); }
 @media (min-width: 1000px) {
   .dock a.rail-promo { margin-top: auto; }
 }
+
+/* ---------------------------------------------------------------- shell lock */
+/* The top bar and the rail must look the same on every page. Section themes may
+   change colour, never geometry: a page that grows an extra toolbar action used
+   to change the bar's height, and a scrollbar used to shift the content. */
+html { scrollbar-gutter: stable; }
+.topbar { min-height: 107px; }
+@media (min-width: 1000px) {
+  .topbar { min-height: 79px; }
+}
+@media (max-width: 999px) {
+  /* One shape for the small-screen nav: a bottom bar, never a full-height rail. */
+  .dock {
+    position: fixed; inset: auto 10px 10px 10px; height: auto; width: auto;
+    flex-direction: row; align-items: center; justify-content: space-between;
+    border-radius: 18px; border: 1px solid var(--border); padding: 6px;
+  }
+  .dock .rail-brand, .dock .dock-sec, .dock .rail-foot { display: none; }
+  body { padding-left: 0 !important; }
+}
+
+/* Root hub: the three former pages are one page now, so the on-page nav is a
+   chip row that sticks under the bar instead of three separate tabs. */
+.root-hub-nav {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 22px;
+  position: sticky; top: 84px; z-index: 20;
+  padding: 8px; border: 1px solid var(--border); border-radius: 14px;
+  background: color-mix(in srgb, var(--panel) 92%, transparent);
+  backdrop-filter: blur(10px);
+}
+.root-hub-nav a {
+  font: 700 11px var(--mono); letter-spacing: .12em; text-transform: uppercase;
+  padding: 8px 14px; border-radius: 999px; text-decoration: none;
+  color: var(--dim); border: 1px solid var(--border);
+}
+.root-hub-nav a:hover, .root-hub-nav a:focus-visible {
+  color: var(--page-accent); border-color: var(--page-accent);
+}
+.content section[id] { scroll-margin-top: 96px; }
+
+/* ------------------------------------------------------- card text wrapping */
+/* Long hashes, file names and SoC strings were breaking mid-word and pushing
+   cards sideways on phones. Wrap at the container, never at the viewport. */
+.m-table td, .m-table th, .dl-card, .dl-card * , .edl-find, .edl-find * {
+  overflow-wrap: anywhere; word-break: normal; hyphens: none; min-width: 0;
+}
+.dl-meta, .dl-hashes { min-width: 0; }
+.dl-meta dd, .dl-meta dt { overflow-wrap: anywhere; }
+.fhash code, .dl-hashes code, .m-note code { word-break: break-all; }
+.m-note { display: inline; overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  .dl-meta { grid-template-columns: 1fr; gap: 2px; }
+  .dl-meta dt { margin-top: 8px; }
+  .edl-find input { width: 100%; box-sizing: border-box; }
+  .m-table td { padding: 10px 12px; }
+}
+
+/* ------------------------------------------------------------ devices page */
+/* 292 devices × several links each reads as a wall. The page keeps its data but
+   shows one brand at a time, tighter rows, and the secondary meta on demand. */
+.brand-panel .device-row, .brand-panel li { line-height: 1.35; }
+.brand-panel a { text-underline-offset: 2px; }
+.brand-panel .device-grid, .brand-panel ul { gap: 6px; }
+@media (max-width: 900px) {
+  .brand-panel { font-size: 14px; }
+}
+/* Everything except the active brand panel stays out of the way. */
+.brand-panel[hidden] { display: none; }
+.brand-panel:not([hidden]) { display: block; }
+
+/* ============================================================= theme layer */
+/* One pass over the shared surface so pages stop reading as plain dark boxes.
+   Everything here uses the page's own accent, so sections keep their identity. */
+
+/* Section headings: accent kicker + hairline that fades out. */
+.content h2 {
+  position: relative;
+  padding-bottom: 10px;
+  letter-spacing: -.01em;
+}
+.content h2::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: linear-gradient(90deg,
+      color-mix(in srgb, var(--page-accent) 70%, transparent),
+      color-mix(in srgb, var(--page-accent) 12%, transparent) 45%, transparent);
+}
+
+/* Cards and panels: a wash instead of a flat fill, and a lift on hover. */
+.card, .tool-card, .method-card, .dl-card, .start-card, .pi-card, .news-banner, .wiki-banner {
+  background-image: linear-gradient(180deg,
+      color-mix(in srgb, var(--panel) 88%, var(--page-accent) 12%), var(--panel));
+  border-color: color-mix(in srgb, var(--border) 70%, var(--page-accent) 30%);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.card:hover, .tool-card:hover, .method-card:hover, .dl-card:hover, .start-card:hover, .pi-card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--page-accent) 55%, var(--border));
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .75);
+}
+
+/* Links inside body copy: accent with a soft underline that thickens on hover. */
+.content p a:not(.btn):not(.method-chip) {
+  color: color-mix(in srgb, var(--page-accent) 82%, var(--text));
+  text-decoration-color: color-mix(in srgb, var(--page-accent) 45%, transparent);
+  text-underline-offset: 3px;
+}
+.content p a:not(.btn):not(.method-chip):hover {
+  text-decoration-color: var(--page-accent);
+}
+
+/* Chips and tags pick up the accent edge instead of a hard grey line. */
+.tag, .method-chip {
+  border-color: color-mix(in srgb, var(--page-accent) 38%, var(--border));
+  transition: color .15s ease, border-color .15s ease, background .15s ease;
+}
+.tag:hover, .method-chip:hover {
+  color: var(--text);
+  border-color: var(--page-accent);
+}
+
+/* Tables sit on a wash with a sticky header once they scroll. */
+.m-table-wrap {
+  background: linear-gradient(180deg,
+      color-mix(in srgb, var(--panel) 92%, var(--page-accent) 8%), transparent 40%);
+}
+.m-table thead th { position: sticky; top: 0; z-index: 2;
+  background: color-mix(in srgb, var(--panel2) 92%, var(--page-accent) 8%);
+  backdrop-filter: blur(6px); }
+
+/* Hero: a little depth without a flat block. */
+.hero, .hero-banner, .page-hero {
+  background-image:
+    radial-gradient(60% 120% at 12% 0%, color-mix(in srgb, var(--page-accent) 18%, transparent), transparent 60%),
+    radial-gradient(50% 120% at 90% 100%, color-mix(in srgb, var(--page-accent-2) 14%, transparent), transparent 62%);
+}
+
+/* Focus is the same everywhere, on every surface. */
+:where(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--page-accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}

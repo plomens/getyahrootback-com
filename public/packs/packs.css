@@ -1,19 +1,59 @@
-/* Design pack shelf — additions only, the site's base UI is untouched. */
-.shelf { max-width: 880px; margin: 0 auto; padding: 22px 18px 96px; }
-.shelf h1 { font-size: 30px; margin: 10px 0 8px; letter-spacing: -.02em; }
+/* Design pack shelf — page-scoped styles. The site's base UI is untouched. */
+.shelf { max-width: 1120px; margin: 0 auto; padding: 22px 18px 96px; }
+.shelf h1 { font-size: 34px; margin: 10px 0 8px; letter-spacing: -.02em; }
 .shelf .lede { color: var(--dim, #9AA6C3); line-height: 1.55; margin: 0 0 10px; }
 .shelf .crumb { font: 11px ui-monospace, monospace; letter-spacing: .1em;
   text-transform: uppercase; color: var(--muted, #6F7C94); }
 .shelf .meta { font-size: 12px; color: var(--muted, #6F7C94); }
-.pack { border: 1px solid var(--line, #36415C); border-radius: 18px; padding: 18px;
-  margin: 16px 0; background: var(--panel, #131A2C); }
-.pack .cover { display: block; width: 100%; max-height: 180px; object-fit: cover;
-  border-radius: 12px; border: 1px solid var(--line, #36415C); margin-bottom: 14px; }
-.pack h2 { font-size: 17px; margin: 0 0 8px; }
-.pack p { color: var(--dim, #9AA6C3); font-size: 13px; line-height: 1.5; margin: 0 0 10px; }
-.pack .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* Shelf grid: one column on a phone, two from tablet up. Cards keep a consistent
+   aspect so the previews line up instead of each one being its own height. */
+.cards { display: grid; gap: 22px; margin: 26px 0 10px; }
+@media (min-width: 860px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.pack {
+  display: flex; flex-direction: column; overflow: hidden;
+  border: 1px solid var(--line, #36415C);
+  border-radius: 20px;
+  background: linear-gradient(180deg,
+      color-mix(in srgb, var(--panel, #131A2C) 92%, var(--primary, #6F8CFF) 8%),
+      var(--panel, #131A2C));
+  box-shadow: 0 18px 42px rgba(2, 6, 18, .35);
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.pack:hover { transform: translateY(-2px); border-color: var(--primary, #6F8CFF);
+  box-shadow: 0 24px 54px rgba(2, 6, 18, .5); }
+
+/* Full-bleed 16:9 banner. The old rule capped the height at 180px, which cropped
+   the preview into a band and made every pack look broken. */
+.pack .cover {
+  display: block; width: 100%; aspect-ratio: 16 / 9; height: auto;
+  object-fit: cover; border: 0; border-bottom: 1px solid var(--line, #36415C);
+  margin: 0;
+}
+
+.pack h2 { font-size: 19px; margin: 16px 20px 6px; display: flex; align-items: center;
+  gap: 8px; flex-wrap: wrap; letter-spacing: -.01em; }
+.pack p { color: var(--dim, #9AA6C3); font-size: 13.5px; line-height: 1.55; margin: 0 20px 10px; }
+.pack .meta { font: 11.5px ui-monospace, monospace; color: var(--muted, #6F7C94); }
+.pack .tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 20px 4px; }
+
+/* The download is the reason the page exists: give it weight and pin it to the
+   bottom so every card in a row ends with the same button line. */
+/* The site's own a.btn rules win at equal specificity, which left this button as
+   dark text on a dark card. Scope it to the shelf and state every property. */
+.cards .pack a.btn {
+  margin: auto 20px 20px; align-self: flex-start;
+  display: inline-block; padding: 11px 18px; border-radius: 12px;
+  /* The site's own .btn rules won twice on live (computed background stayed
+     transparent), so the shelf states its own colours outright. */
+  background-color: #6F8CFF !important; background-image: none !important;
+  border: 1px solid #9CB0FF !important;
+  color: #07101f !important; font: 700 13px/1.1 system-ui, sans-serif; text-decoration: none;
+  box-shadow: 0 8px 22px rgba(111, 140, 255, .28);
+}
+.cards .pack a.btn:hover { filter: brightness(1.08); }
+
 .tag { font: 10px ui-monospace, monospace; text-transform: uppercase; letter-spacing: .08em;
   border: 1px solid var(--line, #36415C); border-radius: 999px; padding: 3px 9px;
   color: var(--dim, #9AA6C3); }
-.btn { display: inline-block; border: 1px solid var(--primary, #6F8CFF); border-radius: 10px;
-  padding: 9px 14px; color: var(--primary, #6F8CFF); text-decoration: none; font-weight: 600; }

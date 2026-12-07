@@ -4,16 +4,16 @@
   "channel": "stable",
   "tools": {
     "unbolt-hub": {
-      "version": "0.19.9",
-      "notes": "Blue accent rule before the page name; burger glyph centred; bundled site read fresh; Appearance on cards; updates folded into Tools.",
+      "version": "0.19.12",
+      "notes": "Dock labels fit every phone zoom (measured, not guessed): one label size for all five cells; duplicate FileProvider removed from Dev.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
       "desktopVersion": "3.4.52",
       "apk": {
-        "file": "downloads/UnboltHub-0.19.9-release.apk",
-        "version": "0.19.9",
-        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
-        "sha256": "a4c1f435ea73afe22196311cffc45cecbdeb54fd64f1d9aa11633f7f2ed1c7aa",
-        "size": 14965533
+        "file": "downloads/UnboltHub-0.19.12-release.apk",
+        "version": "0.19.12",
+        "sha256": "d5709c55910bac62f78224a9e56830c682d4b0357a22be70665f19256894ff76",
+        "size": 14961748,
+        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "deb": {
         "file": "downloads/hub-qt_3.4.52_all.deb"
@@ -22,11 +22,9 @@
         "file": "downloads/UnboltHub-setup.exe"
       },
       "whatsNew": [
-        "Desktop Hub can install its own .deb updates",
-        "Verified SHA-256 download before any install",
-        "Bundled manifest refreshed to the live suite versions"
+        "Dock labels fit every phone zoom (measured, not guessed): one label size for all five cells; duplicate FileProvider removed from Dev."
       ],
-      "apkVersion": "0.19.9"
+      "apkVersion": "0.19.12"
     },
     "rootforge": {
       "version": "3.4.52",
@@ -40,7 +38,7 @@
       },
       "whatsNew": [
         "LSPosed and superuser management in the same window.",
-        "Gated temp-root chain — every destructive step still asks first.",
+        "Gated temp-root chain \u2014 every destructive step still asks first.",
         "Device-matched root matrix, unlock wizard and firmware flash.",
         "Verified-boot, SELinux, Zygisk and module status on the overview."
       ],
@@ -65,28 +63,31 @@
       "desktopVersion": "3.3.74"
     },
     "polyqon-xposed": {
-      "version": "0.9.78",
-      "notes": "PolyQon Xposed module 0.9.77 — pure libxposed API 102, remote-preferences transport, a DexKit resolver, the status-bar clock gradient rendering across the full width, a crash guard that keeps SystemUI up, and a file-only transport marker so the gradient controls can be driven from a shell.",
+      "version": "0.9.79",
+      "notes": "Reproducible build: SOURCE_DATE_EPOCH pins the identity stamp, so the same sources now produce the same APK (0.9.78 was three different binaries).",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon-xposed/archive/vol5.tar.gz",
       "apk": {
-        "file": "downloads/polyqon-xposed-0.9.78.apk",
-        "version": "0.9.78",
+        "file": "downloads/polyqon-xposed-0.9.79.apk",
+        "version": "0.9.79",
+        "sha256": "cca00c772aa6f90cd0c4cf052e0b6bff8c6d7aff5c8fe1ccaeca2946ad58ff4b",
+        "size": 1308145,
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "whatsNew": [
-        "A marker file (/data/local/tmp/polyqon-conf-file-only) makes the module read its conf from the file directly, so a shell can drive every gradient control.",
-        "New tools/gradient-controls-check.sh applies and clears every gradient control in one pass, two SystemUI restarts total."
+        "Reproducible build: SOURCE_DATE_EPOCH pins the identity stamp, so the same sources now produce the same APK (0.9.78 was three different binaries)."
       ],
-      "apkVersion": "0.9.77"
+      "apkVersion": "0.9.79"
     },
     "polyqon": {
-      "version": "0.9.488",
-      "notes": "Header names the module you are in (and long names fit), cards are one clean surface, open bodies stay inside the card, summary values in full, carets intact.",
+      "version": "0.9.494",
+      "notes": "Version identity for the 0.9.488 content: header names the module, cards one clean surface, jump chips verified on hardware.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
       "desktopVersion": "4.1.18",
       "apk": {
-        "file": "downloads/polyqon-app-0.9.488-webview.apk",
-        "version": "0.9.488",
+        "file": "downloads/polyqon-app-0.9.494-webview.apk",
+        "version": "0.9.494",
+        "sha256": "42445563e5baf4262f97fc10b28f59d584ed9897a7b2d5a6ba4ccf8720d1634b",
+        "size": 1253814,
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "deb": {
@@ -96,27 +97,25 @@
         "file": "downloads/PolyQon-setup.exe"
       },
       "whatsNew": [
-        "A status-bar inset bridge so no header sits under the clock.",
-        "An app-icon picker with four looks.",
-        "Saved and Community headings centred and tidy."
+        "Version identity for the 0.9.488 content: header names the module, cards one clean surface, jump chips verified on hardware."
       ],
-      "apkVersion": "0.9.488"
+      "apkVersion": "0.9.494"
     },
     "unbolt-home": {
-      "version": "0.21.57",
-      "notes": "Unbolt Home 0.21.55 — Android 12+ data-extraction rules scoped (cloud backup keeps layout DB + prefs; device transfer carries full state).",
+      "version": "0.21.58",
+      "notes": "Grid cards apply their modifier \u2014 the second card of each dashboard row no longer lays out off-screen.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
       "apk": {
-        "file": "downloads/UnboltHome-0.21.57-release.apk",
-        "version": "0.21.57",
+        "file": "downloads/UnboltHome-0.21.58-release.apk",
+        "version": "0.21.58",
+        "sha256": "3cf2b17dc0cddf5c6bc410ce96fe5d01cdf7ed016bc50fef9d414c7df2e3e90a",
+        "size": 16864483,
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
       "whatsNew": [
-        "Variable font pinned to the axes the launcher actually drives — APK 1.8 MB smaller.",
-        "Release APK ships phone ABIs only (arm64 + armv7).",
-        "Android 12+ backup scoping: only layout data and prefs leave the device."
+        "Grid cards apply their modifier \u2014 the second card of each dashboard row no longer lays out off-screen."
       ],
-      "apkVersion": "0.21.57"
+      "apkVersion": "0.21.58"
     },
     "unbolt-manager": {
       "version": "1.1.98",
@@ -136,24 +135,34 @@
       "apkVersion": "1.1.98"
     },
     "unbolt-dev": {
-      "version": "1.2.12",
+      "version": "1.2.17",
       "apk": {
-        "file": "downloads/UnboltDev-1.2.12-release.apk",
-        "version": "1.2.12",
+        "file": "downloads/UnboltDev-1.2.17-release.apk",
+        "version": "1.2.17",
+        "sha256": "6c62557fae55575f6291494bb7dd9f4897d66509f009b2b161d2cfe3c92e2812",
+        "size": 2482527,
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
-      "notes": "Full-feature Dev base with R8 (2.4 MB): richer icon studio, Appearance tab with the six suite skins, More hub, community bug reports to the Unbolt inbox. Mesh/Tailscale removed.",
-      "apkVersion": "1.2.12"
+      "notes": "Export writes a real signed .ubpack and hands it straight to Unpaq; install receipt shown in Workspaces; export moved to the top of the tab; export no longer blocks the UI.",
+      "apkVersion": "1.2.17",
+      "whatsNew": [
+        "Export writes a real signed .ubpack and hands it straight to Unpaq; install receipt shown in Workspaces; export moved to the top of the tab; export no longer blocks the UI."
+      ]
     },
     "unpaq": {
-      "version": "0.1.24",
+      "version": "0.1.34",
       "apk": {
-        "file": "downloads/com.unbolt.unpaq-0.1.24.apk",
-        "version": "0.1.24",
+        "file": "downloads/com.unbolt.unpaq-0.1.34.apk",
+        "version": "0.1.34",
+        "sha256": "17625a47e096137fdde2569649cae3a1e2a6d97b5a7279231cd346412d60e042",
+        "size": 1566904,
         "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
       },
-      "notes": "",
-      "apkVersion": "0.1.24"
+      "notes": "Signed catalogue now verifies on device: the canonical JSON no longer escapes slashes, so the store renders instantly from the bundled envelope. Network fetch is background-only.",
+      "apkVersion": "0.1.34",
+      "whatsNew": [
+        "Signed catalogue now verifies on device: the canonical JSON no longer escapes slashes, so the store renders instantly from the bundled envelope. Network fetch is background-only."
+      ]
     },
     "stemcell": {
       "version": "0.10.1",

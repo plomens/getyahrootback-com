@@ -26,6 +26,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -39,12 +40,23 @@ def run(cmd: list[str], cwd: Path | None = None) -> tuple[int, str]:
     return p.returncode, out.strip()
 
 
+def _dev_tools() -> Path:
+    """Where the pack tooling lives. `UNBOLT_DEV` wins; the suite checkout is the default."""
+    return Path(os.environ.get("UNBOLT_DEV", str(Path.home() / "unbolt-dev")))
+
+
 def check_selftest() -> tuple[bool, str]:
-    script = ROOT / "tools" / "ubpack_selftest.py"
+    """Build → sign → verify → tamper-reject, with the tooling the app actually ships.
+
+    A missing tool is a FAIL, not a skip: a release gate that cannot check the pack
+    format is not a gate (2026-12-07 — it reported PASS while checking nothing).
+    """
+    script = _dev_tools() / "tools" / "ubpack.py"
     if not script.exists():
-        return True, "SKIP (no ubpack_selftest.py in this repo)"
-    code, out = run([sys.executable, str(script)], cwd=ROOT)
-    return code == 0, out.splitlines()[-1] if out else ("ok" if code == 0 else "failed")
+        return False, f"FAIL: no pack tooling at {script} (set UNBOLT_DEV)"
+    code, out = run([sys.executable, str(script), "selftest"], cwd=script.parent)
+    tail = out.splitlines()[-1] if out else ("ok" if code == 0 else "failed")
+    return code == 0, tail
 
 
 def check_store_gate(pack: Path, keys: Path | None = None) -> tuple[bool, str]:
@@ -57,10 +69,20 @@ def check_store_gate(pack: Path, keys: Path | None = None) -> tuple[bool, str]:
 
 
 def check_catalogue(site_root: Path) -> tuple[bool, str]:
-    script = site_root / "tools" / "check_pack_integrity.py"
-    if not script.exists():
-        return True, f"SKIP (no {script.name} in {site_root.name})"
-    code, out = run([sys.executable, str(script)], cwd=site_root)
+    """The published catalogue must be the signed envelope, not the plain list.
+
+    An unsigned catalogue lets a mirror drop or reorder entries while every row still
+    looks valid (audit gap 2). Verified against Unpaq's trust store.
+    """
+    catalogue = site_root / "public" / "packs" / "catalogue.json"
+    if not catalogue.exists():
+        catalogue = site_root / "packs" / "catalogue.json"
+    if not catalogue.exists():
+        return False, "FAIL: no published catalogue to verify"
+    signer = _dev_tools() / "tools" / "sign_catalogue.py"
+    if not signer.exists():
+        return False, f"FAIL: no catalogue verifier at {signer} (set UNBOLT_DEV)"
+    code, out = run([sys.executable, str(signer), "verify", str(catalogue)], cwd=signer.parent)
     tail = out.splitlines()[-1] if out else ""
     return code == 0, tail or ("PASS" if code == 0 else "FAIL")
 

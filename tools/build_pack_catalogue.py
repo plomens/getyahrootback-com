@@ -14,6 +14,8 @@ from __future__ import annotations
 import datetime as dt
 import hashlib
 import json
+import subprocess
+import os
 import re
 import struct
 import sys
@@ -28,9 +30,26 @@ KEYS = Path.home() / "unbolt-dev" / "spec" / "pack-keys.json"
 
 sys.path.insert(0, str(SOURCE))
 try:
-    import ubpack_sign as signer
+    # One validator for the whole suite: `ubpack.py` is what builds and signs packs,
+    # so the catalogue must be checked by the same code (the old `ubpack_sign`
+    # module disappeared in the Dev re-base).
+    import ubpack as signer
 except ImportError as exc:  # pragma: no cover - deploy-time guard
     raise SystemExit(f"cannot load the shared pack validator from {SOURCE}: {exc}") from exc
+
+
+def _load_keys(path: Path) -> dict:
+    return signer.load_public_keys(str(path))
+
+
+def _verify_pack(pack: Path, keys: dict) -> tuple[str, str]:
+    keys_path = KEYS if not keys else None
+    ok, detail = signer.verify(str(pack), keys or _load_keys(keys_path))
+    if ok:
+        return "valid", "signed by " + detail
+    if detail.startswith("unknown signing key"):
+        return "untrusted", detail
+    return "invalid", detail
 
 
 def describe(pack: Path) -> dict | None:
@@ -44,7 +63,7 @@ def describe(pack: Path) -> dict | None:
         print(f"skip    {pack.name}: schema is not ubpack/1")
         return None
 
-    status, detail = signer.verify_pack(pack, signer.load_keys(KEYS))
+    status, detail = _verify_pack(pack, _load_keys(KEYS))
     if status == "invalid":
         print(f"skip    {pack.name}: {detail}")
         return None
@@ -125,8 +144,31 @@ def main() -> int:
     }
     OUT.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"wrote   {OUT} ({len(entries)} pack(s))")
+    if not sign_catalogue(OUT):
+        return 1
     render_page(doc)
     return 0
+
+
+def sign_catalogue(path: Path) -> bool:
+    """Wrap the catalogue in the signed envelope Unpaq verifies before parsing.
+
+    The list itself was the one thing a mirror could still rewrite: every row could
+    stay valid while entries were dropped or reordered. Signing here means the file
+    that ships is the file that was built (audit gap 2, closed 2026-12-07).
+    """
+    signer = Path.home() / "unbolt-dev" / "tools" / "sign_catalogue.py"
+    if not os.environ.get("UBPACK_KEY") and not (Path.home() / ".config" / "unbolt" / "pack-signing.pem").exists():
+        print("warn    no signing key — catalogue left unsigned (release gate will fail)")
+        return False
+    if not signer.exists():
+        print(f"warn    no signer at {signer} — catalogue left unsigned")
+        return False
+    proc = subprocess.run([sys.executable, str(signer), "sign", str(path)],
+                          capture_output=True, text=True)
+    tail = (proc.stdout or proc.stderr).strip().splitlines()
+    print("signed  " + (tail[-1] if tail else ""))
+    return proc.returncode == 0
 
 
 def render_page(doc: dict) -> None:
@@ -150,7 +192,12 @@ def render_page(doc: dict) -> None:
         badge = '<span class="tag">featured</span>' if e.get("featured") else ""
         tags = " ".join('<span class="tag">' + esc(t) + "</span>" for t in e.get("tags", [])[:3])
         preview = ""
-        if e.get("preview"):
+        rendered = PACKS / "previews" / (str(e.get("file", "")).rsplit("/", 1)[-1].replace(".ubpack", ".png"))
+        if rendered.exists():
+            w, h = png_size(str(rendered.relative_to(ROOT / "public")))
+            preview = ('<img class="cover" src="/packs/previews/' + rendered.name + '" alt=""'
+                       + f' width="{w}" height="{h}" loading="lazy">')
+        elif e.get("preview"):
             w, h = png_size(e["preview"])
             preview = ('<img class="cover" src="' + esc(e["preview"]) + '" alt=""'
                        + f' width="{w}" height="{h}" loading="lazy">')
@@ -167,13 +214,13 @@ def render_page(doc: dict) -> None:
     # Reuse the site's own shell so this shelf has the same dock, header, footer,
     # CSP, cache-busted CSS and scripts as every other page. Only the article body
     # is ours; the shell has one source of truth.
-    donor = (ROOT / "public" / "journeys" / "design-packs" / "index.html").read_text(encoding="utf-8")
+    donor = (ROOT / "tools" / "donor-design-packs.html").read_text(encoding="utf-8")
     m = re.search(r'(<main class="page[^"]*" id="main-content">).*?(</main>)', donor, re.S)
     if not m:
         raise SystemExit("shell donor has no <main class=page>; refusing to emit a one-off page")
     inner = (
         '<nav class="crumb" aria-label="Breadcrumb"><a href="/">home</a><span>/</span>'
-        '<a href="/journeys/design-packs/">design packs</a><span>/</span><span>shelf</span></nav>\n'
+        '<span>design packs</span><span>/</span><span>shelf</span></nav>\n'
         '<h1>Design packs</h1>\n'
         '<p class="muted">Real packs for the Unbolt suite. Every file is signed and its SHA-256 is\n'
         '  published below; Hub checks both before it appears in your shelf.</p>\n'
@@ -183,8 +230,8 @@ def render_page(doc: dict) -> None:
         ' (Bolt covers, inner packs, module index).</p>\n'
         '<section class="page-next" aria-label="Next">\n'
         '  <h2>Next</h2>\n'
-        '  <p><a href="/journeys/">journeys</a> · <a href="/downloads/">downloads</a> · '
-        '<a href="/start/">start here</a></p>\n'
+        '  <p><a href="/downloads/">downloads</a> · '
+        '<a href="/about/">about</a></p>\n'
         '</section>\n'
         '</article>\n'
     )
@@ -197,7 +244,11 @@ def render_page(doc: dict) -> None:
                   html, count=1)
     html = re.sub(r'(<link rel="canonical" href=")[^"]*(")',
                   r'\1https://www.getyahrootback.com/packs/\2', html, count=1)
-    html = html.replace("</head>", '<link rel="stylesheet" href="/packs/packs.css">\n</head>', 1)
+    # Cache-bust the stylesheet like every other page: a bare /packs/packs.css is
+    # served stale by the CDN after a change (check-pages flags it as no-version-css).
+    css = PACKS / "packs.css"
+    token = hashlib.sha256(css.read_bytes()).hexdigest()[:10] if css.exists() else "1"
+    html = html.replace("</head>", f'<link rel="stylesheet" href="/packs/packs.css?v={token}">\n</head>', 1)
     (PACKS / "index.html").write_text(html, encoding="utf-8")
     print(f"wrote   {PACKS / 'index.html'}")
 

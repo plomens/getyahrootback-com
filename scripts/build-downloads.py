@@ -528,7 +528,7 @@ TEMPLATE = """<!DOCTYPE html>
   <a data-dock="devices" data-submenu="devices" aria-haspopup="true" aria-controls="dock-devices-sub" href="/devices/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10.5 17.5h3"/></svg><span class="dock-label">Devices</span></a>
   <div class="dock-sub" id="dock-devices-sub" role="navigation" aria-label="Devices" hidden>
     <a href="/devices/">Device wiki</a>
-    <a href="/devices/plug-in/">Plug in & identify</a>
+    <a href="/devices/">Plug in & identify</a>
     <a href="/devices/compare/">Compare devices</a>
     <a href="/devices/verified/">Verified only</a>
     <a href="/devices/submit/">Submit / correct</a>
@@ -537,8 +537,8 @@ TEMPLATE = """<!DOCTYPE html>
   <a data-dock="guides" data-submenu="guides" aria-haspopup="true" aria-controls="dock-guides-sub" href="/methods/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16"/></svg><span class="dock-label">Guides</span></a>
   <div class="dock-sub" id="dock-guides-sub" role="navigation" aria-label="Guides" hidden>
     <a href="/methods/">Root methods</a>
-    <a href="/root-payloads/">Root payloads</a>
-    <a href="/root-tips/">Root tips</a>
+    <a href="/methods/#payloads">Root payloads</a>
+    <a href="/methods/#tips">Root tips</a>
     <a href="/firmware/">Firmware</a>
     <a href="/adb/">ADB reference</a>
     <a href="/troubleshoot/">Troubleshooting</a>
@@ -561,7 +561,6 @@ TEMPLATE = """<!DOCTYPE html>
     <a href="/nethunter/">NetHunter</a>
     <a href="/stemcell/">Stemcell</a>
     <a href="/packs/">Design packs</a>
-    <a href="/journeys/">Journeys</a>
     <a href="/status/">Unlock status</a>
   </div>
   <a data-dock="crucible" href="/crucible/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7 15h10"/></svg><span class="dock-label">Crucible</span></a>
@@ -577,16 +576,15 @@ TEMPLATE = """<!DOCTYPE html>
   <div class="rail-sec" aria-hidden="true">Connect</div>
   <a data-dock="community" href="/community/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5a4.5 4.5 0 0 1 5 4.5"/></svg><span class="dock-label">Community</span></a>
   <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><span class="dock-label">Search</span></a>
-  <a data-dock="more" data-submenu="more" aria-haspopup="true" aria-controls="dock-more-sub" href="/start/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg><span class="dock-label">About</span></a>
+  <a data-dock="more" data-submenu="more" aria-haspopup="true" aria-controls="dock-more-sub" href="/about/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg><span class="dock-label">About</span></a>
   <div class="dock-sub" id="dock-more-sub" role="navigation" aria-label="About" hidden>
     <a href="/about/">About</a>
     <a href="/credits/">Credits</a>
     <a href="/donate/">Donate</a>
-    <a href="/corrections/">Corrections</a>
-    <a href="/security/">Security</a>
+    <a href="/about/">Corrections</a>
+    <a href="/about/">Security</a>
     <a href="/privacy/">Privacy</a>
-    <a href="/terms/">Terms</a>
-    <a href="/start/">Start here</a>
+    <a href="/about/">Terms</a>
   </div>
 </nav>
     <div class="aurora-particles"></div>
@@ -635,7 +633,7 @@ TEMPLATE = """<!DOCTYPE html>
             <a class="method-chip green" rel="license" href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0</a>
             <a class="method-chip blue" rel="license" href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0 upstream notices</a>
             <a class="method-chip amber" href="/downloads/SHA256SUMS.txt">SHA256SUMS.txt</a>
-            <a class="method-chip green" href="/security/#verify">How verification works</a>
+            <a class="method-chip green" href="/about/">How verification works</a>
           </div>
         </section>
 
@@ -723,7 +721,7 @@ TEMPLATE = """<!DOCTYPE html>
           <a href="/search/">Search</a>
           <a href="/about/">About</a>
           <a href="/donate/">Donate</a>
-          <a href="/security/">Security</a>
+          <a href="/about/">Security</a>
           <a href="/privacy/">Privacy</a>
           <a href="https://codeberg.org/getbacktoyahroots" target="_blank" rel="noopener noreferrer">Source</a></div>
         <div class="visit-counter" id="visit-counter" title="live site traffic">
