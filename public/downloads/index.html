@@ -13,10 +13,10 @@
     <meta property="og:image" content="https://www.getyahrootback.com/assets/og.png">
     <meta property="og:site_name" content="Unbolt Inc.">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="/assets/style.css?v=823dcde4">
+    <link rel="stylesheet" href="/assets/style.css?v=a037e480">
     <link rel="stylesheet" href="/assets/light.css?v=1f88f539" media="not all" data-unbolt-light="1">
     <script src="/assets/theme.js?v=4fdab31e"></script>
-    <link rel="stylesheet" href="/assets/perf.css?v=5fdda2b756">
+    <link rel="stylesheet" href="/assets/perf.css?v=7fd8da1582">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <meta name="theme-color" content="#0d1219">
     <link rel="manifest" href="/manifest.webmanifest">
@@ -51,10 +51,10 @@
 </div>
 <a data-dock="downloads" data-submenu="downloads" aria-haspopup="true" aria-controls="dock-downloads-sub" href="/downloads/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10m0 0 4.5-4.5M12 14 7.5 9.5M4 17.5v2a1.5 1.5 0 0 0 1.5 1.5h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg><span class="dock-label">Downloads</span></a>
 <div class="dock-sub" id="dock-downloads-sub" role="navigation" aria-label="Downloads" hidden>
-<a href="/programs/">Desktop programs</a>
-<a href="/tools/">Tool pages</a>
-<a href="/edl/">EDL / firehose loaders</a>
-</div>
+    <a href="/downloads/">Unbolt suite</a>
+    <a href="/tools/">Tool pages</a>
+    <a href="/edl/">EDL / firehose loaders</a>
+  </div>
 <a data-dock="tools" href="/tools/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.5a4 4 0 0 0-5.3 5L3 14.7a2 2 0 0 0 0 2.8l3.5 3.5a2 2 0 0 0 2.8 0l6.2-6.2a4 4 0 0 0 5-5.3l-2.4 2.4-2.1-.5-.5-2.1z"/></svg><span class="dock-label">Tools</span></a>
 <a data-dock="projects" data-submenu="projects" aria-haspopup="true" aria-controls="dock-projects-sub" href="/fold6/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8M9 3v4l-4 11a2 2 0 0 0 1.9 2.6h10.2A2 2 0 0 0 19 18l-4-11V3"/></svg><span class="dock-label">Projects</span></a>
 <div class="dock-sub" id="dock-projects-sub" role="navigation" aria-label="Projects" hidden>
@@ -80,16 +80,11 @@
 <a data-dock="search" href="/search/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><span class="dock-label">Search</span></a>
 <a data-dock="more" data-submenu="more" aria-haspopup="true" aria-controls="dock-more-sub" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg><span class="dock-label">About</span></a>
 <div class="dock-sub" id="dock-more-sub" role="navigation" aria-label="About" hidden>
-<span class="dock-sub-head">Social</span>
-<a href="https://www.reddit.com/user/getbacktoyahroots/" rel="me">Reddit</a>
-<a href="https://xdaforums.com/m/getbacktoyahroots.13486237/" rel="me">XDA</a>
-<a href="https://github.com/plomens" rel="me">GitHub</a>
-<a href="https://codeberg.org/getbacktoyahroots" rel="me">Codeberg</a>
-<span class="dock-sub-sep" aria-hidden="true"></span>
-<a href="/support/">Support</a>
-<a href="/credits/">Credits</a>
-<a href="/donate/">Donate</a>
-</div>
+    <a href="/social/">Social</a>
+    <a href="/support/">Support</a>
+    <a href="/credits/">Credits</a>
+    <a href="/donate/">Donate</a>
+  </div>
 </nav>
     <div class="aurora-particles"></div>
     <header class="topbar">
@@ -99,7 +94,7 @@
     </header>
     <main class="page" id="main-content">
       <article class="content">
-        <h1>Downloads <span class="accent">/ Unbolt Tools</span></h1>
+        <h1>Unbolt suite</h1>
 
         <div class="ship-notice">
           <span class="ship-kicker"><span class="ship-dot" aria-hidden="true"></span>Coming soon</span>
@@ -154,6 +149,7 @@
 
         <nav class="dl-jump" aria-label="Jump to section">
           <a href="#android">Android</a>
+          <a href="#modules">Modules</a>
           <a href="#desktop">Desktop</a>
           <a href="#firehose">EDL / firehose</a>
           <a href="#runs-on">What runs where</a>
@@ -268,6 +264,20 @@
           </article>
 </div>
 
+
+        <h2 class="sec-title" id="modules">modules</h2>
+        <p class="dl-group-note">Flashable zips and hook modules. Install these through your root manager (KernelSU, Magisk, APatch) or a hook framework — not by tapping them.</p>
+        <div class="m-wrap">
+          <table class="m-table">
+            <thead><tr><th>Module</th><th>Size</th><th>SHA-256</th></tr></thead>
+            <tbody>
+            <tr><td><a href="/downloads/NeoZygisk-v2.4-59-fd26f41-release.zip">NeoZygisk v2.4</a></td><td>Zygisk loader for KernelSU / Magisk — the hook stack PolyQon's Xposed module runs on.</td><td class="m-note">2.4 MB</td><td class="m-note">cde302b243dbea86720e9f101d024d3a14d35a3fa66350a91557ad40db6ffb4d</td></tr>
+            <tr><td><a href="/downloads/polyqon-bootanim-module.zip">PolyQon boot animation module</a></td><td>Flashable module that installs a boot animation without touching the system partition; pairs with the PolyQon app.</td><td class="m-note">0.5 MB</td><td class="m-note">2e3dc7e481aa2c249e99710c81f83c24a4dc35270d0d2cdde23f08c7dd9f6026</td></tr>
+            <tr><td><a href="/downloads/polyqon-xposed-0.9.79.apk">PolyQon Xposed 0.9.79</a></td><td>The SystemUI / One UI hook module. Needs LSPosed or Vector enabled; does nothing without a hook framework.</td><td class="m-note">1.2 MB</td><td class="m-note">cca00c772aa6f90cd0c4cf052e0b6bff8c6d7aff5c8fe1ccaeca2946ad58ff4b</td></tr>
+            <tr><td><a href="/downloads/fold6-root-payload-2026-11-11.zip">Fold 6 root payload</a></td><td>KernelSU boot payload for the SM-F956B, paired with the bit-4 firehose loader. Method notes live on the Fold 6 page.</td><td class="m-note">3.3 MB</td><td class="m-note">f2cda984bda390a7dd3f2fb8f7ba655210b14980b688b06831d272d1017507c7</td></tr>
+            </tbody>
+          </table>
+        </div>
         <h2 class="sec-title" id="desktop">desktop<span class="anchor-alias" id="pc" aria-hidden="true"></span></h2>
         <p class="dl-group-note">RootForge and Orbit are desktop-only. Install the <code>.deb</code> on Debian/Ubuntu, or run the standalone <code>.exe</code> on Windows. PolyQon and Unbolt Hub ship desktop builds too — the buttons are on their cards above.</p>
         <div class="dl-grid">

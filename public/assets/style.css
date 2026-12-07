@@ -3035,11 +3035,6 @@ body::before {
 .dock a.active { color: var(--page-accent); background: color-mix(in srgb, var(--page-accent) 14%, transparent); }
 .dock a:active { transform: scale(.98); }
 body { padding-bottom: 88px; }
-@media (max-width: 720px) {
-  .dock { left: 10px; right: 10px; transform: none; min-width: 0; justify-content: space-between; }
-  .dock a { min-width: 0; flex: 1; padding: 8px 4px; }
-  .dock a .dock-label { font-size: 10px; }
-}
 @media (prefers-reduced-motion: reduce) {
   .dock a, .dock a:active { transition: none; transform: none; }
 }
@@ -4096,19 +4091,6 @@ body::before {
 .dock a.active { color: var(--tab-accent, var(--page-accent)); }
 .dock a:active { transform: scale(.96); }
 
-@media (max-width: 720px) {
-  .dock {
-    left: 12px; right: 12px;
-    height: 66px;
-    min-width: 0;
-    transform: none;
-    gap: 2px;
-  }
-  .dock a { padding: 8px 0; }
-  .dock a svg { width: 21px; height: 21px; }
-  .dock a .dock-label { display: none; }
-  .dock-pill { top: 6px; bottom: 6px; }
-}
 
 @media (max-width: 760px) {
   /* 92px left the last heading under the floating dock on a 968px phone
@@ -4118,10 +4100,6 @@ body::before {
 
 /* narrowest phones (280-380px: Fold cover, small Android) — keep every dock
    target at or above the 24px WCAG 2.5.8 minimum */
-@media (max-width: 380px) {
-  .dock { left: 6px; right: 6px; padding: 4px; gap: 0; }
-  .dock a { padding: 8px 0; }
-}
 
 /* dock: selected pill is painted from first frame; press wash matches the APK ripple */
 .dock-pill { opacity: 1; }
@@ -5309,29 +5287,6 @@ body.highlight-firsts .badge-first { animation: firstPulse 1.1s ease-in-out infi
    overflow box can clip them and the dock never has to give up its own
    scrolling while a menu is open. */
 
-/* ------------------------------------------- mobile dock: grouped + scrollable
-   Below 1000px the rail becomes the bottom dock, and it still has to show the
-   same grouping (Overview / Library / Projects / Community) instead of one
-   undifferentiated row of icons. The labels ride inline and the row scrolls. */
-@media (max-width: 999px) {
-  .dock {
-    display: flex; align-items: center; gap: 2px;
-    width: auto; min-width: 0; max-width: calc(100vw - 16px);
-    overflow-x: auto; overflow-y: hidden;
-    scrollbar-width: none; -ms-overflow-style: none;
-    padding: 6px 8px;
-  }
-  .dock::-webkit-scrollbar { display: none; }
-  .dock > a[data-dock] { flex: 0 0 auto; }
-  .dock .dock-sec {
-    display: block; flex: 0 0 auto;
-    padding: 0 7px; white-space: nowrap;
-    font: 700 8px var(--mono); letter-spacing: 1.3px; text-transform: uppercase;
-    color: var(--faint);
-  }
-  .dock-sec:first-of-type { padding-left: 2px; }
-  .dock .rail-brand, .dock .rail-foot { display: none; }
-}
 
 /* Desktop-app screenshot on an Android card: landscape, unlike the 4/5 phone
    frames around it, so it gets its own ratio instead of being cropped. */
@@ -6182,7 +6137,7 @@ html[data-section][data-theme] {
   body.nav-open .dock-burger span:nth-child(3) { opacity: 0; transform: none; }
   body.nav-open .dock-burger span:nth-child(2) { opacity: 1; width: 17px; }
   body.nav-open .dock-burger {
-    left: calc(260px + 10px); right: auto; top: 115px;
+    left: calc(304px + 10px); right: auto; top: 115px;
     background: var(--panel); border-color: var(--menu-hairline);
   }
   body.nav-open .dock-burger::after {
@@ -6475,8 +6430,12 @@ body { background: var(--bg); }
   background: rgba(18, 24, 36, 0.78) !important;
   border-color: var(--card-hue, var(--page-accent)) !important;
 }
-/* dock/rail sits on the same glass as the app docks */
-.dock { background: rgba(10, 14, 22, 0.82) !important; backdrop-filter: blur(18px); }
+/* dock/rail sits on the same glass as the app docks — desktop rail only: on a phone
+   the rail is a full-height drawer over page content, and glass there is unreadable
+   (and turns see-through in the apps, which strip backdrop-filter). */
+@media (min-width: 1000px) {
+  .dock { background: rgba(10, 14, 22, 0.82) !important; backdrop-filter: blur(18px); }
+}
 /* tables and code blocks read as inset wells, like the app data rows */
 .m-table tbody tr:nth-child(odd) { background: rgba(255,255,255,0.02); }
 pre, code { background: rgba(0,0,0,0.35) !important; }
@@ -7019,36 +6978,6 @@ body::before, body::after { display: none !important; }
 }
 
 
-/* ---- Dock dropdowns + mobile drawer (simple) ---- */
-.dock-burger { display: none; }
-.dock-backdrop { display: none; }
-@media (max-width: 999px) {
-  .dock-burger {
-    /* place-content centres the grid on both axes; the flex fallback keeps the
-       bars centred if a later rule flips the display (owner 2026-12-06). */
-    display: grid; place-content: center;
-    align-items: center; justify-items: center;
-    position: fixed; top: 12px; right: 12px; z-index: 60;
-    width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 10px;
-    background: var(--panel); cursor: pointer;
-  }
-  .dock-burger span { display: block; height: 2px; background: var(--text); border-radius: 2px; }
-  .dock-backdrop.on {
-    display: block; position: fixed; inset: 0; z-index: 54;
-    background: rgba(0,0,0,.4);
-  }
-  .dock { position: fixed; top: 0; left: 0; bottom: 0; width: 260px; z-index: 55;
-    flex-direction: column; align-items: stretch; gap: 2px; padding: 12px;
-    border: none; border-radius: 0; background: var(--panel);
-    transform: translateX(-100%); transition: transform .2s ease;
-  }
-  body.nav-open .dock { transform: translateX(0); }
-  .dock a { flex-direction: row; justify-content: flex-start; min-width: 0; width: 100%; }
-  .dock a .dock-label { font-size: 13px; }
-  .dock-sub { position: static; transform: none; min-width: 0; box-shadow: none;
-    border: none; padding: 4px 0 4px 16px; background: transparent; }
-  .dock-sub[hidden] { display: none !important; }
-}
 @media (min-width: 1000px) {
   .dock-burger, .dock-backdrop { display: none !important; }
   .dock { position: fixed; left: 50%; bottom: 16px; top: auto; width: auto;
@@ -7993,13 +7922,6 @@ html { scrollbar-gutter: stable; }
   .topbar { min-height: 79px; }
 }
 @media (max-width: 999px) {
-  /* One shape for the small-screen nav: a bottom bar, never a full-height rail. */
-  .dock {
-    position: fixed; inset: auto 10px 10px 10px; height: auto; width: auto;
-    flex-direction: row; align-items: center; justify-content: space-between;
-    border-radius: 18px; border: 1px solid var(--border); padding: 6px;
-  }
-  .dock .rail-brand, .dock .dock-sec, .dock .rail-foot { display: none; }
   body { padding-left: 0 !important; }
 }
 
