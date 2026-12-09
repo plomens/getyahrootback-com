@@ -785,3 +785,15 @@
     }
   } catch (e) { /* storage can be blocked */ }
 })();
+
+/* Horizontally scrollable code blocks must be reachable by keyboard (WCAG 2.1.1). */
+(function () {
+  "use strict";
+  function tag() {
+    document.querySelectorAll("pre").forEach(function (p) {
+      if (p.scrollWidth > p.clientWidth + 1 && !p.hasAttribute("tabindex")) p.setAttribute("tabindex", "0");
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", tag);
+  else tag();
+})();

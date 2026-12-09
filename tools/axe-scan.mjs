@@ -11,14 +11,14 @@ const axeSrc = fs.readFileSync(AXE, "utf8");
 const BASE = process.env.BASE || "http://127.0.0.1:8099";
 const PAGES = [
   "/", "/about/", "/downloads/", "/devices/", "/devices/samsung--galaxy-z-fold-7/",
-  "/methods/", "/community/", "/search/", "/playground/", "/privacy/", "/terms/",
+  "/methods/", "/social/", "/search/", "/playground/", "/privacy/", "/terms/",
   "/root-tips/f956b-usb-audio-qmi/", "/404.html",
 ];
 
 const browser = await chromium.launch({ args: ["--no-sandbox"], ...(process.env.PLAYWRIGHT_CHROME ? { executablePath: process.env.PLAYWRIGHT_CHROME } : {}) });
 const results = [];
 for (const scheme of ["dark", "light"]) {
-  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, colorScheme: scheme });
+  const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, colorScheme: scheme, reducedMotion: "reduce" });
   const page = await ctx.newPage();
   for (const p of PAGES) {
     await page.goto(BASE + p, { waitUntil: "load", timeout: 30000 });

@@ -24,6 +24,16 @@ ROOT = Path(os.environ.get("UNBOLT_PUB") or (Path(__file__).resolve().parent.par
 PORT = int(sys.argv[1]) if len(sys.argv) > 1 else 8099
 
 
+def worker_csp() -> str:
+    """The exact CSP the Worker sends, read from src/index.js so it cannot drift."""
+    src = (Path(__file__).resolve().parent.parent / "src" / "index.js").read_text()
+    m = re.search(r"var CSP = \[(.*?)\]\.join", src, re.S)
+    return "; ".join(re.findall(r'"([^"]+)"', m.group(1))) if m else ""
+
+
+CSP = worker_csp()
+
+
 class Handler(http.server.SimpleHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
 
@@ -140,6 +150,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         self.send_header("content-type", ctype)
         self.send_header("content-length", str(len(data)))
         self.send_header("cache-control", "no-store")
+        if p.suffix == ".html" and CSP:
+            # same header production sends, so local audits see CSP-blocked scripts
+            self.send_header("content-security-policy", CSP)
         self.end_headers()
         if not head:
             self.wfile.write(data)
