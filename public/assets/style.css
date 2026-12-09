@@ -7194,7 +7194,7 @@ code { background: var(--panel2); border: 1px solid var(--border2); border-radiu
 /* ============================================================================
    Cards — one consistent surface, no scattered glow (Q1265)
    ============================================================================ */
-.card, [class*="-card"], [class*="tile"], .track, .tool-card, .method-card,
+.card, [class$="-card"], [class*="-card "], [class$="tile"], [class*="tile "], .track, .tool-card, .method-card,
 .pi-card, .dl-card, .start-card, .wiki-card, .family-tile,
 .alert-banner, .news-banner, .ux-proof, .hero, .launch, .start-here,
 .wiki-banner, .manifesto, .term, .term-glow {

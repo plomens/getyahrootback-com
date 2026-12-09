@@ -118,15 +118,25 @@
   });
 })();
 
-/* Compact by default; "Detailed view" restores shots and every bullet. */
+/* Detailed by default (owner, 2026-12-09): screenshots and every bullet show,
+   "Compact view" hides them, and the choice sticks per browser. */
 (function () {
   "use strict";
   var b = document.getElementById("dl-detail");
   if (!b) return;
-  b.addEventListener("click", function () {
-    var on = document.body.classList.toggle("dl-detailed");
+  var KEY = "unbolt_dl_detail";
+  var pref = null;
+  try { pref = localStorage.getItem(KEY); } catch (e) {}
+  function set(on) {
+    document.body.classList.toggle("dl-detailed", on);
     b.textContent = on ? "Compact view" : "Detailed view";
     b.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+  set(pref !== "0");
+  b.addEventListener("click", function () {
+    var on = !document.body.classList.contains("dl-detailed");
+    set(on);
+    try { localStorage.setItem(KEY, on ? "1" : "0"); } catch (e) {}
   });
 })();
 
