@@ -44,6 +44,14 @@ def body_hash(p):
             return hashlib.sha256(json.dumps(d, sort_keys=True, separators=(",",":")).encode()).hexdigest()
         except Exception:
             pass
+    if p == "public/packs/catalogue.json":
+        # ECDSA signatures carry a random nonce; compare the signed content, not the sig.
+        try:
+            d = json.loads(raw)
+            d.pop("sig", None)
+            return hashlib.sha256(json.dumps(d, sort_keys=True, separators=(",",":")).encode()).hexdigest()
+        except Exception:
+            pass
     if p == "public/feed.xml":
         # <updated> tracks the build time; compare the entries, not the stamp.
         text = raw.decode("utf-8", "replace")

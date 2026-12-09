@@ -61,7 +61,7 @@
 
       var t3 = document.createElement("span");
       t3.style.fontSize = "10px";
-      t3.style.color = "var(--faint)";
+      t3.style.color = "var(--dim)";
       t3.style.letterSpacing = "0.02em";
       t3.style.whiteSpace = "normal";
       t3.textContent = "verified by Cloudflare statistics";

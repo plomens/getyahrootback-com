@@ -130,7 +130,7 @@ html[data-section="edl"] { --section-hue: #ff5a5f !important; }
 .edl-quick a:hover { border-color: var(--page-accent); transform: translateY(-2px); }
 .edl-quick b {
   grid-row: span 2; display: grid; place-items: center; width: 32px; height: 32px;
-  border-radius: 9px; font: 900 12px/1 var(--mono); color: #0b0505; background: var(--page-accent);
+  border-radius: 9px; font: 900 12px/1 var(--mono); color: var(--on-accent); background: var(--page-accent);
 }
 .edl-quick span { font: 800 12px/1.25 var(--sans); color: var(--text); }
 .edl-quick small { font: 600 10px/1.2 var(--mono); color: var(--dim); }

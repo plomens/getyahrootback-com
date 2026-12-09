@@ -79,6 +79,10 @@ def check_catalogue(site_root: Path) -> tuple[bool, str]:
         catalogue = site_root / "packs" / "catalogue.json"
     if not catalogue.exists():
         return False, "FAIL: no published catalogue to verify"
+    # The signer runs with its own cwd, so a relative site root ('--catalogue .')
+    # used to hand it 'public/packs/catalogue.json' from the wrong directory and
+    # crash with FileNotFoundError (Q1587).
+    catalogue = catalogue.resolve()
     signer = _dev_tools() / "tools" / "sign_catalogue.py"
     if not signer.exists():
         return False, f"FAIL: no catalogue verifier at {signer} (set UNBOLT_DEV)"

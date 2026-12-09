@@ -21,7 +21,6 @@
 .ios-signed.yes{ color:#7ee2a8; }
 .ios-jb.no, .ios-signed.no{ color:var(--ios-muted); }
 .ios-group h2{ margin-top:.2rem; }
-@media (prefers-color-scheme: light){
-  .ios-filter input[type="search"]{ background:#fff; }
-  .ios-jb.yes, .ios-signed.yes{ color:#0f7a41; }
-}
+/* Paper is the only light palette; follow the theme, not the OS preference. */
+html[data-skin="paper"] .ios-filter input[type="search"]{ background:#fff; }
+html[data-skin="paper"] .ios-jb.yes, html[data-skin="paper"] .ios-signed.yes{ color:#0f7a41; }

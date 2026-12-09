@@ -58,6 +58,7 @@ html[data-theme="ios"]{ --aurora-1:#0a84ff; --aurora-2:#8b5cf6; --aurora-3:#40c8
 .ios-steps li, .ios-list li{ margin:.34rem 0; }
 .ios-defs dt{ color:var(--ios-text); font-weight:650; margin:.85rem 0 .2rem; }
 .ios-defs dd{ margin:0; color:var(--ios-muted); font-size:.92rem; line-height:1.6; }
+.ios-defs dd a{ text-decoration: underline; text-underline-offset: 2px; }
 .ios-code{
   font-family:var(--ios-mono); font-size:.8rem; line-height:1.55; color:#c9f2ff;
   background:#07090c; border:1px solid var(--ios-line); border-radius:12px;
@@ -76,10 +77,12 @@ html[data-theme="ios"]{ --aurora-1:#0a84ff; --aurora-2:#8b5cf6; --aurora-3:#40c8
   .ios-card{ padding:1.1rem 1rem; border-radius:16px; }
   .ios-table{ font-size:.84rem; }
 }
-@media (prefers-color-scheme: light){
-  :root{ --ios-bg:#f2f5f9; --ios-card:rgba(255,255,255,.86); --ios-line:rgba(15,25,40,.12); --ios-text:#101722; --ios-muted:#5b6675; }
-  .ios-body{ background:
-    radial-gradient(1100px 520px at 12% -10%, rgba(10,132,255,.12), transparent 60%),
-    radial-gradient(900px 500px at 88% 4%, rgba(139,92,246,.10), transparent 62%), var(--ios-bg); }
-  .ios-code{ background:#0b0f14; color:#d7f4ff; }
-}
+/* Paper is the site's only light palette (theme.js enables light.css for it);
+   follow the actual theme instead of the OS preference, which the site ignores. */
+html[data-skin="paper"]{ --ios-bg:#f2f5f9; --ios-card:rgba(255,255,255,.86); --ios-line:rgba(15,25,40,.12); --ios-text:#101722; --ios-muted:#5b6675; --ios-blue:var(--blue); }
+html[data-skin="paper"] .ios-body{ background:
+  radial-gradient(1100px 520px at 12% -10%, rgba(10,132,255,.12), transparent 60%),
+  radial-gradient(900px 500px at 88% 4%, rgba(139,92,246,.10), transparent 62%), var(--ios-bg); }
+html[data-skin="paper"] .ios-code{ color:#0b2230; }
+html[data-skin="paper"] .ios-body code{ color:#08586e; }
+html[data-skin="paper"] .ios-flag-inline{ color:var(--amber); border-color:color-mix(in srgb, var(--amber) 35%, transparent); }

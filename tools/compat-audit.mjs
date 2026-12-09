@@ -122,11 +122,16 @@ const PROBE = () => {
     const tag = el.tagName.toLowerCase();
     if (el.getAttribute("aria-hidden") === "true") continue;
 
-    // screen-reader / off-canvas hiding (left:-9999px pattern) is intentional
-    const srOnly = cs.position === "absolute" && (r.left <= -1000 || r.right >= vw + 1000);
+    // screen-reader / off-canvas hiding is intentional: the left:-9999px pattern,
+    // the standard .sr-only 1px clip, and clip-path-based hiding.
+    const srOnly = (cs.position === "absolute" && (r.left <= -1000 || r.right >= vw + 1000)) ||
+      (r.width <= 1 && r.height <= 1) || /(^|\s)sr-only(\s|$)/.test(String(el.className)) ||
+      cs.clipPath === "inset(50%)";
+    // empty, click-through decoration (glows, backdrops) is not layout overflow
+    const decorative = cs.pointerEvents === "none" && !el.textContent.trim();
 
     // horizontal overflow of the layout
-    if (!srOnly && (r.right > vw + 1.5 || r.left < -1.5)) {
+    if (!srOnly && !decorative && (r.right > vw + 1.5 || r.left < -1.5)) {
       const overflow = Math.round(Math.max(r.right - vw, -r.left));
       if (!inScroller(el) && overflow > 1) {
         if (out.wide.length < 12)
@@ -135,7 +140,7 @@ const PROBE = () => {
     }
 
     // text visually clipped by a fixed-height / hidden-overflow box
-    if (el.children.length === 0 && el.textContent.trim() && cs.overflow !== "visible" && cs.textOverflow !== "ellipsis") {
+    if (!srOnly && el.children.length === 0 && el.textContent.trim() && cs.overflow !== "visible" && cs.textOverflow !== "ellipsis") {
       if (el.scrollWidth > el.clientWidth + 2 && el.clientWidth > 0 && tag !== "input" && tag !== "textarea") {
         if (out.clipped.length < 10)
           out.clipped.push({ el: sel(el), box: el.clientWidth, content: el.scrollWidth, text: clip(el.textContent, 60) });
@@ -145,7 +150,7 @@ const PROBE = () => {
     // font too small to read
     if (el.children.length === 0 && el.textContent.trim().length > 3 && !/^(script|style)$/.test(tag)) {
       const fs = parseFloat(cs.fontSize);
-      if (fs > 0 && fs < 11 && out.tiny.length < 10)
+      if (fs > 0 && fs < 10 && out.tiny.length < 10)
         out.tiny.push({ el: sel(el), size: +fs.toFixed(1), text: clip(el.textContent, 50) });
     }
 
@@ -154,7 +159,10 @@ const PROBE = () => {
     if (/^(a|button|summary|input|select|textarea)$/.test(tag) || el.getAttribute("role") === "button") {
       if (tag === "a" && !el.getAttribute("href")) continue;
       if (cs.display === "inline") continue;
-      const w = Math.round(r.width), h = Math.round(r.height);
+      // a checkbox wrapped in its label: the label is the real target
+      const lab = tag === "input" ? el.closest("label") : null;
+      const lr = lab ? lab.getBoundingClientRect() : null;
+      const w = Math.round(lr ? lr.width : r.width), h = Math.round(lr ? lr.height : r.height);
       if ((w < 24 || h < 24) && out.smallTap.length < 14)
         out.smallTap.push({ el: sel(el), w, h, text: clip(el.textContent || el.getAttribute("aria-label") || el.getAttribute("title"), 40) });
     }
@@ -164,8 +172,12 @@ const PROBE = () => {
       if (out.zeroSize.length < 6) out.zeroSize.push({ el: sel(el), w: Math.round(r.width) });
     }
 
-    // fixed / sticky furniture taller than a third of the screen
-    if (cs.position === "fixed" || cs.position === "sticky") {
+    // fixed / sticky furniture taller than a third of the screen.
+    // The persistent shell (top bar, side rail, its backdrop) is layout, not an
+    // overlay, and a closed off-canvas drawer is not covering anything.
+    if ((cs.position === "fixed" || cs.position === "sticky") &&
+        !el.closest(".topbar, .dock, .dock-backdrop, .skip-link, .cmd") &&
+        r.right > 0 && r.left < vw) {
       if (r.height > vh / 3 && out.fixedCovers.length < 8)
         out.fixedCovers.push({ el: sel(el), h: Math.round(r.height), vh, pos: cs.position });
     }

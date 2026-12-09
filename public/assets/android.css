@@ -8,6 +8,9 @@ html[data-section="evidence"] {
   --a-line: rgba(61, 220, 132, .28);
 }
 html[data-section="evidence"] body { background: #060b08; }
+/* The Android-lab skin stays dark in Paper; the generic crumb/code tokens do not. */
+html[data-section="evidence"] .crumb a { color: var(--a-green); }
+html[data-skin="paper"][data-section="evidence"] code { color: color-mix(in srgb, var(--green) 65%, var(--text)); }
 
 .android-hero {
   position: relative; overflow: hidden; margin: 0 0 30px;

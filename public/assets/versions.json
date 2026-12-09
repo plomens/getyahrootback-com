@@ -5,20 +5,22 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-07T00:56:17Z",
+  "updated": "2026-12-07T21:54:47Z",
   "tools": {
     "unbolt-hub": {
-      "version": "0.19.12",
-      "notes": "Dock labels fit every phone zoom (measured, not guessed): one label size for all five cells; duplicate FileProvider removed from Dev.",
+      "version": "0.19.33",
+      "notes": "The Appearance tab is a card UI again, driven from bundled assets: icon, preset, corner, accent and motion, with Apply and Reset. MainActivity is no longer exported, and the Appearance WebView is locked to the bundled page. 0",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
       "desktopVersion": "3.4.52",
       "whatsNew": [
-        "Dock labels fit every phone zoom (measured, not guessed): one label size for all five cells; duplicate FileProvider removed from Dev."
+        "Appearance rebuilt as a card UI: icon, preset, corner radius, accent and motion, applied from one sheet.",
+        "Site content resynced; Updates refresh on open and show the newest first.",
+        "Security: MainActivity is no longer exported, and the Appearance WebView can only render the bundled page."
       ],
-      "apk": "/downloads/UnboltHub-0.19.12-release.apk",
-      "apkVersion": "0.19.12",
-      "apkSize": 14961748,
-      "apkSha256": "d5709c55910bac62f78224a9e56830c682d4b0357a22be70665f19256894ff76",
+      "apk": "/downloads/UnboltHub-0.19.33-release.apk",
+      "apkVersion": "0.19.33",
+      "apkSize": 15348836,
+      "apkSha256": "e277ab4bdb2f22479e98d4e6789a90c56747ae2c34c01f7d14f3d853705b6faf",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
       "deb": "/downloads/hub-qt_3.4.52_all.deb",
       "debSize": 10688430,
@@ -64,30 +66,31 @@
       "exeSha256": "5d2151b42a76eed7bb8db6ab84ecac380c75922678ea2364a70b56b0e7e9d2c9"
     },
     "polyqon-xposed": {
-      "version": "0.9.79",
-      "notes": "Reproducible build: SOURCE_DATE_EPOCH pins the identity stamp, so the same sources now produce the same APK (0.9.78 was three different binaries).",
+      "version": "0.9.80",
+      "notes": "The module's own app process now carries the libxposed service classes, so the app-to-module remote store binds (it used to fail with ClassNotFoundException and fall back to the file).",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon-xposed/archive/vol5.tar.gz",
       "whatsNew": [
-        "Reproducible build: SOURCE_DATE_EPOCH pins the identity stamp, so the same sources now produce the same APK (0.9.78 was three different binaries)."
+        "Remote settings between the PolyQon app and the module work: the service binds in the module's app process."
       ],
-      "apk": "/downloads/polyqon-xposed-0.9.79.apk",
-      "apkVersion": "0.9.79",
-      "apkSize": 1308145,
-      "apkSha256": "cca00c772aa6f90cd0c4cf052e0b6bff8c6d7aff5c8fe1ccaeca2946ad58ff4b",
+      "apk": "/downloads/polyqon-xposed-0.9.80.apk",
+      "apkVersion": "0.9.80",
+      "apkSize": 1312241,
+      "apkSha256": "1c11a62cb3a536f5490451dada5e44f7daf349ea4a6f5dccbed1a268fe5ef065",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "polyqon": {
-      "version": "0.9.494",
-      "notes": "Version identity for the 0.9.488 content: header names the module, cards one clean surface, jump chips verified on hardware.",
+      "version": "0.9.495",
+      "notes": "The icon picker shows the real launcher art for all four looks (original, mint, lava, mono) instead of colour chips, and the updater identifies itself as 0.9.495.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
       "desktopVersion": "4.1.18",
       "whatsNew": [
-        "Version identity for the 0.9.488 content: header names the module, cards one clean surface, jump chips verified on hardware."
+        "Icon picker shows the real launcher icons for all four looks, with the active one ringed.",
+        "Updater reports 0.9.495."
       ],
-      "apk": "/downloads/polyqon-app-0.9.494-webview.apk",
-      "apkVersion": "0.9.494",
-      "apkSize": 1253814,
-      "apkSha256": "42445563e5baf4262f97fc10b28f59d584ed9897a7b2d5a6ba4ccf8720d1634b",
+      "apk": "/downloads/polyqon-app-0.9.495-webview.apk",
+      "apkVersion": "0.9.495",
+      "apkSize": 1364679,
+      "apkSha256": "a38043f22588eaa5ffb45d2665cbe39c81292107f0bd82acfdf3c167d3bb1b7e",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88",
       "deb": "/downloads/polyqon-qt_4.1.18_all.deb",
       "debSize": 15043546,
@@ -97,16 +100,17 @@
       "exeSha256": "3ee3cfc1716153796f39658c1491f78ac57fd1a27f4be5d4e1996b8422487e99"
     },
     "unbolt-home": {
-      "version": "0.21.58",
-      "notes": "Grid cards apply their modifier \u2014 the second card of each dashboard row no longer lays out off-screen.",
+      "version": "0.21.59",
+      "notes": "34 broken translations (placeholder mismatches that can crash at runtime) removed so those locales fall back to English; translation completeness is no longer a lint failure, and the Home release builds on JDK 21.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
       "whatsNew": [
-        "Grid cards apply their modifier \u2014 the second card of each dashboard row no longer lays out off-screen."
+        "Locale strings whose format placeholders did not match the default are gone: they fall back to English instead of risking a crash.",
+        "Lint policy: incomplete or extra translations are informational, not build errors."
       ],
-      "apk": "/downloads/UnboltHome-0.21.58-release.apk",
-      "apkVersion": "0.21.58",
-      "apkSize": 16864483,
-      "apkSha256": "3cf2b17dc0cddf5c6bc410ce96fe5d01cdf7ed016bc50fef9d414c7df2e3e90a",
+      "apk": "/downloads/UnboltHome-0.21.59-release.apk",
+      "apkVersion": "0.21.59",
+      "apkSize": 16863247,
+      "apkSha256": "7c7c3728cc07459357e6229cfadefa4c0d0ba419345fbf6096712017622efe3c",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "unbolt-manager": {
@@ -159,7 +163,7 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0q96LWob0mYa8QZULUqtXzZqGFRMNGciqH/Jb7zoeLUuyZYSg9p5P/N60WAr+5rpEpcMUVMN/pTlwsIdiPmv27Qo=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nllDJ4MMrolkC5alIqWbr5UCuzTSamAhJJddjswJXhGTsLR/OpX8b33OhEGUa/yz1kXMEbdHlaeH7B+TCHEl5BQ==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qw+nDXQwswFVvstgTwvfZ1lqP6goGpCKVIdP+nSEl9+JXtD0wpXDOeqVp/qDtwObgcHLhOpda53bozI3N2L9TwQ=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nZ8H4mxtv9NrwqLG6+3kF1QdxnbrwRSRIeNhvXJ4r+erDDeHxdge7WSP1bGwvngMCClqwvNUtS2Mk9BdT+WcpBg==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }

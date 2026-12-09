@@ -87,7 +87,7 @@
 }
 .ach-toast-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .ach-toast-txt b {
-  font: 700 9.5px var(--mono, ui-monospace, monospace); letter-spacing: .14em;
+  font: 700 10px var(--mono, ui-monospace, monospace); letter-spacing: .14em;
   text-transform: uppercase; color: var(--page-accent, #6f8cff);
 }
 .ach-toast-txt i { font-style: normal; font-size: 14px; font-weight: 700; }
@@ -165,7 +165,7 @@
   background: color-mix(in srgb, var(--panel, #131a2c) 70%, transparent);
 }
 .ach-stat span {
-  font: 700 9.5px var(--mono, ui-monospace, monospace); letter-spacing: .13em;
+  font: 700 10px var(--mono, ui-monospace, monospace); letter-spacing: .13em;
   text-transform: uppercase; color: var(--faint, #6b7794);
 }
 .ach-stat b { font-size: 22px; line-height: 1.1; letter-spacing: -.02em; }
@@ -184,7 +184,7 @@
   font-size: 11px; font-weight: 800; letter-spacing: -.02em;
 }
 .ach-ring-txt { display: flex; flex-direction: column; gap: 3px; }
-.ach-ring-txt span { font: 700 9.5px var(--mono, ui-monospace, monospace); letter-spacing: .13em; text-transform: uppercase; color: var(--faint, #6b7794); }
+.ach-ring-txt span { font: 700 10px var(--mono, ui-monospace, monospace); letter-spacing: .13em; text-transform: uppercase; color: var(--faint, #6b7794); }
 .ach-ring-txt b { font-size: 15px; }
 
 /* overall bar */
@@ -209,7 +209,7 @@
 .ach-next-ico { font-size: 22px; flex: none; }
 .ach-next-body { min-width: 0; flex: 1; }
 .ach-next-body span {
-  display: block; font: 700 9.5px var(--mono, ui-monospace, monospace);
+  display: block; font: 700 10px var(--mono, ui-monospace, monospace);
   letter-spacing: .13em; text-transform: uppercase; color: var(--page-accent, #6f8cff);
 }
 .ach-next-body b { display: block; font-size: 13.5px; margin-top: 2px; }
@@ -290,7 +290,7 @@
   box-shadow: 0 0 18px color-mix(in srgb, var(--page-accent, #6f8cff) 18%, transparent);
 }
 .ach-state {
-  font: 700 9px var(--mono, ui-monospace, monospace); letter-spacing: .12em;
+  font: 700 10px var(--mono, ui-monospace, monospace); letter-spacing: .12em;
   text-transform: uppercase; color: var(--faint, #6b7794); white-space: nowrap;
 }
 .ach-badge.got .ach-state { color: var(--page-accent, #6f8cff); }
