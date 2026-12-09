@@ -1,181 +1,180 @@
 {
-  "_note": "Generated from the staged artifacts in public/downloads; tools/build_versions.py writes public/assets/versions.json.",
-  "ecosystemApi": 1,
-  "channel": "stable",
-  "tools": {
-    "unbolt-hub": {
-      "version": "0.19.33",
-      "notes": "The Appearance tab is a card UI again, driven from bundled assets: icon, preset, corner, accent and motion, with Apply and Reset. MainActivity is no longer exported, and the Appearance WebView is locked to the bundled page. 0",
-      "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
-      "desktopVersion": "3.4.52",
-      "apk": {
-        "file": "downloads/UnboltHub-0.19.33-release.apk",
-        "version": "0.19.33",
-        "sha256": "e277ab4bdb2f22479e98d4e6789a90c56747ae2c34c01f7d14f3d853705b6faf",
-        "size": 15348836,
-        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
-      },
-      "deb": {
-        "file": "downloads/hub-qt_3.4.52_all.deb"
-      },
-      "exe": {
-        "file": "downloads/UnboltHub-setup.exe"
-      },
-      "whatsNew": [
-        "Appearance rebuilt as a card UI: icon, preset, corner radius, accent and motion, applied from one sheet.",
-        "Site content resynced; Updates refresh on open and show the newest first.",
-        "Security: MainActivity is no longer exported, and the Appearance WebView can only render the bundled page."
-      ],
-      "apkVersion": "0.19.33"
-    },
-    "rootforge": {
-      "version": "3.4.52",
-      "notes": "RootForge 3.4.41 - single-use confirmation tokens, read-only shell guard, action allow-lists, springy dock/page motion.",
-      "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge/archive/vol5.tar.gz",
-      "deb": {
-        "file": "downloads/rootforge-qt_3.4.63_all.deb"
-      },
-      "exe": {
-        "file": "downloads/RootForge-setup.exe"
-      },
-      "whatsNew": [
-        "LSPosed and superuser management in the same window.",
-        "Gated temp-root chain \u2014 every destructive step still asks first.",
-        "Device-matched root matrix, unlock wizard and firmware flash.",
-        "Verified-boot, SELinux, Zygisk and module status on the overview."
-      ],
-      "desktopVersion": "3.4.63"
-    },
-    "orbit": {
-      "version": "3.3.67",
-      "notes": "Orbit 3.3.57 - PolyQon-style per-tab dock hues and tinted card rims, FUS re-auth, watcher, async reads.",
-      "srcTarball": "https://codeberg.org/getbacktoyahroots/orbit/archive/vol5.tar.gz",
-      "deb": {
-        "file": "downloads/orbit-qt_3.3.74_all.deb"
-      },
-      "exe": {
-        "file": "downloads/Orbit-setup.exe"
-      },
-      "whatsNew": [
-        "Anti-rollback gate blocks or warns before a lower update bit is downloaded.",
-        "Firmware watcher re-checks Samsung's server and reports new builds.",
-        "Flat shell with accent cards and recent activity.",
-        "Direct FUS download, decryption and per-partition extraction, no account."
-      ],
-      "desktopVersion": "3.3.74"
-    },
-    "polyqon-xposed": {
-      "version": "0.9.80",
-      "notes": "The module's own app process now carries the libxposed service classes, so the app-to-module remote store binds (it used to fail with ClassNotFoundException and fall back to the file).",
-      "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon-xposed/archive/vol5.tar.gz",
-      "apk": {
-        "file": "downloads/polyqon-xposed-0.9.80.apk",
-        "version": "0.9.80",
-        "sha256": "1c11a62cb3a536f5490451dada5e44f7daf349ea4a6f5dccbed1a268fe5ef065",
-        "size": 1312241,
-        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
-      },
-      "whatsNew": [
-        "Remote settings between the PolyQon app and the module work: the service binds in the module's app process."
-      ],
-      "apkVersion": "0.9.80"
-    },
-    "polyqon": {
-      "version": "0.9.495",
-      "notes": "The icon picker shows the real launcher art for all four looks (original, mint, lava, mono) instead of colour chips, and the updater identifies itself as 0.9.495.",
-      "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
-      "desktopVersion": "4.1.18",
-      "apk": {
-        "file": "downloads/polyqon-app-0.9.495-webview.apk",
-        "version": "0.9.495",
-        "sha256": "a38043f22588eaa5ffb45d2665cbe39c81292107f0bd82acfdf3c167d3bb1b7e",
-        "size": 1364679,
-        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
-      },
-      "deb": {
-        "file": "downloads/polyqon-qt_4.1.18_all.deb"
-      },
-      "exe": {
-        "file": "downloads/PolyQon-setup.exe"
-      },
-      "whatsNew": [
-        "Icon picker shows the real launcher icons for all four looks, with the active one ringed.",
-        "Updater reports 0.9.495."
-      ],
-      "apkVersion": "0.9.495"
-    },
-    "unbolt-home": {
-      "version": "0.21.59",
-      "notes": "34 broken translations (placeholder mismatches that can crash at runtime) removed so those locales fall back to English; translation completeness is no longer a lint failure, and the Home release builds on JDK 21.",
-      "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
-      "apk": {
-        "file": "downloads/UnboltHome-0.21.59-release.apk",
-        "version": "0.21.59",
-        "sha256": "7c7c3728cc07459357e6229cfadefa4c0d0ba419345fbf6096712017622efe3c",
-        "size": 16863247,
-        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
-      },
-      "whatsNew": [
-        "Locale strings whose format placeholders did not match the default are gone: they fall back to English instead of risking a crash.",
-        "Lint policy: incomplete or extra translations are informational, not build errors."
-      ],
-      "apkVersion": "0.21.59"
-    },
-    "unbolt-manager": {
-      "version": "1.1.98",
-      "notes": "One title per screen: the header names the page, the body states its purpose instead of repeating the name.",
-      "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
-      "apk": {
-        "file": "downloads/UnboltManager-1.1.98-release.apk",
-        "version": "1.1.98",
-        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
-      },
-      "whatsNew": [
-        "Boot stages stay opt-in, so automatic re-root no longer triggers a soft-reboot loop.",
-        "Reboot targets: system, recovery, download mode, EDL, SystemUI restart and power off.",
-        "An app-icon picker with four looks, and a light theme that is properly readable.",
-        "Xposed repo rows show each module's summary before you open it."
-      ],
-      "apkVersion": "1.1.98"
-    },
-    "unbolt-dev": {
-      "version": "1.2.17",
-      "apk": {
-        "file": "downloads/UnboltDev-1.2.17-release.apk",
-        "version": "1.2.17",
-        "sha256": "6c62557fae55575f6291494bb7dd9f4897d66509f009b2b161d2cfe3c92e2812",
-        "size": 2482527,
-        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
-      },
-      "notes": "Export writes a real signed .ubpack and hands it straight to Unpaq; install receipt shown in Workspaces; export moved to the top of the tab; export no longer blocks the UI.",
-      "apkVersion": "1.2.17",
-      "whatsNew": [
-        "Export writes a real signed .ubpack and hands it straight to Unpaq; install receipt shown in Workspaces; export moved to the top of the tab; export no longer blocks the UI."
-      ]
-    },
-    "unpaq": {
-      "version": "0.1.34",
-      "apk": {
-        "file": "downloads/com.unbolt.unpaq-0.1.34.apk",
-        "version": "0.1.34",
-        "sha256": "17625a47e096137fdde2569649cae3a1e2a6d97b5a7279231cd346412d60e042",
-        "size": 1566904,
-        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
-      },
-      "notes": "Signed catalogue now verifies on device: the canonical JSON no longer escapes slashes, so the store renders instantly from the bundled envelope. Network fetch is background-only.",
-      "apkVersion": "0.1.34",
-      "whatsNew": [
-        "Signed catalogue now verifies on device: the canonical JSON no longer escapes slashes, so the store renders instantly from the bundled envelope. Network fetch is background-only."
-      ]
-    },
-    "stemcell": {
-      "version": "0.10.1",
-      "apk": {
-        "file": "downloads/stemcell-app-0.10.1-owner.apk",
-        "version": "0.10.1",
-        "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
-      },
-      "notes": ""
-    }
+ "_note": "Generated from the staged artifacts in public/downloads; tools/build_versions.py writes public/assets/versions.json.",
+ "ecosystemApi": 1,
+ "channel": "stable",
+ "tools": {
+  "unbolt-hub": {
+   "version": "0.19.33",
+   "notes": "The Appearance tab is a card UI again, driven from bundled assets: icon, preset, corner, accent and motion, with Apply and Reset. MainActivity is no longer exported, and the Appearance WebView is locked to the bundled page. 0",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-hub/archive/vol5.tar.gz",
+   "desktopVersion": "3.4.52",
+   "apk": {
+    "file": "downloads/UnboltHub-0.19.33-release.apk",
+    "version": "0.19.33",
+    "sha256": "e277ab4bdb2f22479e98d4e6789a90c56747ae2c34c01f7d14f3d853705b6faf",
+    "size": 15348836,
+    "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+   },
+   "deb": {
+    "file": "downloads/hub-qt_3.4.52_all.deb"
+   },
+   "exe": {
+    "file": "downloads/UnboltHub-setup.exe"
+   },
+   "whatsNew": [
+    "Appearance rebuilt as a card UI: icon, preset, corner radius, accent and motion, applied from one sheet.",
+    "Site content resynced; Updates refresh on open and show the newest first.",
+    "Security: MainActivity is no longer exported, and the Appearance WebView can only render the bundled page."
+   ],
+   "apkVersion": "0.19.33"
+  },
+  "rootforge": {
+   "version": "3.4.52",
+   "notes": "RootForge 3.4.41 - single-use confirmation tokens, read-only shell guard, action allow-lists, springy dock/page motion.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge/archive/vol5.tar.gz",
+   "deb": {
+    "file": "downloads/rootforge-qt_3.4.63_all.deb"
+   },
+   "exe": {
+    "file": "downloads/RootForge-setup.exe"
+   },
+   "whatsNew": [
+    "LSPosed and superuser management in the same window.",
+    "Gated temp-root chain \u2014 every destructive step still asks first.",
+    "Device-matched root matrix, unlock wizard and firmware flash.",
+    "Verified-boot, SELinux, Zygisk and module status on the overview."
+   ],
+   "desktopVersion": "3.4.63"
+  },
+  "orbit": {
+   "version": "3.3.67",
+   "notes": "Orbit 3.3.57 - PolyQon-style per-tab dock hues and tinted card rims, FUS re-auth, watcher, async reads.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/orbit/archive/vol5.tar.gz",
+   "deb": {
+    "file": "downloads/orbit-qt_3.3.74_all.deb"
+   },
+   "exe": {
+    "file": "downloads/Orbit-setup.exe"
+   },
+   "whatsNew": [
+    "Anti-rollback gate blocks or warns before a lower update bit is downloaded.",
+    "Firmware watcher re-checks Samsung's server and reports new builds.",
+    "Flat shell with accent cards and recent activity.",
+    "Direct FUS download, decryption and per-partition extraction, no account."
+   ],
+   "desktopVersion": "3.3.74"
+  },
+  "polyqon-xposed": {
+   "version": "0.9.80",
+   "notes": "The module's own app process now carries the libxposed service classes, so the app-to-module remote store binds (it used to fail with ClassNotFoundException and fall back to the file).",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon-xposed/archive/vol5.tar.gz",
+   "apk": {
+    "file": "downloads/polyqon-xposed-0.9.80.apk",
+    "version": "0.9.80",
+    "sha256": "1c11a62cb3a536f5490451dada5e44f7daf349ea4a6f5dccbed1a268fe5ef065",
+    "size": 1312241,
+    "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+   },
+   "whatsNew": [
+    "Remote settings between the PolyQon app and the module work: the service binds in the module's app process."
+   ],
+   "apkVersion": "0.9.80"
+  },
+  "polyqon": {
+   "version": "0.9.495",
+   "notes": "The icon picker shows the real launcher art for all four looks (original, mint, lava, mono) instead of colour chips, and the updater identifies itself as 0.9.495.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/polyqon/archive/vol5.tar.gz",
+   "desktopVersion": "4.1.18",
+   "apk": {
+    "file": "downloads/polyqon-app-0.9.495-webview.apk",
+    "version": "0.9.495",
+    "sha256": "a38043f22588eaa5ffb45d2665cbe39c81292107f0bd82acfdf3c167d3bb1b7e",
+    "size": 1364679,
+    "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+   },
+   "deb": {
+    "file": "downloads/polyqon-qt_4.1.18_all.deb"
+   },
+   "exe": {
+    "file": "downloads/PolyQon-setup.exe"
+   },
+   "whatsNew": [
+    "Icon picker shows the real launcher icons for all four looks, with the active one ringed.",
+    "Updater reports 0.9.495."
+   ],
+   "apkVersion": "0.9.495"
+  },
+  "unbolt-home": {
+   "version": "0.21.59",
+   "notes": "34 broken translations (placeholder mismatches that can crash at runtime) removed so those locales fall back to English; translation completeness is no longer a lint failure, and the Home release builds on JDK 21.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/unbolt-home/archive/vol5.tar.gz",
+   "apk": {
+    "file": "downloads/UnboltHome-0.21.59-release.apk",
+    "version": "0.21.59",
+    "sha256": "7c7c3728cc07459357e6229cfadefa4c0d0ba419345fbf6096712017622efe3c",
+    "size": 16863247,
+    "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+   },
+   "whatsNew": [
+    "Locale strings whose format placeholders did not match the default are gone: they fall back to English instead of risking a crash.",
+    "Lint policy: incomplete or extra translations are informational, not build errors."
+   ],
+   "apkVersion": "0.21.59"
+  },
+  "unbolt-manager": {
+   "version": "1.1.99",
+   "notes": "Device Care is never frozen or disabled again: the automatic re-root no longer runs pm disable-user on com.samsung.android.lool, so the suite works alongside Samsung Device Care.",
+   "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
+   "apk": {
+    "file": "downloads/UnboltManager-1.1.99-release.apk",
+    "version": "1.1.99",
+    "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+   },
+   "whatsNew": [
+    "Device Care stays installed and enabled \u2014 the re-root chain no longer disables it.",
+    "Freeze is now only ever what you choose in Unfreeze apps, never an automatic side effect.",
+    "Same one-title-per-screen headers as 1.1.98."
+   ],
+   "apkVersion": "1.1.99"
+  },
+  "unbolt-dev": {
+   "version": "1.2.17",
+   "apk": {
+    "file": "downloads/UnboltDev-1.2.17-release.apk",
+    "version": "1.2.17",
+    "sha256": "6c62557fae55575f6291494bb7dd9f4897d66509f009b2b161d2cfe3c92e2812",
+    "size": 2482527,
+    "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+   },
+   "notes": "Export writes a real signed .ubpack and hands it straight to Unpaq; install receipt shown in Workspaces; export moved to the top of the tab; export no longer blocks the UI.",
+   "apkVersion": "1.2.17",
+   "whatsNew": [
+    "Export writes a real signed .ubpack and hands it straight to Unpaq; install receipt shown in Workspaces; export moved to the top of the tab; export no longer blocks the UI."
+   ]
+  },
+  "unpaq": {
+   "version": "0.1.34",
+   "apk": {
+    "file": "downloads/com.unbolt.unpaq-0.1.34.apk",
+    "version": "0.1.34",
+    "sha256": "17625a47e096137fdde2569649cae3a1e2a6d97b5a7279231cd346412d60e042",
+    "size": 1566904,
+    "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+   },
+   "notes": "Signed catalogue now verifies on device: the canonical JSON no longer escapes slashes, so the store renders instantly from the bundled envelope. Network fetch is background-only.",
+   "apkVersion": "0.1.34",
+   "whatsNew": [
+    "Signed catalogue now verifies on device: the canonical JSON no longer escapes slashes, so the store renders instantly from the bundled envelope. Network fetch is background-only."
+   ]
+  },
+  "stemcell": {
+   "version": "0.10.1",
+   "apk": {
+    "file": "downloads/stemcell-app-0.10.1-owner.apk",
+    "version": "0.10.1",
+    "signerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
+   },
+   "notes": ""
   }
+ }
 }

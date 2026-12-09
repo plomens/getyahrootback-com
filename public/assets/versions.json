@@ -5,7 +5,7 @@
   "channels": [
     "stable"
   ],
-  "updated": "2026-12-07T21:54:47Z",
+  "updated": "2026-12-09T01:33:28Z",
   "tools": {
     "unbolt-hub": {
       "version": "0.19.33",
@@ -114,19 +114,18 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "unbolt-manager": {
-      "version": "1.1.98",
-      "notes": "One title per screen: the header names the page, the body states its purpose instead of repeating the name.",
+      "version": "1.1.99",
+      "notes": "Device Care is never frozen or disabled again: the automatic re-root no longer runs pm disable-user on com.samsung.android.lool, so the suite works alongside Samsung Device Care.",
       "srcTarball": "https://codeberg.org/getbacktoyahroots/rootforge-manager/archive/vol5.tar.gz",
       "whatsNew": [
-        "Boot stages stay opt-in, so automatic re-root no longer triggers a soft-reboot loop.",
-        "Reboot targets: system, recovery, download mode, EDL, SystemUI restart and power off.",
-        "An app-icon picker with four looks, and a light theme that is properly readable.",
-        "Xposed repo rows show each module's summary before you open it."
+        "Device Care stays installed and enabled \u2014 the re-root chain no longer disables it.",
+        "Freeze is now only ever what you choose in Unfreeze apps, never an automatic side effect.",
+        "Same one-title-per-screen headers as 1.1.98."
       ],
-      "apk": "/downloads/UnboltManager-1.1.98-release.apk",
-      "apkVersion": "1.1.98",
-      "apkSize": 5796299,
-      "apkSha256": "b3f3864ab1c973a2bf485c673c6b44060a4074bee242f40262ac6954e3ea5ee7",
+      "apk": "/downloads/UnboltManager-1.1.99-release.apk",
+      "apkVersion": "1.1.99",
+      "apkSize": 5797527,
+      "apkSha256": "7ebebaeaa727fbd528b5a26e8a549128846ad9d0546f90818df95b24db33f122",
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     },
     "unbolt-dev": {
@@ -163,7 +162,7 @@
       "apkSignerSha256": "a8b70790893db34e0088d623d533ee97cda141733c5323d22bb5f2908359ce88"
     }
   },
-  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qw+nDXQwswFVvstgTwvfZ1lqP6goGpCKVIdP+nSEl9+JXtD0wpXDOeqVp/qDtwObgcHLhOpda53bozI3N2L9TwQ=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nZ8H4mxtv9NrwqLG6+3kF1QdxnbrwRSRIeNhvXJ4r+erDDeHxdge7WSP1bGwvngMCClqwvNUtS2Mk9BdT+WcpBg==",
+  "manifestSignature": "untrusted comment: signature from minisign secret key\nRUT1SxyshKN0qzxAkFMO4MJsgY//sqD7J/Ghuru3rZn95Dr2+taOx5tzZNnvcNhMhXwt5gSGo9B4Cha/4K/9JBFH8agcCECBgw8=\ntrusted comment: timestamp:1796423037\tfile:versions.json\thashed\nvs3z2IxpnWnIi/qx9Kz3FaqXTwW/D+eEsgKDNwpH2GF7/sHsDvQNR7XyuSwO51ImoS7CCtz+UU44C2EclH5vCA==",
   "manifestSigKeyId": "unbolt-update-2026-12-primary",
   "manifestSignatureAlg": "minisign"
 }
